@@ -1,0 +1,571 @@
+{
+  "title": "听雨 · 初夏第一滴 · 整套试装",
+  "id": "4e67ec007335c3aa",
+  "objects": [
+    {
+      "id": "head_front",
+      "name": "头套前片",
+      "group": "head",
+      "kind": "head",
+      "colors": [
+        "#C4C2BA"
+      ],
+      "delta": [
+        0,
+        59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_front.npz",
+      "paint": {
+        "base": "#B8F063",
+        "stops": [
+          "#038955",
+          "#B8F063",
+          "#F5C803",
+          "#FDC597",
+          "#027209",
+          "#012B09",
+          "#fffef0"
+        ],
+        "widths": [
+          0.18,
+          0.19,
+          0.17,
+          0.18,
+          0.16,
+          1.85,
+          0.16
+        ]
+      }
+    },
+    {
+      "id": "head_back",
+      "name": "头套后片",
+      "group": "head",
+      "kind": "head",
+      "colors": [
+        "#C4C2BA"
+      ],
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_back.npz",
+      "paint": {
+        "base": "#B8F063",
+        "stops": [
+          "#038955",
+          "#B8F063",
+          "#F5C803"
+        ],
+        "widths": [
+          0.18,
+          0.19,
+          0.17
+        ]
+      }
+    },
+    {
+      "id": "body_front",
+      "name": "衣身前片",
+      "group": "body",
+      "kind": "body",
+      "colors": [
+        "#C4C2BA"
+      ],
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_front.npz",
+      "paint": {
+        "base": "#03B28F",
+        "stops": [
+          "#03A084",
+          "#FDF1D8"
+        ],
+        "widths": [
+          3.8,
+          0.21
+        ]
+      }
+    },
+    {
+      "id": "body_back",
+      "name": "衣身后片",
+      "group": "body",
+      "kind": "body",
+      "colors": [
+        "#C4C2BA"
+      ],
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_back.npz",
+      "paint": {
+        "base": "#03B28F",
+        "stops": [
+          "#FDF1D8"
+        ],
+        "widths": [
+          0.21
+        ]
+      }
+    },
+    {
+      "id": "head_key0",
+      "name": "头套定位销 · key0",
+      "group": "head",
+      "kind": "pin",
+      "colors": [
+        "#e5d1a1"
+      ],
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_key0.npz"
+    },
+    {
+      "id": "head_key1",
+      "name": "头套定位销 · key1",
+      "group": "head",
+      "kind": "pin",
+      "colors": [
+        "#e5d1a1"
+      ],
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_key1.npz"
+    },
+    {
+      "id": "head_mag_front0",
+      "name": "头套闭合磁铁 · mag_front0",
+      "group": "head",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_mag_front0.npz"
+    },
+    {
+      "id": "head_mag_back0",
+      "name": "头套闭合磁铁 · mag_back0",
+      "group": "head",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_mag_back0.npz"
+    },
+    {
+      "id": "head_mag_front1",
+      "name": "头套闭合磁铁 · mag_front1",
+      "group": "head",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_mag_front1.npz"
+    },
+    {
+      "id": "head_mag_back1",
+      "name": "头套闭合磁铁 · mag_back1",
+      "group": "head",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_mag_back1.npz"
+    },
+    {
+      "id": "head_mag_front2",
+      "name": "头套闭合磁铁 · mag_front2",
+      "group": "head",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_mag_front2.npz"
+    },
+    {
+      "id": "head_mag_back2",
+      "name": "头套闭合磁铁 · mag_back2",
+      "group": "head",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_mag_back2.npz"
+    },
+    {
+      "id": "head_mag_front3",
+      "name": "头套闭合磁铁 · mag_front3",
+      "group": "head",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_mag_front3.npz"
+    },
+    {
+      "id": "head_mag_back3",
+      "name": "头套闭合磁铁 · mag_back3",
+      "group": "head",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "frames": [
+        153,
+        190
+      ],
+      "npz": "objects/head_mag_back3.npz"
+    },
+    {
+      "id": "body_key0",
+      "name": "衣身定位销 · key0",
+      "group": "body",
+      "kind": "pin",
+      "colors": [
+        "#e5d1a1"
+      ],
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_key0.npz"
+    },
+    {
+      "id": "body_key1",
+      "name": "衣身定位销 · key1",
+      "group": "body",
+      "kind": "pin",
+      "colors": [
+        "#e5d1a1"
+      ],
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_key1.npz"
+    },
+    {
+      "id": "body_mag_front0",
+      "name": "衣身闭合磁铁 · mag_front0",
+      "group": "body",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_mag_front0.npz"
+    },
+    {
+      "id": "body_mag_back0",
+      "name": "衣身闭合磁铁 · mag_back0",
+      "group": "body",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_mag_back0.npz"
+    },
+    {
+      "id": "body_mag_front1",
+      "name": "衣身闭合磁铁 · mag_front1",
+      "group": "body",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_mag_front1.npz"
+    },
+    {
+      "id": "body_mag_back1",
+      "name": "衣身闭合磁铁 · mag_back1",
+      "group": "body",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_mag_back1.npz"
+    },
+    {
+      "id": "body_mag_front2",
+      "name": "衣身闭合磁铁 · mag_front2",
+      "group": "body",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_mag_front2.npz"
+    },
+    {
+      "id": "body_mag_back2",
+      "name": "衣身闭合磁铁 · mag_back2",
+      "group": "body",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_mag_back2.npz"
+    },
+    {
+      "id": "body_mag_front3",
+      "name": "衣身闭合磁铁 · mag_front3",
+      "group": "body",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_mag_front3.npz"
+    },
+    {
+      "id": "body_mag_back3",
+      "name": "衣身闭合磁铁 · mag_back3",
+      "group": "body",
+      "kind": "mag",
+      "colors": [
+        "#99a8b2"
+      ],
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_mag_back3.npz"
+    },
+    {
+      "id": "body_id_1",
+      "name": "衣身内嵌磁铁 · id_1",
+      "group": "body",
+      "kind": "mag",
+      "colors": [
+        "#ef8156"
+      ],
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_id_1.npz"
+    },
+    {
+      "id": "body_id_2",
+      "name": "衣身内嵌磁铁 · id_2",
+      "group": "body",
+      "kind": "mag",
+      "colors": [
+        "#ef8156"
+      ],
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "frames": [
+        193,
+        228
+      ],
+      "npz": "objects/body_id_2.npz"
+    },
+    {
+      "id": "expression",
+      "name": "表情预览",
+      "group": "head",
+      "kind": "screen",
+      "colors": [
+        "#ffdda1",
+        "#FF9276"
+      ],
+      "delta": null,
+      "frames": [
+        130,
+        160
+      ],
+      "npz": "objects/expression.npz"
+    }
+  ],
+  "still": false
+}

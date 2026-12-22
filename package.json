@@ -5,7 +5,7 @@
   "description": "S17 four-view drawing, shell checks and printable character workbench",
   "scripts": {
     "build": "node drawing/build.cjs rain-09",
-    "test": "node drawing/test.cjs rain-09 && node drawing/07/test_review.cjs rain-09",
+    "test": "node tests/overview.cjs && node drawing/test.cjs rain-09 && node drawing/07/test_review.cjs rain-09",
     "test:archive": "node drawing/archive04/test.cjs && node drawing/test05.cjs && node drawing/test06.cjs"
   },
   "engines": {"node": ">=20"},
