@@ -1,0 +1,68 @@
+{
+  "job": "rain-01",
+  "start_utc": "2026-12-19T18:15:59.492169+00:00",
+  "artwork": "531f0631eaa4833390344f9178ece870fda87008e5df7e949bebfda31cebb8a9",
+  "project": "auto",
+  "reuse_raw": null,
+  "models": [
+    "one",
+    "four"
+  ],
+  "agent_runtime": false,
+  "finish_utc": "2026-12-19T18:36:56.366632+00:00",
+  "folder": "runs/rain-01-fit/four/shell",
+  "selection": {
+    "selected": "plain",
+    "reason": "可选浮雕未通过壁厚检查。已整体退回基础造型并重做完整验证。",
+    "rejected_folder": "rain-01-final",
+    "rejected_wall_mm": 0.1226,
+    "threshold_mm": 1.2,
+    "wall_by_part_mm": {
+      "head_front": 1.47847,
+      "head_back": 1.4792,
+      "body_front": 0.1226,
+      "body_back": 1.54506
+    },
+    "excluded": {
+      "manifest.json": "17f3ef601211dde98b0247eb6a3cfe162b3a43918e6c16bf98a31d9b1af6493a",
+      "report.json": "7533b6adb0e983ebef1130b8d8a2e1c7fdc33c6de2a5a5a9ec1921ef60537b7a",
+      "stress.json": "837441408c38de2f83a250ec0b7529d1e580bcfb82d89996645c6b9e8c8c2cff"
+    },
+    "same_input": true,
+    "printed": false,
+    "plain_rechecked": true,
+    "plain_wall_mm": 1.47848
+  },
+  "parts": {
+    "head_front": "19cac13a70202bfd3dff94900be8aecf0e264bf2183fbf56c256657d3eb03e79",
+    "head_back": "2c8b40e251c6e39734a93817071847776dd2cc0a915fb28350cc9f53d1c0006d",
+    "body_front": "c2544c663e751964104527fbc43cf522788cf972f189e2c5039426bc9e76622c",
+    "body_back": "c6ac29a2a0f3516dda0c94c991039fa87c55afe465e068f4231a34627e1e2d2e",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "grams": 120.0,
+  "seconds": 16605,
+  "files": {
+    "01-head-front.3mf": "a9b051d0117757831a5b5b2087d307a9a7a63ddcbc7d426e211debdbce967dbb",
+    "01-head-back.3mf": "644bd7d8b8b78941eedaa8ea9fac18e22469dc10eb7bbaf346a3a6b42564ed2d",
+    "02-body.3mf": "9b6a8dc0926ea7c6d2e549a4b7f36ef22483e28fc8778f243f9f93be007139a5"
+  },
+  "physical_verified": false,
+  "magnet_measured": false,
+  "rendered": true,
+  "package": {
+    "file": "rain-01-A1mini.zip",
+    "files": 48,
+    "bytes": 24893126,
+    "sha256": "8e41536c64f28875ff1e115c06f9d7ebd2b6206a3c5277eb2632389418e0ee0c",
+    "reopened": true
+  },
+  "appearance_revision": {
+    "utc": "2026-12-19T18:52:36.654819+00:00",
+    "mesh_bytes_unchanged": true,
+    "reason": "明亮头套上的对比色与高光单独检测"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "job": "independent",
+  "start_utc": "2026-12-19T13:41:21.460784+00:00",
+  "artwork": "699c8517de53a9d86df1d478e4cdd2ec0db984b8e16d59c14d5252a52d0febb8",
+  "project": "relief",
+  "reuse_raw": null,
+  "models": [
+    "one",
+    "four"
+  ],
+  "agent_runtime": false,
+  "finish_utc": "2026-12-19T13:48:30.460465+00:00",
+  "folder": "runs/independent-final/four/shell",
+  "parts": {
+    "head_front": "fc60bfb28a69d116d3d174341c3f3bbdd60e00ed3e7bd91f809f770ce8261d7b",
+    "head_back": "b013df6c0ae33be7c7ac9f8f901a9f41f2c68d8eb25558f4a01565508656b367",
+    "body_front": "29907fecceb16bcbdd9b0f2cacc24a29ba54c250953ce9d9a66ea53caa8d2836",
+    "body_back": "0d53c8111da0209bc773eefd3632ad6061c55856bbdc3db0073d1b9284d44890",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "grams": 129.54,
+  "seconds": 17824,
+  "files": {
+    "01-head-front.3mf": "afce7907ca5cbc983ac681768bcd105267a90779a5426f0c2335b278c1128792",
+    "01-head-back.3mf": "a9cdc68f318b8d4dd139a19112c65b7cce1fd08ecf8e0ff477b6403fad3df6fa",
+    "02-body.3mf": "f73a1f206bf08442ff8e7ed53daf97def2b9b9340bf8f9aef5a79f6a731fd926"
+  },
+  "physical_verified": false,
+  "magnet_measured": false,
+  "rendered": false
+}
