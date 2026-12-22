@@ -1,0 +1,96 @@
+{
+  "synthetic_signals": true,
+  "real_manufacturing_profiles": true,
+  "physical_test": false,
+  "voice_or_memory_runtime": false,
+  "wrote_to_user_registry": false,
+  "steps": [
+    {
+      "step": "初次发现",
+      "status": "new",
+      "switch": false,
+      "set_id": null,
+      "name": null,
+      "pair_required": false,
+      "context": "companion-virtual-s17"
+    },
+    {
+      "step": "等待整套确认",
+      "status": "known",
+      "switch": false,
+      "set_id": "s17-cd52a707e6f31de2",
+      "name": "曦绒",
+      "pair_required": true,
+      "context": "companion-virtual-s17"
+    },
+    {
+      "step": "加载确认后的整套",
+      "status": "known",
+      "switch": true,
+      "set_id": "s17-cd52a707e6f31de2",
+      "name": "曦绒",
+      "pair_required": false,
+      "context": "companion-virtual-s17"
+    },
+    {
+      "step": "运动时不切换",
+      "status": "moving",
+      "switch": false,
+      "set_id": null,
+      "name": null,
+      "pair_required": false,
+      "context": "companion-virtual-s17"
+    },
+    {
+      "step": "初次发现",
+      "status": "new",
+      "switch": false,
+      "set_id": null,
+      "name": null,
+      "pair_required": false,
+      "context": "companion-virtual-s17"
+    },
+    {
+      "step": "等待整套确认",
+      "status": "known",
+      "switch": false,
+      "set_id": "s17-a6785fcab2748a93",
+      "name": "听雨",
+      "pair_required": true,
+      "context": "companion-virtual-s17"
+    },
+    {
+      "step": "加载确认后的整套",
+      "status": "known",
+      "switch": true,
+      "set_id": "s17-a6785fcab2748a93",
+      "name": "听雨",
+      "pair_required": false,
+      "context": "companion-virtual-s17"
+    },
+    {
+      "step": "运动时不切换",
+      "status": "moving",
+      "switch": false,
+      "set_id": null,
+      "name": null,
+      "pair_required": false,
+      "context": "companion-virtual-s17"
+    },
+    {
+      "step": "重启后重新装上最初一套",
+      "status": "known",
+      "switch": true,
+      "set_id": "s17-cd52a707e6f31de2",
+      "name": "曦绒",
+      "pair_required": false,
+      "context": "companion-virtual-s17"
+    }
+  ],
+  "loaded": [
+    "曦绒",
+    "听雨",
+    "曦绒"
+  ],
+  "shared_context_key": true
+}

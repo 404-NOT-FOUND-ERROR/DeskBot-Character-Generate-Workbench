@@ -1,0 +1,355 @@
+{
+  "purpose": "单独的小样。只对照孔的实际打印尺寸与方向。",
+  "standalone": true,
+  "calibrated": false,
+  "columns": [
+    {
+      "dots": 1,
+      "source": "alternate",
+      "bores": [
+        {
+          "key": "latch",
+          "diameter": 4.15,
+          "depth": 2.16
+        },
+        {
+          "key": "identity",
+          "diameter": 3.15,
+          "depth": 1.16
+        },
+        {
+          "key": "pin26",
+          "diameter": 2.86,
+          "depth": 2.52
+        },
+        {
+          "key": "pin30",
+          "diameter": 3.26,
+          "depth": 2.52
+        }
+      ]
+    },
+    {
+      "dots": 2,
+      "source": "main",
+      "bores": [
+        {
+          "key": "latch",
+          "diameter": 4.25,
+          "depth": 2.16
+        },
+        {
+          "key": "identity",
+          "diameter": 3.25,
+          "depth": 1.16
+        },
+        {
+          "key": "pin26",
+          "diameter": 2.96,
+          "depth": 2.52
+        },
+        {
+          "key": "pin30",
+          "diameter": 3.36,
+          "depth": 2.52
+        }
+      ]
+    },
+    {
+      "dots": 3,
+      "source": "alternate",
+      "bores": [
+        {
+          "key": "latch",
+          "diameter": 4.35,
+          "depth": 2.16
+        },
+        {
+          "key": "identity",
+          "diameter": 3.35,
+          "depth": 1.16
+        },
+        {
+          "key": "pin26",
+          "diameter": 3.06,
+          "depth": 2.52
+        },
+        {
+          "key": "pin30",
+          "diameter": 3.46,
+          "depth": 2.52
+        }
+      ]
+    }
+  ],
+  "layout": "从有点数的一边向下依次为闭合磁铁、识别磁铁、细销、粗销。两点列对应原图纸。只测配合，不涂胶。",
+  "slice": {
+    "printer": {
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "process": "0.20mm Standard @BBL A1M",
+      "filament": "Generic PLA @BBL A1M",
+      "bed_mm": [
+        180,
+        180,
+        180
+      ],
+      "bed_type": "Textured PEI Plate",
+      "bed_margin_mm": 3,
+      "nozzle_mm": 0.4,
+      "layer_mm": 0.2,
+      "perimeters": 3,
+      "infill_pct": 8,
+      "density_g_cm3": 1.24,
+      "supports": true,
+      "fit_mm": 0.38,
+      "joint_gap_mm": 0.24,
+      "minimum_skin_mm": 1.2,
+      "rotation_min_mm": 1.0,
+      "bottom_lift_mm": 0.52,
+      "core_pads_nominal_mm": 0.4,
+      "latch": {
+        "diameter": 4.0,
+        "thickness": 2.0,
+        "bore": 4.25,
+        "depth": 2.16,
+        "lead": 0.15
+      },
+      "identity": {
+        "diameter": 3.0,
+        "thickness": 1.0,
+        "bore": 3.25,
+        "depth": 1.16
+      },
+      "source": {
+        "machine": "用户指定 A1 mini",
+        "bed": "本机 BBL 机型配置",
+        "other": "试制假设，待配合片和实机标定"
+      },
+      "calibrated": false
+    },
+    "preset_sha256": "f900dd1cf84b8cc3981e89b756b44071024af6b8d1fce35f137e89bbe7c2f550",
+    "projects": [
+      {
+        "project": "00-calibration.3mf",
+        "sha256": "8b19736522771b982cc0581f12f2606cf6d85b1dbb4f43b49da1c675f45a9dd3",
+        "sliced_sha256": "a985d918433e335cdec6e6f84c717677d51865fef559cfedc20308e024447a0a",
+        "exit_recovered": false,
+        "plates": [
+          {
+            "id": 1,
+            "objects": [
+              {
+                "bbox": {
+                  "depth": 4.999998092651367,
+                  "height": 31.0,
+                  "width": 36.999996185302734,
+                  "x": 78.99857330322266,
+                  "y": 116.29875183105469,
+                  "z": 0.0
+                },
+                "id": 5,
+                "name": "coupon_upright.stl",
+                "triangle_count": 9340
+              },
+              {
+                "bbox": {
+                  "depth": 31.0,
+                  "height": 5.0,
+                  "width": 36.999996185302734,
+                  "x": 78.99857330322266,
+                  "y": 73.29875946044922,
+                  "z": 0.0
+                },
+                "id": 9,
+                "name": "coupon_flat.stl",
+                "triangle_count": 9340
+              },
+              {
+                "bbox": {
+                  "depth": 3.763232469558716,
+                  "height": 4.800000190734863,
+                  "width": 3.7632336616516113,
+                  "x": 65.15650177001953,
+                  "y": 107.37959289550781,
+                  "z": 4.632568550988481e-09
+                },
+                "id": 13,
+                "name": "pin_30_a.stl",
+                "triangle_count": 860
+              },
+              {
+                "bbox": {
+                  "depth": 4.046304702758789,
+                  "height": 4.800000190734863,
+                  "width": 4.046302795410156,
+                  "x": 63.47684860229492,
+                  "y": 92.31820678710938,
+                  "z": 4.632568550988481e-09
+                },
+                "id": 17,
+                "name": "pin_30_b.stl",
+                "triangle_count": 860
+              },
+              {
+                "bbox": {
+                  "depth": 3.5898094177246094,
+                  "height": 4.800000190734863,
+                  "width": 3.5898115634918213,
+                  "x": 63.904903411865234,
+                  "y": 77.7491455078125,
+                  "z": 4.632568550988481e-09
+                },
+                "id": 21,
+                "name": "pin_26_a.stl",
+                "triangle_count": 860
+              },
+              {
+                "bbox": {
+                  "depth": 3.589808702468872,
+                  "height": 4.800000190734863,
+                  "width": 3.589808702468872,
+                  "x": 98.56566619873047,
+                  "y": 58.205116271972656,
+                  "z": 4.632568550988481e-09
+                },
+                "id": 25,
+                "name": "pin_26_b.stl",
+                "triangle_count": 860
+              }
+            ],
+            "seconds": 2574,
+            "support_seconds": 47,
+            "grams": 10.03,
+            "layers": 174,
+            "min_bed_edge_mm": 55.537,
+            "warnings": [
+              {
+                "msg": "not_support_traditional_timelapse",
+                "level": "2",
+                "error_code": "10018003"
+              },
+              {
+                "msg": "not_support_traditional_timelapse",
+                "level": "3",
+                "error_code": "1000C003"
+              }
+            ],
+            "message": "",
+            "printer": "Bambu Lab A1 mini 0.4 nozzle",
+            "bed": "Textured PEI Plate",
+            "version": "BambuStudio 02.08.02.61",
+            "filament": "Generic PLA @BBL A1M",
+            "layer_mm": 0.2,
+            "orientation_verified": true,
+            "first_layer": [
+              61.35042000000001,
+              56.0506,
+              118.84099,
+              124.14116000000001
+            ],
+            "rigid_xyz": {
+              "obj_count": 6,
+              "extents_xyz_mm": [
+                [
+                  [
+                    78.99857,
+                    116.29875,
+                    0.0
+                  ],
+                  [
+                    115.99857,
+                    121.29875,
+                    31.0
+                  ]
+                ],
+                [
+                  [
+                    78.99857,
+                    73.29876,
+                    0.0
+                  ],
+                  [
+                    115.99857,
+                    104.29876,
+                    5.0
+                  ]
+                ],
+                [
+                  [
+                    65.53955,
+                    107.76264,
+                    0.0
+                  ],
+                  [
+                    68.53669,
+                    110.75978,
+                    4.8
+                  ]
+                ],
+                [
+                  [
+                    64.00143,
+                    92.84279,
+                    0.0
+                  ],
+                  [
+                    66.99857,
+                    95.83993,
+                    4.8
+                  ]
+                ],
+                [
+                  [
+                    64.40105,
+                    78.24529,
+                    0.0
+                  ],
+                  [
+                    66.99857,
+                    80.84281,
+                    4.8
+                  ]
+                ],
+                [
+                  [
+                    99.06181,
+                    58.70126,
+                    0.0
+                  ],
+                  [
+                    101.65933,
+                    61.29878,
+                    4.8
+                  ]
+                ]
+              ],
+              "margin_mm": 58.70125
+            },
+            "extrusion_bounds": {
+              "segments": 28719,
+              "arcs": 3657,
+              "extents_xy_mm": [
+                [
+                  61.58,
+                  56.279
+                ],
+                [
+                  118.609,
+                  123.913
+                ]
+              ],
+              "centreline_margin_mm": 56.087
+            }
+          }
+        ],
+        "grams": 10.03,
+        "seconds": 2574
+      }
+    ],
+    "plates": 1,
+    "slice_ok": true,
+    "total_grams": 10.03,
+    "total_seconds": 2574,
+    "note": "拓竹切片器估算，含支撑和起始流程。打印件需拆除支撑再称量。3MF 可编辑，未发送到打印机。"
+  }
+}

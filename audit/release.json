@@ -1,0 +1,97 @@
+{
+  "verified": {
+    "parts": {
+      "head_front": "fc60bfb28a69d116d3d174341c3f3bbdd60e00ed3e7bd91f809f770ce8261d7b",
+      "head_back": "b013df6c0ae33be7c7ac9f8f901a9f41f2c68d8eb25558f4a01565508656b367",
+      "body_front": "29907fecceb16bcbdd9b0f2cacc24a29ba54c250953ce9d9a66ea53caa8d2836",
+      "body_back": "0d53c8111da0209bc773eefd3632ad6061c55856bbdc3db0073d1b9284d44890",
+      "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+      "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+      "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+      "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+    },
+    "plates": {
+      "01-head-front.3mf": {
+        "archive_sha256": "afce7907ca5cbc983ac681768bcd105267a90779a5426f0c2335b278c1128792",
+        "xml": {
+          "3D/3dmodel.model": "b4dd2e349c7c3692c4bcc586b7040acab1b57aa7ad6356ab1ec78ea0072d77f1",
+          "3D/Objects/object_1.model": "4bb7859c13481429e0e36452a9b7cc1fcb8cada27c8117234f803a24be06ee5d"
+        },
+        "layers": 181,
+        "objects": [
+          "head_front.stl"
+        ]
+      },
+      "01-head-back.3mf": {
+        "archive_sha256": "a9cdc68f318b8d4dd139a19112c65b7cce1fd08ecf8e0ff477b6403fad3df6fa",
+        "xml": {
+          "3D/3dmodel.model": "5f8740a7731220553db0ae80ca13b6111437e4048dd085886a88017396dec4b7",
+          "3D/Objects/object_1.model": "b7a5c01032811c509cd492ca2d59cb1d82dd850337d20898500896bf707235b9"
+        },
+        "layers": 312,
+        "objects": [
+          "head_back.stl"
+        ]
+      },
+      "02-body.3mf": {
+        "archive_sha256": "f73a1f206bf08442ff8e7ed53daf97def2b9b9340bf8f9aef5a79f6a731fd926",
+        "xml": {
+          "3D/3dmodel.model": "01f63c4c748cb1f5af754611eddd54978615bb0d5301039b5581f868c6ac40a7",
+          "3D/Objects/object_6.model": "bb356e248f7d212f8867533d51751f0757e9efff1bc313fc61c9aaa9b5ac54f9",
+          "3D/Objects/object_3.model": "c1fe13ad71318f5143458fd3745fdf4ba7fe0dd6709898c4492984e1827609f0",
+          "3D/Objects/object_4.model": "c7c8ccb01cb5bc0d4a6025101eac317d8ffe45c5a36aa48ddceff7341449e4f0",
+          "3D/Objects/object_5.model": "af1ad4c307f59b6bad7b5ca328a825f0947b9d31030614f55d739eca123e2254",
+          "3D/Objects/object_2.model": "d10ca230010c9988814176dc4f4eb83b07dcf6e185f11be5a9a80d0df9a5ccab",
+          "3D/Objects/object_1.model": "bc3041c8745343a3b37cdd46b184a38929b5ecbaa9279b8ed0b28333e54c11cd"
+        },
+        "layers": 270,
+        "objects": [
+          "body_front.stl",
+          "body_back.stl",
+          "pin_30_a.stl",
+          "pin_30_b.stl",
+          "pin_26_a.stl",
+          "pin_26_b.stl"
+        ]
+      }
+    },
+    "infill": 8,
+    "layer_count": 763,
+    "grams": 129.54,
+    "seconds": 17824,
+    "virtual_check_only": true
+  },
+  "print": {
+    "file": "Dawn-S17-A1mini.zip",
+    "files": 49,
+    "bytes": 26628340,
+    "sha256": "c53f4a80f2c87b57ac6bf3be72605164d3d005c545d39bdf19cdde380fe3e9cb",
+    "reopened": true,
+    "links": 26
+  },
+  "rain": {
+    "file": "../jobs/rain-01/rain-01-A1mini.zip",
+    "files": 48,
+    "bytes": 24893126,
+    "sha256": "8e41536c64f28875ff1e115c06f9d7ebd2b6206a3c5277eb2632389418e0ee0c",
+    "reopened": true,
+    "links": 11
+  },
+  "source": {
+    "file": "S17-WishLab-source.zip",
+    "files": 161,
+    "bytes": 70875222,
+    "sha256": "0140649fc67790a339bb9a8c57fc2e693429a8240b1b66e40ff5c66cb1655e30",
+    "reopened": true,
+    "links": 32,
+    "extracted_qa_and_example": true
+  },
+  "offline": {
+    "file": "S17-WishLab-offline.zip",
+    "files": 289,
+    "bytes": 369188860,
+    "sha256": "b0078a960d5d6ad57695c02e68232459307e1a320881ad4af81fcf7d2bcfafc4",
+    "reopened": true,
+    "links": 228
+  }
+}

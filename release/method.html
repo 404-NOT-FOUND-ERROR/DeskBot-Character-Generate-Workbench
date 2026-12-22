@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>曦绒的外壳是怎么做出来的 · S17 愿望工坊</title><link rel="stylesheet" href="book.css"></head>
+<body><header><b>WISH LAB &nbsp; / &nbsp; S17 &nbsp; / &nbsp; DAWN 06</b><a href="../index.html">回到交互工作台 ↗</a></header>
+<main><h1>一只灯蛾，六次制壳</h1>
+<p><a href="second.html">对照下一套角色「听雨」的四轮制图、真实切片与换装恢复 ↗</a></p>
+<p>“今天我想做一只替夜班朋友保管日出的灯蛾。”这句话给出了角色要做的事。日纹藏进合拢的翅膀，触角像两束晨光。它没有脚，整个蛹身稳稳落在桌面。日纹随衣身一起打印，胸前没有额外的识别件。</p>
+<nav><a href="#handoff">用户参与</a><a href="#drawing">图片约束</a><a href="#test">混元对照</a><a href="#shape">六轮记录</a><a href="#fit">装配证据</a><a href="#run">本机复跑</a><a href="#closet">收藏与重装</a></nav>
+<div class="pair">
+<figure><a href="../runs/dawn-01/concept.png"><img src="../runs/dawn-01/concept.png" alt="内置 ImageGen 首次创作的曦绒概念图"></a><figcaption>构想。触角、额发和颊羽的层次最丰富，接口和精确尺寸要另查。</figcaption></figure>
+<figure><a href="../runs/dawn-06/four/shell/clay.png"><img src="../runs/dawn-06/four/shell/clay.png" alt="从最终 STL 回读的四片单色试装"></a><figcaption>试制网格。壳体单色，眼睛和笑脸随屏幕显示。额发和脸侧羽片仍比画稿浅，注意看下摆的浮雕。</figcaption></figure>
+</div>
+<div class="notice"><b>先在同一角度看单色模型。</b> 一张漂亮的概念图会同时给出形状、光泽、渐变和纹样。只看轮廓分数会高估成品的还原程度。<a href="../index.html#review">拖动对照线</a>能看出哪一步损失了深度，哪一处为真屏幕让了位。</div>
+<section id="handoff"><div class="label">01 / EXPERIENCE</div><h2>用户做选择，程序负责尺寸</h2>
+<ol>
+<li><b>收到愿望。</b> 伙伴的经历转为角色卡。用户可以接受、延期或换一个方向。这次提供了一张原创角色卡。后台生活模拟和语音服务没有接入。</li>
+<li><b>选整套外形。</b> 先用真实投影和角色故事做概念图，再只为选中的设计生成建模四视图。可以是落地的蛹、坐姿或其他大体块。要保留颈缝、屏幕、双麦、声孔、接口和有支撑的打印形体。</li>
+<li><b>必要时修图。</b> 这次由开发者审图，要求第二次生图调整侧面。新任务会自动写出偏差提示和修订提示词。生图与选图在本地制壳程序外完成，用户放入四视图后发起一次构建。</li>
+<li><b>确认真实网格。</b> 混元推理、比例拟合、内腔、分件、接口、磁铁、校验、切片和打包由本机脚本执行。检查失败时保留记录并停止交付。普通使用者只需判断实际外形能否接受。</li>
+<li><b>试装、登记、收藏。</b> 先测配合片，按序装四片，记录整套磁场。下次整套穿回，确认匹配后恢复声音、口癖和表情设定。伙伴的经历沿用同一个档案键。</li>
+</ol>
+<p class="note">允许人工选美和回改生图。没有人工雕刻曦绒，没有为它逐个填写触角、翅膀或日纹的三维坐标。研发过程做过两轮画稿和多次工程算法修改，不能据此承诺陌生造型一次成功。</p></section>
+<section id="drawing"><div class="label">02 / GUIDE</div><h2>把空间约束放进第一张图</h2>
+<div class="pair">
+<figure><a href="../guides/S17.png"><img src="../guides/S17.png" alt="真实内核最小外套正交模板"></a><figcaption>固定硬件模板。依照选定的 S17 数模，用 Blender 正交渲染最小包络。正前为 +Y，桌面为 Z = 0。</figcaption></figure>
+<figure><a href="../runs/dawn-04/sheet.png"><img src="../runs/dawn-04/sheet.png" alt="修订后的四个正交方向"></a><figcaption>进入本次正式推理的 B 稿。左上正面、右上朝右、左下背面、右下朝左。相机和混元左右槽位的命名相反，脚本已映射。</figcaption></figure></div>
+<p>模板以直径 55.152 mm、后仰 20° 的圆形玻璃与原转轴为基准。额前允许探出，后脑允许饱满，声孔和接口按内核重切。程序按四格分离白底图，识别玻璃、桌面、颈线、主体和后侧出声区。由屏幕中心到桌面的距离换算毫米，再交叉检查圆屏尺寸。</p>
+<p>在当前工艺中，相对视角的镜像轮廓交并比需达到 0.90。内核保守投影在约 1.6 mm 容差内应覆盖至少 96.5%。圆屏尺度误差上限 10%，颈线高度偏差上限 6.8 mm。身高范围 101–140 mm，单个方向宽度上限 134 mm。这些限制来自本次工艺和计算范围，还没有在大量角色上标定。</p>
+<p>把正面重复放到背面、颠倒前后、颠倒左右或重复一侧，这四个样本均在推理前停止。程序另量侧图中的深色玻璃边缘。A 稿两侧估计前偏均值 11.40 mm，B 稿降到 6.70 mm。该测量取决于遮挡，超过 8 mm 仅给建议，没有伪装成精确定位。</p>
+<p><a href="prompts.md">内置 ImageGen 的三次完整提示词及参考顺序</a> · <a href="../runs/dawn-01/index.html">初稿 A 与 02 版叠图</a> · <a href="../runs/dawn-04/index.html">修订稿 B 与 06 版叠图</a> · <a href="../runs/dawn-04/preflight.json">预检数据</a> · <a href="../audit/offline-tests.json">错误输入测试</a></p>
+</section>
+<section id="test"><div class="label">03 / ONE VS FOUR</div><h2>同一张正面，多给三个角度有用吗？</h2>
+<p>在本机运行腾讯 <a href="https://huggingface.co/tencent/Hunyuan3D-2mv">Hunyuan3D-2mv 模型</a>和<a href="https://github.com/Tencent-Hunyuan/Hunyuan3D-2">形状推理代码</a>。没有走网页上传。为适应本机显存，将图像编码、扩散与解码分开加载，用分层格点提取表面。两个实验组完全共用该实现，权重、随机种子 17、40 步、分辨率 384、引导系数 5 都相同。一组只有正面，另一组加入两侧及背面。工程使用四图组。</p>
+<div class="wrap"><table><thead><tr><th>输入</th><th>单图原模</th><th>四图原模</th><th>差值</th><th>比较范围</th></tr></thead><tbody>
+<tr><td>初稿 A</td><td>85.71%</td><td>91.55%</td><td>+5.84 个百分点</td><td>四方向等权</td></tr>
+<tr><td>修订稿 B</td><td>88.99%</td><td>93.45%</td><td>+4.45 个百分点</td><td>四方向等权</td></tr>
+<tr class="current"><td>修订稿 B</td><td>84.31%</td><td>92.56%</td><td>+8.25 个百分点</td><td>仅两个侧面</td></tr>
+</tbody></table></div>
+<p>每个原模都用四张图做相同的姿态与统一缩放拟合。单图组在生成时看不到其他三张图，拟合时仍会使用它们。每一方向把填洞后的正交剪影相交面积除以并集面积，差值在四舍五入之前计算。输入参考图同时用于拟合和计分。这个实验只能说明曦绒这组输入的差异，没有独立真值或跨角色统计。</p>
+<p><a href="../runs/dawn-04/four/raw.glb">四图原模 GLB</a> · <a href="../runs/dawn-04/one/raw.inference.json">单图推理记录</a> · <a href="../runs/dawn-04/four/raw.inference.json">四图推理记录</a> · <a href="../runs/dawn-04/comparison.json">逐向分数</a></p></section>
+<section id="shape"><div class="label">04 / REAL GEOMETRY</div><h2>一只灯蛾为什么做了六轮？</h2>
+<div class="wrap"><table><thead><tr><th>工程轮次</th><th>原模</th><th>工艺变化</th><th>最薄采样</th><th>对画稿的 IoU</th><th>结论</th></tr></thead><tbody>
+<tr><td>01</td><td>A</td><td>冻结初始规则，首次制壳</td><td>1.004 mm</td><td>89.64%</td><td>后片过薄，停止</td></tr>
+<tr><td>02</td><td>A</td><td>分缝两侧平缓回接</td><td>1.479 mm</td><td>89.69%</td><td>通过</td></tr>
+<tr><td>03</td><td>A</td><td>按虚拟脸面深度修正</td><td>0.292 mm</td><td>88.10%</td><td>前片过薄，停止</td></tr>
+<tr><td>04</td><td>B</td><td>沿用 02 工艺，改侧图</td><td>1.478 mm</td><td>92.45%</td><td>通过</td></tr>
+<tr><td>05</td><td>B</td><td>按测量结果收回前额</td><td>1.479 mm</td><td>91.26%</td><td>通过</td></tr>
+<tr class="current"><td>06</td><td>B</td><td>从色块计算浅浮雕，再切功能区</td><td>1.479 mm</td><td>91.29%</td><td>选为整套试制</td></tr>
+</tbody></table></div>
+<p>各组只生成了一对用于研发的原模。后续工程在对应原模上重跑。01 与 03 保留了失败数据，没有发布切片。壁厚取多种对壁采样中的最小值。03 的局部薄壁是另一种采样发现的，单用随机射线会漏掉。</p>
+<p><b>04 的外轮廓最高，为什么取 06？</b> 04 把更多体量留在前脸。三维扫描发现 B 原模的模拟屏幕比真实玻璃向前约 9.40 mm。05 用 13,364 个中央采样点估算前偏，在开口周围调整约 7.45 mm，让玻璃更靠近外壳边缘，同时保留后部体量。06 在已通过的 05 表面上，从图稿中的次色区域提取约 1.3 mm 的浮雕场，为日纹和波浪边增加实体层次。相比 05，8% 填充多耗约 1.74 g。四片均重新做了内腔、开孔和检查。</p>
+<div class="pair"><figure><img loading="lazy" src="../runs/dawn-05/four/shell/clay.png" alt="05 版"><figcaption>05 · 单色看衣身，圆形日纹很浅。</figcaption></figure><figure><img loading="lazy" src="../runs/dawn-06/four/shell/clay.png" alt="06 版"><figcaption>06 · 衣身增加真实起伏。色块投射边界和额卷仍有改进余地。</figcaption></figure></div>
+<p>混元 B 四图原模与最终装配的平均轮廓 IoU 为 95.24%。在正面共同可见像素，沿视线的首个表面深度差绝对值中位数为 2.33 mm，90 分位为 9.61 mm。它包含原模的封闭脸换成真屏幕、内核露出和穿孔造成的变化，不能用作制造公差。</p>
+<p><a href="../index.html#depth">点击模型投影，逐点比较深度</a> · <a href="../runs/dawn-01/four/shell/stress.json">01 后片证据</a> · <a href="../runs/dawn-03/four/shell/report.json">03 前片证据</a> · <a href="../runs/dawn-06/four/optical-fit.json">玻璃深度</a> · <a href="../runs/dawn-06/four/relief/summary.json">浮雕范围</a> · <a href="../runs/dawn-06/four/shell/fidelity.json">最终对照</a></p>
+</section>
+<section id="fit"><div class="label">05 / CHECKS</div><h2>把装得上与看着像分开验收</h2>
+<p>厚实体经过 0.34 mm 的体素距离场和 0.32 mm 采样，再与最小承力外套融合。按真实内核坐标让出圆屏、双麦、扬声器和接口，沿颈部分离，头身各自按前后方向分片。加工时验证内核余量、直线装拆、孔背厚度、销孔和闭合磁铁。旧的外置滑块取下，内核双磁铁保留。</p>
+<ul>
+<li><b>不改内核。</b> 重新打开 Blender 核对 18 个原件，基准姿态位置与原始网格相符。四片打印件回读并恢复到装配坐标，逐三角形核对，最大顶点差小于 0.00001 mm。这个数表示数字导出误差。</li>
+<li><b>看得到，也能转。</b> 25 个方向合计 275,225 条视线，采样遮挡 0。整圈竖轴保守包络中，上下外壳竖向间距约 1.648 mm。还检查了外壳与对侧内核的间隙。实际电机行程、回差和线束待测。</li>
+<li><b>再打开打印工程。</b> A1 mini 试切 6%、8%、12% 三组同一形体。正式试制包取 8%，三盘共 763 层，含支撑 129.54 g，约 4 小时 57 分。头部估计净增 75.13 g，偏心约 12.61 mm。当前材料和支撑取值没有做强度验证。</li>
+<li><b>同一张图重复构建。</b> 从 B 稿另起目录重新推理，两个 GLB 和八个 STL 的字节一致。几何距离场可以命中本机缓存。另用空缓存重切，三个工程的模型 XML 和设置一致，路径和压缩包字节有差异。总耗材相同，预计时间差一秒。外壁路径预览中衣身盘有 31 层变化，双向最近采样差最大 0.01 mm，预览本身已量化。这个数也不能代表实物精度。</li></ul>
+<p><a href="../runs/dawn-06/four/shell/scene_check.json">原件核对</a> · <a href="../runs/dawn-06/four/shell/surface-match.json">STL 回读</a> · <a href="../runs/dawn-06/four/shell/sight.json">视野通道</a> · <a href="../runs/dawn-06/four/shell/report.json">机械记录</a> · <a href="../runs/dawn-06/four/shell/study/infill-8/slice.json">三盘试切</a> · <a href="../audit/reslice.json">路径严格比较</a> · <a href="../audit/repeatability.json">复跑分项比较</a></p>
+<p><b>覆色时保持几何不变。</b> 先把四视图中的颜色按可见性投射在壳片上，再让接缝两侧共同参与色界平滑。去除零碎色斑后，重新核对所有网格、四片的孔位和运动关键帧。Khronos PBR Neutral 用于配色预览，保留原有的灰模光照配置用于跨版本形体对照。<a href="../runs/dawn-06/four/shell/coat-check.json">查看色界修订记录</a></p>
+<div class="notice"><b>先看单色成形效果，再决定涂装。</b> 分缝和遮挡边缘仍可能串色。工程按单色出片。建议先用配合小样验证孔、销，再验证整套的负载、温升、拾音、音色、按键和插拔。<a href="guide.html">图解与实测单 ↗</a></div>
+</section>
+<section id="run"><div class="label">06 / REPLAY</div><h2>下一份愿望怎样跑？</h2>
+<p>原电脑上双击工程根目录的 <code>启动愿望工坊.cmd</code>。填愿望、复制画图提示，在生图工具选好画稿，再导入四视图。预检后打开叠图，选择「开始整套制壳」。窗口保留每个角色的独立工作目录。用「复制愿望」可另开编号重新设计。</p>
+<p>网页展示曦绒的实验记录。命令行入口为 <code>produce.py</code>。下面在工程根目录的 PowerShell 中执行。迁移到新设备时，先看 <a href="../docs/本机引擎.md">运行依赖</a>，也可以取用<a href="S17-WishLab-source.zip" download>包含窗口程序和本次原模的复跑源码</a>。离线网页不会调用生成接口。</p>
+<p class="note">交付前，另将含收藏窗口的源码解压到空目录，使用包内两份曦绒原模、独立空缓存和本机软件重做工程，全程跳过推理和渲染。8 个 STL 完全一致，3 盘 3MF 的模型 XML 与工程设置一致。复建试切约 129.53 g、4 小时 57 分 02 秒，较发放版少 0.01 g、2 秒。另行复跑自动配色得到的颜色数组一致。桌面窗口在独立目录验证了建档、换稿、预检和锁定。<a href="../audit/rebuild.json">空目录复建记录</a> · <a href="../audit/desktop.json">窗口测试</a> · <a href="../audit/coat-replay.json">配色复建</a> · <a href="Dawn-motion.mp4">最终装配短片</a> · <a href="../audit/motion.json">逐帧核对</a></p>
+<pre>$py = '../DeskBot-Studio-V2/.venv/Scripts/python.exe'
+&amp; $py produce.py new lantern-01 --title '雨灯' --wish '我想替每一场雨点一盏灯。'</pre>
+<p>新建的 <code>jobs/lantern-01</code> 有角色卡、真实参考和两份画图提示。必要时在 <code>role.json</code> 补全故事、音色、口癖和表情，再执行 <code>produce.py brief lantern-01</code>。生图工具先参考 S17-hero.png 制作 concept.png，再用概念图和 S17.png 做纯白正方形四视图，保存为同目录的 sheet.png。</p>
+<pre>&amp; $py produce.py check lantern-01
+&amp; $py produce.py build lantern-01</pre>
+<p>检查失败会中止。打开 <code>precheck/index.html</code> 看画稿与硬件的叠图，<code>precheck/revision-brief.txt</code> 给出修图建议。这项自动反馈在本次样本完成后加入。进入制壳之后如更换画稿，请新建编号，保留前次记录。默认在普通表面通过检查后再做浅浮雕。若希望完全依靠混元本身的雕塑形体，另建任务并加 <code>--mode plain</code>。</p>
+<p>通过后，工作目录有结果记录、整套档案和按实际孔位绘制的装配说明及试制压缩包。读取 <code>jobs/lantern-01/result.json</code> 中的 <code>folder</code> 找交付工程。默认自动模式下，如果同一套已经独立通过基础验证，附加浮雕单独造成薄壁，程序会重新核对并试切整套基础版。严格要求浮雕可加 <code>--mode relief</code>。详细条件见<a href="second.html#object">听雨的真实截面</a>。工程内的 <code>study/infill-8/plates</code> 是本次推荐试制配置。根目录的 12% 用作对照。不要混用两处的盘。检查和打包包含四片与销的哈希、3MF 配置和模型数据。程序不连接打印机。</p>
+<p><a href="../audit/offline-tests.json">输入与识别测试</a> · <a href="../audit/identity-test.json">模拟读数</a> · <a href="dawn.json">本套角色与制造档案</a></p>
+</section>
+<section id="closet"><div class="label">07 / COLLECTION</div><h2>收藏的是一整套形象</h2>
+<p>桌面工坊顶部的「收藏与识别」可以读取真实设备导出的 CSV。请按<a href="../docs/本机引擎.md">本机说明</a>建立裸机基线。<a href="second.html#recall">两套档案的重启回放</a>使用模拟读数。<a href="../audit/closet.json">登记保护记录</a>覆盖未确认、跨设备、重复和冲突采样等情况。</p>
+<p>曦绒取两枚 Ø3 × 1 磁铁，从 64 种可加工布局中与先前 12 套坐标比较，嵌入衣身内侧。加入新收藏时，程序还会记录已完成的其他套装布局，优先选距离远的方案。重跑同一设计保留原孔位。几何差异不能推出实测磁场的差异。</p>
+<p>本地程序按实际传感器的三轴读数学习。先记录拆下角色壳的基线，再取三次独立复装的稳定读数并确认。训练和查询均要求同一设备与同一传感器。电机运动、噪声过大、饱和和相似读数会停止自动切换。本次的 14 条测试使用合成数据。未接入固件、语音引擎或真实磁场。</p>
+<pre>&amp; $py wardrobe.py demo
+&amp; $py wardrobe.py zero zero.csv
+&amp; $py wardrobe.py read first.csv
+&amp; $py wardrobe.py register first.csv second.csv third.csv --profile release/dawn.json --confirm-pair
+&amp; $py wardrobe.py read next.csv --confirm-pair</pre>
+<p>从第二行开始需要自己的真实采样。CSV 首行为 <code>device,sensor,ms,x,y,z,idle</code>，设备和传感器编号用小写字母、数字、下划线或短横线，时间戳递增，约 20 Hz，至少 36 行，末段静止标记为 1。默认假设有符号 16 位原始整数，阈值需实机标定。确认头部也是这一套时才传入 <code>--confirm-pair</code>。正式存档保存在 <code>local/collection.json</code>，模拟程序不会写入。识别到的结果给出角色和共同记忆键，具体经历留在伙伴的运行时中。</p>
+</section>
+</main><footer><span>曦绒 · DAWN 06</span><a href="../index.html#assembly">回到装配台 ↗</a></footer></body></html>

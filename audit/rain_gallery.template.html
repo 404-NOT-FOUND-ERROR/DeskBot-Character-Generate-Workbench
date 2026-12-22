@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>听雨 · 从第一张画开始 | S17 愿望工坊</title>
+<style>
+:root{--ink:#123d39;--tea:#286c5c;--pale:#eef3ea;--ochre:#f6bd57;--sub:#486961;--line:#d6e1d8}
+*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:var(--ink);font:16px/1.72 system-ui,"Microsoft Yahei",sans-serif}main,nav{width:min(1160px,93%);margin:auto}header{background:var(--ink);color:white}nav,.row,.tabs,.links{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav,.row{justify-content:space-between}nav{font-size:14px;min-height:55px;padding:8px 0}nav b,.eyebrow{font:700 12px/1.6 "Consolas",monospace;letter-spacing:.15em}nav a{color:#e0efe2}a{color:var(--tea);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#a76504}nav a:hover{color:var(--ochre)}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(32px,4.2vw,58px);line-height:1.25;letter-spacing:-.035em;margin:6px 0 12px}h2{font-size:clamp(24px,3vw,34px);margin-bottom:10px;line-height:1.33}h3{font-size:20px}p{color:var(--sub);max-width:55em}p+p,.links{margin-top:13px}.eyebrow{display:block;color:var(--tea);margin-bottom:8px}section{padding:38px 0;border-bottom:1px solid var(--line)}.hero{padding:30px 0 5px;border:0}.tabs{gap:5px;margin:10px 0}button,.cta{border:1px solid var(--line);border-radius:22px;background:white;color:var(--ink);font:600 14px/1.5 inherit;font-family:inherit;font-size:14px;padding:9px 15px;cursor:pointer;text-decoration:none}button:hover{border-color:var(--tea)}button[aria-pressed=true],.cta{background:var(--ink);color:white}.cta:hover{color:var(--ochre)}button:focus-visible,a:focus-visible{outline:3px solid #e78c1d;outline-offset:2px}
+#board{padding:9px 0 30px}.stage{position:relative;background:white;overflow:hidden;border-radius:18px 18px 0 0}img{display:block;width:100%;height:auto}.stage img{aspect-ratio:2/1;object-fit:contain;max-height:54vh}.stage svg{position:absolute;inset:0;height:100%;width:100%;fill:none;stroke:#f68120;stroke-width:4;pointer-events:none;filter:drop-shadow(0 0 1px #fff)}.datum{stroke:#743d91;stroke-dasharray:13 7}.axis{stroke:#039891;stroke-dasharray:4 6}.hide{display:none}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);background:var(--ink);color:white;border-radius:0 0 18px 18px;padding:15px 8px}.stats>div{padding:0 14px;border-right:1px solid #ffffff35}.stats>div:last-child{border:0}.stats b{display:block;font:600 clamp(21px,2.4vw,32px)/1.3 "Consolas",monospace}.stats span{color:#c8ded5;font-size:13px}.stats small,.label{font-size:13px;color:var(--ochre)}.desc{padding:18px 0 7px;display:grid;grid-template-columns:1fr auto;gap:18px}.desc .links{align-self:center;margin:0}small,.fine{color:var(--sub);font-size:13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:center}.thumb{border-radius:18px;overflow:hidden;background:white}.cards{align-items:stretch;margin-top:20px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:23px}.card img{aspect-ratio:2/1;object-fit:contain}.card p{font-size:15px}.step{color:var(--tea);font-size:14px;margin:6px 0 8px}.alert{background:#f9ecd2;color:#60481d;border-radius:15px;padding:17px 21px;margin:17px 0 0;max-width:none}.under{margin-top:18px}footer{padding:25px 0 50px}.links{font-size:14px;gap:18px}.tight{margin-top:0}label{cursor:pointer;font-size:14px}input{accent-color:var(--ink)}.mono{font-variant-numeric:tabular-nums}
+@media(max-width:790px){.grid,.desc{grid-template-columns:1fr}.tabs button{font-size:13px;padding:7px 10px}.stats{grid-template-columns:repeat(3,1fr);gap:10px}.stats>div{border:0;padding:0 6px}.stats span,.stats small{font-size:11px}.stage img{max-height:none}.hero{padding:22px 0 0}section{padding:25px 0}nav .links{gap:12px}.card{padding:16px}body{font-size:15px}.desc{gap:8px}}
+</style></head>
+<body><header><nav><b>WISH LAB　/　S17　 ·　 RAIN 02</b><div class="links tight"><a href="#board">六次改稿</a><a href="#views">四视图</a><a href="#web">混元试验</a><a href="#prompts">提示词</a></div></nav></header>
+<main>
+<section class="hero"><span class="eyebrow">01　/　“我想变成一只会接住雨声的小青蛙。”</span>
+<h1>听雨，先把侧面画对。</h1>
+<p>水珠坐在荷叶上，肚皮泛起两道涟漪。想象可以放开，第一张图就要看得出这些形状怎么长在身上、头能在哪里转、屏幕会不会被挡住。</p></section>
+<section id="board">
+<div class="row"><div role="group" aria-label="切换意向图版本" class="tabs" id="tabs"></div>
+<label><input type="checkbox" id="overlay"> 叠加 S17 参考线</label></div>
+<div class="stage"><a id="full" href="concept-F.png" title="打开原始意向图"><img id="art" src="concept-F.png" alt="听雨意向图 F 正面和侧面"></a><svg xmlns="http://www.w3.org/2000/svg" class="hide" id="lines" aria-hidden="true"></svg></div>
+<div class="stats" id="stats"></div>
+<div class="desc"><div aria-live="polite"><h3 id="decision">F　保留圆背</h3><p id="comment"></p></div>
+<div class="links"><a id="prompt" href="concept-F.txt">这一稿的提示词</a><a id="metrics" href="intent/concept-F/report.json">测量记录</a></div></div>
+<p class="fine">橙线是目标玻璃，紫线是颈缝，青线是侧面衣身中轴。正面按屏心距桌面估屏宽，另以玻璃直径反算底高。侧面按衣身下部中轴测外缘，前偏为正。斜角和前偏会受帽檐、体态与遮挡影响，均为画稿估算。</p>
+</section>
+<section id="views" class="grid">
+<div><span class="eyebrow">02　/　F → 四个投影</span><h2>保留正面和侧面，补齐背面与另一侧。</h2>
+<p>两处蛙眼、荷叶的起伏和肚皮双弧都要能从相邻视角读出来。帽檐可以向前，后脑可以长圆。留出麦克风、扬声器和插拔通道，手臂始终在颈缝以下。</p>
+<p>这一轮第一次扩图就通过了画稿预检。按两侧玻璃窄边估算，平均前偏从旧版的 <b>+5.07 mm</b> 降到 <b>+1.60 mm</b>。这个测法和上方首稿外缘初筛不同。</p>
+<p>正背轮廓重合 98.76%，左右轮廓重合 98.61%。它们反映视图之间是否一致，不能证明壳体能装上。</p>
+<div class="links"><a class="cta" href="precheck/index.html">打开四视图硬件叠图 ↗</a><a href="sheet.png">原图</a><a href="precheck/preflight.json">报告</a></div>
+<div class="links"><span>网页实际输入</span><a href="precheck/views/front.png">正面</a><a href="precheck/views/left.png">朝右</a><a href="precheck/views/back.png">背面</a><a href="precheck/views/right.png">朝左</a></div>
+</div>
+<a class="thumb" href="sheet.png"><img loading="lazy" src="sheet.png" alt="实际输入的听雨四视图原画，保留了屏幕表情"></a>
+</section>
+<section id="web">
+<span class="eyebrow">03　/　混元 3D　·　V3.6　·　2M　·　带纹理</span>
+<h2>先用同一组图换引擎，再换设计。</h2>
+<p>两次都在网页里转动模型，关闭纹理看白模。下图是送入混元的正面画稿。三维结果保留在混元的资产页，本页仅记录观察和页面读数。</p>
+<div class="grid cards">
+<div class="card"><a href="../rain-01/sheet.png"><img loading="lazy" src="../rain-01/precheck/views/front.png" alt="旧设计正面输入"></a>
+<div class="step">试验 01　·　同图比较　/　1,990,996 面</div><h3>旧版听雨，三道腹纹</h3>
+<p>沿用本机试过的四张图。网页白模里手指、脚趾和腹纹分得更清楚，荷叶边缘也更利落。光照和观察角度不同，只做目视判断。</p>
+<div class="links"><a href="../rain-01/sheet.png">旧四视图</a><a href="local-control.png">旧版本机原模渲染</a></div></div>
+<div class="card"><a href="sheet.png"><img loading="lazy" src="precheck/views/front.png" alt="新设计正面输入"></a>
+<div class="step">试验 02　·　新设计　/　1,997,690 面</div><h3>新版听雨，一滴雨和两道涟漪</h3>
+<p>关掉纹理仍能辨认水珠、荷叶中间的翻折、蹼足和肚皮双弧。叶缘下方的凹陷较深，后续要核对打印支撑和声孔净空。</p>
+<div class="links"><a href="web-trial.json">两次试验与输入校验值</a><a href="precheck/side-observation.json">侧面读数</a></div></div>
+</div>
+<p class="alert"><b>一个影响后续加工的发现</b>　网页模型把屏幕笑脸也雕了出来，玻璃有弧度，颈缝也很浅。新版模板允许意向图有表情，建模用的四视图要求空白平玻璃。真实屏幕、双麦、开口和转动间隙仍按 S17 重建。这个改动还没有送混元复测。</p>
+<p class="under">两次生成后网页显示剩余 3 次。GLB 和 STL 的网页导出均超时。两份网格尚未进入本地工程。</p>
+<p class="fine">另用旧版本机 GLB 测试“导入 GLB 制壳”，八个零件的文件校验值与旧交付一致，三盘 A1 mini 试切通过。此次测试未连接打印机，不能代替网页新模型的验证。<a href="../../audit/web-bridge-test.json">查看控制试验记录</a></p>
+</section>
+<section id="prompts"><span class="eyebrow">04　/　IMAGEGEN</span><h2>复看每次实际用的提示词</h2>
+<p>A 以 S17 的斜视图和正投影起稿。B、C、D 分别沿用上一稿和内核投影，E、F 只用上一稿。四视图使用 F 和内核投影。均保留原始图和文本。</p>
+<div class="links"><a href="concept-A.txt">A　起稿</a><a href="concept-B.txt">B　放大</a><a href="concept-C.txt">C　圆屏</a><a href="concept-D.txt">D　总高</a><a href="concept-E.txt">E　重心</a><a href="concept-F.txt">F　头身位置</a><a href="sheet-prompt.txt">实际四视提示词</a></div>
+<div class="links"><a href="S17-hero.png">斜视参考</a><a href="S17.png">正投影参考</a><a href="concept-brief.txt">工作台新首稿模板</a><a href="views-brief.txt">下次用的空白玻璃模板</a></div></section>
+<footer class="fine">S17　/　愿望工坊　·　画稿通过　·　网页原模待导入　·　实物未验证</footer>
+</main>
+<script>
+const records=/*DATA*/[];
+const el=id=>document.getElementById(id);
+const labels=['估计屏宽','估计底高','估计总高','侧面倾角','侧边前偏'];
+const targets=['55.15 mm','40.41 mm','121–136 mm','20°','接近 0 mm'];
+function choose(i){
+ const r=records[i],src='concept-'+r.key;
+ el('art').src=el('full').href=src+'.png';
+ el('art').alt='听雨意向图 '+r.key+' 正面和侧面';
+ el('lines').setAttribute('viewBox',r.box);
+ el('lines').innerHTML=r.svg;
+ el('decision').textContent=r.key+'　'+r.title+'　·　'+(r.ready?'进入四视图':'留在意向阶段');
+ el('comment').textContent=r.text;
+ el('prompt').href=src+'.txt';
+ el('metrics').href='intent/'+src+'/report.json';
+ el('stats').innerHTML=r.stats.map((v,k)=>'<div><span>'+labels[k]+'</span><b>'+(k===4&&v>0?'+':'')+v.toFixed(2)+(k===3?'°':'')+'</b><small>目标 '+targets[k]+'</small></div>').join('');
+ Array.from(el('tabs').children).forEach((b,n)=>b.setAttribute('aria-pressed',String(i===n)));
+}
+records.forEach((r,i)=>{const b=document.createElement('button');b.textContent=r.key+'  '+r.title;b.onclick=()=>choose(i);el('tabs').append(b)});
+el('overlay').onchange=e=>el('lines').classList.toggle('hide',!e.target.checked);
+choose(5);
+</script>
+</body></html>

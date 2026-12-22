@@ -1,0 +1,22 @@
+{
+  "window": "isolated Tk callbacks",
+  "actions": [
+    "zero",
+    "check",
+    "new",
+    "check",
+    "new",
+    "check",
+    "recall",
+    "check",
+    "recall"
+  ],
+  "real_profiles": true,
+  "synthetic": true,
+  "peek_did_not_switch": true,
+  "cancel_did_not_switch": true,
+  "saw_restore": true,
+  "user_registry_touched": false,
+  "temp_removed": true,
+  "module_sha256": "71ea5c8a79a501331293902df7919398ae7bac6bc955754b8058e41154176e62"
+}

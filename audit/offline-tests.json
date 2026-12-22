@@ -1,0 +1,80 @@
+{
+  "protocol": "dfabfc279f32ffa5d6b372beb00550d7dbdd09385ca8603bb31136bdc72c7edf",
+  "cases": {
+    "duplicated_front": {
+      "rejected": true,
+      "reasons": [
+        "多个视角文件内容相同",
+        "背面疑似重复画了屏幕",
+        "出声区高度与内核不符"
+      ]
+    },
+    "inverted_front_back": {
+      "rejected": true,
+      "reasons": [
+        "无法自动定位圆屏",
+        "背面疑似重复画了屏幕"
+      ]
+    },
+    "side_order": {
+      "rejected": true,
+      "reasons": [
+        "left 预留内腔投影不足",
+        "right 预留内腔投影不足",
+        "右上格疑似朝向反了。请让玻璃、下巴和身体的正面全部朝右，后脑在另一边。",
+        "右下格疑似朝向反了。请让玻璃、下巴和身体的正面全部朝左，后脑在另一边。"
+      ]
+    },
+    "duplicated_side": {
+      "rejected": true,
+      "reasons": [
+        "多个视角文件内容相同",
+        "left 与 right 镜像轮廓差异过大",
+        "right 预留内腔投影不足"
+      ]
+    }
+  },
+  "inference_calls": 0,
+  "physical": false,
+  "source_and_raw_verified": true,
+  "projection_pages": {
+    "calibration_views": 4,
+    "invalid_recheck": true,
+    "missing_file": true,
+    "role_escaped": true
+  },
+  "side_order_checked": {
+    "known_good": true,
+    "opposite_caught": true,
+    "second_character": true
+  },
+  "placement": {
+    "same_drawing": true,
+    "different_design": true,
+    "resume_checked": true,
+    "new_pair_history": 17
+  },
+  "revision_prompts": 3,
+  "bad_job_names_rejected": 5,
+  "reidentification": {
+    "synthetic_only": true,
+    "hardware_tested": false,
+    "wrote_to_user_registry": false,
+    "tests": {
+      "empty": "empty",
+      "motor_motion": "moving",
+      "too_near_base": "ambiguous",
+      "new": "new",
+      "no_consent": "rejected",
+      "duplicates": "rejected",
+      "noisy_reinstall": "rejected",
+      "ambiguous": "ambiguous",
+      "pair_unknown": false,
+      "wrong_device": "rejected",
+      "saturation": "rejected",
+      "known": true,
+      "restored_after_another": true,
+      "shared_context_key": true
+    }
+  }
+}

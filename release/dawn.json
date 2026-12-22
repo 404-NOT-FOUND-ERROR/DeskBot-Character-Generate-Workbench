@@ -1,0 +1,26 @@
+{
+  "schema": "whole-set-1",
+  "id": "s17-cd52a707e6f31de2",
+  "role": {
+    "title": "曦绒",
+    "wish": "今天我想做一只替夜班朋友保管日出的灯蛾。",
+    "story": "天快亮时，我在晚班车上遇见了一个总在白天睡觉的朋友。下次见面，我想让它看看日出。",
+    "voice": "轻柔、略带气声，兴奋时语速稍快",
+    "phrase": "我给你留了一点光。",
+    "expression": "暖白杏仁眼，微笑，入夜慢眨",
+    "life": "同一个伙伴，换装时接续共同记忆。整套收藏，重新识别后恢复本套表现。"
+  },
+  "parts": {
+    "head_front": "fc60bfb28a69d116d3d174341c3f3bbdd60e00ed3e7bd91f809f770ce8261d7b",
+    "head_back": "b013df6c0ae33be7c7ac9f8f901a9f41f2c68d8eb25558f4a01565508656b367",
+    "body_front": "29907fecceb16bcbdd9b0f2cacc24a29ba54c250953ce9d9a66ea53caa8d2836",
+    "body_back": "0d53c8111da0209bc773eefd3632ad6061c55856bbdc3db0073d1b9284d44890",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "core": "S17",
+  "pair": "whole",
+  "note": "这是整套制造身份。现场读数独立登记，不能用几何坐标猜测传感器结果。"
+}

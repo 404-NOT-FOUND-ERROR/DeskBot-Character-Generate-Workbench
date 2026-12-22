@@ -1,0 +1,21 @@
+{
+  "synthetic_only": true,
+  "hardware_tested": false,
+  "wrote_to_user_registry": false,
+  "tests": {
+    "empty": "empty",
+    "motor_motion": "moving",
+    "too_near_base": "ambiguous",
+    "new": "new",
+    "no_consent": "rejected",
+    "duplicates": "rejected",
+    "noisy_reinstall": "rejected",
+    "ambiguous": "ambiguous",
+    "pair_unknown": false,
+    "wrong_device": "rejected",
+    "saturation": "rejected",
+    "known": true,
+    "restored_after_another": true,
+    "shared_context_key": true
+  }
+}

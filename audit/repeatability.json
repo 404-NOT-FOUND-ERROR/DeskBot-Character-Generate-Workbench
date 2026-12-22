@@ -1,0 +1,154 @@
+{
+  "raw_glb_bytes": {
+    "one": true,
+    "four": true
+  },
+  "stl_bytes": {
+    "head_front": true,
+    "head_back": true,
+    "body_front": true,
+    "body_back": true,
+    "pin_26_a": true,
+    "pin_26_b": true,
+    "pin_30_a": true,
+    "pin_30_b": true
+  },
+  "cold_slice": {
+    "01-head-front.3mf": {
+      "layers": 181,
+      "nonempty_layers_by_category": {
+        "0": 135,
+        "1": 134,
+        "2": 135,
+        "3": 82
+      },
+      "exact_layers_by_category": {
+        "0": 135,
+        "1": 123,
+        "2": 135,
+        "3": 82
+      },
+      "different_layers_by_category": {
+        "1": 11
+      },
+      "outer_changed_layers": 0,
+      "biggest_outer_sample_distance_mm": 0.0,
+      "worst": [],
+      "model_xml_equal": true,
+      "settings_delta_keys": [],
+      "grams": [
+        22.89,
+        22.89
+      ],
+      "seconds": [
+        3984,
+        3984
+      ]
+    },
+    "01-head-back.3mf": {
+      "layers": 312,
+      "nonempty_layers_by_category": {
+        "0": 254,
+        "1": 253,
+        "2": 254,
+        "3": 100
+      },
+      "exact_layers_by_category": {
+        "0": 254,
+        "1": 241,
+        "2": 252,
+        "3": 100
+      },
+      "different_layers_by_category": {
+        "1": 12,
+        "2": 2
+      },
+      "outer_changed_layers": 0,
+      "biggest_outer_sample_distance_mm": 0.0,
+      "worst": [],
+      "model_xml_equal": true,
+      "settings_delta_keys": [],
+      "grams": [
+        59.26,
+        59.26
+      ],
+      "seconds": [
+        7216,
+        7216
+      ]
+    },
+    "02-body.3mf": {
+      "layers": 270,
+      "nonempty_layers_by_category": {
+        "0": 195,
+        "1": 194,
+        "2": 195,
+        "3": 151,
+        "4": 1
+      },
+      "exact_layers_by_category": {
+        "0": 164,
+        "1": 156,
+        "2": 165,
+        "3": 122
+      },
+      "different_layers_by_category": {
+        "0": 31,
+        "1": 38,
+        "2": 30,
+        "3": 29,
+        "4": 1
+      },
+      "outer_changed_layers": 31,
+      "biggest_outer_sample_distance_mm": 0.01,
+      "worst": [
+        [
+          92,
+          0.01
+        ],
+        [
+          1,
+          0.0
+        ],
+        [
+          2,
+          0.0
+        ],
+        [
+          4,
+          0.0
+        ],
+        [
+          12,
+          0.0
+        ],
+        [
+          45,
+          0.0
+        ]
+      ],
+      "model_xml_equal": true,
+      "settings_delta_keys": [],
+      "grams": [
+        47.39,
+        47.39
+      ],
+      "seconds": [
+        6624,
+        6623
+      ]
+    }
+  },
+  "original_total_seconds": 17824,
+  "cold_total_seconds": 17823,
+  "original_grams": 129.54,
+  "cold_grams": 129.54,
+  "layer_keys": [
+    "外壁",
+    "内壁和悬垂",
+    "填充和表面",
+    "支撑",
+    "边缘"
+  ],
+  "method": "独立混元推理和制壳，可复用已有的距离场缓存。另从空缓存重切。比较完整 3MF 的模型 XML；外壁路径在 0.01 mm 量化、圆弧 0.03 mm 弦差的预览上取样，两次采样点间隔不超过 0.08 mm，比较双向最近距离。"
+}

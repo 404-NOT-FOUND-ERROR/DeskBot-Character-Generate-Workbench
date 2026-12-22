@@ -1,0 +1,6 @@
+{
+  "blender": "blender",
+  "bambu": "bambu-studio",
+  "engine": ".engine",
+  "machine_fallback_profiles": ""
+}

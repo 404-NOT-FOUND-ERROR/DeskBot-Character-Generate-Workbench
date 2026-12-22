@@ -1,0 +1,48 @@
+{
+  "source_sha256": "0140649fc67790a339bb9a8c57fc2e693429a8240b1b66e40ff5c66cb1655e30",
+  "empty_cache": true,
+  "render": false,
+  "ai_inference": false,
+  "prior": "dawn-04",
+  "inputs": "jobs/example",
+  "command": "produce.py build example --reuse-raw dawn-04 --no-render",
+  "started": "2026-12-19T19:37:31.068696+00:00",
+  "finished": "2026-12-19T19:45:13.034469+00:00",
+  "stl": {
+    "head_front": "fc60bfb28a69d116d3d174341c3f3bbdd60e00ed3e7bd91f809f770ce8261d7b",
+    "head_back": "b013df6c0ae33be7c7ac9f8f901a9f41f2c68d8eb25558f4a01565508656b367",
+    "body_front": "29907fecceb16bcbdd9b0f2cacc24a29ba54c250953ce9d9a66ea53caa8d2836",
+    "body_back": "0d53c8111da0209bc773eefd3632ad6061c55856bbdc3db0073d1b9284d44890",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "grams": 129.53,
+  "seconds": 17822,
+  "profile_equal": true,
+  "projection_review_equal": true,
+  "pack_reopened": true,
+  "plates": [
+    {
+      "name": "01-head-back.3mf",
+      "model_xml_equal": true,
+      "settings_equal": true
+    },
+    {
+      "name": "01-head-front.3mf",
+      "model_xml_equal": true,
+      "settings_equal": true
+    },
+    {
+      "name": "02-body.3mf",
+      "model_xml_equal": true,
+      "settings_equal": true
+    }
+  ],
+  "selection": {
+    "selected": "relief",
+    "reason": "附加浮雕通过了整套检查。",
+    "printed": false
+  }
+}

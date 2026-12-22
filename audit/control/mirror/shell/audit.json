@@ -1,0 +1,70 @@
+{
+  "parts": {
+    "head_front": {
+      "non_adjacent_self_pairs": 0,
+      "first_pairs": [],
+      "original_contact_pairs": {
+        "front": 0,
+        "rear": 0,
+        "glass": 0,
+        "base": 0,
+        "lid": 0
+      }
+    },
+    "head_back": {
+      "non_adjacent_self_pairs": 0,
+      "first_pairs": [],
+      "original_contact_pairs": {
+        "front": 0,
+        "rear": 0,
+        "glass": 0,
+        "base": 0,
+        "lid": 0
+      }
+    },
+    "body_front": {
+      "non_adjacent_self_pairs": 0,
+      "first_pairs": [],
+      "original_contact_pairs": {
+        "front": 0,
+        "rear": 0,
+        "glass": 0,
+        "base": 0,
+        "lid": 0
+      }
+    },
+    "body_back": {
+      "non_adjacent_self_pairs": 0,
+      "first_pairs": [],
+      "original_contact_pairs": {
+        "front": 0,
+        "rear": 0,
+        "glass": 0,
+        "base": 0,
+        "lid": 0
+      }
+    },
+    "pin_26_a": {
+      "non_adjacent_self_pairs": 0,
+      "first_pairs": [],
+      "original_contact_pairs": {}
+    },
+    "pin_26_b": {
+      "non_adjacent_self_pairs": 0,
+      "first_pairs": [],
+      "original_contact_pairs": {}
+    },
+    "pin_30_a": {
+      "non_adjacent_self_pairs": 0,
+      "first_pairs": [],
+      "original_contact_pairs": {}
+    },
+    "pin_30_b": {
+      "non_adjacent_self_pairs": 0,
+      "first_pairs": [],
+      "original_contact_pairs": {}
+    }
+  },
+  "passed": true,
+  "blender": "5.3.0"
+}

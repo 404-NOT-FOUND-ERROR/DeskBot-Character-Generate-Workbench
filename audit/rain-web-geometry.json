@@ -1,0 +1,683 @@
+{
+  "items": [
+    {
+      "key": "front",
+      "title": "S17 · 01 前壳 · 柔弧边框内双麦",
+      "group": "head",
+      "kind": "core",
+      "base": "#D2CCC1",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 97998,
+      "faces": 184122
+    },
+    {
+      "key": "glass",
+      "title": "S17 · 03 圆屏 · 原件",
+      "group": "head",
+      "kind": "core",
+      "base": "#0F1924",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 1756,
+      "faces": 2102
+    },
+    {
+      "key": "internal_02",
+      "title": "S17 · 04 双麦板 · 贴近前框",
+      "group": "head",
+      "kind": "parts",
+      "base": "#24887F",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 13949,
+      "faces": 12306
+    },
+    {
+      "key": "internal_03",
+      "title": "S17 · 05 双麦转接架 · 背托",
+      "group": "head",
+      "kind": "parts",
+      "base": "#DDBE8D",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 3720,
+      "faces": 7432
+    },
+    {
+      "key": "rear",
+      "title": "S17 · 02 后壳 · 浅弧背与原开口",
+      "group": "head",
+      "kind": "core",
+      "base": "#B6B6B2",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 58106,
+      "faces": 82296
+    },
+    {
+      "key": "internal_05",
+      "title": "S17 · speaker · 扬声器",
+      "group": "head",
+      "kind": "parts",
+      "base": "#424A55",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 696,
+      "faces": 684
+    },
+    {
+      "key": "internal_06",
+      "title": "S17 · battery · 电池占位",
+      "group": "head",
+      "kind": "parts",
+      "base": "#ADC4BF",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 24,
+      "faces": 12
+    },
+    {
+      "key": "internal_07",
+      "title": "S17 · core_board · 主板",
+      "group": "head",
+      "kind": "parts",
+      "base": "#179189",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 85852,
+      "faces": 72709
+    },
+    {
+      "key": "internal_08",
+      "title": "S17 · body_base_board · 下层板",
+      "group": "head",
+      "kind": "parts",
+      "base": "#157467",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 62593,
+      "faces": 64068
+    },
+    {
+      "key": "base",
+      "title": "S17 · 底座外壳 · 弧面侧锁双磁座",
+      "group": "body",
+      "kind": "core",
+      "base": "#BDBBB4",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 198697,
+      "faces": 383436
+    },
+    {
+      "key": "lid",
+      "title": "S17 · 双磁底盖 · 双凹位侧锁",
+      "group": "body",
+      "kind": "core",
+      "base": "#91A19E",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 19492,
+      "faces": 26382
+    },
+    {
+      "key": "internal_11",
+      "title": "S17 · 转台上盖 · Platform Top",
+      "group": "body",
+      "kind": "parts",
+      "base": "#86989F",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 4463,
+      "faces": 4468
+    },
+    {
+      "key": "internal_12",
+      "title": "S17 · 转台下盖 · Platform Bottom",
+      "group": "body",
+      "kind": "parts",
+      "base": "#86989F",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 7010,
+      "faces": 6964
+    },
+    {
+      "key": "internal_13",
+      "title": "S17 · 电机 · Motor",
+      "group": "body",
+      "kind": "parts",
+      "base": "#414D52",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 2720,
+      "faces": 2716
+    },
+    {
+      "key": "internal_14",
+      "title": "S17 · 底座主板 · MainBoard",
+      "group": "body",
+      "kind": "parts",
+      "base": "#366F86",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 66370,
+      "faces": 66112
+    },
+    {
+      "key": "internal_15",
+      "title": "S17 · 转台副板 · SubBoard",
+      "group": "body",
+      "kind": "parts",
+      "base": "#3D7285",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 7723,
+      "faces": 7500
+    },
+    {
+      "key": "mag_hi",
+      "title": "S17 · 上位磁铁 · Ø10 × 1.5",
+      "group": "body",
+      "kind": "core",
+      "base": "#927D63",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 1728,
+      "faces": 3452
+    },
+    {
+      "key": "mag_lo",
+      "title": "S17 · 下位磁铁 · Ø10 × 1.5",
+      "group": "body",
+      "kind": "core",
+      "base": "#927D63",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 1728,
+      "faces": 3452
+    },
+    {
+      "key": "head_front",
+      "title": "头套前片",
+      "group": "head",
+      "kind": "head",
+      "base": "#C4C2BA",
+      "delta": [
+        0,
+        59,
+        0
+      ],
+      "paint": true,
+      "verts": 36925,
+      "faces": 66818
+    },
+    {
+      "key": "head_back",
+      "title": "头套后片",
+      "group": "head",
+      "kind": "head",
+      "base": "#C4C2BA",
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "paint": true,
+      "verts": 57569,
+      "faces": 106780
+    },
+    {
+      "key": "body_front",
+      "title": "衣身前片",
+      "group": "body",
+      "kind": "body",
+      "base": "#C4C2BA",
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "paint": true,
+      "verts": 49617,
+      "faces": 91734
+    },
+    {
+      "key": "body_back",
+      "title": "衣身后片",
+      "group": "body",
+      "kind": "body",
+      "base": "#C4C2BA",
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "paint": true,
+      "verts": 27217,
+      "faces": 47260
+    },
+    {
+      "key": "head_key0",
+      "title": "头套定位销 · key0",
+      "group": "head",
+      "kind": "pin",
+      "base": "#e5d1a1",
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "paint": false,
+      "verts": 864,
+      "faces": 860
+    },
+    {
+      "key": "head_key1",
+      "title": "头套定位销 · key1",
+      "group": "head",
+      "kind": "pin",
+      "base": "#e5d1a1",
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "paint": false,
+      "verts": 864,
+      "faces": 860
+    },
+    {
+      "key": "head_mag_front0",
+      "title": "头套闭合磁铁 · mag_front0",
+      "group": "head",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        59,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "head_mag_back0",
+      "title": "头套闭合磁铁 · mag_back0",
+      "group": "head",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "head_mag_front1",
+      "title": "头套闭合磁铁 · mag_front1",
+      "group": "head",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        59,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "head_mag_back1",
+      "title": "头套闭合磁铁 · mag_back1",
+      "group": "head",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "head_mag_front2",
+      "title": "头套闭合磁铁 · mag_front2",
+      "group": "head",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        59,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "head_mag_back2",
+      "title": "头套闭合磁铁 · mag_back2",
+      "group": "head",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "head_mag_front3",
+      "title": "头套闭合磁铁 · mag_front3",
+      "group": "head",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        59,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "head_mag_back3",
+      "title": "头套闭合磁铁 · mag_back3",
+      "group": "head",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        -59,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "body_key0",
+      "title": "衣身定位销 · key0",
+      "group": "body",
+      "kind": "pin",
+      "base": "#e5d1a1",
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "paint": false,
+      "verts": 864,
+      "faces": 860
+    },
+    {
+      "key": "body_key1",
+      "title": "衣身定位销 · key1",
+      "group": "body",
+      "kind": "pin",
+      "base": "#e5d1a1",
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "paint": false,
+      "verts": 864,
+      "faces": 860
+    },
+    {
+      "key": "body_mag_front0",
+      "title": "衣身闭合磁铁 · mag_front0",
+      "group": "body",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "body_mag_back0",
+      "title": "衣身闭合磁铁 · mag_back0",
+      "group": "body",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "body_mag_front1",
+      "title": "衣身闭合磁铁 · mag_front1",
+      "group": "body",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "body_mag_back1",
+      "title": "衣身闭合磁铁 · mag_back1",
+      "group": "body",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "body_mag_front2",
+      "title": "衣身闭合磁铁 · mag_front2",
+      "group": "body",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "body_mag_back2",
+      "title": "衣身闭合磁铁 · mag_back2",
+      "group": "body",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "body_mag_front3",
+      "title": "衣身闭合磁铁 · mag_front3",
+      "group": "body",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "body_mag_back3",
+      "title": "衣身闭合磁铁 · mag_back3",
+      "group": "body",
+      "kind": "mag",
+      "base": "#99a8b2",
+      "delta": [
+        0,
+        -54,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "body_id_1",
+      "title": "衣身内嵌磁铁 · id_1",
+      "group": "body",
+      "kind": "id",
+      "base": "#ef8156",
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "body_id_2",
+      "title": "衣身内嵌磁铁 · id_2",
+      "group": "body",
+      "kind": "id",
+      "base": "#ef8156",
+      "delta": [
+        0,
+        54,
+        0
+      ],
+      "paint": false,
+      "verts": 256,
+      "faces": 252
+    },
+    {
+      "key": "expression",
+      "title": "表情预览",
+      "group": "head",
+      "kind": "screen",
+      "base": "#ffdda1",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "paint": false,
+      "verts": 9800,
+      "faces": 18288
+    }
+  ],
+  "triangle_check": true,
+  "triangles": 1269069,
+  "sha256": "6ca9b21ba13d595e0b3d16e7d4931fd67ad225e5aea2592f0ff6626cb4c56768",
+  "bytes": 18168456
+}

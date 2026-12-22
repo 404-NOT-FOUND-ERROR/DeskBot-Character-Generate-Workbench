@@ -1,0 +1,12 @@
+{
+  "at_utc": "2026-12-19T10:27:24.471653+00:00",
+  "protocol": {
+    "baseline": {
+      "baseline": "dfabfc279f32ffa5d6b372beb00550d7dbdd09385ca8603bb31136bdc72c7edf",
+      "delta_sha256": "6f3a92ae38785bf6a2aa3f41a08412398a7d6bbabc496866075893b1cdd27aaa",
+      "change": "外形查询在分型面两侧采用同一平缓回接，其余实体、校验门槛、输入和生成设置沿用 v1。"
+    },
+    "delta_sha256": "1b90f5009c02db7e09b5577f7b248359a16af6ab2295355ba73cfcae31eb4c60",
+    "change": "自动拟合原模虚拟屏幕相对玻璃的前后偏移，先将周边造型向外让出光学窗口，再做相同开口与分缝保护。"
+  }
+}

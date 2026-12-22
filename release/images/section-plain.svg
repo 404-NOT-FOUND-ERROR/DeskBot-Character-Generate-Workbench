@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="410" viewBox="0 0 550 410" role="img" aria-label="基础造型 · 入选，1 毫米标尺">
+    <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 0H30V30" fill="none" stroke="#e0e7e3" stroke-width="1"/></pattern></defs>
+    <rect width="550" height="410" fill="#fbfcf9"/><rect width="550" height="410" fill="url(#grid)"/>
+    <path d="M228.74,403.40 217.70,392.80 207.75,384.52 201.03,378.19 190.67,366.91 178.40,349.02 173.34,341.67 163.68,327.18 153.26,309.28 142.66,291.19 138.11,283.48 134.52,276.08 131.91,267.14 122.03,239.70 121.13,236.96 120.82,236.53 120.52,235.47 118.72,213.32 127.90,191.93 128.59,184.64 135.40,176.61 172.46,156.16 176.48,153.46 177.22,153.25 219.78,150.14 220.89,150.12 223.52,150.34 330.35,158.48 334.96,158.54 367.15,158.76 373.34,159.12 379.96,159.21 475.67,159.15 509.40,158.35 527.01,158.36 532.84,158.21 538.13,157.64 551.00,156.41 551.00,-1.00 -1.00,-1.00 -1.00,411.00 234.27,411.00 228.74,403.40Z" fill-rule="evenodd" stroke="#007971" stroke-width="2.2" fill="#c7e5d9"/>
+    <g font-family="Microsoft YaHei, sans-serif" font-size="18"><circle cx="274" cy="205" r="12" stroke="#8b4832" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+    <rect x="18" y="17" width="181" height="38" rx="18" fill="#ffffff" fill-opacity=".95"/>
+    <text x="108" y="43" text-anchor="middle" font-size="17" fill="#007971" font-weight="bold">基础造型 · 入选</text>
+    <rect x="351" y="350" width="178" height="44" rx="8" fill="#ffffff" fill-opacity=".93"/>
+    <path d="M379 370V382M379 376H499M499 370V382" stroke="#264a48" stroke-width="2"/>
+    <text x="439" text-anchor="middle" y="370" font-size="16" fill="#264a48">1 mm</text></g></svg>

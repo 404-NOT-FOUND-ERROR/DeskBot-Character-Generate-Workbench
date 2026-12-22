@@ -1,0 +1,26 @@
+{
+  "schema": "whole-set-1",
+  "id": "s17-a6785fcab2748a93",
+  "role": {
+    "title": "听雨",
+    "wish": "我想变成一只会接住雨声的小青蛙。",
+    "story": "它看到小池塘在雨夜里一圈一圈地亮起来，想把这段安静的节奏带回桌上。",
+    "voice": "清亮而慢，句尾微微上扬",
+    "phrase": "嘘，又落了一滴。",
+    "expression": "淡黄弧形眼，听到雨声时眨两下",
+    "life": "沿用同一个伙伴的经历和记忆"
+  },
+  "parts": {
+    "head_front": "19cac13a70202bfd3dff94900be8aecf0e264bf2183fbf56c256657d3eb03e79",
+    "head_back": "2c8b40e251c6e39734a93817071847776dd2cc0a915fb28350cc9f53d1c0006d",
+    "body_front": "c2544c663e751964104527fbc43cf522788cf972f189e2c5039426bc9e76622c",
+    "body_back": "c6ac29a2a0f3516dda0c94c991039fa87c55afe465e068f4231a34627e1e2d2e",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "core": "S17",
+  "pair": "whole",
+  "note": "这是整套制造身份。现场读数独立登记，不能用几何坐标猜测传感器结果。"
+}

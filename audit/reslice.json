@@ -1,0 +1,81 @@
+{
+  "empty_cache": true,
+  "parts_match": 8,
+  "projects": [
+    {
+      "project": "01-head-front.3mf",
+      "path1": {
+        "layers": 181,
+        "segments": 144638,
+        "path_sha256": "cd6b5432cb6045d236a80e33b53f434278323a71ac7631c3df04b9fc7a0e1245"
+      },
+      "path2": {
+        "layers": 181,
+        "segments": 144658,
+        "path_sha256": "2475770c5d9a3beb4377afdeee79e14386fee4c52a49791edd36d2cace4f90ed"
+      },
+      "extracted_paths_equal": false,
+      "grams": [
+        22.89,
+        22.89
+      ],
+      "seconds": [
+        3984,
+        3984
+      ],
+      "archive_equal": false
+    },
+    {
+      "project": "01-head-back.3mf",
+      "path1": {
+        "layers": 312,
+        "segments": 177945,
+        "path_sha256": "13c8b261d6975ba49bedd18de9576e3a00dd5e68fedef8bd6faf0c40b2224302"
+      },
+      "path2": {
+        "layers": 312,
+        "segments": 177921,
+        "path_sha256": "4701a6557bb65ed9f2b8a0cee42aadef5520ad81e7b89aabde2017ab4980f85c"
+      },
+      "extracted_paths_equal": false,
+      "grams": [
+        59.26,
+        59.26
+      ],
+      "seconds": [
+        7216,
+        7216
+      ],
+      "archive_equal": false
+    },
+    {
+      "project": "02-body.3mf",
+      "path1": {
+        "layers": 270,
+        "segments": 186083,
+        "path_sha256": "63309911b02c80971cebbc53d9fe285c7f4cf08aad23eea7e0e35e9df10bac73"
+      },
+      "path2": {
+        "layers": 270,
+        "segments": 186042,
+        "path_sha256": "a4a10a8d44c38774febb1fccc3a6392bf3bc190a24434b3cea32e58e9895dcac"
+      },
+      "extracted_paths_equal": false,
+      "grams": [
+        47.39,
+        47.39
+      ],
+      "seconds": [
+        6624,
+        6623
+      ],
+      "archive_equal": false
+    }
+  ],
+  "verified": false,
+  "mass_g": 129.54,
+  "moving_g": 75.126,
+  "seconds": 17823,
+  "folder": ".cache/cold-plate-6yakioqr",
+  "scope": "空缓存重新试切。比较逐层挤出段的类型、顺序、0.01 mm 量化端点与弧线预览。原工程压缩包中的时间与路径元数据可不同。"
+}

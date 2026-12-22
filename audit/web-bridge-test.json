@@ -1,0 +1,14 @@
+{
+  "test": "archive_control_only",
+  "web_artifact": false,
+  "source": "ad1c99d3cee905cdc69e712d581e84961b3020094a6c8a6116c6fedd4b88750a",
+  "engineer": "08dc81453ee69946ea02ecbbc945088d53a5a4d7fe643057e7fabc50bbcda34b",
+  "operator": "966b30fe520bd673e9aef24c963deec755408411104269f8abea012b41d4025c",
+  "inference": false,
+  "sha_match": 8,
+  "plates": 3,
+  "reopened": true,
+  "estimate_g": 120.0,
+  "seconds": 16602,
+  "physical": false
+}

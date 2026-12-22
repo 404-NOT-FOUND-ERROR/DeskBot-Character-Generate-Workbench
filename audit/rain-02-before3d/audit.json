@@ -1,0 +1,48 @@
+{
+  "geometry": "DeskBot-定型头部与弧面侧锁底座.blend",
+  "source_mesh": "5665f18abc0d75051f66edadf0e2ae88dd44cac74eb12ca427297ceead728abc",
+  "source_sheet": "80131130a5472d38c8a1d9313d980c9d0f946f34bc370b448b74e2627126b7b3",
+  "precheck_split_matches_rgbs": true,
+  "inputs_match_receipt": true,
+  "units": "mm",
+  "method": "沿用旧预检的逐格投影矩阵。侧视以躯干下部外轮廓的中线估轴，前后不对称会引入偏差。后伸量在扬声器高度对比原后壳三角面截线与侧图最后缘，不能作为声道长度或空腔厚度。正背对比的是图上暗点中心和冻结参考。",
+  "estimates": {
+    "front": {
+      "drawn_dot_heights_mm": [
+        90.402,
+        90.413
+      ],
+      "mic_height_mm": 86.893,
+      "drawn_spacing_mm": 44.695,
+      "mic_spacing_mm": 49.738,
+      "height_delta_mm": 3.515
+    },
+    "left": {
+      "section_z_mm": 71.18,
+      "original_back_y_mm": -25.829,
+      "drawing_back_y_mm": -75.142,
+      "extra_back_projection_mm": 49.314,
+      "threshold_range": [
+        49.314,
+        49.314
+      ]
+    },
+    "back": {
+      "drawn_grille_center_mm": 75.464,
+      "reference_height_mm": 71.18,
+      "height_delta_mm": 4.284
+    },
+    "right": {
+      "section_z_mm": 71.18,
+      "original_back_y_mm": -25.829,
+      "drawing_back_y_mm": -74.693,
+      "extra_back_projection_mm": 48.865,
+      "threshold_range": [
+        48.865,
+        48.865
+      ]
+    }
+  },
+  "templates": "四个方向同一比例 8 px/mm，图幅 180 × 150 mm。edges 为 S17 实体网格投影及功能区，zones 中黑色标记拟保护区域，白色为可绘制候选。前框麦孔标记的圆为定位符。侧面仅标屏幕投影，内部可见性和通道深度须另验。不可将黑白语义直接当作任一服务的蒙版接口。",
+  "production_changed": false
+}

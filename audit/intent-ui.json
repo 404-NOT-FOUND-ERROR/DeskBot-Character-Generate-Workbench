@@ -1,0 +1,9 @@
+{
+  "first_advisory": true,
+  "approved_drawing": true,
+  "precheck": true,
+  "import_control": true,
+  "bad_glb_rejected": true,
+  "old_input_invalidated": true,
+  "workshop": "d713aa72f1d5431df6899e64ae9ee38994682d21247dec902bcbba00519215a0"
+}

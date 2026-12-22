@@ -1,0 +1,18 @@
+{
+  "dawn-06": {
+    "parts_equal": true,
+    "objects": 27,
+    "paint_buffers": 8,
+    "max_delta": 0.0,
+    "geometry_source": "reloaded STL",
+    "source_digest": "f180421f216f9897fa1810db11b8cc0c0235018d9e7b7c0e424a78046f387d1f"
+  },
+  "rain-01-fit": {
+    "parts_equal": true,
+    "objects": 27,
+    "paint_buffers": 8,
+    "max_delta": 0.0,
+    "geometry_source": "reloaded STL",
+    "source_digest": "f180421f216f9897fa1810db11b8cc0c0235018d9e7b7c0e424a78046f387d1f"
+  }
+}

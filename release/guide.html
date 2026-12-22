@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>曦绒 · 试装手册</title><link rel="stylesheet" href="book.css"></head>
+<body><header><b>WISH LAB &nbsp; / &nbsp; S17 &nbsp; / &nbsp; DAWN 06</b><span>整套试制 · 机械图与实测记录</span></header>
+<main><h1>曦绒的第一套外壳</h1>
+<p>适用于已选定的 S17 柔弧头部和弧面侧锁底座。保留原有装配与屏幕，穿壳前取下原外置滑块。样件已做数字检查和三盘试切，尚未实体打印。以下尺寸均为毫米。</p>
+<nav><a href="#parts">备料</a><a href="#plates">小样与打印</a><a href="#map">磁极与销位</a><a href="#join">装配顺序</a><a href="#field">整套登记</a><a href="#tests">实测清单</a></nav>
+<figure><img src="images/explode.png" alt="左边为头套和衣身后片，中间为原内核，右边为两个前片"><figcaption>装配示意。顶部两根触角和衣身纹样与壳片一体成形。黑色圆屏及其表情属于内核。涂装仅供参考，三盘工程均为单色。</figcaption></figure>
+<section id="parts"><div class="label">01 / PARTS</div><h2>核对整套零件</h2>
+<div class="wrap"><table><thead><tr><th>项目</th><th>数量</th><th>选择与安装</th></tr></thead><tbody>
+<tr><td>头套</td><td>2 片</td><td>前片有大圆屏窗口，后片可见扬声器和上下接口区中的上段。</td></tr>
+<tr><td>衣身</td><td>2 片</td><td>前片内侧有两个浅盲孔，后片下缘有底座接口窗。</td></tr>
+<tr><td>打印定位销</td><td>4 枚</td><td>Ø2.6 × 4.8 和 Ø3.0 × 4.8 各两枚。每组前后片各配一粗一细。</td></tr>
+<tr><td>闭合磁铁</td><td>16 枚</td><td>Ø4 × 2 轴向充磁圆片，共 8 对。壳片的每个接合面有四孔。</td></tr>
+<tr><td>识别磁铁</td><td>2 枚</td><td>Ø3 × 1 轴向充磁圆片，装在衣身前片的内侧。极性一经选定，应记录并保持。</td></tr>
+<tr><td>沿用内核</td><td>1 套</td><td>头部、底座和原装双磁铁均保留。无需在屏幕、麦克风或内核上钻孔。</td></tr>
+</tbody></table></div>
+<aside><strong>小磁铁须逐枚清点并固定。</strong> 让儿童远离磁铁、零散销和未固定的样件。若发现破损、磁铁松脱或缺失，立即停用并查找。误吞多枚磁铁可能造成严重伤害。怀疑误吞时应立即就医。<a href="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets">美国消费品安全委员会的磁铁安全提示</a></aside>
+</section>
+<section id="plates"><div class="label">02 / PRINT</div><h2>先试孔，再开整盘</h2>
+<p>在 Bambu Studio 中作为工程打开 3MF，核对 A1 mini、0.4 mm 喷嘴、通用 PLA、纹理 PEI 盘、0.20 mm 层高、三道墙、8% 填充和普通自动支撑。实际材料、喷嘴和平台尚未确认，按自己的机器重新切片，保持模型 100% 尺度。预设中没有向打印机发送指令。</p>
+<div class="notice"><strong>可选小样单独打印。</strong> <code>00-calibration.3mf</code> 约 10.03 g，42 分 54 秒，含平放、立放各一块和四枚试配销。两块的孔面分别朝上和朝侧面。从点数标记所在的边向下，依次是闭合磁铁、识别磁铁、细销和粗销。用两点列检验原设计，一点列孔径小 0.10，三点列大 0.10。先干配，不要把小样销算进正件。</div>
+<div class="wrap"><table><thead><tr><th>小样</th><th>闭合磁铁孔</th><th>识别磁铁孔</th><th>细销孔</th><th>粗销孔</th></tr></thead><tbody>
+<tr><td>一点</td><td>Ø4.15</td><td>Ø3.15</td><td>Ø2.86</td><td>Ø3.26</td></tr>
+<tr class="current"><td>两点 · 正件</td><td>Ø4.25</td><td>Ø3.25</td><td>Ø2.96</td><td>Ø3.36</td></tr>
+<tr><td>三点</td><td>Ø4.35</td><td>Ø3.35</td><td>Ø3.06</td><td>Ø3.46</td></tr>
+<tr><td>各列孔深</td><td>2.16</td><td>1.16</td><td>2.52</td><td>2.52</td></tr>
+</tbody></table></div>
+<p>平放小样接近头套孔向，立放小样接近衣身孔向。接合孔带引导倒角。小样能检查孔和销，仍要确认衣身曲面盲孔、整壳翘曲和内核配合。如果只有其他列装得顺，先校准工艺或调整孔径并重验，避免缩放整套影响端口对位。</p>
+<div class="wrap"><table><thead><tr><th>正式盘</th><th>件数</th><th>层数</th><th>耗材</th><th>预计时长</th><th>拆支撑时重点</th></tr></thead><tbody>
+<tr><td>A · 01-head-front</td><td>1</td><td>181</td><td>22.89 g</td><td>1 时 06 分 24 秒</td><td>双麦窗口、触角根部和合缝</td></tr>
+<tr><td>B · 01-head-back</td><td>1</td><td>312</td><td>59.26 g</td><td>2 时 00 分 16 秒</td><td>后脑内腔、扬声器孔和接口窗</td></tr>
+<tr><td>C · 02-body</td><td>6</td><td>270</td><td>47.39 g</td><td>1 时 50 分 24 秒</td><td>两片衣身、侧向孔和四枚销的外沿</td></tr>
+<tr class="current"><td>合计</td><td>8</td><td>763</td><td>129.54 g</td><td>4 时 57 分 04 秒</td><td>不含小样、换盘和清理时间</td></tr></tbody></table></div>
+<p class="note">试切器为 Bambu Studio 02.08.02.61。传统延时摄影提示不影响几何检查。可编辑 3MF 内没有机器执行用的 G-code。STL 处于各自的打印方向，用于重新摆盘，不能按原点堆叠装配。</p></section>
+<section id="map" class="break"><div class="label">03 / HARDWARE</div><h2>对着每片的内侧看</h2>
+<p>把前片和后片的内侧都朝向自己，上下方向保持不变。左右是镜像的，闭合磁铁按相同数字配对。浅绿色是分缝面附近的实际截面，白色是其余投影。示意图用于辨位，不作一比一钻孔模板。</p>
+<figure><a href="images/map.svg" target="_blank"><img src="images/map.svg" alt="实际前后片接合面切片图，八对闭合磁铁和两枚识别磁铁及粗细定位销"></a><figcaption>从最终网格计算投影，在两侧各自距中面 0.17 mm 的位置取截面。点开可放大。闭合磁铁的正反面要在粘接前逐对核实。</figcaption></figure>
+<div class="pair"><figure><img src="images/interior.png" alt="衣身前片内侧"><figcaption>两枚识别磁铁装入内侧浅孔，沿 +Y 朝外壳方向压入。原胸前区域封闭，识别孔不贯穿。</figcaption></figure>
+<div><h3>如何辨别左右</h3>
+<p>前片内侧朝向自己时，左侧孔配 Ø2.6 细销，右侧孔配 Ø3.0 粗销。后片内侧朝向自己时，细销在右，粗销在左。优先将两枚销定位在每片后壳中，前片保留可拆装的一端。</p>
+<p>识别孔 I1 在左下，I2 在右上。以转轴为 XY 原点、桌面为 Z 零点。两处孔口基准坐标分别为 <b>（−15.22，22.28，12.36）</b> 与 <b>（10.70，20.85，29.28）</b>。盲孔已成形，无需再钻。</p></div></div>
+</section>
+<section id="join"><div class="label">04 / ASSEMBLY</div><h2>先空合，再穿上</h2>
+<ol>
+<li><strong>清理并试配。</strong> 拆除支撑、裙边和毛刺，清空全部孔口，核对销长、入口和壁面。暂不装磁铁，先试前后片和内核间有没有顶碰。内核配合余量设计为 0.38，分缝为 0.24。不要用力挤压屏幕边缘或靠磁铁硬拉闭合。</li>
+<li><strong>标记配对。</strong> 按图把 8 对闭合磁铁配好并标记相吸的面。用与打印材料和磁铁表面相容的固定方法，遵照所选胶的说明固化。只在壳内操作，保持磁面低于接合面，胶不流进销孔或内核。把两枚识别磁铁分别固定在 I1、I2，记录极性。在固定牢靠前不装机。</li>
+<li><strong>先装底部。</strong> 断电并拔线，取下原外置滑块，保留内核原装磁铁。把衣身后片从背面套向底座，确认接口和按键露出。让前片沿前后方向平移，循销合拢。检查底面仍由原底座着地。</li>
+<li><strong>再装头部。</strong> 头部回到中位，将后片对准扬声器与接口，从正面装上带屏幕窗口的一片。避免勾住麦克风和触角。确认定位销完全入孔，头身间无支撑碎屑、涂层或线束搭桥。</li>
+<li><strong>拆下时顺序相反。</strong> 先断电回正，握住壳体两侧沿销轴分开头套，再分开衣身。不要扳触角或以玻璃为支点。将四片和销整套存放。出现松动、挤压或擦碰时，停止试装并检查尺寸。</li>
+</ol>
+<div class="pair"><figure><img src="images/brow.png" alt="前额和双麦"><figcaption>前额可以超过屏幕平面，孔道和视野仍需实测。</figcaption></figure><figure><img src="images/clay-back.png" alt="背面通道"><figcaption>后部应能看到扬声器格栅、两个接口区与原有操作件。</figcaption></figure></div>
+<p>8% 填充下，转动部分预计增加 <b>75.13 g</b>，重心到轴线约 12.61 mm，附加转动惯量估算约 98,917 g·mm²。下部增加约 44.89 g。估算含销和磁铁，未计胶、涂装与缓冲垫。实机电机规格和尺寸未标定，不要把动画角度当作可运行指令。</p>
+</section>
+<section id="field"><div class="label">05 / RECOGNITION</div><h2>记录的是装好之后的磁场</h2>
+<p>换上整套后才登记。先在同一台机器、同一环境和固定头部姿态下，记录拆掉角色壳和外置滑块的基线。保留内核原装双磁铁。然后多次装上、取下、重新安装，待电机和磁场都稳定后各取一段三轴数据。</p>
+<p>备用的本地程序接收 CSV。当前测试配置按约 20 Hz 采样，每段至少 36 行，三次独立复装后由用户确认。需按实际传感器量程、噪声和佩戴姿态标定。未知读数不能直接覆盖旧记录，过近、饱和、漂移或电机运动都应暂停切换。若需换位，应重新生成并校验盲孔，不能在薄壁上任意打孔。</p>
+<p>磁铁方案无法保证唯一 ID。底座读数也无法独立证明头套与衣身配对。确认整套相符后，才恢复角色档案，记忆沿用同一个伙伴。当前的 <code>dawn.json</code> 是候选档案，尚无实机绑定或声音、表情运行时。</p>
+</section>
+<section id="tests"><div class="label">06 / FIRST ARTICLE</div><h2>实机验收单</h2><p class="note">可打印此页后填写。网页内勾选只在当前页面生效，不会写入识别档案。</p>
+<div class="list">
+<label><input type="checkbox">记录喷嘴、材料、实测孔径和销径。两点列能顺利进出，孔和小件无裂口。</label>
+<label><input type="checkbox">16 枚闭合磁铁和 2 枚识别磁铁数量、极性和固持已检查。全部小件均有去向。</label>
+<label><input type="checkbox">四片能按序无强力装拆。屏幕和两枚麦克风无遮蔽，无晃动，触角合缝无错台。</label>
+<label><input type="checkbox">实测称重并确认电机能力，再按设备允许行程低速检查转动、电流、温升、线束、异响和防倾倒。不要强行手掰转台。</label>
+<label><input type="checkbox">插头、存储卡、按键、底部开关实际可达。与裸机对比扬声器音色、双麦拾音和方向判断。</label>
+<label><input type="checkbox">实测空机、三次复装、相似旧壳与转头后的误识别。确认能恢复已收藏形象，冲突时不自动切换。</label>
+</div></section>
+</main><footer><span>曦绒 · DAWN 06</span><a href="#parts">返回备料清单 ↑</a></footer></body></html>

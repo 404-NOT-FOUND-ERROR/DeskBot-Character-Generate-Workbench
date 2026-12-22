@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>听雨 02 · 送入混元前的五步复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ed;color:#163c39;font:16px/1.7 "Microsoft YaHei",system-ui,sans-serif}main{width:min(1130px,94%);margin:24px auto 45px}header,.row,nav,.end{display:flex;flex-wrap:wrap;align-items:center;gap:9px}header,.end{justify-content:space-between}small,header{font-size:13px;color:#466760}h1,h2,p{margin:0}h1{font-size:clamp(24px,4vw,38px);letter-spacing:-.04em}h2{font-size:22px;line-height:1.5;margin:8px 0}nav{margin:19px 0 23px;gap:5px}button,a{font:inherit;cursor:pointer;color:#125e50}button{border:1px solid #bfd1c6;border-radius:8px;background:#fffefa;padding:6px 13px;font-size:14px}button:hover{border-color:#236e60}button[aria-pressed=true],button.primary{background:#173f39;border-color:#173f39;color:white}button:disabled{opacity:.4;cursor:default}a{text-underline-offset:4px}a:hover{color:#a45717}.panel{background:#fff;border-radius:16px;padding:17px;overflow:hidden}section{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(290px,1fr);align-items:start;gap:25px}section[hidden]{display:none}.panel img{width:100%;object-fit:contain;display:block;max-height:63vh}.pair{display:grid;grid-template-columns:1fr 1.5fr;align-items:center}.pair img{max-height:54vh}.minor{font-size:14px;color:#416862;margin-top:14px}.step{color:#7e531d;font-size:14px;letter-spacing:.06em}aside{padding-top:4px}p+p,.row+p,p+.row{margin-top:13px}.note{background:#f5e6cc;color:#674016;padding:11px 14px;border-radius:9px}footer{margin-top:20px;border-top:1px solid #cbd5ca;padding-top:16px}.item{padding:4px 10px;font-size:14px}#assets{display:grid;grid-template-columns:1fr 1fr;gap:12px}#assets img{max-height:33vh}figcaption{margin-top:12px;font-size:14px;text-align:center;color:#496862}.stepnum{font:600 13px Consolas,monospace}details{margin-top:18px}summary{cursor:pointer;color:#176555}.mini{font-size:14px}#svgpair{display:grid;grid-template-columns:1fr 1fr;gap:6px}#svgpair img{max-height:46vh;border:1px solid #e1e8e4}#svgpair a{text-align:center;font-size:14px;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #ed9e41}strong{color:#163c39}.end{font-size:14px}.warn{color:#874821}mark{background:#f0deb4;color:inherit}details p{padding:8px 0} .air{margin-top:12px}
+@media(max-width:800px){section{grid-template-columns:1fr;gap:12px}.pair{grid-template-columns:1fr 1.6fr}main{margin:12px auto}nav{margin:10px 0}button{padding:7px 9px}#svgpair{grid-template-columns:1fr}.panel{padding:12px}.end{gap:14px}.end a{order:3}.row{gap:6px}}
+</style></head>
+<body><main>
+<header><b>S17　/　愿望工坊　　听雨 02</b><span>历史回放　·　只读　·　止于四张 PNG</span></header>
+<h1>头身位置是在哪一步变的？</h1>
+<nav aria-label="检查环节">
+<button type="button" aria-pressed="true">01　原始参考</button><button type="button">02　起稿与修改</button><button type="button">03　四格生成</button><button type="button">04　旧预检</button><button type="button">05　实际输入</button><button type="button">拟议的第一步</button>
+</nav>
+<section>
+<div class="panel"><div class="pair"><a href="../../jobs/rain-02/S17-hero.png"><img src="../../jobs/rain-02/S17-hero.png" alt="斜视参考"></a><a href="../../jobs/rain-02/S17.png"><img src="../../jobs/rain-02/S17.png" alt="S17四格工程参考"></a></div><figcaption>起稿时的两张图像参考，按输入顺序排列</figcaption></div>
+<aside><span class="step">01　/　给图像模型看了什么</span><h2>起点是一套有表情的参考外壳</h2>
+<p>斜视图给产品观感，四格图给相机方向和比例。浅色包覆层来自 S17 的参考外套，和下方的真实零件投影有区别。</p>
+<p>首稿提示要求平视正面与朝右侧面同高、屏幕后仰 20°、颈缝约离地 40 mm，并保留笑脸。蛙眼、荷叶、坐姿和涟漪也在这里写进了提示词。</p>
+<p class="note">当时只传了参考图和文字。没有独立深度图、边缘控制通道或冻结像素的局部蒙版。</p>
+<p class="minor"><a href="../../jobs/rain-02/concept-A.txt">打开首稿完整提示词</a>　<a href="../../guides/anchors.json">查看硬件基准</a></p></aside>
+</section>
+<section hidden>
+<div class="panel"><div id="versions" class="row" role="group" aria-label="意向图稿次"></div><a id="artfile"><img id="art" alt="两视图意向稿"></a><figcaption id="inputs"></figcaption></div>
+<aside aria-live="polite"><span class="step">02　/　生成六张双联稿</span><h2 id="revision"></h2><p id="change"></p><p class="note">多次调整都把衣身下部外形的中点当作机械转轴的近似值。突出的肚子、脚和后腿会带偏这个估计。前偏读数变小，并不能确定侧面合理。</p><p class="minor"><a id="text">当稿实际提示词</a>　<a id="record">当稿比例记录</a></p></aside>
+</section>
+<section hidden>
+<div class="panel"><a href="../../jobs/rain-02/sheet.png"><img src="../../jobs/rain-02/sheet.png" alt="原始四格大图"></a><figcaption>同一次图像生成返回的 1254 × 1254 原图</figcaption></div>
+<aside><span class="step">03　/　F 稿与 S17 参考</span><h2>一次重画整个方图</h2><p>上排给 F 稿，提示里要求尽量复现。下排补背面和反向侧面。没有把上排锁定，也没有以统一的三维体块渲染四个角度。</p><p>提示词明确要求下巴后退、后脑比躯干多伸出约三分之一躯干深度、另一侧水平镜像。S17 参考在这一步只用于视角顺序和背部开孔位置。</p><p class="note">笑脸也是我写进四格提示词的。空白玻璃的要求在这次试验后才加入模板。</p>
+<p class="minor"><a href="../../jobs/rain-02/concept-F.png">参考一</a>　<a href="../../jobs/rain-02/S17.png">参考二</a>　<a href="../../jobs/rain-02/sheet-prompt.txt">真正使用的提示词</a></p></aside>
+</section>
+<section hidden>
+<div class="panel"><div class="row" id="inspect"></div><svg id="projection" xmlns="http://www.w3.org/2000/svg" viewBox="-86 -141 172 148" style="display:block;width:100%;max-height:59vh" role="img" aria-label="S17 原件与旧稿的叠加检查"><image id="source" opacity=".66"/><path id="border" fill="#016c9d" fill-opacity=".10" stroke="#006d9f" stroke-width=".54"/><g id="band" fill="#8660ab" fill-opacity=".38"/><g id="hardware" fill="#ffb82d" fill-opacity=".16" stroke="#d4820d" stroke-width=".63"/><g id="dev" fill="none" stroke="#db3939" stroke-width=".82"/></svg><figcaption>蓝线为原件投影　·　橙线为功能定位　·　紫带为预留颈缝　·　红线为本次复核</figcaption></div>
+<aside><span class="step">04　/　旧结果与今天的复查</span><h2 id="metric"></h2><p id="evidence"></p>
+<p>旧程序各自裁掉白边，再把两个剪影都缩放到 420 × 560，翻转一张计算交并比。这个比较忽略内部特征，整体宽高差异也被归一化了。</p><p>旧规则把画稿向外扩约 1.6 mm 后，要求覆盖参考外套投影的 96.5%。它会检查包不包得住，却允许大幅多出来的体积。背面点阵还有 9 mm 的高度容差。</p>
+<p class="minor">复核沿用当时的标尺。侧面以衣身下部估轴，后伸量是扬声器高度处两条外轮廓的距离，不能用来推算实际声道长度。</p>
+<p class="minor"><a href="../../jobs/rain-02/precheck/index.html">当时的检查页</a>　<a href="audit.json">本轮测量记录</a>　<a href="../../measure.py">旧程序</a></p></aside>
+</section>
+<section hidden>
+<div class="panel"><div id="assets"></div><figcaption>四个原文件，按图中位置排布。点开可查看原尺寸。</figcaption></div>
+<aside><span class="step">05　/　进入网页前最后一环</span><h2>切四等份，像素保持原样</h2><p>每个文件为 627 × 627。四个文件与原图对应区域逐像素一致，文件摘要与当时的提交记录也一致。</p><p>预检生成的内核线条、暗点测量、轮廓掩码和投影矩阵都没有传给混元。网页收到的图里仍有表情、画上去的接口和偏移的麦孔。</p><p class="note">本次复查止于这里。没有再次生图或上传，没有改动历史数据。</p><p class="minor"><a href="../../jobs/rain-02/web-trial.json">查看四个文件的摘要</a>　<a href="../../jobs/rain-02/precheck/preflight.json">原检查记录</a></p></aside>
+</section>
+<section hidden>
+<div class="panel"><div id="direction" class="row"></div><div id="svgpair" class="air"><a id="edgefile"><img id="edges" alt="内核正交边界与功能区">几何参考线</a><a id="zonefile"><img id="zones" alt="功能区和颈缝的黑白标记">拟保护范围</a></div><figcaption>四方向取自同一个 S17 网格，桌面、旋转轴和标尺一致</figcaption></div>
+<aside><span class="step">下一轮的候选输入　/　尚未送入图像模型</span><h2>先确定不可移的位置</h2><p>左侧直接投影定型零件，作为形体参考。头身外沿可以向外生长。右侧黑色标记拟保护位置，白色是绘制候选区。侧面只标玻璃边线和颈缝，声道、视线和转动还要单独验。</p>
+<p>下一步才是画大体块草图，先确定荷叶前探、后脑深度、手脚与肚子的关系。确认后再考虑局部重绘。</p>
+<p class="note">这些是控制素材。尚未调用 ControlNet 或区域重绘。是否能直接使用蒙版，要按具体图像接口转换和验证。</p><p class="minor"><a href="audit.json">数据来源与量法</a>　<a href="../check_rain_drawings.py">投影复核脚本</a></p></aside>
+</section>
+<footer class="end"><button type="button" id="prev">← 上一步</button><span id="counter" class="stepnum"></span><button type="button" class="primary" id="next">下一步 →</button></footer>
+</main>
+<script type="application/json" id="shapes">{"front":{"pos":[-88.133,-159.32,165.936,165.936],"core":"M21.00,-94.80 22.55,-93.60 24.45,-91.80 26.45,-89.30 27.90,-86.85 29.25,-83.70 29.80,-82.00 30.90,-76.85 31.30,-72.45 31.35,-65.00 31.20,-61.85 30.80,-58.60 30.15,-56.00 29.45,-54.05 28.20,-51.70 26.85,-49.75 23.60,-46.30 21.25,-44.20 18.10,-41.70 16.75,-40.85 -17.25,-40.85 -20.50,-43.15 -25.85,-48.05 -28.45,-51.30 -29.80,-53.80 -30.35,-55.20 -31.10,-57.75 -31.55,-60.60 -31.80,-64.20 -31.85,-69.95 -31.60,-74.80 -31.05,-78.80 -30.35,-81.75 -29.20,-85.05 -27.95,-87.65 -25.80,-90.80 -22.55,-94.00 -20.90,-95.20 -17.70,-96.95 -15.50,-97.85 -12.30,-98.80 -9.45,-99.35 -6.00,-99.75 -1.60,-99.95 4.15,-99.85 9.85,-99.20 12.95,-98.50 15.55,-97.65 18.90,-96.10ZM18.30,-38.45 19.40,-36.50 20.50,-33.70 22.00,-27.45 23.05,-21.25 23.55,-17.15 23.85,-11.55 23.85,-2.45 23.65,-0.70 23.30,0.00 -23.25,0.00 -23.50,-0.50 -23.75,-2.00 -23.75,-12.85 -23.50,-16.95 -22.95,-21.50 -21.45,-29.80 -20.30,-34.10 -18.85,-37.45 -18.15,-38.60 -16.95,-40.00 17.00,-40.00Z","guard":"\u003cellipse cx=\"-0.238\" cy=\"-72.762\" rx=\"27.576\" ry=\"25.913\"/>\u003ccircle cx=\"-25.11\" cy=\"-86.89\" r=\"0.75\"/>\u003ccircle cx=\"24.63\" cy=\"-86.89\" r=\"0.75\"/>","band":"\u003crect x=\"-90\" y=\"-41.23\" width=\"180\" height=\"1.65\"/>","mark":"\u003ccircle cx=\"-22.73\" cy=\"-90.40\" r=\"1.5\"/>\u003cpath d=\"M-22.73,-90.40L-25.11,-86.89\"/>\u003ccircle cx=\"21.96\" cy=\"-90.41\" r=\"1.5\"/>\u003cpath d=\"M21.96,-90.41L24.63,-86.89\"/>","extra":"\u003ccircle cx=\"-25.11\" cy=\"-86.89\" r=\"1.6\"/>\u003ccircle cx=\"24.63\" cy=\"-86.89\" r=\"1.6\"/>"},"left":{"pos":[-87.82,-159.265,165.604,165.604],"core":"M-17.25,-95.10 -20.50,-92.70 -21.80,-91.40 -23.20,-89.45 -24.40,-86.60 -25.35,-81.00 -25.85,-71.40 -25.80,-64.85 -25.50,-59.30 -24.50,-51.20 -24.00,-50.75 -22.70,-48.05 -20.55,-45.60 -17.65,-43.30 -17.65,-41.10 -17.25,-40.85 16.95,-40.95 19.95,-43.10 22.75,-45.70 22.75,-45.95 3.20,-99.65 3.05,-99.80 -1.50,-99.95 -4.15,-99.75 -7.30,-99.20 -10.40,-98.35 -13.00,-97.35ZM-16.90,-40.00 -18.30,-38.25 -19.70,-35.20 -20.50,-32.15 -21.10,-28.00 -21.80,-19.95 -22.10,-13.50 -22.10,-1.60 -21.75,-0.10 21.70,-0.05 22.10,-1.60 22.10,-13.30 21.85,-19.10 21.25,-26.65 20.55,-31.95 19.85,-34.85 18.50,-38.05 17.30,-39.75 17.00,-40.00Z","guard":"\u003cpath d=\"M3.52,-98.68L22.39,-46.85\"/>","band":"\u003crect x=\"-90\" y=\"-41.23\" width=\"180\" height=\"1.65\"/>","mark":"\u003cpath d=\"M-75.14,-71.18H-25.83M-75.14,-73.18v4M-25.83,-73.18v4\"/>","extra":""},"back":{"pos":[-87.82,-143.873,164.614,164.614],"core":"M-21.00,-94.80 -22.55,-93.60 -24.45,-91.80 -26.45,-89.30 -27.90,-86.85 -29.25,-83.70 -29.80,-82.00 -30.90,-76.85 -31.30,-72.45 -31.35,-65.00 -31.20,-61.85 -30.80,-58.60 -30.15,-56.00 -29.45,-54.05 -28.20,-51.70 -26.85,-49.75 -23.60,-46.30 -21.25,-44.20 -18.10,-41.70 -16.75,-40.85 17.25,-40.85 20.50,-43.15 25.85,-48.05 28.45,-51.30 29.80,-53.80 30.35,-55.20 31.10,-57.75 31.55,-60.60 31.80,-64.20 31.85,-69.95 31.60,-74.80 31.05,-78.80 30.35,-81.75 29.20,-85.05 27.95,-87.65 25.80,-90.80 22.55,-94.00 20.90,-95.20 17.70,-96.95 15.50,-97.85 12.30,-98.80 9.45,-99.35 6.00,-99.75 1.60,-99.95 -4.15,-99.85 -9.85,-99.20 -12.95,-98.50 -15.55,-97.65 -18.90,-96.10ZM-18.30,-38.45 -19.40,-36.50 -20.50,-33.70 -22.00,-27.45 -23.05,-21.25 -23.55,-17.15 -23.85,-11.55 -23.85,-2.45 -23.65,-0.70 -23.30,0.00 23.25,0.00 23.50,-0.50 23.75,-2.00 23.75,-12.85 23.50,-16.95 22.95,-21.50 21.45,-29.80 20.30,-34.10 18.85,-37.45 18.15,-38.60 16.95,-40.00 -17.00,-40.00Z","guard":"\u003ccircle cx=\"0.238\" cy=\"-71.18\" r=\"12.0\"/>\u003crect x=\"-10.012\" y=\"-53.0\" width=\"20.5\" height=\"11.0\"/>\u003crect x=\"-9.75\" y=\"-10.3\" width=\"19.5\" height=\"8.8\"/>","band":"\u003crect x=\"-90\" y=\"-41.23\" width=\"180\" height=\"1.65\"/>","mark":"\u003cpath d=\"M-2.53,-75.46h4M-0.53,-77.46v4M-0.53,-75.46L0.24,-71.18\"/>","extra":"\u003cpath d=\"M-1.76,-71.18h4M0.24,-73.18v4\"/>"},"right":{"pos":[-62.616,-144.398,164.614,164.614],"core":"M17.25,-95.10 20.50,-92.70 21.80,-91.40 23.20,-89.45 24.40,-86.60 25.35,-81.00 25.85,-71.40 25.80,-64.85 25.50,-59.30 24.50,-51.20 24.00,-50.75 22.70,-48.05 20.55,-45.60 17.65,-43.30 17.65,-41.10 17.25,-40.85 -16.95,-40.95 -19.95,-43.10 -22.75,-45.70 -22.75,-45.95 -3.20,-99.65 -3.05,-99.80 1.50,-99.95 4.15,-99.75 7.30,-99.20 10.40,-98.35 13.00,-97.35ZM16.90,-40.00 18.30,-38.25 19.70,-35.20 20.50,-32.15 21.10,-28.00 21.80,-19.95 22.10,-13.50 22.10,-1.60 21.75,-0.10 -21.70,-0.05 -22.10,-1.60 -22.10,-13.30 -21.85,-19.10 -21.25,-26.65 -20.55,-31.95 -19.85,-34.85 -18.50,-38.05 -17.30,-39.75 -17.00,-40.00Z","guard":"\u003cpath d=\"M-3.52,-98.68L-22.39,-46.85\"/>","band":"\u003crect x=\"-90\" y=\"-41.23\" width=\"180\" height=\"1.65\"/>","mark":"\u003cpath d=\"M74.69,-71.18H25.83M74.69,-73.18v4M25.83,-73.18v4\"/>","extra":""}}</script>
+<script>
+const id=name=>document.getElementById(name),dir='../../jobs/rain-02/',shapes=JSON.parse(id('shapes').textContent);
+const steps=[...document.querySelectorAll('section')],nav=[...document.querySelectorAll('nav button')];
+let point=0;
+function go(i){
+ point=Math.max(0,Math.min(i,5));
+ steps.forEach((el,n)=>{el.hidden=n!==point;nav[n].setAttribute('aria-pressed',String(point===n))});
+ id('counter').textContent=point<5?'历史步骤　'+(point+1)+' / 5':'拟议底图　·　待确认';
+ id('prev').disabled=point===0;id('next').disabled=point===5;
+ id('next').textContent=point===4?'查看候选底图 →':point===5?'止于底图':'下一步 →';
+}
+nav.forEach((b,i)=>b.onclick=()=>go(i));id('prev').onclick=()=>go(point-1);id('next').onclick=()=>go(point+1);
+const log=[
+['A　第一张就确定了坐姿','我选择了蹼足坐姿、荷叶与琥珀水滴，以斜视图和四格参考起稿。首稿中躯干高、玻璃小。','斜视参考 + S17 四格参考'],
+['B　第一次挪头','要求把底座压到之前高度的 76%，侧面头部往后挪约 6% 格宽。屏幕因此被画成了横向椭圆。','A 稿 + S17 四格参考'],
+['C　继续后移','要求把屏幕横向收至 85%，同时侧面整个头向后挪约 8% 格宽。','B 稿 + S17 四格参考'],
+['D　再向后移','要求水珠缩短 25%，同时把头再向后移约 5% 格宽，维持后脑悬在身体外。','C 稿 + S17 四格参考'],
+['E　改为把身体往前推','固定头部，让整个侧面下半身前移一个腮红宽度。这一张没有再次附内核参考。','只给 D 稿'],
+['F　再把身体前移','指定右格的下半身再向前移动 54 像素，同时要求保留头、肚皮、蹼足和颈缝。54 像素是提示要求，实际生成不保证按量平移。','只给 E 稿']];
+function options(host,items,select,current){
+ const box=id(host);
+ for (const [k,t] of Object.entries(items)){
+  const b=document.createElement('button');b.type='button';b.textContent=t;b.className='item';
+  b.onclick=()=>{for(const e of box.children)e.setAttribute('aria-pressed',String(e===b));select(k)};
+  box.append(b);if(k===current)b.click()
+ }
+ for(const e of box.children)if(!e.hasAttribute('aria-pressed'))e.setAttribute('aria-pressed','false')
+}
+options('versions',{A:'A',B:'B',C:'C',D:'D',E:'E',F:'F'},k=>{
+ const p=dir+'concept-'+k,r=log['ABCDEF'.indexOf(k)];
+ id('art').src=id('artfile').href=p+'.png';id('text').href=p+'.txt';id('record').href=dir+'intent/concept-'+k+'/report.json';
+ id('revision').textContent=r[0];id('change').textContent=r[1];id('inputs').textContent='输入　'+r[2];
+},'A');
+const views={front:'正面',left:'朝右',back:'背面',right:'朝左'};
+const diag={front:['双麦暗点画高约 3.5 mm','画上的两点相距约 44.7 mm，S17 的麦孔中心距约 49.7 mm。旧流程只在意向图统计疑似暗点，四格阶段没有逐孔锁坐标。'],left:['后脑多伸出约 49.3 mm','按当时的衣身中轴估算，扬声器高度处，S17 后缘约在轴后 25.8 mm，画稿后缘约在轴后 75.1 mm。'],right:['另一侧也多伸出约 48.9 mm','左、右轮廓可以很一致，同时共享同一种体量问题。'],back:['声孔中心画高约 4.3 mm','图上孔阵中心约离地 75.5 mm，内核基准 71.18 mm。上下接口区的橙框表示预留范围。']};
+options('inspect',views,k=>{
+ const d=shapes[k],photo=id('source');
+ photo.setAttribute('href',dir+'precheck/views/'+k+'.png');
+ ['x','y','width','height'].forEach((name,i)=>photo.setAttribute(name,d.pos[i]));
+ id('border').setAttribute('d',d.core);id('band').innerHTML=d.band;id('hardware').innerHTML=d.guard+d.extra;id('dev').innerHTML=d.mark;
+ id('metric').textContent=diag[k][0];id('evidence').textContent=diag[k][1];
+},'left');
+for(const [k,title] of Object.entries(views)){
+ const a=document.createElement('a'),img=document.createElement('img');a.href=img.src=dir+'precheck/views/'+k+'.png';img.alt=title;a.append(img,title+'　'+k+'.png');id('assets').append(a);
+}
+options('direction',views,k=>{
+ id('edges').src=id('edgefile').href=k+'-edges.svg';id('zones').src=id('zonefile').href=k+'-zones.svg';
+},'front');go(0)
+</script></body></html>

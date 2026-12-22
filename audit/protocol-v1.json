@@ -1,0 +1,107 @@
+{
+  "at_utc": "2026-12-19T10:06:04.048369+00:00",
+  "rule": {
+    "version": "1.0",
+    "views": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "camera": {
+      "pixel_mm": 0.25,
+      "frame_mm": 152,
+      "z_center": 62,
+      "neck_z": 40.405
+    },
+    "drawing_checks": {
+      "opposed_iou_min": 0.9,
+      "scale_delta_max": 0.1,
+      "max_aspect_error_screen": 0.115,
+      "min_envelope_fraction": 0.965,
+      "max_height_mm": 140,
+      "max_horizontal_mm": 134,
+      "min_neck_score": 0.12,
+      "view_height_spread": 0.1,
+      "rear_offset_max": 0.08
+    },
+    "generation": {
+      "generator": "tencent/Hunyuan3D-2mv",
+      "seed": 17,
+      "steps": 40,
+      "resolution": 384,
+      "guidance": 5.0,
+      "arms": [
+        "one",
+        "four"
+      ]
+    },
+    "alignment": {
+      "min_mean_iou": 0.84,
+      "worst_iou": 0.76,
+      "max_axis_adjustment": 0.09,
+      "max_pitch_deg": 15,
+      "max_yaw_deg": 14
+    },
+    "engineering": {
+      "field_pitch_mm": 0.34,
+      "sampling_mm": 0.32,
+      "minimum_iou_after": 0.84,
+      "raw_to_shell_iou": 0.9,
+      "max_discard_fraction": 0.006,
+      "max_fragment_mm3": 32.0
+    },
+    "release": {
+      "physical_verified": false,
+      "magnetic_verified": false,
+      "auto_print": false,
+      "status": "trial",
+      "selection": "four",
+      "require_comparison": true
+    }
+  },
+  "files": {
+    "run.py": "f3f9908eafa30a1f8ddfc2427ff46cb9d4f946b03f4ff8dcd1cff65b5ad54583",
+    "interface.py": "9567e889e8c433eea75433ebdb6388d3f01e1c4e12fc39729401332426fe2947",
+    "measure.py": "85fb5c667815ee2f8b470299cb9431acab2d76836b4162d35f83cdd2888db022",
+    "alignment.py": "6b5873b403de80f009f11eb1ce41d2d0f12d1a536d2eb524f37dc0f928187539",
+    "make_shell.py": "2063984eabc0a2e88b3befc54b6405b513a488b5db27fc90134d741fd4719180",
+    "qualify.py": "fc2d7eef121db2e103ee0647e5f40800f9a3d51fe443dff7786bbad98ebe6c17",
+    "sight.py": "2c798eb9149154c7514a6041fbd46d70332c1f658fdab4e2b9ec383af12a4154",
+    "audit_parts.py": "d7d0387af0f9d0859f1e300fb914238491a794ce05557032ad4670deacdfce6d",
+    "engine/local.py": "9b1053176b770b406566a809f436907279dbd2d62dbc5413df557d62bf5e96da",
+    "tools/levelset.py": "bf1afb8e981a31d82978c800c8898d20cb1b405d9fcf79f741226eb39236f400",
+    "tools/mesh_audit.py": "649bb8dea67f74f62f4a34ebf0a964f20d263cb41cb152da5b9780259f8d650f",
+    "config/printer.json": "915cb849897b97510edb331d5e6c4f857654fe1060bb339e87f3008def4ba708",
+    "config/rules.json": "3b03a061341fe6e814217308c12813456ee57c100418497376da66a063786eb8",
+    "config/history.json": "5e7b76c00c0520e232cd92f9da55d3b91ea279ee959ff88c0e4188599c4c84b0",
+    "guides/S17.png": "ca023380ee9d45485258dca01211ea8da7e378b78df111c6f2622cb1d2a5ed2c",
+    "guides/anchors.json": "785e5dc1f1367f58518b79cb3d300f8076edf022ac4bead8890f909416b32512",
+    "studio/common.py": "a12129d078ecd2f0f144f7af6579719ba00ed98080a38e83775af64682bc8c7d",
+    "studio/solid.py": "fb05e9ee37ad6bd9343f665cb291562b0aeb3a7492a65ca48812582a1b1c9263",
+    "studio/core.py": "e6c9136fc29a7f883f501be0d0866523c4738b9eddecfd1b3bf62bdc5519ad5f",
+    "studio/design.py": "82ceffd50000d2b29544a0c378a17a618ad0cfc96079090ce4429e5f6cccd7d3",
+    "studio/mechanics.py": "7d2b8166ffb47024795aa9da4eaa97344ccf81dc6876813a8458e77e5a0b4869",
+    "studio/layout.py": "e55e668189cc8262d38c55fae2169539e789a950d065b9d7cbee166a26b8d5c0",
+    "studio/ornaments.py": "425919c7e723f16bedbd240fbc6fb90b6ae78a28ca790b5dccfd16f594b76ac3",
+    "studio/checks.py": "9b5acd635cf49370c1bf0cc69063f0636cc222c5d60feba35ab761602c4da292",
+    "studio/printing.py": "f2b219e94eb59461dbfb62bc77b2f1948a967b27f6f0fa9de9503a4cdc018147",
+    "studio/slicer.py": "07f047a26046c74dcf1c5014ddd75ebe3abde4a41d5e2361365bb4965a94fa21",
+    "studio/plate_fit.py": "a95478ddb2458ce4b882a8eacee7b4114fb653a6335101f7f567ef77f38fa9c4",
+    "studio/loadcase.py": "f5c39d1717b1dc8916201108fc19375e8ad893fc7d85d09b47c212cedc991dc0",
+    "assets/body_fit.npz": "3b62f5ca66fbd1a8a7d54fb263e236cb328f685adb51c27ebd6d0946d7e6581a",
+    "assets/body_min.npz": "7faec92b0acb3143b3800f2ac4ae13592a8885232c90d365eb13f375aad3b5ac",
+    "assets/body_planes.npz": "55c235f568de1d4eb37626f8161eebb7eb01eb088997d5e02e0670ae8874f9ea",
+    "assets/body_raw.npz": "3860e2af57ae89797446bbebc1a0203c43c7225f262879c4f31fe4eff6004702",
+    "assets/core.json": "36a69b03b0e4a88d624e463eaa90bfaa8ec156f79152e8edb4a074a57efed4d7",
+    "assets/head_fit.npz": "6fb661830c3a42b1f4422784283ff42ed4ad6cfb29e6438c6803a7e4a09084b8",
+    "assets/head_min.npz": "fe00aa6ba41a59a412f86d194450b6ab9245df51aee09e595d085f44411f08e4",
+    "assets/head_planes.npz": "57cef8d4510e61b3845fe335be7c354a13a41483be671475ba4637966cda9ad8",
+    "assets/head_raw.npz": "8849bc5573762ea91b7e94eecc25e6291938acd7d1637dcfea94d745a0c21589",
+    "assets/s17.npz": "5665f18abc0d75051f66edadf0e2ae88dd44cac74eb12ca427297ceead728abc",
+    "assets/s17_internals.npz": "5f46a30088747fa1767dc44d11c2921bdae4bfb06e062ff397151ed962528fbe",
+    "assets/slider.npz": "8d67b23da6c094980564b9a91cc3e8621f23a5c17a3797d6aecbf06c5b2997b3"
+  },
+  "snapshot": "274b5967dc40978cfab42f47bf67fd79d520ede11d3050cc9dd47f7435ec44d8",
+  "id": "dfabfc279f32ffa5d6b372beb00550d7dbdd09385ca8603bb31136bdc72c7edf"
+}

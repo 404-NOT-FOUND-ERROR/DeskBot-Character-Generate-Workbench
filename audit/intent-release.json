@@ -1,0 +1,12 @@
+{
+  "snapshot": {
+    "file": "S17-WishLab-intent-source.zip",
+    "files": 229,
+    "bytes": 83384181,
+    "sha256": "ae0961b007ac9157910ba1d318cdf5e0f10077d73e64babb6552f212a0832bf7",
+    "reopened": true
+  },
+  "checked_links": 38,
+  "script_test": "node_dom_stub",
+  "web_mesh": false
+}

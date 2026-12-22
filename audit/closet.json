@@ -1,0 +1,28 @@
+{
+  "physical_test": false,
+  "signals": "synthetic",
+  "temporary_directory_removed": true,
+  "user_registry_touched": false,
+  "official_profiles": true,
+  "confirmed": [
+    "曦绒",
+    "听雨",
+    "曦绒"
+  ],
+  "shared_key": true,
+  "denied_unchanged": [
+    "unpaired files",
+    "no baseline",
+    "baseline overwrite",
+    "no user confirmation",
+    "duplicate samples",
+    "different device",
+    "mixed signals",
+    "moving",
+    "ambiguous",
+    "second window",
+    "head not confirmed",
+    "stale confirmation"
+  ],
+  "successful_restart": true
+}

@@ -1,0 +1,17 @@
+{
+  "workshop_py": "2d71dd0c623ee7e20484bf396959040177fb092a6602f366518a569e2845373c",
+  "entry_cmd": "6f1b708b95c27836bdd2187aabaa00564a7d667f1e0998dc2cda1ea327dfa784",
+  "fresh_job": true,
+  "invalid_stopped": true,
+  "previous_saved": true,
+  "real_check": true,
+  "build_command_uses_new_inputs": true,
+  "render_option": true,
+  "locked_on_start": true,
+  "locked_after_build": true,
+  "clone_wish": true,
+  "no_inference_in_window_test": true,
+  "window": "tkinter.withdraw",
+  "closet_py": "71ea5c8a79a501331293902df7919398ae7bac6bc955754b8058e41154176e62",
+  "empty_registry_check": true
+}

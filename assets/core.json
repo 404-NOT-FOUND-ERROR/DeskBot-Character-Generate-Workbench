@@ -1,0 +1,692 @@
+{
+  "scene": "方案 17  弧面侧锁底座 · 柔弧头部",
+  "source": "DeskBot-定型头部与弧面侧锁底座.blend",
+  "source_sha256": "545f09fe77a3ca80e8949204de749a42b903e28f7f20e6abfd47ad49fd1def66",
+  "blender": "5.3.0",
+  "unit": "mm",
+  "origin_in_blender": [
+    0.0344,
+    0.0024,
+    -39.43387222290039
+  ],
+  "axis": [
+    0,
+    0,
+    1
+  ],
+  "source_of_axis": "转台轴线沿用 S17 检查基准，桌面取基座最低点",
+  "components": [
+    {
+      "id": "front",
+      "name": "S17 · 01 前壳 · 柔弧边框内双麦",
+      "group": "head",
+      "bounds": [
+        [
+          -30.8649,
+          -5.1992,
+          40.8505
+        ],
+        [
+          31.3409,
+          22.7525,
+          99.9532
+        ]
+      ],
+      "count": 92051,
+      "source_sha256": "91dace980922ffafbde406a4d6d43940d33364babc82bbee81c5d58e1b3cae11",
+      "topology_sha256": "693baa109f11e8e34bf56ee4620a1433754840b158ff2370c0cd31ad210f94d1"
+    },
+    {
+      "id": "glass",
+      "name": "S17 · 03 圆屏 · 原件",
+      "group": "head",
+      "bounds": [
+        [
+          -27.3378,
+          2.3346,
+          46.5087
+        ],
+        [
+          27.8138,
+          22.3876,
+          98.672
+        ]
+      ],
+      "count": 1053,
+      "source_sha256": "0edfe8e05f0ab1abf0ff8caea6a6064877e8082b0ea884d19f02d9da90103b45",
+      "topology_sha256": "e6aa6fc3005cd9082f8e611d829fe98334693c6bafc9df8e0132602238f0a35c"
+    },
+    {
+      "id": "internal_02",
+      "name": "S17 · 04 双麦板 · 贴近前框",
+      "group": "head",
+      "bounds": [
+        [
+          -26.0275,
+          2.3601,
+          77.2894
+        ],
+        [
+          26.5289,
+          7.0873,
+          88.0799
+        ]
+      ],
+      "count": 6193,
+      "source_sha256": "4698eea7a4fe6bcfce1194775d933eafcb5569cefc09fdace7baa3ede3db3431",
+      "colors": [
+        "#e6e6e6"
+      ],
+      "topology_sha256": "787ecda8feaec8cbdd5de68f539f67f82c7a092deea34d52fa204e46e97fb2d6"
+    },
+    {
+      "id": "internal_03",
+      "name": "S17 · 05 双麦转接架 · 背托",
+      "group": "head",
+      "bounds": [
+        [
+          -19.682,
+          -1.7997,
+          76.1396
+        ],
+        [
+          20.158,
+          6.103,
+          91.0041
+        ]
+      ],
+      "count": 3710,
+      "source_sha256": "c8e55d4ef7959ae7f599bf529e88e7973862b9e5db63764066545477c8fa7548",
+      "colors": [
+        "#555555",
+        "#e6e6e6"
+      ],
+      "topology_sha256": "bc05560232c9144d8ef4b2898374f3001c87144d21eea684f16fd892b3e12cbe"
+    },
+    {
+      "id": "rear",
+      "name": "S17 · 02 后壳 · 浅弧背与原开口",
+      "group": "head",
+      "bounds": [
+        [
+          -31.3615,
+          -25.8448,
+          40.8463
+        ],
+        [
+          31.8375,
+          16.755,
+          99.6527
+        ]
+      ],
+      "count": 41008,
+      "source_sha256": "ccadcd0cba08d338d5028fe0c44003f0c18dfeb90e3e6d65b13b0720fba4f04e",
+      "topology_sha256": "eb2ba14e2f63a83c81d8081950116de0cbf7038fad034187bd74e737a68c8b02"
+    },
+    {
+      "id": "internal_05",
+      "name": "S17 · speaker · 扬声器",
+      "group": "head",
+      "bounds": [
+        [
+          -15.0344,
+          -21.5024,
+          56.1799
+        ],
+        [
+          14.9656,
+          -11.5024,
+          86.1799
+        ]
+      ],
+      "count": 344,
+      "source_sha256": "6f454c47960d4e704efa219f0e114a951253277cff6d766dd9f548f22f03df15",
+      "colors": [
+        "#e6e6e6"
+      ],
+      "topology_sha256": "5af8dda9e8adb258f2f7a97475a7c28207d115031973ca093d634335ac705db7"
+    },
+    {
+      "id": "internal_06",
+      "name": "S17 · battery · 电池占位",
+      "group": "head",
+      "bounds": [
+        [
+          -21.0344,
+          -11.5207,
+          57.791
+        ],
+        [
+          20.9656,
+          -3.5207,
+          87.791
+        ]
+      ],
+      "count": 8,
+      "source_sha256": "39b943c13b94e9dd0c346d1643da90952bce394325be308ed57f54c99752d0b6",
+      "colors": [
+        "#e6e6e6"
+      ],
+      "topology_sha256": "5132fdbc9ce9659122a2291fa1c01ea5db902c829e0e50981a8fee6a054dc552"
+    },
+    {
+      "id": "internal_07",
+      "name": "S17 · core_board · 主板",
+      "group": "head",
+      "bounds": [
+        [
+          -21.9452,
+          -22.133,
+          46.2754
+        ],
+        [
+          22.0275,
+          11.762,
+          57.5555
+        ]
+      ],
+      "count": 36342,
+      "source_sha256": "b810bc22c1c386cd277d298cad79b710ca12e88046dfda074c7656faff04556e",
+      "colors": [
+        "#e6e6e6"
+      ],
+      "topology_sha256": "707e62589b7f543703d76fae038f39caaea977e37daa22808e0e4c07b850f96e"
+    },
+    {
+      "id": "internal_08",
+      "name": "S17 · body_base_board · 下层板",
+      "group": "head",
+      "bounds": [
+        [
+          -18.7118,
+          -17.1897,
+          41.9961
+        ],
+        [
+          19.2601,
+          14.7881,
+          50.3161
+        ]
+      ],
+      "count": 31787,
+      "source_sha256": "ead01f1b23b2315a8caa646a99a95ae7e4c40b17892e7c593a608a4b34bd9768",
+      "colors": [
+        "#e6e6e6"
+      ],
+      "topology_sha256": "7a8f2c20b24561e9494be1cbcbdf028072ce25c16a14e33110ff132993416fbf"
+    },
+    {
+      "id": "base",
+      "name": "S17 · 底座外壳 · 弧面侧锁双磁座",
+      "group": "body",
+      "bounds": [
+        [
+          -23.8344,
+          -22.11,
+          0.0
+        ],
+        [
+          23.7656,
+          22.1052,
+          40.0228
+        ]
+      ],
+      "count": 191706,
+      "source_sha256": "e25a5ce9d5aec6633f583a4ea2c01023e8c286d8bb11cab953ac751620795247",
+      "topology_sha256": "73728c74b9b22b7908579fcef08753f3557d9440e816e48a1ee28cb023b8121c"
+    },
+    {
+      "id": "lid",
+      "name": "S17 · 双磁底盖 · 双凹位侧锁",
+      "group": "body",
+      "bounds": [
+        [
+          -22.2544,
+          -20.6384,
+          0.0
+        ],
+        [
+          22.1856,
+          20.5252,
+          4.13
+        ]
+      ],
+      "count": 13185,
+      "source_sha256": "df1f06973c6badc112570aa169b264a3d73bedfd55cd14749839fa5931cadca1",
+      "topology_sha256": "5188116a5fde8f53043f07c1ecd6198d2a63695f4e7b2a4f284be4b7396ec498"
+    },
+    {
+      "id": "internal_11",
+      "name": "S17 · 转台上盖 · Platform Top",
+      "group": "body",
+      "bounds": [
+        [
+          -15.6344,
+          -15.6024,
+          35.8325
+        ],
+        [
+          15.5656,
+          15.5976,
+          39.8325
+        ]
+      ],
+      "count": 2234,
+      "source_sha256": "efde1d4702b20dab184f13fa7f95b535d8e24e683969227c17e0c619bc3a0db7",
+      "colors": [
+        "#e6e6e6"
+      ],
+      "topology_sha256": "82395a4aca5a867c7d526c1e2178412ff4eb313b0ef811d302d7b516c6564463"
+    },
+    {
+      "id": "internal_12",
+      "name": "S17 · 转台下盖 · Platform Bottom",
+      "group": "body",
+      "bounds": [
+        [
+          -15.4195,
+          -15.5994,
+          30.0211
+        ],
+        [
+          15.7805,
+          15.6006,
+          37.4211
+        ]
+      ],
+      "count": 3474,
+      "source_sha256": "c48c7696e1b28a9727ff0b6576c3c1e9189bace5ca549fd4820838b9a633600b",
+      "colors": [
+        "#e6e6e6"
+      ],
+      "topology_sha256": "987b7705b2206cc4615e218d8ee55aaa8446fae7af227e56266e9eb7dace5c02"
+    },
+    {
+      "id": "internal_13",
+      "name": "S17 · 电机 · Motor",
+      "group": "body",
+      "bounds": [
+        [
+          -6.5617,
+          -6.5617,
+          9.0133
+        ],
+        [
+          6.5617,
+          6.5617,
+          33.1828
+        ]
+      ],
+      "count": 1360,
+      "source_sha256": "456b60c4d739ab25f9f8459a5385e8f8c14532789da1eca71b20d64b1996aebb",
+      "colors": [
+        "#e6e6e6"
+      ],
+      "topology_sha256": "b4c5d5248568b8b9b636ad1714cdc1997c060876400b8e89665f71562a772246"
+    },
+    {
+      "id": "internal_14",
+      "name": "S17 · 底座主板 · MainBoard",
+      "group": "body",
+      "bounds": [
+        [
+          -21.2462,
+          -21.8781,
+          0.9354
+        ],
+        [
+          21.7543,
+          19.4018,
+          12.3831
+        ]
+      ],
+      "count": 33774,
+      "source_sha256": "a4e2db51f9e26ea5da9a5ca86df24e264dd549c0ecd4b65dc1a201dc28b88d7a",
+      "colors": [
+        "#c8b300",
+        "#ececec",
+        "#ffffff",
+        "#878787",
+        "#ececec",
+        "#878787",
+        "#ffffff",
+        "#000000",
+        "#dfdfdf",
+        "#f3f3f3",
+        "#bababa",
+        "#97877d",
+        "#d4d4d4",
+        "#808080",
+        "#b1adab",
+        "#e2e2e2",
+        "#d4d4d4",
+        "#7d7d7d",
+        "#ead464",
+        "#ffffff",
+        "#000000",
+        "#e5e9f6",
+        "#afafaf",
+        "#878787",
+        "#dfdfdf",
+        "#d4d4d4",
+        "#ebb1a6",
+        "#ead780",
+        "#ead780",
+        "#d1bd00",
+        "#d1cdc8",
+        "#dfdf00",
+        "#e5e9f6",
+        "#fff1e7",
+        "#ba8700",
+        "#6b6b6b",
+        "#cdcda0",
+        "#006ba0"
+      ],
+      "topology_sha256": "45d92899bb866971417b9975df81ca45c8c0abcf11a990d0a0af61af7e12bf44"
+    },
+    {
+      "id": "internal_15",
+      "name": "S17 · 转台副板 · SubBoard",
+      "group": "body",
+      "bounds": [
+        [
+          -11.6571,
+          -11.0986,
+          30.272
+        ],
+        [
+          11.5883,
+          13.7831,
+          39.672
+        ]
+      ],
+      "count": 3776,
+      "source_sha256": "72b75d25a79f67deb773aab23fc96000ab241edb33e5510ce063d89798f8bfd2",
+      "colors": [
+        "#ececec",
+        "#ffffff",
+        "#878787",
+        "#ffffff",
+        "#dfdfdf",
+        "#bababa",
+        "#aaaaaa",
+        "#fbfbfb",
+        "#d4d8e2",
+        "#ead464",
+        "#d1bd00",
+        "#595959",
+        "#cdcda0",
+        "#006ba0"
+      ],
+      "topology_sha256": "a34c57bf1012e253b7a24680638bd50705c31d89a460fbd7c99afb6020bb85ac"
+    },
+    {
+      "id": "mag_hi",
+      "name": "S17 · 上位磁铁 · Ø10 × 1.5",
+      "group": "body",
+      "bounds": [
+        [
+          -5.0344,
+          16.5557,
+          25.7729
+        ],
+        [
+          4.9656,
+          19.1678,
+          35.8582
+        ]
+      ],
+      "count": 1728,
+      "source_sha256": "57de56d5cb0ff6ab91153a818b3817676e0ec3b984fd5e4d8103c8b4788a405e",
+      "topology_sha256": "53c4636e6d36230df43bbf388b6ae7678902fa4dd394103bafe7a427c2c78147"
+    },
+    {
+      "id": "mag_lo",
+      "name": "S17 · 下位磁铁 · Ø10 × 1.5",
+      "group": "body",
+      "bounds": [
+        [
+          -5.0344,
+          18.4239,
+          14.0186
+        ],
+        [
+          4.9656,
+          20.5674,
+          24.0838
+        ]
+      ],
+      "count": 1728,
+      "source_sha256": "8fb6d98bf8c30d9c8468af3bf3bc9b38d6401f92fcabaaa2d80a2792b572c4e7",
+      "topology_sha256": "53c4636e6d36230df43bbf388b6ae7678902fa4dd394103bafe7a427c2c78147"
+    }
+  ],
+  "frame": {
+    "origin": [
+      0.23799000000000003,
+      -0.24334769515630966,
+      67.95826460596614
+    ],
+    "axes": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.3420201433256687,
+        0.9396926207859084
+      ],
+      [
+        0.0,
+        0.9396926207859084,
+        0.3420201433256687
+      ]
+    ],
+    "mic": [
+      {
+        "origin": [
+          -24.630836938939794,
+          6.8411567026022775,
+          86.89287159964994
+        ],
+        "direction": [
+          -0.5481614004622369,
+          0.6027018379659468,
+          0.5798875525097504
+        ],
+        "diameter_mm": 1.5
+      },
+      {
+        "origin": [
+          25.106816938939794,
+          6.8411567026022775,
+          86.89287159964994
+        ],
+        "direction": [
+          0.5481614004622369,
+          0.6027018379659468,
+          0.5798875525097504
+        ],
+        "diameter_mm": 1.5
+      }
+    ],
+    "glass_local_bounds": [
+      [
+        -27.575760462036133,
+        -27.576842653349697,
+        11.352214444478303
+      ],
+      [
+        27.575759313354492,
+        27.576902209613415,
+        14.04620046849314
+      ]
+    ]
+  },
+  "id": "S17",
+  "coordinates": "+Y 向前，+Z 向上。XY 原点在转轴，Z 原点在桌面。单位 mm。",
+  "nominal_gap_mm": 0.8234405517578125,
+  "provisional": {
+    "kind": "yaw",
+    "planning_sweep_deg": [
+      -180,
+      180
+    ],
+    "hardware_limits_deg": null,
+    "bearing_runout_mm": null,
+    "torque_limit": null,
+    "notes": "全圈仅用于模型包络验证。实际转角、装配偏摆和可用扭矩待测。"
+  },
+  "guards": {
+    "face": {
+      "center": [
+        0.23799000000000003,
+        12.959333626885705,
+        72.76364761969178
+      ],
+      "axis": [
+        0.0,
+        0.9396926207859084,
+        0.3420201433256687
+      ],
+      "radius": 28.0,
+      "depth": 50,
+      "source": "圆屏正面及边框"
+    },
+    "speaker": {
+      "center": [
+        0.238,
+        -16,
+        71.18
+      ],
+      "radius": 12.0,
+      "source": "后壳声孔阵列与扬声器"
+    },
+    "head_io": {
+      "center": [
+        0.238,
+        -15,
+        48.0
+      ],
+      "width": 20.5,
+      "range_z": [
+        42,
+        53.0
+      ],
+      "source": "头部背面 Type-C 与卡槽"
+    },
+    "base_io": {
+      "center": [
+        0,
+        -16,
+        5.65
+      ],
+      "width": 19.5,
+      "range_z": [
+        1.5,
+        10.3
+      ],
+      "source": "圆孔、Type-C、拨杆和插头外壳"
+    },
+    "slide": {
+      "centers": [
+        [
+          0,
+          26.8,
+          19.38
+        ],
+        [
+          0,
+          25.05,
+          31.2
+        ]
+      ],
+      "radius": 6.0,
+      "source": "原厂 ball only STEP 包围盒。中心外移量与轨迹为估算，需实机拟合。"
+    },
+    "split": {
+      "head_floor_z": 41.23,
+      "body_top_z": 39.58,
+      "source": "外壳设计值"
+    }
+  },
+  "outer": {
+    "head": {
+      "objects": [
+        "front",
+        "glass",
+        "rear"
+      ],
+      "bounds": [
+        [
+          -31.36151695251465,
+          -25.844816207885742,
+          40.84628677368164
+        ],
+        [
+          31.837491989135742,
+          22.752466201782227,
+          99.95320129394531
+        ]
+      ],
+      "dimensions": [
+        63.19900894165039,
+        48.59728240966797,
+        59.10691452026367
+      ],
+      "centroid_box": [
+        0.23798751831054688,
+        -1.5461750030517578,
+        70.39974403381348
+      ],
+      "fit_mm": 0.38,
+      "support_planes": 2562,
+      "conservative_volume_mm3": {
+        "raw": 108703.83,
+        "fit": 113258.05,
+        "min": 130764.34
+      }
+    },
+    "body": {
+      "objects": [
+        "base",
+        "lid"
+      ],
+      "bounds": [
+        [
+          -23.834400177001953,
+          -22.110027313232422,
+          0.0
+        ],
+        [
+          23.765600204467773,
+          22.105207443237305,
+          40.02284622192383
+        ]
+      ],
+      "dimensions": [
+        47.60000038146973,
+        44.21523475646973,
+        40.02284622192383
+      ],
+      "centroid_box": [
+        -0.034399986267089844,
+        -0.0024099349975585938,
+        20.011423110961914
+      ],
+      "fit_mm": 0.38,
+      "support_planes": 2562,
+      "conservative_volume_mm3": {
+        "raw": 68229.93,
+        "fit": 71672.87,
+        "min": 85036.48
+      }
+    }
+  },
+  "assembly": "先装身体后装头套，主体分片沿正负 Y 直线合拢。两片拼缝面法向为 Y。",
+  "s17_npz_sha256": "5665f18abc0d75051f66edadf0e2ae88dd44cac74eb12ca427297ceead728abc",
+  "internals_sha256": "5f46a30088747fa1767dc44d11c2921bdae4bfb06e062ff397151ed962528fbe",
+  "printer_config_sha256": "915cb849897b97510edb331d5e6c4f857654fe1060bb339e87f3008def4ba708"
+}

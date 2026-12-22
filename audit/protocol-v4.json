@@ -1,0 +1,20 @@
+{
+  "at_utc": "2026-12-19T11:23:37.590652+00:00",
+  "protocol": {
+    "baseline": {
+      "baseline": {
+        "baseline": "dfabfc279f32ffa5d6b372beb00550d7dbdd09385ca8603bb31136bdc72c7edf",
+        "delta_sha256": "6f3a92ae38785bf6a2aa3f41a08412398a7d6bbabc496866075893b1cdd27aaa",
+        "change": "外形查询在分型面两侧采用同一平缓回接，其余实体、校验门槛、输入和生成设置沿用 v1。"
+      },
+      "delta_sha256": "1b90f5009c02db7e09b5577f7b248359a16af6ab2295355ba73cfcae31eb4c60",
+      "change": "自动拟合原模虚拟屏幕相对玻璃的前后偏移，先将周边造型向外让出光学窗口，再做相同开口与分缝保护。"
+    },
+    "delta": {
+      "pipeline_v4.py": "97379cc44c381dcc237a3f23978a2a8fbf00adaed9e0adfde5a35435ca6e748b",
+      "colorproof.py": "b236fa5a7a13089e2ddedff764d594543a3d0ea477b0bd1ab703fc31f56a5b11",
+      "pigment.py": "8dbef05aeafaeb727b7d207ba19d3a22d3ce6d4aad7aa7edd73389d252edc50d"
+    },
+    "change": "以已通过的投影为深度缓冲。将面积足够的次色区域转换为浅浮雕，按可见性和硬件位置衰减，再重做开口和内腔。"
+  }
+}

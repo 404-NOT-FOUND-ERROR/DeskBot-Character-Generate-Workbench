@@ -1,0 +1,41 @@
+[
+  {
+    "index": 0,
+    "name": "01-head-front.3mf",
+    "plate_sha256": "afce7907ca5cbc983ac681768bcd105267a90779a5426f0c2335b278c1128792",
+    "slice_sha256": "a7e2fbddb47c38aafa2d2fcdf2f0a7917b2f19ad341eea6efe936ca45af4d01a",
+    "grams": 22.89,
+    "seconds": 3984,
+    "layers": 181,
+    "segments": 144638,
+    "arcs": 60510,
+    "bytes": 1332884,
+    "web_sha256": "b450d585cac928bae456dac8b1e407978db8c62981399951cb49b46d1f2f6a2c"
+  },
+  {
+    "index": 1,
+    "name": "01-head-back.3mf",
+    "plate_sha256": "a9cdc68f318b8d4dd139a19112c65b7cce1fd08ecf8e0ff477b6403fad3df6fa",
+    "slice_sha256": "e5ca5db66c5332278703594d7af2b9f264dd1dbc0bd66b761126b724d39b4da5",
+    "grams": 59.26,
+    "seconds": 7216,
+    "layers": 312,
+    "segments": 177945,
+    "arcs": 78690,
+    "bytes": 1943367,
+    "web_sha256": "ed57103d9c3ea3593d5f57a4fb04a2e2254d68643796ee9ca9f17f3498d6c23e"
+  },
+  {
+    "index": 2,
+    "name": "02-body.3mf",
+    "plate_sha256": "f73a1f206bf08442ff8e7ed53daf97def2b9b9340bf8f9aef5a79f6a731fd926",
+    "slice_sha256": "7d56441a9f3dddd16f58ba2fb1149d1304025e82e57447d5634c0a31d70be743",
+    "grams": 47.39,
+    "seconds": 6624,
+    "layers": 270,
+    "segments": 186083,
+    "arcs": 73059,
+    "bytes": 1605961,
+    "web_sha256": "27ece4e7a30d5fa9e5c739929f3009f483fc817dd50e4791bd5e68b0dcd2312f"
+  }
+]

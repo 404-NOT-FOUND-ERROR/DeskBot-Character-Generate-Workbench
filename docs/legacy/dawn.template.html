@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>曦绒 · 替你保管日出 ｜ S17 愿望工坊</title>
+<meta name="description" content="从一张愿望卡、两轮四视图、混元原模到 A1 mini 试切和磁吸试装的完整记录。">
+<link rel="icon" href="web/moth.svg" type="image/svg+xml">
+<link rel="stylesheet" href="web/index.css">
+<link rel="stylesheet" href="web/probe.css">
+<script defer src="web/data/facts.js"></script>
+<script defer src="web/app.js"></script>
+<script defer src="web/probe.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header><div class="bar">
+<a href="#main" class="logo"><img src="web/moth.svg" width="41" height="41" alt=""><span>愿望工坊<small>DESKBOT &nbsp; / &nbsp; S17</small></span></a>
+<nav><a href="#process">从图到壳</a><a href="#review">对照原模</a><a href="#assembly">拆装检查</a><a href="#printing">三盘试切</a><a href="#archive">收藏记录</a></nav>
+<a class="mini" href="#deliver">取用文件 <span>↘</span></a>
+</div></header>
+<main id="main">
+<section class="intro frame">
+<div class="copy">
+<div class="kicker"><i></i> 角色样本 &nbsp; 01 &emsp; / &emsp; 日出收藏家</div>
+<h1>曦绒<span class="sun">✳</span></h1>
+<p class="quote">“我想做一只替夜班朋友<br>保管日出的灯蛾。”</p>
+<p class="sub">天快亮时，它在晚班车上遇见了一个总在白天睡觉的朋友。它想把清晨的光，藏进合拢的翅膀里。</p>
+<div class="cta"><a class="primary" href="#review">看看成品和原图差在哪 <span>↓</span></a><a class="simple" href="#assembly">转动与拆装 ↗</a></div>
+<p class="status"><b></b> 数字试制通过 <em></em> 实机试装与磁场登记待完成</p>
+<a class="simple" href="release/second.html" style="display:inline-flex;margin-top:18px">02　听雨　/　看另一套外壳怎样做出来 ↗</a>
+</div>
+<figure class="poster">
+<button type="button" class="magnify" data-zoom="#hero" aria-label="全屏查看当前图片">⤢</button>
+<img id="hero" src="runs/dawn-06/four/shell/hero.png" alt="四片 STL 回读后装上桌宠内核的自动涂装示意">
+<figcaption>
+<div class="choice" id="hero-mode">
+<button type="button" data-id="paint" aria-pressed="true">涂装示意</button><button type="button" data-id="raw">单色试装</button><button type="button" data-id="concept">最初概念</button>
+</div>
+<span id="hero-hint">STL 回读渲染 · 实际打印为单色</span>
+</figcaption>
+</figure>
+</section>
+<div class="spec-line"><dl class="frame">
+<div><dt>外壳包围尺寸 · 毫米</dt><dd>97.9 × 92.1 × 132.7</dd></div>
+<div><dt>同一套 · 整体收藏</dt><dd>4 片壳 <small>＋</small> 4 枚销</dd></div>
+<div><dt>整套耗材 · 含支撑</dt><dd>129.54 <small>g</small></dd></div>
+<div><dt>三盘合计 · 切片估算</dt><dd>4 <small>小时</small> 57 <small>分</small></dd></div>
+</dl></div>
+<section id="process" class="section frame">
+<div class="heading"><div><div class="label">01 &nbsp; / &nbsp; MAKING OF</div><h2>从一句愿望，到一整套壳</h2></div><p>把创意留在愿望和画图阶段。内核的尺寸从第一次构图就生效，三维生成之后，每一道工程检查都能被单独复核。</p></div>
+<div class="trace">
+<div class="steps" id="steps" aria-label="选择流程阶段"></div>
+<div class="trace-body">
+<figure class="step-view"><img id="step-img" alt="" loading="lazy"><button type="button" class="magnify" data-zoom="#step-img" aria-label="放大本步参考">⤢</button></figure>
+<div class="step-txt" aria-live="polite"><div class="label" id="step-type"></div><h3 id="step-title"></h3><p id="step-desc"></p><div class="fact" id="step-fact"></div><a class="simple" id="step-link" target="_blank" rel="noopener"></a></div>
+</div>
+</div>
+<p class="callout">这次用内置 ImageGen 画了概念图和四视图，审图后又修订了一次侧面。每轮都用混元分别跑单图与四图。之后制壳不需要手填屏幕坐标。<a class="simple" href="runs/dawn-04/index.html" target="_blank" rel="noopener">在四视图上叠加内核与成品轮廓 ↗</a></p>
+</section>
+<section id="review" class="section warm">
+<div class="frame">
+<div class="heading"><div><div class="label">02 &nbsp; / &nbsp; VIEW MATCH</div><h2>同一个角度，变化发生在哪里？</h2></div><p>先看侧面。单图生成需要猜后脑和头身位置。四视图给了它后仰角、触角厚度和翅膀位置的依据。</p></div>
+<div class="between controls"><div class="choice" id="round"><button type="button" data-id="A">初稿 A</button><button type="button" data-id="B" aria-pressed="true">修订稿 B</button></div>
+<div class="choice" id="direction"><button type="button" data-id="front">正面</button><button type="button" data-id="left" aria-pressed="true">朝右侧面</button><button type="button" data-id="back">背面</button><button type="button" data-id="right">朝左侧面</button></div></div>
+<div id="gallery" class="gallery"></div>
+<div class="insight"><div id="lift"></div><p id="verdict"></p></div>
+<details><summary>四个角度的轮廓分数怎么算？</summary><div id="iou-table"></div><p>先按屏幕、桌面和颈线将图移到同一毫米坐标，再对模型正交投影，填掉剪影里的孔洞。交集面积除以并集面积得到 IoU，表格取四个角度的等权平均。它只能评估外轮廓。眼睛是否灵动、纹样是否有层次、能否装上，都要另外看。左侧设计图保留原图构图，计算用的是标定后的投影。</p></details>
+<div class="rule"></div>
+<div class="duo">
+<div><div class="label">B &nbsp; / &nbsp; 固定机位 · 拖动中线</div><h3>把涂装拿掉，再看一次</h3><p id="wipe-desc">混元给出的是一个整体造型。程序要为真实的玻璃、双麦和颈部让出空间，并把内腔和连接结构做进四个独立壳片。</p><div id="wipe-options" class="stack">
+<button type="button" data-id="shell" aria-pressed="true">原模与单色外壳 <span>01</span></button>
+<button type="button" data-id="relief">浅浮雕前后 <span>02</span></button>
+<button type="button" data-id="paint">单色与自动配色 <span>03</span></button></div>
+<p class="fine">这里所有图均来自 Blender。同一镜头，表情显示在原屏幕上，颜色不会写进 STL。</p></div>
+<figure id="wipe" class="wipe">
+<img id="after" alt="" loading="lazy"><img id="before" alt="" loading="lazy"><div class="cursor"><span>↔</span></div>
+<div id="legend-before"></div><div id="legend-after"></div>
+<input type="range" min="0" max="100" value="46" aria-label="左右图片的分界位置" id="wipe-slider">
+</figure>
+</div>
+<details id="depth"><summary>点选深度差图，量一量前脸收回了多少，日纹又凸起了多少</summary>
+<div class="probe-controls">
+<div class="choice" id="probe-source" role="group" aria-label="测量对象"><button type="button" data-probe="fit" aria-pressed="true">混元原模 → 06</button><button type="button" data-probe="relief" aria-pressed="false">平滑版 05 → 06</button></div>
+<div class="choice" id="probe-camera" role="group" aria-label="测量方向"><button type="button" data-probe="front" aria-pressed="true">正面</button><button type="button" data-probe="left" aria-pressed="false">朝右侧面</button><button type="button" data-probe="back" aria-pressed="false">背面</button><button type="button" data-probe="right" aria-pressed="false">朝左侧面</button></div>
+</div>
+<div class="probe-content">
+<figure class="d-map"><canvas id="depth-map" width="608" height="608" tabindex="0" aria-label="表面差异图。点选位置，或用上下左右键移动标记。"></canvas>
+<figcaption><span id="near-in"></span><i></i><span id="near-out"></span></figcaption></figure>
+<div class="d-read">
+<h3 id="d-amount" aria-live="polite">准备数据</h3>
+<span id="d-location">在图上选择一点或用方向键移动</span>
+<canvas id="d-line" width="980" height="500" role="img" aria-label="当前横线上的两个表面深度，向上表示靠近观察者"></canvas>
+<div id="d-legend"><span id="d-before">混元原模</span><span>06 试装</span><span>向上靠近观察者</span></div>
+<p id="d-stats"></p>
+<p class="fine">点击差异图切换横线，或用方向键微调。深度沿观察方向测到第一个可见面，包含换成内核玻璃、开孔和遮挡的影响。灰色仅在一版可见。这里显示的是表面位置变化，壁厚请看装配检查。</p>
+</div></div>
+</details>
+<details id="timeline"><summary>六次工程处理，从拒绝试切到选定浮雕版</summary><div class="track" id="track"></div><p>这里只发生了两次四视图输入。每组图的单图原模与四图原模各生成一次，工程版本直接复用对应原模。另有一次从图开始的独立复跑，结果另列。壁厚为对面法向的采样值，阈值为 1.20 mm。</p></details>
+</div>
+</section>
+<section id="assembly" class="section frame">
+<div class="heading"><div><div class="label">03 &nbsp; / &nbsp; FIT &amp; MOTION</div><h2>拆开看，内核留在原位</h2></div><p>拖动模型查看不同角度，用滚轮放大。拉开外壳时，头会先回正，四片沿实际装入方向分离。切到磁铁位可看见衣身内侧的两个盲孔。</p></div>
+<div class="viewer">
+<div id="viewport">
+<img class="fallback" id="fallback" src="runs/dawn-06/four/shell/explode.png" alt="外壳四片分离，S17 居中" loading="lazy">
+<div class="hud"><span id="view-note">四片外壳 · 原内核</span><button type="button" id="reset">视角复位 ↺</button></div>
+<button type="button" id="load" class="primary">载入交互模型 · 约 19 MB</button>
+</div>
+<aside class="board">
+<h3>装配台</h3>
+<fieldset id="live-tools" disabled>
+<div class="tabs" id="view-mode"><button type="button" data-id="kit" aria-pressed="true">整套</button><button type="button" data-id="core">内核</button><button type="button" data-id="inside">原件</button><button type="button" data-id="pocket">磁铁位</button></div>
+<div class="range"><label for="split">前后分离 <output id="split-val">0%</output></label><input type="range" id="split" min="0" max="100" value="0"></div>
+<div class="range"><label for="yaw">头部转向 <output id="yaw-val">0°</output></label><input type="range" id="yaw" min="-180" max="180" value="0"></div>
+<label class="switch"><input type="checkbox" id="color" checked> 显示自动配色</label>
+<button id="demo" type="button" class="primary full">演示转头与拆装 ▷</button></fieldset>
+<p id="view-guide" class="fine">按原轴做几何演示。实际转角、电机余量和线束行程仍需实测。支持 WebGL 的浏览器可离线交互。</p>
+</aside></div>
+<div class="proofs" id="proofs"></div>
+<details id="film"><summary>看 9.6 秒装配短片，先转头，再分离四片外壳</summary>
+<div class="duo film"><div><div class="label">BLENDER &nbsp; / &nbsp; 230 帧</div><h3>露出藏在里面的 S17</h3>
+<p>前半段展示左右转头，回正后拉开前后壳。贴近内核的两片衣身各自拆下，屏幕与转轴留在原位。拖动时间轴可暂停检查。</p>
+<p class="fine">按最终装配文件直接渲染。颜色是涂装参考，演示幅度不代表实机可用转角。短片无声。</p>
+<a class="simple" href="release/Dawn-motion.mp4" download>保存 MP4 &nbsp; ↓</a></div>
+<video controls playsinline preload="none" poster="runs/dawn-06/four/shell/hero.png" src="release/Dawn-motion.mp4" width="832" height="832" style="width:100%;height:auto;border-radius:18px" aria-label="带壳的曦绒左右转头，再沿装配路径前后分离">请用新版浏览器播放 MP4。</video></div></details>
+<details><summary>间隙、声孔、定位销与磁铁的明细</summary><div id="check-data"></div><p>装机前取下原外置滑块，保留 S17 内部的两枚磁铁。四片按前后方向合拢，头部与底部独立连接。声道和插拔包络只检查几何碰撞，不能代替拾音、扬声器、温升或插头实测。</p></details>
+</section>
+<section id="printing" class="section warm"><div class="frame">
+<div class="heading"><div><div class="label">04 &nbsp; / &nbsp; BAMBU LAB A1 MINI</div><h2>把三盘切片，一层层打开</h2></div><p>这里只读本机 Bambu Studio 试切文件的挤出路径。0.4 mm 喷嘴，0.20 mm 层高，三道墙，通用 PLA，8% 填充。颜色区分路径类型。</p></div>
+<div class="plates">
+<div>
+<div id="plate-btns" class="stack"></div>
+<div class="plate-note" id="plate-note"></div>
+<a href="build/gauge/plates/00-calibration.3mf" class="simple" download>先试孔位小样 · 10.03 g &nbsp; ↓</a>
+<p class="fine">可选小样另计约 43 分钟。对照有两个点的那一列，先检查两种打印朝向下的磁铁孔和销孔。</p>
+</div>
+<div class="paths">
+<div class="between"><strong id="layer-name">读取路径</strong><span id="z-height"></span></div>
+<div class="canvas-wrap"><canvas id="path-canvas" width="900" height="900" role="img" aria-label="选中层的打印路径"></canvas></div>
+<div class="range-nav"><button type="button" id="prev" aria-label="上一层">−</button><input type="range" id="layer" min="1" max="180" value="45" aria-label="选择层号"><button type="button" id="next" aria-label="下一层">＋</button></div>
+<div id="legend"></div>
+</div></div>
+<details><summary>为何选择 8% 填充？查看三档试切与转动负载</summary><div id="infill"></div><p>选择 8% 是试制折中，尚无强度测试。头部质量只估计新增的壳、销和磁铁，切片耗材还含支撑。没有把胶、缓冲垫和涂装算进去。额外偏心和惯量要在实际电机上测试。</p></details>
+</div></section>
+<section class="section frame" id="archive">
+<div class="heading"><div><div class="label">05 &nbsp; / &nbsp; COLLECTION</div><h2>再次穿上，认出同一个它</h2></div><p>每个愿望对应一整套新形象。收藏时把外观、声音、口癖和表情放在一起，过去的共同经历跟随伙伴接续。</p></div>
+<div class="retire"><figure><img loading="lazy" src="runs/dawn-06/four/shell/interior.png" alt="衣身前片内侧两枚识别磁铁与四枚闭合磁铁" id="inner"><button type="button" class="magnify" data-zoom="#inner" aria-label="放大内侧磁铁">⤢</button></figure>
+<div><div class="status"><b></b> 试制样本 · 尚未登记</div><h3>“我给你留了一点光。”</h3><p>轻柔、略带气声，兴奋时语速稍快。暖白杏仁眼，入夜后慢慢眨眼。</p>
+<ol><li>衣身内侧嵌入两枚识别磁铁，外面保持连续。</li><li>装好整套，多次取下、重装，采集稳定的三轴磁场。与已有记录相近时请用户确认。</li><li>登记到同一台设备。再次装上且匹配稳定时，恢复整套档案。头壳配对由用户确认。</li></ol>
+<p class="fine">磁铁坐标只用于加工。底座读数不能单独证明头壳身份，磁场能否区分仍待实测。</p>
+<a class="simple" href="runs/dawn-06/role.json" target="_blank" rel="noopener">查看角色档案 ↗</a></div></div>
+</section>
+<section class="delivery" id="deliver"><div class="frame">
+<div><div class="label">S17 &nbsp; / &nbsp; DAWN 06</div><h2>曦绒 · 试制文件</h2><p>先打印配合小样。整套只取这一版，打印前用自己的材料配置重新切片。</p></div>
+<div class="links">
+<a href="release/Dawn-S17-A1mini.zip" download><span>整套试制包<small>三盘 3MF、八个 STL、小样与装配说明</small></span>↓</a>
+<a href="release/second.html"><span>第二套外壳 · 听雨<small>四轮画稿、单色与涂装、试制包、换装复测</small></span>↗</a>
+<a href="release/second.html#assembly"><span>听雨装配台<small>拆开四片壳体，查看原件、识别磁铁与装配短片</small></span>↗</a>
+<a href="runs/dawn-06/four/shell/assembly.blend" download><span>Blender 装配工程<small>含内核、涂装与 230 帧拆装演示</small></span>↓</a>
+<a href="release/Dawn-motion.mp4" target="_blank" rel="noopener"><span>直接看装配短片<small>先转头，后分离四片壳体 · 9.6 秒</small></span>▷</a>
+<a href="release/guide.html" target="_blank" rel="noopener"><span>图解装配与实测单<small>磁极、孔径、销位、试装、首次登记</small></span>↗</a>
+<a href="release/S17-WishLab-source.zip" download><span>愿望工坊源码与样本<small>本机窗口、流程程序、参考图与混元原模</small></span>↓</a>
+<a href="release/method.html" target="_blank" rel="noopener"><span>开发记录和复跑方法<small>输入、提示词、两次失败与检查证据</small></span>↗</a>
+</div></div></section>
+</main><footer class="frame"><span>S17 &nbsp; / &nbsp; WISH LAB &nbsp; · &nbsp; 01</span><a href="#main">返回顶部 ↑</a></footer>
+<dialog id="zoom"><form method="dialog"><button type="submit" aria-label="关闭">×</button></form><img alt=""><p></p></dialog>
+</body></html>

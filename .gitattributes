@@ -1,0 +1,19 @@
+# Protocol hashes include line endings and rendered evidence is byte-checked.
+* -text
+*.blend binary
+*.glb binary
+*.stl binary
+*.3mf binary
+*.npz binary
+*.png binary
+*.mp4 binary
+*.zip binary
+*.svg -text
+jobs/**/workbench.html -diff linguist-generated=true
+jobs/**/drawings/** linguist-generated=true
+jobs/**/review/** linguist-generated=true
+jobs/**/precheck/** linguist-generated=true
+jobs/**/changes.html -diff linguist-generated=true
+web/vendor/** linguist-vendored=true
+runs/** linguist-generated=true
+drawing/07/v*/test-fit/** linguist-generated=true

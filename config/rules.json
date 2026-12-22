@@ -1,0 +1,14 @@
+{
+  "version":"1.0",
+  "views":["front","left","back","right"],
+  "camera":{"pixel_mm":0.25,"frame_mm":152,"z_center":62,"neck_z":40.405},
+  "drawing_checks":{
+    "opposed_iou_min":0.90, "scale_delta_max":0.10, "max_aspect_error_screen":0.115,
+    "min_envelope_fraction":0.965, "max_height_mm":140, "max_horizontal_mm":134,
+    "min_neck_score":0.12, "view_height_spread":0.1, "rear_offset_max":0.08
+  },
+  "generation":{"generator":"tencent/Hunyuan3D-2mv","seed":17,"steps":40,"resolution":384,"guidance":5.0,"arms":["one","four"]},
+  "alignment":{"min_mean_iou":0.84,"worst_iou":0.76,"max_axis_adjustment":0.09,"max_pitch_deg":15,"max_yaw_deg":14},
+  "engineering":{"field_pitch_mm":0.34,"sampling_mm":0.32,"minimum_iou_after":0.84,"raw_to_shell_iou":0.9,"max_discard_fraction":0.006,"max_fragment_mm3":32.0},
+  "release":{"physical_verified":false,"magnetic_verified":false,"auto_print":false,"status":"trial","selection":"four","require_comparison":true}
+}

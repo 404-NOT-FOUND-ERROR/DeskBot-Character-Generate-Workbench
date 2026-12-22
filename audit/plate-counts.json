@@ -1,0 +1,78 @@
+{
+  "dawn": [
+    {
+      "plate": "01-head-front.3mf",
+      "events": 181,
+      "object_levels": 135,
+      "support_levels": 82,
+      "support_only": 46,
+      "brim_levels": 0,
+      "max_z_mm": 27.0,
+      "nominal_mm": 0.2,
+      "support_enabled": "1",
+      "height_events_with_decimal_offset": 46
+    },
+    {
+      "plate": "01-head-back.3mf",
+      "events": 312,
+      "object_levels": 254,
+      "support_levels": 100,
+      "support_only": 58,
+      "brim_levels": 0,
+      "max_z_mm": 50.8,
+      "nominal_mm": 0.2,
+      "support_enabled": "1",
+      "height_events_with_decimal_offset": 58
+    },
+    {
+      "plate": "02-body.3mf",
+      "events": 270,
+      "object_levels": 195,
+      "support_levels": 151,
+      "support_only": 75,
+      "brim_levels": 1,
+      "max_z_mm": 39.0,
+      "nominal_mm": 0.2,
+      "support_enabled": "1",
+      "height_events_with_decimal_offset": 75
+    }
+  ],
+  "rain": [
+    {
+      "plate": "01-head-front.3mf",
+      "events": 174,
+      "object_levels": 117,
+      "support_levels": 78,
+      "support_only": 57,
+      "brim_levels": 0,
+      "max_z_mm": 23.4,
+      "nominal_mm": 0.2,
+      "support_enabled": "1",
+      "height_events_with_decimal_offset": 57
+    },
+    {
+      "plate": "01-head-back.3mf",
+      "events": 324,
+      "object_levels": 259,
+      "support_levels": 102,
+      "support_only": 65,
+      "brim_levels": 0,
+      "max_z_mm": 51.8,
+      "nominal_mm": 0.2,
+      "support_enabled": "1",
+      "height_events_with_decimal_offset": 65
+    },
+    {
+      "plate": "02-body.3mf",
+      "events": 246,
+      "object_levels": 195,
+      "support_levels": 190,
+      "support_only": 51,
+      "brim_levels": 1,
+      "max_z_mm": 39.0,
+      "nominal_mm": 0.2,
+      "support_enabled": "1",
+      "height_events_with_decimal_offset": 51
+    }
+  ]
+}

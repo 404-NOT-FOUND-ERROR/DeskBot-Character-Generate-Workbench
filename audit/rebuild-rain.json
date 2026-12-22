@@ -1,0 +1,65 @@
+{
+  "source_sha256": "0140649fc67790a339bb9a8c57fc2e693429a8240b1b66e40ff5c66cb1655e30",
+  "empty_cache": true,
+  "render": false,
+  "ai_inference": false,
+  "prior": "rain-reference",
+  "inputs": "jobs/rain-01",
+  "command": "produce.py build rain-01 --reuse-raw rain-reference --no-render",
+  "started": "2026-12-19T19:45:38.426330+00:00",
+  "finished": "2026-12-19T19:51:50.053989+00:00",
+  "stl": {
+    "head_front": "19cac13a70202bfd3dff94900be8aecf0e264bf2183fbf56c256657d3eb03e79",
+    "head_back": "2c8b40e251c6e39734a93817071847776dd2cc0a915fb28350cc9f53d1c0006d",
+    "body_front": "c2544c663e751964104527fbc43cf522788cf972f189e2c5039426bc9e76622c",
+    "body_back": "c6ac29a2a0f3516dda0c94c991039fa87c55afe465e068f4231a34627e1e2d2e",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "grams": 120.0,
+  "seconds": 16602,
+  "profile_equal": true,
+  "projection_review_equal": true,
+  "pack_reopened": true,
+  "plates": [
+    {
+      "name": "01-head-back.3mf",
+      "model_xml_equal": true,
+      "settings_equal": true
+    },
+    {
+      "name": "01-head-front.3mf",
+      "model_xml_equal": true,
+      "settings_equal": true
+    },
+    {
+      "name": "02-body.3mf",
+      "model_xml_equal": true,
+      "settings_equal": true
+    }
+  ],
+  "selection": {
+    "selected": "plain",
+    "reason": "可选浮雕未通过壁厚检查。已整体退回基础造型并重做完整验证。",
+    "rejected_folder": "rain-01-final",
+    "rejected_wall_mm": 0.1226,
+    "threshold_mm": 1.2,
+    "wall_by_part_mm": {
+      "head_front": 1.47847,
+      "head_back": 1.4792,
+      "body_front": 0.1226,
+      "body_back": 1.54506
+    },
+    "excluded": {
+      "manifest.json": "17f3ef601211dde98b0247eb6a3cfe162b3a43918e6c16bf98a31d9b1af6493a",
+      "report.json": "7533b6adb0e983ebef1130b8d8a2e1c7fdc33c6de2a5a5a9ec1921ef60537b7a",
+      "stress.json": "837441408c38de2f83a250ec0b7529d1e580bcfb82d89996645c6b9e8c8c2cff"
+    },
+    "same_input": true,
+    "printed": false,
+    "plain_rechecked": true,
+    "plain_wall_mm": 1.47848
+  }
+}

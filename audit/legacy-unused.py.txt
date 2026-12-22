@@ -1,0 +1,175 @@
+"""Declarative sculpt primitives. Each feature attaches to exactly one motion group."""
+from .design import *
+
+def face_ops(x,y,z,space):
+    if space=='face':return face_frame(x,y,z)
+    if space=='torso':return x,z,y
+    if space=='crown':
+        u,v,d=face_frame(x,y,z)
+        a=np.radians(13)
+        return (u-9.6)*np.cos(a)+(v-39)*np.sin(a),-(u-9.6)*np.sin(a)+(v-39)*np.cos(a),d-10
+    return x,y,z
+def shape(item,x,y,z):
+    typ=item['shape'];u,v,w=face_ops(x,y,z,item.get('space','world'))
+    if typ=='oval':return ell(u,v,w,item['c'],item['s'],item.get('e',2),item.get('a',0),item.get('plane','xz'))
+    a,b,c=item['c']
+    u=u-a; v=v-b; w=w-c
+    if typ=='arch':
+        # round ended arc on the forward surface
+        t=np.clip(np.arctan2(v,u),np.radians(item['amin']),np.radians(item['amax']))
+        return np.sqrt((u-item['radius']*np.cos(t))**2+(v-item['radius']*np.sin(t))**2+w*w)-item['wire']
+    if typ=='star':
+        co=np.cos(np.radians(item.get('a',0)));si=np.sin(np.radians(item.get('a',0)))
+        u,v=co*u+si*v,-si*u+co*v
+        r,g,d=item['s']; theta=np.arctan2(v/g,u/r)
+        return (np.sqrt((u/r)**2+(v/g)**2)/(1-.35*np.sin(2*theta)**2)+.16*(w/d)**2-1)*d if item.get('flat') else (np.sqrt(((u/r)**2+(v/g)**2)/(1-.34*np.sin(2*theta)**2)**2+(w/d)**2)-1)*d
+    if typ=='bead':
+        r,l,h=item['s']
+        a=np.radians(item['a'])
+        u,v=np.cos(a)*u+np.sin(a)*v,-np.sin(a)*u+np.cos(a)*v
+        factor=np.maximum(.38,1-.39*v/l)
+        return (np.sqrt((u/(r*factor))**2+(v/l)**2+(w/(h*factor))**2)-1)*min(r,h)
+    if typ=='crescent':
+        full=ell(u,v,w,[0,0,0],item['s'],2,-24,'xy')
+        hollow=ell(u,v,w,[-4.7,4.6,0],[10.3,11,14])
+        return smax(full,-hollow,2.5)
+    if typ=='tube':
+        # Chunked line-segment SDF, including both endpoint balls
+        aa=np.asarray(item['a']);bb=np.asarray(item['b'])
+        d=bb-aa
+        k=np.clip(((u-aa[0])*d[0]+(v-aa[1])*d[1]+(w-aa[2])*d[2])/np.dot(d,d),0,1)
+        return np.sqrt((u-aa[0]-d[0]*k)**2+(v-aa[1]-d[1]*k)**2+(w-aa[2]-d[2]*k)**2)-item['s']
+    raise ValueError(typ)
+
+def field(group,role,parts,x,y,z,colors=None,amount=1.0):
+    if group=='head' and role.get('seam_flatten',True):
+        t=np.clip((np.abs(y)-1.28)/6.8,0,1)
+        q=np.clip((z-98.3)/4.1,0,1)
+        width=role.get('seam_width')
+        m=1.
+        if width is not None:
+            u=np.clip((width-np.abs(x))/4.5,0.,1.)
+            m=u*u*(3.-2.*u)
+        y=y*(1-(1-t*t*(3-2*t))*q*q*(3-2*q)*m)
+    f=input_shape(group,x,y,z)
+    if colors is not None:colors.fill(0 if group=='head' else role.get('body_color',0))
+    for q in parts:
+        # Sample only the neighborhood of the solid for cost control.
+        if q.get('group')!=group: continue
+        b=q.get('window')
+        if b is not None and x.ndim==3:
+            lo,hi=b
+            sl=tuple(slice(int(np.searchsorted(a,l)),int(np.searchsorted(a,h,'right'))) for a,l,h in zip((x[:,0,0],y[0,:,0],z[0,0,:]),lo,hi))
+            if any(r.stop==r.start for r in sl):continue
+            g=shape(q,x[sl[0]],y[:,sl[1]],z[:,:,sl[2]])
+            f[sl]=feature(f[sl],q['color'],g,q['k'])
+        else:
+            f=feature(f,q['color'],shape(q,x,y,z),q['k'],colors)
+    if role.get('cheek') and group=='head':
+        u,v,d=face_frame(x,y,z)
+        r=np.hypot(u,v)
+        # A small raised crescent conforms to the radial chin.
+        b=ell(r,v,d,[33.2,-19.8,14.6],[4.4,15.85,3.52],2.05)
+        f=feature(f,1,b,1.48,colors)
+    return f
+
+def features(design):
+    role=read(CONF/'shapes'/f'{design}.json')
+    return role,role['parts']
+
+def paint_at(v,group,design):
+    x,y,z=v.T
+    labels=np.zeros(len(x),dtype=np.uint8)
+    if design=='blank':return labels
+    role,parts=features(design)
+    f=field(group,role,parts,x,y,z,labels)
+    labels[f<-2.05]=0 if group=='head' else role.get('body_color',0)
+    if role.get('cheek') and group=='head':
+        u,s,d=face_frame(x,y,z)
+        labels[labels==1]=0
+        r=np.hypot(u,s)
+        b=ell(r,s,d,[33.2,-18.7,13.8],[5.6,15.65,4.85],2.03)
+        labels[(b<.48)&(f>-2.0)]=1
+    # Flat pigment masks are independent of the solid, and never become separate parts.
+    for q in role.get('masks',[]):
+        if q['group']!=group:continue
+        u,v,d=face_ops(x,y,z,q.get('space','world'))
+        m={**q,'space':'world'}
+        if q.get('mirror'):u=np.abs(u)
+        area=(shape(m,u,v,d*0)<=0)&(d>=q.get('start',-np.inf))&(d<=q.get('stop',np.inf))
+        labels[area]=q['color']
+    return labels
+
+def full_shape(group,design,resolution=.45,extra=None):
+    if design=='blank':return bake(group,design,resolution)
+    role,parts=features(design)
+    if extra:parts=[*parts,*extra]
+    box=[(-58,-49,37),(58,48,144)] if group=='head' else [(-48,-43,-3),(48,48,46)]
+    fun=lambda x,y,z:limits(group,field(group,role,parts,x,y,z),x,y,z)
+    return field_mesh(fun,box,resolution,.014)
+
+def color_mesh(mesh,group,design):
+    return paint_at(mesh.triangles_center,group,design)
+
+def paint_generated(v,group,design):
+    """Painting guides follow the canonical face instead of the original distorted texture."""
+    x,y,z=v.T
+    col=np.zeros(len(v),dtype=np.uint8)
+    if group=='head':
+        u,v,d=face_frame(x,y,z)
+        r=np.hypot(u,v)
+        if design=='frog':
+            col[(ell(r,v,d,[34.4,-18.,14.],[7.,17.8,6.6],2.6)<0)&(u*u+v*v>30.6**2)]=1
+            col[shape(dict(shape='arch',c=[21.8,32.4,0],wire=1.42,amin=24,amax=156,radius=6.85),np.abs(u),v,d*0)<0]=2
+            col[d<3.65]=0
+            col[ell(u,v,d,[37.54,22.55,7.45],[5.70,6.25,8.55],2.18,24,'xy')<0]=3
+        if design=='baker':
+            col[(v>27.5+.0035*u*u)|(z>101.9)]=2
+            col[(v>27.4+.0035*u*u)&(v<30.4+.0035*u*u)&(d>2)]=3
+        if design=='cloud':
+            col[(v>26.+.005*u*u)|(z>101.9)]=2
+            col[ell(u,v,d,[-16.,39.,11.],[13.,13.,16.])<0]=1
+    elif design=='frog':
+        col[ell(x,y,z,[0,32,13.2],[18.3,11.,14.1],2.22)<0]=1
+    elif design=='baker':
+        col[(y>18)&(z<26.5-.022*x*x)]=2
+        col[(y>22)&(z>=26.5-.022*x*x)&(z<29.8-.022*x*x)]=3
+    elif design=='cloud':
+        col[(z<9.7+.004*x*x)]=2
+    return col
+
+def presentation_mesh(a,group,design,paint=paint_at):
+    # Keep the same physical surface. Split triangles only along color boundaries.
+    # A shared edge always gets just one interpolated split point.
+    if design=='blank':return a,np.zeros(len(a.faces),dtype=np.uint8)
+    v=a.vertices.copy();f=a.faces.copy()
+    labs=paint(v,group,design)
+    changing=np.ptp(labs[f],axis=1)>0
+    t=f[changing]
+    if not len(t):return a,labs[f[:,0]]
+    edges=np.sort(np.vstack((t[:,[0,1]],t[:,[1,2]],t[:,[2,0]])),axis=1)
+    edges=np.unique(edges[labs[edges[:,0]]!=labs[edges[:,1]]],axis=0)
+    left,right=(v[edges[:,i]] for i in range(2));col=labs[edges[:,0]]
+    for rep in range(9):
+        mid=(left+right)/2
+        same=paint(mid,group,design)==col
+        left[same]=mid[same];right[~same]=mid[~same]
+    add=list((left+right)/2)
+    inter={tuple(e):len(v)+i for i,e in enumerate(edges)}
+    ff=[];clr=[]
+    for face in t:
+        c=labs[face]
+        if len(set(c))==2:
+            i=next(i for i in range(3) if c[i-1]==c[(i+1)%3])
+            x,y,z=np.roll(face,-i)
+            h=inter[min(x,y),max(x,y)];j=inter[min(x,z),max(x,z)]
+            ff.extend([[x,h,j],[h,y,z],[h,z,j]])
+            clr.extend([labs[x],labs[y],labs[y]])
+        else:
+            k=len(v)+len(add);add.append(v[face].mean(0))
+            for i in range(3):
+                x,y=face[i-1],face[i]
+                h=inter[min(x,y),max(x,y)]
+                ff.extend([[x,h,k],[h,y,k]]);clr.extend([labs[x],labs[y]])
+    a=tm.Trimesh(np.vstack([v,add]),np.vstack([f[~changing],ff]),process=False)
+    return a,np.array([*labs[f[~changing,0]],*clr],dtype='uint8')

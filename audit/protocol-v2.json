@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-12-19T10:19:42.110531+00:00",
+  "protocol": {
+    "baseline": "dfabfc279f32ffa5d6b372beb00550d7dbdd09385ca8603bb31136bdc72c7edf",
+    "delta_sha256": "6f3a92ae38785bf6a2aa3f41a08412398a7d6bbabc496866075893b1cdd27aaa",
+    "change": "外形查询在分型面两侧采用同一平缓回接，其余实体、校验门槛、输入和生成设置沿用 v1。"
+  }
+}

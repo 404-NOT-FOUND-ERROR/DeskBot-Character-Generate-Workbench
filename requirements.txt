@@ -1,0 +1,13 @@
+embreex==4.4.0.post1
+lxml==6.2.1
+manifold3d==3.5.5
+networkx==3.6.1
+numpy==2.4.6
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+requests==2.34.2
+rtree==1.4.1
+scikit-image==0.26.0
+scipy==1.17.1
+shapely==2.2.0
+trimesh==5.2.5
