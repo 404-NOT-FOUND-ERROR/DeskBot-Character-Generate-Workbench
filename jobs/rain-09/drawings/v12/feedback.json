@@ -1,0 +1,34 @@
+{
+  "sheet": "792c5ceca31281bd794e7f5b6a7e713da6d1b0df37ca12db7068908104274185",
+  "model": "05d9a6bf5f5d50a914843e5c1bb9dbe9264ddf5cb5c2f0d1b73573cd7a459462",
+  "source": "test-fit",
+  "observations": {
+    "reprojection": {
+      "front": 0.96707,
+      "left": 0.90698,
+      "back": 0.94972,
+      "right": 0.92559
+    },
+    "plane": {
+      "tilt_fit_deg": 14.511,
+      "center_y_offset_mm": 4.83912,
+      "drive_mm": 2.88912
+    },
+    "exterior_iou": 0.957125,
+    "target": {
+      "front": 0.96936,
+      "left": 0.92317,
+      "back": 0.94152,
+      "right": 0.89221
+    },
+    "outline_passed": true,
+    "wall": 1.4785,
+    "nominal": 1.2,
+    "geometry_passed": true,
+    "optics_passed": true
+  },
+  "suggestions": [
+    "生成原模的代用屏面后仰约 14.5°。对齐真实内核两张侧面的直斜线，使前框顶部后倾 20°，避免透视。",
+    "优先核对朝左侧面。当前该方向的外轮廓重合约 89.2%。以同一角度检查遮挡、前后比例和顶部高度，勿单独拉伸画面。"
+  ]
+}

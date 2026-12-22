@@ -1,0 +1,23 @@
+{
+  "synthetic_only": true,
+  "sensor_measured": false,
+  "live_registration": false,
+  "shared_memory_kept": true,
+  "sets": [
+    {
+      "id": "s17-7061aa15f862f9f6",
+      "title": "听雨 · 初夏第一滴"
+    },
+    {
+      "id": "s17-a6785fcab2748a93",
+      "title": "听雨"
+    },
+    {
+      "id": "s17-7061aa15f862f9f6",
+      "title": "听雨 · 初夏第一滴"
+    }
+  ],
+  "moving_filtered": true,
+  "confirmation_required": true,
+  "complete": true
+}

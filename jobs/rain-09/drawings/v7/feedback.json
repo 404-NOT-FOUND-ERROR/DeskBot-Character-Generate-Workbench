@@ -1,0 +1,35 @@
+{
+  "sheet": "f92bd76321b7add3ecb89703348b6dbde73539f127fc5b1519862fc323b073ec",
+  "model": "415b0d1a1d7a8e99d3f6bb20db5faf84af4d93a7ed6ae7599d4471723f345f8d",
+  "source": "test-fit",
+  "observations": {
+    "reprojection": {
+      "front": 0.96731,
+      "left": 0.90724,
+      "back": 0.957,
+      "right": 0.91499
+    },
+    "plane": {
+      "tilt_fit_deg": 15.653,
+      "center_y_offset_mm": 8.41899,
+      "drive_mm": 6.46899
+    },
+    "exterior_iou": 0.93336,
+    "target": {
+      "front": 0.95395,
+      "left": 0.89152,
+      "back": 0.94514,
+      "right": 0.87785
+    },
+    "outline_passed": true,
+    "wall": 1.47848,
+    "nominal": 1.2,
+    "geometry_passed": true,
+    "optics_passed": true
+  },
+  "suggestions": [
+    "生成原模的代用屏面后仰约 15.7°。对齐真实内核两张侧面的直斜线，使前框顶部后倾 20°，避免透视。",
+    "生成原模需在屏幕处回收约 6.5 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。",
+    "优先核对朝左侧面。当前该方向的外轮廓重合约 87.8%。以同一角度检查遮挡、前后比例和顶部高度，勿单独拉伸画面。"
+  ]
+}

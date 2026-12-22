@@ -1,0 +1,65 @@
+{
+  "kit_sha256": "34cc123f7fd9e92251ac0fb6eb170ab868d556c271ecaa182101020144626588",
+  "verified": true,
+  "total_faces": 326238,
+  "max_error_mm": 1.0379537648396003e-06,
+  "objects": {
+    "head_front": {
+      "plate": "01-head-front.3mf",
+      "triangles": 86250,
+      "ordered_corners": 258750,
+      "max_error_mm": 5.659754889878105e-07,
+      "sha256": "554902591c116197c87555eb6eac4e1a067dcbfae61d6f0d2cb3b80d4fc4b1e8"
+    },
+    "head_back": {
+      "plate": "01-head-back.3mf",
+      "triangles": 132056,
+      "ordered_corners": 396168,
+      "max_error_mm": 1.0096773186056609e-06,
+      "sha256": "a36fe19ee8af61a6cd6357a8f27271e967b92597f5a6b7c88d2c3e2075c17e8c"
+    },
+    "body_back": {
+      "plate": "02-body.3mf",
+      "triangles": 53968,
+      "ordered_corners": 161904,
+      "max_error_mm": 1.0249831813850512e-06,
+      "sha256": "368e3db376612566de573797536a4aa0e798d2e5650d3227f199cebb9b093559"
+    },
+    "body_front": {
+      "plate": "02-body.3mf",
+      "triangles": 50524,
+      "ordered_corners": 151572,
+      "max_error_mm": 1.0379537648396003e-06,
+      "sha256": "371439d82a69feb2a1fbc5978e2262cebd98bc19b459039648165f376e15cfc6"
+    },
+    "pin_30_a": {
+      "plate": "02-body.3mf",
+      "triangles": 860,
+      "ordered_corners": 2580,
+      "max_error_mm": 1.2589350163926934e-07,
+      "sha256": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+    },
+    "pin_30_b": {
+      "plate": "02-body.3mf",
+      "triangles": 860,
+      "ordered_corners": 2580,
+      "max_error_mm": 1.2589350163926934e-07,
+      "sha256": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+    },
+    "pin_26_a": {
+      "plate": "02-body.3mf",
+      "triangles": 860,
+      "ordered_corners": 2580,
+      "max_error_mm": 1.2577606267833221e-07,
+      "sha256": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60"
+    },
+    "pin_26_b": {
+      "plate": "02-body.3mf",
+      "triangles": 860,
+      "ordered_corners": 2580,
+      "max_error_mm": 1.2577606267833221e-07,
+      "sha256": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60"
+    }
+  },
+  "scope": "解开交付的三盘 3MF，应用零件内部变换后，与对应的打印方向 STL 逐三角形、逐顶点、有序比较。独立检查摆盘为刚体变换，保留打印轴，并在热床内。"
+}

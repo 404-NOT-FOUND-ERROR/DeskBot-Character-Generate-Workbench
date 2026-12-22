@@ -1,0 +1,128 @@
+{
+  "kit_sha256": "34cc123f7fd9e92251ac0fb6eb170ab868d556c271ecaa182101020144626588",
+  "cold_profile": true,
+  "commercial_service": false,
+  "hardware": false,
+  "plates": [
+    {
+      "original": {
+        "commands": 106960,
+        "layers": 178,
+        "path_sha256": "c75b013bcad26087ecf7c61cbdf58eeb434a0ad9469e9810e213d7ee4416903d",
+        "margin_mm": 37.218,
+        "objects": 1,
+        "max_z": 24.2,
+        "arcs": 39327
+      },
+      "recheck": {
+        "commands": 107020,
+        "layers": 178,
+        "path_sha256": "e98e6dd015c55f380e6855d66aff4f3a41646a08c84831d2aa2d324a8bc85446",
+        "margin_mm": 37.218,
+        "objects": 1,
+        "max_z": 24.2,
+        "arcs": 39317
+      },
+      "project": "01-head-front.3mf",
+      "project_sha256": "1f90264494216fc6ee141c1491262362207bc572df6bd93583114e1b0c9fa581",
+      "grams": 18.3,
+      "seconds": 3297,
+      "previous_exit_recovered": false,
+      "repeat_exit_recovered": false,
+      "repeat_return_code": 0,
+      "paths_identical": false,
+      "outer": {
+        "ordered_layers_identical": 163,
+        "wall_samples": 750386,
+        "within_point_2mm": 750386,
+        "layers_with_larger_difference": 0,
+        "max_sample_distance_mm": 0.0,
+        "outer_coverage": 1.0
+      },
+      "verified": true,
+      "previous_grams": 18.3,
+      "previous_seconds": 3297
+    },
+    {
+      "original": {
+        "commands": 226644,
+        "layers": 345,
+        "path_sha256": "c099ea34db416b22eb52e267124d95b21554a518b9f5599da629b8ce4433b70f",
+        "margin_mm": 35.544,
+        "objects": 1,
+        "max_z": 55.8,
+        "arcs": 103276
+      },
+      "recheck": {
+        "commands": 226574,
+        "layers": 345,
+        "path_sha256": "6e3351c911495e87251366a2ee35d100cb17322722d819e2eb3736fc85bfd820",
+        "margin_mm": 35.544,
+        "objects": 1,
+        "max_z": 55.8,
+        "arcs": 103260
+      },
+      "project": "01-head-back.3mf",
+      "project_sha256": "47a8dc0c70c67a0c8820956e7e999ad2e59df90f47305c727fe02ab2877231aa",
+      "grams": 68.29,
+      "seconds": 8226,
+      "previous_exit_recovered": true,
+      "repeat_exit_recovered": false,
+      "repeat_return_code": 0,
+      "paths_identical": false,
+      "outer": {
+        "ordered_layers_identical": 304,
+        "wall_samples": 2430290,
+        "within_point_2mm": 2430290,
+        "layers_with_larger_difference": 0,
+        "max_sample_distance_mm": 0.0,
+        "outer_coverage": 1.0
+      },
+      "verified": true,
+      "previous_grams": 68.29,
+      "previous_seconds": 8227
+    },
+    {
+      "original": {
+        "commands": 184606,
+        "layers": 265,
+        "path_sha256": "983ede75c19419c543b1fd6b1c48efa1772ca497a29e689a1b9b88247e8ad9bb",
+        "margin_mm": 35.679,
+        "objects": 6,
+        "max_z": 39.0,
+        "arcs": 58471
+      },
+      "recheck": {
+        "commands": 184586,
+        "layers": 265,
+        "path_sha256": "90d2baee12471b7bda546424ce9b111721b3cda68d733865b6931d7994dbd62a",
+        "margin_mm": 35.679,
+        "objects": 6,
+        "max_z": 39.0,
+        "arcs": 58472
+      },
+      "project": "02-body.3mf",
+      "project_sha256": "0f3e366e5f047824a8e4cf74d8ac740d685e7d1459096b7afe57cf2d0b83d028",
+      "grams": 54.62,
+      "seconds": 7412,
+      "previous_exit_recovered": false,
+      "repeat_exit_recovered": false,
+      "repeat_return_code": 0,
+      "paths_identical": false,
+      "outer": {
+        "ordered_layers_identical": 212,
+        "wall_samples": 2155880,
+        "within_point_2mm": 2155880,
+        "layers_with_larger_difference": 0,
+        "max_sample_distance_mm": 0.0,
+        "outer_coverage": 1.0
+      },
+      "verified": true,
+      "previous_grams": 54.62,
+      "previous_seconds": 7402
+    }
+  ],
+  "scope": "从交付包直接读取三盘 3MF，在空白用户配置下独立切片。核对层数、挤出段类型、顺序和量化到 0.01 毫米的端点。弧线预览的弦误差上限 0.03 毫米。未连接打印机。",
+  "tolerance": "制造核对与命令全同分开报告。各层外墙中心线按不超过 0.10 毫米间隔双向采样，要求在 0.20 毫米以内的比例超过 99.9%，最大采样差不超过 0.40 毫米。每盘耗材允许相差 0.05 克，时间 10 秒，层高序列和对象数须相同。限值仅用于本次复切比较。",
+  "all_verified": true
+}

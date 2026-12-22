@@ -1,0 +1,79 @@
+{
+  "key": "4e67ec007335c3aa9a530b436ed822c07590c4a441e303e4ee454654943745cb",
+  "known": [
+    {
+      "design": "6ed9699f5f948546",
+      "points": [
+        [
+          -15.22,
+          12.36
+        ],
+        [
+          10.7,
+          29.28
+        ]
+      ]
+    },
+    {
+      "design": "e0a16ab1c1c801e5",
+      "points": [
+        [
+          -15.03,
+          24.31
+        ],
+        [
+          15.24,
+          16.98
+        ]
+      ]
+    },
+    {
+      "design": "08443ea5e43f6509",
+      "points": [
+        [
+          -13.47,
+          9.35
+        ],
+        [
+          0.25,
+          7.34
+        ]
+      ]
+    },
+    {
+      "design": "0445f4cee19b4baf",
+      "points": [
+        [
+          -15.67,
+          7.98
+        ],
+        [
+          14.65,
+          13.0
+        ]
+      ]
+    }
+  ],
+  "selected": {
+    "algorithm": "inner-xz-v2",
+    "points": [
+      [
+        7.59,
+        11.61
+      ],
+      [
+        15.07,
+        18.94
+      ]
+    ],
+    "count": 2,
+    "variant": 55,
+    "side": "body_front",
+    "mount": "沿 +Y 从衣身内侧压入盲孔并固持，外观面连续",
+    "meaning": "坐标只用于制造。安装后在各自设备上测量三轴磁场，确认后登记。",
+    "separation_prior_pairs_xz_mm": 9.372,
+    "compared_sets": 16
+  },
+  "rules": "eefafa20c23753906e11a5cd67e9d5cab09187dd5bd26e0895e4bf40ed84d504",
+  "hardware_identity_verified": false
+}

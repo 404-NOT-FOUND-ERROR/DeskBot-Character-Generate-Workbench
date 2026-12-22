@@ -1,0 +1,25 @@
+{
+  "sheet": "da16c6650bf47a5c266e4a2e4e72e2536047ad2f9e61561f6eb7b6a8dfe03131",
+  "model": "9f67584baf4a5c7b7775ba47b9bcca94a86280a5b097e28876b75b3da27babd0",
+  "source": "test-fit",
+  "observations": {
+    "failed_at": "04 Shape",
+    "disconnect": "head_front",
+    "reprojection": {
+      "front": 0.9624,
+      "left": 0.9117,
+      "back": 0.95599,
+      "right": 0.90809
+    },
+    "plane": {
+      "tilt_fit_deg": 18.802,
+      "center_y_offset_mm": 8.55848,
+      "drive_mm": 6.60848
+    },
+    "geometry_passed": false
+  },
+  "suggestions": [
+    "头套前片分件后出现脱离主体的部分。把顶饰、翻边或叶片的窄根放宽，与邻近主体自然连成一体。左右侧视同步补足根部，避免只靠一点相接。",
+    "生成原模需在屏幕处回收约 6.6 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。"
+  ]
+}

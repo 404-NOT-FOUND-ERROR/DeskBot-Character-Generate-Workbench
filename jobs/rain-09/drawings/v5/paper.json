@@ -1,0 +1,104 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      0.1,
+      -0.067
+    ],
+    "offsetMm": 0.12,
+    "frameDiameterMm": 55.681,
+    "supportPct": 100
+  },
+  "views": {
+    "front": {
+      "top": 53,
+      "floor": 569,
+      "blankRows": [
+        399,
+        422
+      ],
+      "fullGap": true,
+      "apparentGapMm": 5.576,
+      "centerDeltaMm": 0.932,
+      "baseToSeamMm": 38.424,
+      "baseOffsetMm": -1.061,
+      "rim": null,
+      "frameCoveragePct": 95.555,
+      "maxLocalShortfallMm": 0
+    },
+    "left": {
+      "top": 68,
+      "floor": 569,
+      "blankRows": [
+        399,
+        422
+      ],
+      "fullGap": true,
+      "apparentGapMm": 5.576,
+      "centerDeltaMm": 0.932,
+      "baseToSeamMm": 38.424,
+      "baseOffsetMm": -1.061,
+      "rim": {
+        "deg": 19.921,
+        "measuredLength": 29.818,
+        "p90": 0.12,
+        "paperYAtScreenMm": 12.906,
+        "baseAxisPx": 291.273,
+        "relativeOffsetMm": 5.339
+      },
+      "frameCoveragePct": 94.343,
+      "maxLocalShortfallMm": 0
+    },
+    "back": {
+      "top": 59,
+      "floor": 570,
+      "blankRows": [
+        391,
+        414
+      ],
+      "fullGap": true,
+      "apparentGapMm": 5.576,
+      "centerDeltaMm": -1.008,
+      "baseToSeamMm": 40.606,
+      "baseOffsetMm": -0.818,
+      "rim": null,
+      "frameCoveragePct": 95.721,
+      "maxLocalShortfallMm": 0
+    },
+    "right": {
+      "top": 65,
+      "floor": 570,
+      "blankRows": [
+        395,
+        416
+      ],
+      "fullGap": true,
+      "apparentGapMm": 5.091,
+      "centerDeltaMm": -0.28,
+      "baseToSeamMm": 39.879,
+      "baseOffsetMm": -0.818,
+      "rim": {
+        "deg": 19.054,
+        "measuredLength": 27.152,
+        "p90": 0.126,
+        "paperYAtScreenMm": 24.297,
+        "baseAxisPx": 293.758,
+        "relativeOffsetMm": 6.555
+      },
+      "frameCoveragePct": 94.873,
+      "maxLocalShortfallMm": 0
+    }
+  },
+  "issues": [
+    "front 头身留空过宽",
+    "left 头身留空过宽",
+    "back 头身留空过宽",
+    "right 头身留空过宽"
+  ],
+  "advice": [
+    "右上格按底座中点估算，建议保持头部不动，将底座向右移约 22 像素，避免把后脑压薄。",
+    "右下格按底座中点估算，建议保持头部不动，将底座向左移约 27 像素，避免把后脑压薄。"
+  ]
+}

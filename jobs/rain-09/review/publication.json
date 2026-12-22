@@ -1,0 +1,18 @@
+{
+  "note": "公开版仅将 Blender 文件浏览器的本机目录置为 //。解压后的其余字节完全相同。原始渲染及试制包证据保留制作时的哈希。公开版已重新打开比对，几何、装配和时间线结果与归档一致。",
+  "render_source_sha256": "3b743a61f351b3660794311d5894c2b1915922e7ad6a67c57a8262e8a807d4f5",
+  "published_scene_sha256": "7ecab8a5dc520b85ae6788c741c7061dbf47f49fafada632d13156e73a1fdb26",
+  "checked_components": 18,
+  "vertices": 465461,
+  "max_error_mm": 0.0,
+  "timeline_checks": [
+    "1",
+    "30",
+    "60",
+    "90",
+    "118",
+    "191",
+    "230"
+  ],
+  "all_other_scene_checks_equal": true
+}

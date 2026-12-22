@@ -1,0 +1,37 @@
+{
+  "source": "408295dd5a825e688dfee8c1162c1990e1f6ecc054d4b542159be51297282af3",
+  "runs": [
+    {
+      "name": "rain-09-fit",
+      "observations": {
+        "reprojection": {
+          "front": 0.96631,
+          "left": 0.90765,
+          "back": 0.96146,
+          "right": 0.89787
+        },
+        "plane": {
+          "tilt_fit_deg": 20.15,
+          "center_y_offset_mm": 8.25055,
+          "drive_mm": 6.30055
+        },
+        "exterior_iou": 0.9459599999999999,
+        "target": {
+          "front": 0.97266,
+          "left": 0.89957,
+          "back": 0.95649,
+          "right": 0.87096
+        },
+        "outline_passed": true,
+        "wall": 1.44125,
+        "nominal": 1.2,
+        "geometry_passed": true,
+        "optics_passed": true
+      },
+      "suggestions": [
+        "生成原模需在屏幕处回收约 6.3 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。",
+        "优先核对朝左侧面。当前该方向的外轮廓重合约 87.1%。以同一角度检查遮挡、前后比例和顶部高度，勿单独拉伸画面。"
+      ]
+    }
+  ]
+}

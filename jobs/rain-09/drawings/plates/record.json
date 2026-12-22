@@ -1,0 +1,73 @@
+{
+  "source": "DeskBot-定型头部与弧面侧锁底座.blend",
+  "sha256": {
+    "DeskBot-定型头部与弧面侧锁底座.blend": "545f09fe77a3ca80e8949204de749a42b903e28f7f20e6abfd47ad49fd1def66",
+    "s17.npz": "5665f18abc0d75051f66edadf0e2ae88dd44cac74eb12ca427297ceead728abc",
+    "s17_internals.npz": "5f46a30088747fa1767dc44d11c2921bdae4bfb06e062ff397151ed962528fbe"
+  },
+  "cell": 912,
+  "views": [
+    "front",
+    "left",
+    "back",
+    "right"
+  ],
+  "scale": 6,
+  "axis": 456,
+  "table": 834,
+  "glass": 20,
+  "seams": [
+    {
+      "name": "front",
+      "first": 589,
+      "endExclusive": 594,
+      "globalStart": 589,
+      "globalEnd": 594
+    },
+    {
+      "name": "left",
+      "first": 589,
+      "endExclusive": 594,
+      "globalStart": 589,
+      "globalEnd": 594
+    },
+    {
+      "name": "back",
+      "first": 589,
+      "endExclusive": 594,
+      "globalStart": 1501,
+      "globalEnd": 1506
+    },
+    {
+      "name": "right",
+      "first": 589,
+      "endExclusive": 594,
+      "globalStart": 1501,
+      "globalEnd": 1506
+    }
+  ],
+  "rawGapMm": 0.8234405517578125,
+  "frontKeepPixels": 88197,
+  "alpha": "0 edit / 255 retain",
+  "files": {
+    "original.png": "469664b8aecfcd979d2d6dc8ad8584a483476e9c03b443220e00fa94820c722f",
+    "front-original.png": "87e47565200a812c4efe29c64d8df0bd31718cae7de9293d18e2f41110d15cc6",
+    "left-original.png": "1831126e067962297c0c3369da748dda386999e82c85e504b2d71e721dcab4e6",
+    "back-original.png": "95d2b7b097b9dd47291a3e2d3d27c15848f2434cfb6d181919fdcb53472707f0",
+    "right-original.png": "5830d9c44d5a6cd94ea293b9eebeeb5a9d2fb1f1461b398c366c5874551d4200",
+    "input.png": "92a86f0cd35b3af3c506a2b8c8c02758f578a892559ab6452084c53b9495c5f9",
+    "front-input.png": "51828eab614efd5b93d04aca8a95e554d0f63d50366da8007c04e60a2ccf29c8",
+    "left-input.png": "b199a6c1d665f5c0666884b1beff00aeee4160bda0fc55cc21a13d461901d5f7",
+    "back-input.png": "1f24654b6a2d84782c5e09e9a8ef822ae578f196548911f05552046846e69701",
+    "right-input.png": "724bb64c4797141ceeb28060d8ffd509a0babd7674d2122583e83031c8bf38ee",
+    "mask.png": "f22ca93a7ff7368895417e7dee0d58ebd7fac5c7fbbe61db623e73ba2411690d",
+    "front-mask.png": "65339d2a271811a4355a2151ec68f4bea6dbcbb9e8fbf1d1a4fdd3d2fae69b22",
+    "left-mask.png": "4a387804cba1d3315da1def5edb1e46761c8fa07266e59a768532ac414cb17b8",
+    "back-mask.png": "4a387804cba1d3315da1def5edb1e46761c8fa07266e59a768532ac414cb17b8",
+    "right-mask.png": "4a387804cba1d3315da1def5edb1e46761c8fa07266e59a768532ac414cb17b8",
+    "preview.png": "50043b0ac2eeae1f4d6a3b4fda926f17d99a384290bcffb039f2b6576f01f614",
+    "fixed.png": "fc67cad440aeb0a9e99ec479f1a252b3a095b5000447f07b96f1c1bfcdf3e513",
+    "line.png": "888e591bdb67be37d7eb293da5ce3d636d331d76511fb69f26ade93a9b518e49",
+    "matte.png": "7878e6e7b63f7eebe811be0a26821538fd1ca57cb4872840bf1b3ce4292a2acf"
+  }
+}

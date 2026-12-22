@@ -1,0 +1,63 @@
+{
+  "target_to_assembly": {
+    "silhouette": {
+      "front": 0.96936,
+      "left": 0.92317,
+      "back": 0.94152,
+      "right": 0.89221
+    },
+    "mean": 0.93156,
+    "worst": 0.89221,
+    "including_holes": {
+      "front": 0.96936,
+      "left": 0.92317,
+      "back": 0.94152,
+      "right": 0.89221
+    }
+  },
+  "raw_to_assembly": {
+    "front": {
+      "iou": 0.98707,
+      "added_mm2": 0.3125,
+      "removed_mm2": 137.8125,
+      "median_depth_change_mm": 1.065408706665039,
+      "p90_depth_change_mm": 6.593419075012207,
+      "within_1mm": 0.4888451715740011,
+      "within_2mm": 0.594402735229111,
+      "pixels_compared": 168761
+    },
+    "left": {
+      "iou": 0.92718,
+      "added_mm2": 56.6875,
+      "removed_mm2": 559.625,
+      "median_depth_change_mm": 0.021717071533203125,
+      "p90_depth_change_mm": 0.8435905575752258,
+      "within_1mm": 0.9122635121679213,
+      "within_2mm": 0.9517345760146573,
+      "pixels_compared": 125535
+    },
+    "back": {
+      "iou": 0.98707,
+      "added_mm2": 0.3125,
+      "removed_mm2": 137.8125,
+      "median_depth_change_mm": 0.021656036376953125,
+      "p90_depth_change_mm": 18.062118530273438,
+      "within_1mm": 0.8311102683676916,
+      "within_2mm": 0.8467951718702781,
+      "pixels_compared": 168761
+    },
+    "right": {
+      "iou": 0.92718,
+      "added_mm2": 56.6875,
+      "removed_mm2": 559.625,
+      "median_depth_change_mm": 0.0213623046875,
+      "p90_depth_change_mm": 0.8317901492118835,
+      "within_1mm": 0.9132831481260206,
+      "within_2mm": 0.9514079738718286,
+      "pixels_compared": 125535
+    }
+  },
+  "raw_to_assembly_avg": 0.957125,
+  "passed": true,
+  "definition": "固定相机、同一物理尺度。剪影填洞。共同可见像素的首交点包含屏幕与真实内核。"
+}

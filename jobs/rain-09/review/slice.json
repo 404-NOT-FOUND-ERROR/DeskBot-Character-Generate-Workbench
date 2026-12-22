@@ -1,0 +1,451 @@
+{
+  "printer": {
+    "machine": "Bambu Lab A1 mini 0.4 nozzle",
+    "process": "0.20mm Standard @BBL A1M",
+    "filament": "Generic PLA @BBL A1M",
+    "bed_mm": [
+      180,
+      180,
+      180
+    ],
+    "bed_type": "Textured PEI Plate",
+    "bed_margin_mm": 3,
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.2,
+    "perimeters": 3,
+    "infill_pct": 8,
+    "density_g_cm3": 1.24,
+    "supports": true,
+    "fit_mm": 0.38,
+    "joint_gap_mm": 0.24,
+    "minimum_skin_mm": 1.2,
+    "rotation_min_mm": 1.0,
+    "bottom_lift_mm": 0.52,
+    "core_pads_nominal_mm": 0.4,
+    "latch": {
+      "diameter": 4.0,
+      "thickness": 2.0,
+      "bore": 4.25,
+      "depth": 2.16,
+      "lead": 0.15
+    },
+    "identity": {
+      "diameter": 3.0,
+      "thickness": 1.0,
+      "bore": 3.25,
+      "depth": 1.16
+    },
+    "source": {
+      "machine": "用户指定 A1 mini",
+      "bed": "本机 BBL 机型配置",
+      "other": "试制假设，待配合片和实机标定"
+    },
+    "calibrated": false
+  },
+  "preset_sha256": "f900dd1cf84b8cc3981e89b756b44071024af6b8d1fce35f137e89bbe7c2f550",
+  "projects": [
+    {
+      "project": "01-head-front.3mf",
+      "sha256": "1f90264494216fc6ee141c1491262362207bc572df6bd93583114e1b0c9fa581",
+      "sliced_sha256": "0969eb8033aad3f519e96d73f5317affff882709953f0f7fa4563f29d9490e5e",
+      "exit_recovered": false,
+      "plates": [
+        {
+          "id": 1,
+          "objects": [
+            {
+              "bbox": {
+                "depth": 85.60282135009766,
+                "height": 24.182626724243164,
+                "width": 104.86677551269531,
+                "x": 37.56662368774414,
+                "y": 47.19858932495117,
+                "z": 3.787841862390451e-08
+              },
+              "id": 5,
+              "name": "head_front.stl",
+              "triangle_count": 86250
+            }
+          ],
+          "seconds": 3297,
+          "support_seconds": 79,
+          "grams": 18.3,
+          "layers": 178,
+          "min_bed_edge_mm": 37.218,
+          "warnings": [
+            {
+              "msg": "not_support_traditional_timelapse",
+              "level": "2",
+              "error_code": "10018003"
+            },
+            {
+              "msg": "not_support_traditional_timelapse",
+              "level": "3",
+              "error_code": "1000C003"
+            }
+          ],
+          "message": "",
+          "printer": "Bambu Lab A1 mini 0.4 nozzle",
+          "bed": "Textured PEI Plate",
+          "version": "BambuStudio 02.08.02.61",
+          "filament": "Generic PLA @BBL A1M",
+          "layer_mm": 0.2,
+          "orientation_verified": true,
+          "first_layer": [
+            37.56662,
+            47.19915,
+            142.43308000000002,
+            132.80131
+          ],
+          "rigid_xyz": {
+            "obj_count": 1,
+            "extents_xyz_mm": [
+              [
+                [
+                  37.56662,
+                  47.19859,
+                  0.0
+                ],
+                [
+                  142.4334,
+                  132.80141,
+                  24.18263
+                ]
+              ]
+            ],
+            "margin_mm": 37.5666
+          },
+          "extrusion_bounds": {
+            "segments": 106961,
+            "arcs": 39328,
+            "extents_xy_mm": [
+              [
+                37.7684,
+                47.409
+              ],
+              [
+                142.2301,
+                135.095
+              ]
+            ],
+            "centreline_margin_mm": 37.7684
+          }
+        }
+      ],
+      "grams": 18.3,
+      "seconds": 3297
+    },
+    {
+      "project": "01-head-back.3mf",
+      "sha256": "47a8dc0c70c67a0c8820956e7e999ad2e59df90f47305c727fe02ab2877231aa",
+      "sliced_sha256": "ca157ce6ad1260e3fc48de316aec3cb6ac221c869bd02f25f024f4bd7e6b6dcf",
+      "exit_recovered": true,
+      "plates": [
+        {
+          "id": 1,
+          "objects": [
+            {
+              "bbox": {
+                "depth": 87.13105773925781,
+                "height": 55.84754180908203,
+                "width": 108.21209716796875,
+                "x": 35.89393997192383,
+                "y": 46.4344596862793,
+                "z": -4.541014675396582e-09
+              },
+              "id": 5,
+              "name": "head_back.stl",
+              "triangle_count": 132056
+            }
+          ],
+          "seconds": 8227,
+          "support_seconds": 1019,
+          "grams": 68.29,
+          "layers": 345,
+          "min_bed_edge_mm": 35.544,
+          "warnings": [
+            {
+              "msg": "not_support_traditional_timelapse",
+              "level": "2",
+              "error_code": "10018003"
+            },
+            {
+              "msg": "not_support_traditional_timelapse",
+              "level": "3",
+              "error_code": "1000C003"
+            }
+          ],
+          "message": "",
+          "printer": "Bambu Lab A1 mini 0.4 nozzle",
+          "bed": "Textured PEI Plate",
+          "version": "BambuStudio 02.08.02.61",
+          "filament": "Generic PLA @BBL A1M",
+          "layer_mm": 0.2,
+          "orientation_verified": true,
+          "first_layer": [
+            37.57818,
+            46.43466,
+            142.44606000000002,
+            132.03687000000002
+          ],
+          "rigid_xyz": {
+            "obj_count": 1,
+            "extents_xyz_mm": [
+              [
+                [
+                  35.89394,
+                  46.43446,
+                  0.0
+                ],
+                [
+                  144.10604,
+                  133.56552,
+                  55.84754
+                ]
+              ]
+            ],
+            "margin_mm": 35.89394
+          },
+          "extrusion_bounds": {
+            "segments": 226644,
+            "arcs": 103276,
+            "extents_xy_mm": [
+              [
+                36.0939,
+                46.6324
+              ],
+              [
+                143.9061,
+                135.095
+              ]
+            ],
+            "centreline_margin_mm": 36.0939
+          }
+        }
+      ],
+      "grams": 68.29,
+      "seconds": 8227
+    },
+    {
+      "project": "02-body.3mf",
+      "sha256": "0f3e366e5f047824a8e4cf74d8ac740d685e7d1459096b7afe57cf2d0b83d028",
+      "sliced_sha256": "a26226b447a813658a8e9b53fa6e4d9f358fa96f255394d6330b5f6f01040837",
+      "exit_recovered": false,
+      "plates": [
+        {
+          "id": 1,
+          "objects": [
+            {
+              "bbox": {
+                "depth": 45.63290786743164,
+                "height": 39.06266784667969,
+                "width": 88.1373062133789,
+                "x": 47.085845947265625,
+                "y": 94.4647445678711,
+                "z": -2.3339843835401552e-08
+              },
+              "id": 5,
+              "name": "body_back.stl",
+              "triangle_count": 53968
+            },
+            {
+              "bbox": {
+                "depth": 42.56237030029297,
+                "height": 39.06159973144531,
+                "width": 88.13652801513672,
+                "x": 47.086524963378906,
+                "y": 39.9023551940918,
+                "z": 3.4277345406508175e-08
+              },
+              "id": 9,
+              "name": "body_front.stl",
+              "triangle_count": 50524
+            },
+            {
+              "bbox": {
+                "depth": 3.000002145767212,
+                "height": 4.800000190734863,
+                "width": 2.9999969005584717,
+                "x": 123.07182312011719,
+                "y": 87.03746795654297,
+                "z": 4.632568550988481e-09
+              },
+              "id": 13,
+              "name": "pin_30_a.stl",
+              "triangle_count": 860
+            },
+            {
+              "bbox": {
+                "depth": 3.0000007152557373,
+                "height": 4.800000190734863,
+                "width": 2.9999992847442627,
+                "x": 56.149070739746094,
+                "y": 86.98712921142578,
+                "z": 4.632568550988481e-09
+              },
+              "id": 17,
+              "name": "pin_30_b.stl",
+              "triangle_count": 860
+            },
+            {
+              "bbox": {
+                "depth": 2.6000001430511475,
+                "height": 4.800000190734863,
+                "width": 2.5999996662139893,
+                "x": 44.77684020996094,
+                "y": 96.41316986083984,
+                "z": 4.632568550988481e-09
+              },
+              "id": 21,
+              "name": "pin_26_a.stl",
+              "triangle_count": 860
+            },
+            {
+              "bbox": {
+                "depth": 2.6000020503997803,
+                "height": 4.800000190734863,
+                "width": 2.6000003814697266,
+                "x": 44.79875946044922,
+                "y": 77.9325180053711,
+                "z": 4.632568550988481e-09
+              },
+              "id": 25,
+              "name": "pin_26_b.stl",
+              "triangle_count": 860
+            }
+          ],
+          "seconds": 7402,
+          "support_seconds": 562,
+          "grams": 54.62,
+          "layers": 265,
+          "min_bed_edge_mm": 35.679,
+          "warnings": [
+            {
+              "msg": "not_support_traditional_timelapse",
+              "level": "2",
+              "error_code": "10018003"
+            },
+            {
+              "msg": "not_support_traditional_timelapse",
+              "level": "3",
+              "error_code": "1000C003"
+            }
+          ],
+          "message": "",
+          "printer": "Bambu Lab A1 mini 0.4 nozzle",
+          "bed": "Textured PEI Plate",
+          "version": "BambuStudio 02.08.02.61",
+          "filament": "Generic PLA @BBL A1M",
+          "layer_mm": 0.2,
+          "orientation_verified": true,
+          "first_layer": [
+            42.12820000000001,
+            35.99996,
+            128.72031,
+            142.94006000000002
+          ],
+          "rigid_xyz": {
+            "obj_count": 6,
+            "extents_xyz_mm": [
+              [
+                [
+                  47.08585,
+                  94.46475,
+                  0.0
+                ],
+                [
+                  135.22315,
+                  140.09765,
+                  39.06267
+                ]
+              ],
+              [
+                [
+                  47.08653,
+                  39.90235,
+                  0.0
+                ],
+                [
+                  135.22305,
+                  82.46473,
+                  39.0616
+                ]
+              ],
+              [
+                [
+                  123.07182,
+                  87.03747,
+                  0.0
+                ],
+                [
+                  126.07182,
+                  90.03747,
+                  4.8
+                ]
+              ],
+              [
+                [
+                  56.14907,
+                  86.98713,
+                  0.0
+                ],
+                [
+                  59.14907,
+                  89.98713,
+                  4.8
+                ]
+              ],
+              [
+                [
+                  44.77684,
+                  96.41317,
+                  0.0
+                ],
+                [
+                  47.37684,
+                  99.01317,
+                  4.8
+                ]
+              ],
+              [
+                [
+                  44.79876,
+                  77.93252,
+                  0.0
+                ],
+                [
+                  47.39876,
+                  80.53252,
+                  4.8
+                ]
+              ]
+            ],
+            "margin_mm": 39.90235
+          },
+          "extrusion_bounds": {
+            "segments": 184606,
+            "arcs": 58471,
+            "extents_xy_mm": [
+              [
+                42.361,
+                36.229
+              ],
+              [
+                135.0219,
+                142.638
+              ]
+            ],
+            "centreline_margin_mm": 36.229
+          }
+        }
+      ],
+      "grams": 54.62,
+      "seconds": 7402
+    }
+  ],
+  "plates": 3,
+  "slice_ok": true,
+  "total_grams": 141.21,
+  "total_seconds": 18926,
+  "note": "拓竹切片器估算，含支撑和起始流程。打印件需拆除支撑再称量。3MF 可编辑，未发送到打印机。"
+}

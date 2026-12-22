@@ -1,0 +1,99 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      -0.046,
+      -0.809
+    ],
+    "offsetMm": 0.811,
+    "frameDiameterMm": 55.609,
+    "supportPct": 100
+  },
+  "views": {
+    "front": {
+      "top": 53,
+      "floor": 566,
+      "blankRows": [
+        403,
+        406
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.523,
+      "baseToSeamMm": 39.152,
+      "baseOffsetMm": -1.788,
+      "rim": null,
+      "frameCoveragePct": 97.93,
+      "maxLocalShortfallMm": 0
+    },
+    "left": {
+      "top": 65,
+      "floor": 566,
+      "blankRows": [
+        403,
+        407
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": -0.402,
+      "baseToSeamMm": 39.03,
+      "baseOffsetMm": -1.788,
+      "rim": {
+        "deg": 18.74,
+        "measuredLength": 30.061,
+        "p90": 0.113,
+        "paperYAtScreenMm": 16.761,
+        "baseAxisPx": 313.576,
+        "relativeOffsetMm": 3.787
+      },
+      "frameCoveragePct": 97.463,
+      "maxLocalShortfallMm": 0
+    },
+    "back": {
+      "top": 59,
+      "floor": 567,
+      "blankRows": [
+        400,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 1.212,
+      "centerDeltaMm": -1.008,
+      "baseToSeamMm": 39.879,
+      "baseOffsetMm": -1.545,
+      "rim": null,
+      "frameCoveragePct": 97.76,
+      "maxLocalShortfallMm": 0
+    },
+    "right": {
+      "top": 67,
+      "floor": 567,
+      "blankRows": [
+        400,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 1.212,
+      "centerDeltaMm": -1.008,
+      "baseToSeamMm": 39.879,
+      "baseOffsetMm": -1.545,
+      "rim": {
+        "deg": 20.482,
+        "measuredLength": 30.061,
+        "p90": 0.133,
+        "paperYAtScreenMm": 26.341,
+        "baseAxisPx": 272.53,
+        "relativeOffsetMm": 3.453
+      },
+      "frameCoveragePct": 97.229,
+      "maxLocalShortfallMm": 0
+    }
+  },
+  "issues": [],
+  "advice": [
+    "右上格按底座中点估算，建议保持头部不动，将底座向右移约 16 像素，避免把后脑压薄。",
+    "右下格按底座中点估算，建议保持头部不动，将底座向左移约 14 像素，避免把后脑压薄。"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      0.157,
+      -2.867
+    ],
+    "offsetMm": 2.871,
+    "frameDiameterMm": 51.937,
+    "supportPct": 92.222
+  },
+  "views": {
+    "front": {
+      "top": 49,
+      "floor": 568,
+      "blankRows": [
+        405,
+        408
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.038,
+      "baseToSeamMm": 39.152,
+      "baseOffsetMm": -1.303,
+      "rim": null,
+      "frameCoveragePct": 98.748,
+      "maxLocalShortfallMm": 0
+    },
+    "left": {
+      "top": 54,
+      "floor": 568,
+      "blankRows": [
+        405,
+        408
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.038,
+      "baseToSeamMm": 39.152,
+      "baseOffsetMm": -1.303,
+      "rim": {
+        "deg": 17.113,
+        "measuredLength": 24.242,
+        "p90": 0.192,
+        "paperYAtScreenMm": 14.753,
+        "baseAxisPx": 314.894,
+        "relativeOffsetMm": 1.459
+      },
+      "frameCoveragePct": 98.486,
+      "maxLocalShortfallMm": 0
+    },
+    "back": {
+      "top": 48,
+      "floor": 569,
+      "blankRows": [
+        402,
+        406
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": -0.644,
+      "baseToSeamMm": 40,
+      "baseOffsetMm": -1.061,
+      "rim": null,
+      "frameCoveragePct": 98.598,
+      "maxLocalShortfallMm": 0
+    },
+    "right": {
+      "top": 51,
+      "floor": 569,
+      "blankRows": [
+        402,
+        406
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": -0.644,
+      "baseToSeamMm": 40,
+      "baseOffsetMm": -1.061,
+      "rim": {
+        "deg": 16.192,
+        "measuredLength": 18.909,
+        "p90": 0.123,
+        "paperYAtScreenMm": 27.478,
+        "baseAxisPx": 269.985,
+        "relativeOffsetMm": 3.973
+      },
+      "frameCoveragePct": 98.253,
+      "maxLocalShortfallMm": 0
+    }
+  },
+  "issues": [
+    "屏幕位置或大小需要回到正面重绘"
+  ],
+  "advice": [
+    "右下格可见窄边的倾角约 16.192°，核对是否后仰 20°。",
+    "右下格按底座中点估算，建议保持头部不动，将底座向左移约 16 像素，避免把后脑压薄。"
+  ]
+}

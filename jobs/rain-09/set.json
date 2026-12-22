@@ -1,0 +1,26 @@
+{
+  "schema": "whole-set-1",
+  "id": "s17-7061aa15f862f9f6",
+  "role": {
+    "title": "听雨 · 初夏第一滴",
+    "wish": "我想变成一只守着荷塘的青蛙，把第一滴夏雨接在帽子上。",
+    "story": "那晚池塘边的音乐会被雨打断了。小青蛙听见水珠落在卷叶上，低低地响了一声，就邀朋友们把余下的曲子交给了雨。",
+    "voice": "清亮柔和，句子短，倾听时留出停顿。",
+    "phrase": "嘘，又落了一滴。",
+    "expression": "平时是两颗暖黄的小光点。等到雨声时，眼睛弯成两道涟漪。",
+    "life": "保留同一位伙伴的记忆。穿回旧壳时恢复对应形象和表达方式。"
+  },
+  "parts": {
+    "head_front": "554902591c116197c87555eb6eac4e1a067dcbfae61d6f0d2cb3b80d4fc4b1e8",
+    "head_back": "a36fe19ee8af61a6cd6357a8f27271e967b92597f5a6b7c88d2c3e2075c17e8c",
+    "body_front": "371439d82a69feb2a1fbc5978e2262cebd98bc19b459039648165f376e15cfc6",
+    "body_back": "368e3db376612566de573797536a4aa0e798d2e5650d3227f199cebb9b093559",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "core": "S17",
+  "pair": "whole",
+  "note": "这是整套制造身份。现场读数独立登记，不能用几何坐标猜测传感器结果。"
+}

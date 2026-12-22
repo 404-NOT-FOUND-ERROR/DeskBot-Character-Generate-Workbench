@@ -1,0 +1,10 @@
+{
+  "scene_sha256": "3b743a61f351b3660794311d5894c2b1915922e7ad6a67c57a8262e8a807d4f5",
+  "software": "5.3.0",
+  "device": "GPU",
+  "samples": 12,
+  "resolution": 1008,
+  "start": 1,
+  "end": 230,
+  "fps": 24
+}

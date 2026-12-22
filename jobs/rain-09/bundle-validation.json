@@ -1,0 +1,25 @@
+{
+  "package": {
+    "entries": 236,
+    "hashed_files": 235,
+    "static_destinations": 49,
+    "optional_web_links": []
+  },
+  "sha256": "344d5508febf985c8ce6f6ef904de4fc4cc14bedc4e755b3071c26c000036d5c",
+  "unpacked_dom": true,
+  "kit": {
+    "entries": 47,
+    "hashed_files": 46,
+    "static_destinations": 10,
+    "optional_web_links": [
+      "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets"
+    ]
+  },
+  "3mf": {
+    "calibration/00-calibration.3mf": 6,
+    "plates/01-head-back.3mf": 1,
+    "plates/01-head-front.3mf": 1,
+    "plates/02-body.3mf": 6
+  },
+  "verified": true
+}

@@ -1,0 +1,1945 @@
+[
+  {
+    "id": "v1",
+    "hash": "3cb57d9f30607d299440493d17160681593c212063cb490a4ceaebfdf159a99d",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.749,
+          -2.097
+        ],
+        "offsetMm": 2.227,
+        "frameDiameterMm": 48.859,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 76,
+          "floor": 568,
+          "blankRows": [
+            400,
+            404
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -1.129,
+          "baseToSeamMm": 40.242,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 97.822,
+          "maxLocalShortfallMm": 1.212
+        },
+        "left": {
+          "top": 81,
+          "floor": 568,
+          "blankRows": [
+            400,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": -1.008,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 15.86,
+            "measuredLength": 29.091,
+            "p90": 0.17,
+            "paperYAtScreenMm": 15.237,
+            "baseAxisPx": 300.303,
+            "relativeOffsetMm": 5.481
+          },
+          "frameCoveragePct": 97.292,
+          "maxLocalShortfallMm": 1.045
+        },
+        "back": {
+          "top": 71,
+          "floor": 568,
+          "blankRows": [
+            400,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": -1.008,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 97.907,
+          "maxLocalShortfallMm": 0.47
+        },
+        "right": {
+          "top": 78,
+          "floor": 568,
+          "blankRows": [
+            400,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": -1.008,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 16.011,
+            "measuredLength": 28.848,
+            "p90": 0.124,
+            "paperYAtScreenMm": 18.297,
+            "baseAxisPx": 310.727,
+            "relativeOffsetMm": 4.669
+          },
+          "frameCoveragePct": 97.42,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [
+        "屏幕位置或大小需要回到正面重绘"
+      ],
+      "advice": [
+        "右上格可见窄边的倾角约 15.86°，核对是否后仰 20°。",
+        "右上格按底座中点估算，建议保持头部不动，将底座向右移约 23 像素，避免把后脑压薄。",
+        "右下格可见窄边的倾角约 16.011°，核对是否后仰 20°。",
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 19 像素，避免把后脑压薄。"
+      ]
+    }
+  },
+  {
+    "id": "v2",
+    "hash": "a3d44b33627f3f1fd090e825425e3ab81fa4080ef206ea560d82eb06d8d26f68",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.275,
+          -0.351
+        ],
+        "offsetMm": 0.446,
+        "frameDiameterMm": 56.711,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 57,
+          "floor": 568,
+          "blankRows": [
+            405,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": 0.083,
+          "baseToSeamMm": 39.03,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 98.635,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 74,
+          "floor": 568,
+          "blankRows": [
+            405,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": 0.083,
+          "baseToSeamMm": 39.03,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 15.7,
+            "measuredLength": 27.394,
+            "p90": 0.115,
+            "paperYAtScreenMm": 14.711,
+            "baseAxisPx": 300.606,
+            "relativeOffsetMm": 4.881
+          },
+          "frameCoveragePct": 98.31,
+          "maxLocalShortfallMm": 0.712
+        },
+        "back": {
+          "top": 60,
+          "floor": 568,
+          "blankRows": [
+            404,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": -0.038,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 98.521,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 70,
+          "floor": 568,
+          "blankRows": [
+            404,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": -0.038,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 15.158,
+            "measuredLength": 27.152,
+            "p90": 0.113,
+            "paperYAtScreenMm": 21.652,
+            "baseAxisPx": 310.5,
+            "relativeOffsetMm": 7.969
+          },
+          "frameCoveragePct": 98.186,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [
+        "屏幕位置或大小需要回到正面重绘"
+      ],
+      "advice": [
+        "右上格可见窄边的倾角约 15.7°，核对是否后仰 20°。",
+        "右上格按底座中点估算，建议保持头部不动，将底座向右移约 20 像素，避免把后脑压薄。",
+        "右下格可见窄边的倾角约 15.158°，核对是否后仰 20°。",
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 33 像素，避免把后脑压薄。"
+      ]
+    },
+    "suggestions": [
+      "生成原模的代用屏面后仰约 9.2°。对齐真实内核两张侧面的直斜线，使前框顶部后倾 20°，避免透视。",
+      "生成原模需在屏幕处回收约 4.5 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。"
+    ],
+    "angle": 9.15,
+    "offset": 6.49073,
+    "drive": 4.54073,
+    "reprojected": 0.95168
+  },
+  {
+    "id": "v3",
+    "hash": "80f35a23331e6f4fed8d5db3f14b69cbaec3d538b8219f9c0d03aad51d77a44b",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.222,
+          -0.378
+        ],
+        "offsetMm": 0.439,
+        "frameDiameterMm": 56.377,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 58,
+          "floor": 569,
+          "blankRows": [
+            405,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": 0.083,
+          "baseToSeamMm": 39.273,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.828,
+          "maxLocalShortfallMm": 0.03
+        },
+        "left": {
+          "top": 73,
+          "floor": 569,
+          "blankRows": [
+            405,
+            410
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": 0.205,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.061,
+          "rim": {
+            "deg": 19.516,
+            "measuredLength": 30.061,
+            "p90": 0.133,
+            "paperYAtScreenMm": 12.825,
+            "baseAxisPx": 300.652,
+            "relativeOffsetMm": 2.984
+          },
+          "frameCoveragePct": 98.557,
+          "maxLocalShortfallMm": 0.167
+        },
+        "back": {
+          "top": 61,
+          "floor": 568,
+          "blankRows": [
+            405,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": 0.083,
+          "baseToSeamMm": 39.03,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 98.634,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 71,
+          "floor": 568,
+          "blankRows": [
+            405,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": 0.083,
+          "baseToSeamMm": 39.03,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 16.702,
+            "measuredLength": 28.606,
+            "p90": 0.11,
+            "paperYAtScreenMm": 22.727,
+            "baseAxisPx": 304.667,
+            "relativeOffsetMm": 7.63
+          },
+          "frameCoveragePct": 98.289,
+          "maxLocalShortfallMm": 0.515
+        }
+      },
+      "issues": [],
+      "advice": [
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 31 像素，避免把后脑压薄。"
+      ]
+    },
+    "suggestions": [
+      "抽样最小壁厚 0.36 毫米，低于 1.20 毫米。将窄边、深槽与薄尖改成宽根圆边。保持开窗不动，向外补充包裹厚度。",
+      "生成原模需在屏幕处回收约 5.2 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。",
+      "工程开窗和分件后外轮廓有较大变化。保持正面玻璃位置，核对侧面进深、装饰的突出长度与上下转缝。",
+      "优先核对朝左侧面。当前该方向的外轮廓重合约 86.9%。以同一角度检查遮挡、前后比例和顶部高度，勿单独拉伸画面。"
+    ],
+    "angle": 19.239,
+    "offset": 7.12498,
+    "drive": 5.17498,
+    "reprojected": 0.94052,
+    "outline": 0.90216,
+    "raw": 0.89634,
+    "thinnest": 0.35896,
+    "geometric": false
+  },
+  {
+    "id": "v4",
+    "hash": "d75114a560628e03dd17c8ea1b19f3649a57e9294c7a4bcbb54ba48d1d566a10",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.085,
+          -0.116
+        ],
+        "offsetMm": 0.144,
+        "frameDiameterMm": 55.762,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 53,
+          "floor": 570,
+          "blankRows": null,
+          "fullGap": false,
+          "apparentGapMm": null,
+          "centerDeltaMm": null,
+          "baseToSeamMm": null,
+          "baseOffsetMm": -0.818,
+          "rim": null,
+          "frameCoveragePct": 99.215,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 68,
+          "floor": 570,
+          "blankRows": null,
+          "fullGap": false,
+          "apparentGapMm": null,
+          "centerDeltaMm": null,
+          "baseToSeamMm": null,
+          "baseOffsetMm": -0.818,
+          "rim": {
+            "deg": 19.609,
+            "measuredLength": 30.061,
+            "p90": 0.132,
+            "paperYAtScreenMm": 12.934,
+            "baseAxisPx": 291.364,
+            "relativeOffsetMm": 5.345
+          },
+          "frameCoveragePct": 99.026,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 60,
+          "floor": 570,
+          "blankRows": null,
+          "fullGap": false,
+          "apparentGapMm": null,
+          "centerDeltaMm": null,
+          "baseToSeamMm": null,
+          "baseOffsetMm": -0.818,
+          "rim": null,
+          "frameCoveragePct": 99.219,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 66,
+          "floor": 570,
+          "blankRows": null,
+          "fullGap": false,
+          "apparentGapMm": null,
+          "centerDeltaMm": null,
+          "baseToSeamMm": null,
+          "baseOffsetMm": -0.818,
+          "rim": {
+            "deg": 18.897,
+            "measuredLength": 24,
+            "p90": 0.12,
+            "paperYAtScreenMm": 24.257,
+            "baseAxisPx": 293.955,
+            "relativeOffsetMm": 6.563
+          },
+          "frameCoveragePct": 99.056,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [
+        "front 未找到贯通的白缝",
+        "left 未找到贯通的白缝",
+        "back 未找到贯通的白缝",
+        "right 未找到贯通的白缝"
+      ],
+      "advice": [
+        "右上格按底座中点估算，建议保持头部不动，将底座向右移约 22 像素，避免把后脑压薄。",
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 27 像素，避免把后脑压薄。"
+      ]
+    }
+  },
+  {
+    "id": "v5",
+    "hash": "bd8260889376a399ca7783c241fa5f67893d0fa0e8a1f82bce419cb55460019a",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.1,
+          -0.067
+        ],
+        "offsetMm": 0.12,
+        "frameDiameterMm": 55.681,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 53,
+          "floor": 569,
+          "blankRows": [
+            399,
+            422
+          ],
+          "fullGap": true,
+          "apparentGapMm": 5.576,
+          "centerDeltaMm": 0.932,
+          "baseToSeamMm": 38.424,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 95.555,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 68,
+          "floor": 569,
+          "blankRows": [
+            399,
+            422
+          ],
+          "fullGap": true,
+          "apparentGapMm": 5.576,
+          "centerDeltaMm": 0.932,
+          "baseToSeamMm": 38.424,
+          "baseOffsetMm": -1.061,
+          "rim": {
+            "deg": 19.921,
+            "measuredLength": 29.818,
+            "p90": 0.12,
+            "paperYAtScreenMm": 12.906,
+            "baseAxisPx": 291.273,
+            "relativeOffsetMm": 5.339
+          },
+          "frameCoveragePct": 94.343,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 59,
+          "floor": 570,
+          "blankRows": [
+            391,
+            414
+          ],
+          "fullGap": true,
+          "apparentGapMm": 5.576,
+          "centerDeltaMm": -1.008,
+          "baseToSeamMm": 40.606,
+          "baseOffsetMm": -0.818,
+          "rim": null,
+          "frameCoveragePct": 95.721,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 65,
+          "floor": 570,
+          "blankRows": [
+            395,
+            416
+          ],
+          "fullGap": true,
+          "apparentGapMm": 5.091,
+          "centerDeltaMm": -0.28,
+          "baseToSeamMm": 39.879,
+          "baseOffsetMm": -0.818,
+          "rim": {
+            "deg": 19.054,
+            "measuredLength": 27.152,
+            "p90": 0.126,
+            "paperYAtScreenMm": 24.297,
+            "baseAxisPx": 293.758,
+            "relativeOffsetMm": 6.555
+          },
+          "frameCoveragePct": 94.873,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [
+        "front 头身留空过宽",
+        "left 头身留空过宽",
+        "back 头身留空过宽",
+        "right 头身留空过宽"
+      ],
+      "advice": [
+        "右上格按底座中点估算，建议保持头部不动，将底座向右移约 22 像素，避免把后脑压薄。",
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 27 像素，避免把后脑压薄。"
+      ]
+    }
+  },
+  {
+    "id": "v6",
+    "hash": "8546f20a17f5cd7b515d3b0f9e0669508c6dbd7679ccd788c235c86cfd9299d7",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.07,
+          -0.085
+        ],
+        "offsetMm": 0.11,
+        "frameDiameterMm": 55.77,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 54,
+          "floor": 569,
+          "blankRows": [
+            404,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.242,
+          "centerDeltaMm": -0.523,
+          "baseToSeamMm": 39.879,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.717,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 68,
+          "floor": 569,
+          "blankRows": [
+            405,
+            406
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.242,
+          "centerDeltaMm": -0.28,
+          "baseToSeamMm": 39.636,
+          "baseOffsetMm": -1.061,
+          "rim": {
+            "deg": 20.878,
+            "measuredLength": 29.576,
+            "p90": 0.127,
+            "paperYAtScreenMm": 12.926,
+            "baseAxisPx": 290.061,
+            "relativeOffsetMm": 5.653
+          },
+          "frameCoveragePct": 98.859,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 59,
+          "floor": 570,
+          "blankRows": [
+            399,
+            401
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.485,
+          "centerDeltaMm": -1.614,
+          "baseToSeamMm": 41.212,
+          "baseOffsetMm": -0.818,
+          "rim": null,
+          "frameCoveragePct": 98.844,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 65,
+          "floor": 570,
+          "blankRows": [
+            401,
+            402
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.242,
+          "centerDeltaMm": -1.25,
+          "baseToSeamMm": 40.848,
+          "baseOffsetMm": -0.818,
+          "rim": {
+            "deg": 19.648,
+            "measuredLength": 29.576,
+            "p90": 0.121,
+            "paperYAtScreenMm": 24.446,
+            "baseAxisPx": 293.121,
+            "relativeOffsetMm": 6.55
+          },
+          "frameCoveragePct": 98.592,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [
+        "back 白缝偏离原位置超过 1.5 mm"
+      ],
+      "advice": [
+        "右上格按底座中点估算，建议保持头部不动，将底座向右移约 23 像素，避免把后脑压薄。",
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 27 像素，避免把后脑压薄。"
+      ]
+    },
+    "suggestions": [
+      "生成原模需在屏幕处回收约 7.4 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。"
+    ],
+    "angle": 18.692,
+    "offset": 9.36048,
+    "drive": 7.41048,
+    "reprojected": 0.94153
+  },
+  {
+    "id": "v7",
+    "hash": "f92bd76321b7add3ecb89703348b6dbde73539f127fc5b1519862fc323b073ec",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.093,
+          -0.049
+        ],
+        "offsetMm": 0.105,
+        "frameDiameterMm": 55.806,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 65,
+          "floor": 569,
+          "blankRows": [
+            406,
+            410
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": 0.326,
+          "baseToSeamMm": 39.03,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.835,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 77,
+          "floor": 569,
+          "blankRows": [
+            406,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": 0.205,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.061,
+          "rim": {
+            "deg": 20.97,
+            "measuredLength": 29.576,
+            "p90": 0.151,
+            "paperYAtScreenMm": 12.756,
+            "baseAxisPx": 289.773,
+            "relativeOffsetMm": 5.552
+          },
+          "frameCoveragePct": 98.55,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 70,
+          "floor": 569,
+          "blankRows": [
+            402,
+            406
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.644,
+          "baseToSeamMm": 40,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.598,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 71,
+          "floor": 569,
+          "blankRows": [
+            403,
+            406
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.523,
+          "baseToSeamMm": 39.879,
+          "baseOffsetMm": -1.061,
+          "rim": {
+            "deg": 20.097,
+            "measuredLength": 23.515,
+            "p90": 0.127,
+            "paperYAtScreenMm": 24.087,
+            "baseAxisPx": 292.909,
+            "relativeOffsetMm": 6.14
+          },
+          "frameCoveragePct": 98.264,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [],
+      "advice": [
+        "右上格按底座中点估算，建议保持头部不动，将底座向右移约 23 像素，避免把后脑压薄。",
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 25 像素，避免把后脑压薄。"
+      ]
+    },
+    "suggestions": [
+      "生成原模的代用屏面后仰约 15.7°。对齐真实内核两张侧面的直斜线，使前框顶部后倾 20°，避免透视。",
+      "生成原模需在屏幕处回收约 6.5 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。",
+      "优先核对朝左侧面。当前该方向的外轮廓重合约 87.8%。以同一角度检查遮挡、前后比例和顶部高度，勿单独拉伸画面。"
+    ],
+    "angle": 15.653,
+    "offset": 8.41899,
+    "drive": 6.46899,
+    "reprojected": 0.93663,
+    "outline": 0.91712,
+    "raw": 0.93336,
+    "thinnest": 1.47848,
+    "geometric": true
+  },
+  {
+    "id": "v8",
+    "hash": "5be1cc06a977eb96825764dedc17927622d747ba4c2f30999df9729f498ebafb",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.062,
+          -0.005
+        ],
+        "offsetMm": 0.062,
+        "frameDiameterMm": 55.899,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 65,
+          "floor": 568,
+          "blankRows": [
+            406,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": 0.205,
+          "baseToSeamMm": 38.909,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 98.635,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 76,
+          "floor": 568,
+          "blankRows": [
+            406,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": 0.205,
+          "baseToSeamMm": 38.909,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 21.051,
+            "measuredLength": 29.576,
+            "p90": 0.143,
+            "paperYAtScreenMm": 12.74,
+            "baseAxisPx": 316,
+            "relativeOffsetMm": -0.822
+          },
+          "frameCoveragePct": 98.338,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 69,
+          "floor": 569,
+          "blankRows": [
+            402,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.765,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.598,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 70,
+          "floor": 569,
+          "blankRows": [
+            402,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.765,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.061,
+          "rim": {
+            "deg": 20.32,
+            "measuredLength": 25.697,
+            "p90": 0.143,
+            "paperYAtScreenMm": 24.292,
+            "baseAxisPx": 270.924,
+            "relativeOffsetMm": 1.015
+          },
+          "frameCoveragePct": 98.26,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [],
+      "advice": []
+    },
+    "suggestions": [],
+    "angle": 17.649,
+    "offset": 3.44615,
+    "drive": 1.49615,
+    "reprojected": 0.93951,
+    "outline": 0.93428,
+    "raw": 0.948885,
+    "thinnest": 1.47846,
+    "geometric": true
+  },
+  {
+    "id": "v9",
+    "hash": "fa1e06c4a4470f543f2769e1b13b546bd3880ca81b87ce865d0c6de6b1263f8b",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.157,
+          -2.867
+        ],
+        "offsetMm": 2.871,
+        "frameDiameterMm": 51.937,
+        "supportPct": 92.222
+      },
+      "views": {
+        "front": {
+          "top": 49,
+          "floor": 568,
+          "blankRows": [
+            405,
+            408
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.038,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 98.748,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 54,
+          "floor": 568,
+          "blankRows": [
+            405,
+            408
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.038,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 17.113,
+            "measuredLength": 24.242,
+            "p90": 0.192,
+            "paperYAtScreenMm": 14.753,
+            "baseAxisPx": 314.894,
+            "relativeOffsetMm": 1.459
+          },
+          "frameCoveragePct": 98.486,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 48,
+          "floor": 569,
+          "blankRows": [
+            402,
+            406
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.644,
+          "baseToSeamMm": 40,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.598,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 51,
+          "floor": 569,
+          "blankRows": [
+            402,
+            406
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.644,
+          "baseToSeamMm": 40,
+          "baseOffsetMm": -1.061,
+          "rim": {
+            "deg": 16.192,
+            "measuredLength": 18.909,
+            "p90": 0.123,
+            "paperYAtScreenMm": 27.478,
+            "baseAxisPx": 269.985,
+            "relativeOffsetMm": 3.973
+          },
+          "frameCoveragePct": 98.253,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [
+        "屏幕位置或大小需要回到正面重绘"
+      ],
+      "advice": [
+        "右下格可见窄边的倾角约 16.192°，核对是否后仰 20°。",
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 16 像素，避免把后脑压薄。"
+      ]
+    }
+  },
+  {
+    "id": "v10",
+    "hash": "05f9456401985e49988a577f85182c6d2cb5509f38d15b00b838050b0aeba22f",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.134,
+          0.107
+        ],
+        "offsetMm": 0.171,
+        "frameDiameterMm": 55.658,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 59,
+          "floor": 568,
+          "blankRows": [
+            405,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": 0.083,
+          "baseToSeamMm": 39.03,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 98.635,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 66,
+          "floor": 568,
+          "blankRows": [
+            405,
+            409
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": 0.083,
+          "baseToSeamMm": 39.03,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 20.945,
+            "measuredLength": 16.97,
+            "p90": 0.121,
+            "paperYAtScreenMm": 12.836,
+            "baseAxisPx": 316.045,
+            "relativeOffsetMm": -0.737
+          },
+          "frameCoveragePct": 97.62,
+          "maxLocalShortfallMm": 3.076
+        },
+        "back": {
+          "top": 67,
+          "floor": 569,
+          "blankRows": [
+            402,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.765,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.598,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 64,
+          "floor": 569,
+          "blankRows": [
+            402,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.765,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.26,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [],
+      "advice": [
+        "右下格的边框受遮挡或证据不足，保留侧面自由度，交给三维复核。"
+      ]
+    },
+    "suggestions": [],
+    "angle": 23.372,
+    "offset": -0.81624,
+    "drive": 0.0,
+    "reprojected": 0.93752,
+    "outline": 0.94074,
+    "raw": 0.9513349999999999,
+    "thinnest": 1.20676,
+    "geometric": true
+  },
+  {
+    "id": "v11",
+    "hash": "7736917ca7644bf18849c69df42bfbf225e0be9a0faac945e1170e1d43927bdf",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.053,
+          -0.249
+        ],
+        "offsetMm": 0.255,
+        "frameDiameterMm": 54.955,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 40,
+          "floor": 568,
+          "blankRows": [
+            405,
+            408
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.038,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 98.748,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 66,
+          "floor": 568,
+          "blankRows": [
+            405,
+            408
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.038,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 97.284,
+          "maxLocalShortfallMm": 2.924
+        },
+        "back": {
+          "top": 60,
+          "floor": 569,
+          "blankRows": [
+            402,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.765,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.598,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 65,
+          "floor": 569,
+          "blankRows": [
+            402,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.765,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.255,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [],
+      "advice": [
+        "右上格的边框受遮挡或证据不足，保留侧面自由度，交给三维复核。",
+        "右下格的边框受遮挡或证据不足，保留侧面自由度，交给三维复核。"
+      ]
+    },
+    "suggestions": [],
+    "front_near_2mm": 0.8279255498141737,
+    "front_distance_p90": 3.5959,
+    "angle": 21.16,
+    "offset": 3.43287,
+    "drive": 1.48287,
+    "reprojected": 0.92646,
+    "outline": 0.93005,
+    "raw": 0.954155,
+    "thinnest": 1.47846,
+    "geometric": true
+  },
+  {
+    "id": "v12",
+    "hash": "792c5ceca31281bd794e7f5b6a7e713da6d1b0df37ca12db7068908104274185",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          -0.1,
+          -0.123
+        ],
+        "offsetMm": 0.158,
+        "frameDiameterMm": 54.851,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 51,
+          "floor": 567,
+          "blankRows": [
+            404,
+            408
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.159,
+          "baseToSeamMm": 39.03,
+          "baseOffsetMm": -1.545,
+          "rim": null,
+          "frameCoveragePct": 98.477,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 64,
+          "floor": 568,
+          "blankRows": [
+            405,
+            408
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.038,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 17.526,
+            "measuredLength": 15.515,
+            "p90": 0.112,
+            "paperYAtScreenMm": 14.723,
+            "baseAxisPx": 316.076,
+            "relativeOffsetMm": 1.143
+          },
+          "frameCoveragePct": 98.139,
+          "maxLocalShortfallMm": 0.561
+        },
+        "back": {
+          "top": 66,
+          "floor": 569,
+          "blankRows": [
+            402,
+            406
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.644,
+          "baseToSeamMm": 40,
+          "baseOffsetMm": -1.061,
+          "rim": null,
+          "frameCoveragePct": 98.598,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 67,
+          "floor": 569,
+          "blankRows": [
+            402,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.765,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.061,
+          "rim": {
+            "deg": 17.809,
+            "measuredLength": 19.394,
+            "p90": 0.121,
+            "paperYAtScreenMm": 28.661,
+            "baseAxisPx": 271.803,
+            "relativeOffsetMm": 5.597
+          },
+          "frameCoveragePct": 98.035,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [],
+      "advice": [
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 23 像素，避免把后脑压薄。"
+      ]
+    },
+    "suggestions": [
+      "生成原模的代用屏面后仰约 14.5°。对齐真实内核两张侧面的直斜线，使前框顶部后倾 20°，避免透视。",
+      "优先核对朝左侧面。当前该方向的外轮廓重合约 89.2%。以同一角度检查遮挡、前后比例和顶部高度，勿单独拉伸画面。"
+    ],
+    "front_near_2mm": 0.8967213114754098,
+    "front_distance_p90": 2.0466,
+    "angle": 14.511,
+    "offset": 4.83912,
+    "drive": 2.88912,
+    "reprojected": 0.93734,
+    "outline": 0.93156,
+    "raw": 0.957125,
+    "thinnest": 1.47851,
+    "geometric": true
+  },
+  {
+    "id": "v13",
+    "hash": "77fa870a6891a904835ecefa1b9311ffc6c65792af366034dc49eef03ce6a77f",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          -0.102,
+          -0.058
+        ],
+        "offsetMm": 0.117,
+        "frameDiameterMm": 54.801,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 52,
+          "floor": 567,
+          "blankRows": [
+            404,
+            407
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.28,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.545,
+          "rim": null,
+          "frameCoveragePct": 98.477,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 65,
+          "floor": 567,
+          "blankRows": [
+            404,
+            407
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.28,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.545,
+          "rim": {
+            "deg": 17.803,
+            "measuredLength": 30.061,
+            "p90": 0.111,
+            "paperYAtScreenMm": 15.193,
+            "baseAxisPx": 315.53,
+            "relativeOffsetMm": 1.745
+          },
+          "frameCoveragePct": 98.147,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 66,
+          "floor": 568,
+          "blankRows": [
+            402,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.765,
+          "baseToSeamMm": 39.879,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 98.284,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 67,
+          "floor": 568,
+          "blankRows": [
+            402,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.765,
+          "baseToSeamMm": 39.879,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 18.151,
+            "measuredLength": 30.061,
+            "p90": 0.118,
+            "paperYAtScreenMm": 28.795,
+            "baseAxisPx": 273.985,
+            "relativeOffsetMm": 6.26
+          },
+          "frameCoveragePct": 97.884,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [],
+      "advice": [
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 26 像素，避免把后脑压薄。"
+      ]
+    }
+  },
+  {
+    "id": "v14",
+    "hash": "eb07c8b4814825bdbf44bdfaa9af543ecdd918e732526dbd7907c49fc189f745",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          -0.07,
+          -0.047
+        ],
+        "offsetMm": 0.084,
+        "frameDiameterMm": 54.804,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 51,
+          "floor": 567,
+          "blankRows": [
+            404,
+            407
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.28,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.545,
+          "rim": null,
+          "frameCoveragePct": 98.477,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 65,
+          "floor": 567,
+          "blankRows": [
+            404,
+            408
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.159,
+          "baseToSeamMm": 39.03,
+          "baseOffsetMm": -1.545,
+          "rim": {
+            "deg": 17.849,
+            "measuredLength": 26.909,
+            "p90": 0.112,
+            "paperYAtScreenMm": 15.059,
+            "baseAxisPx": 316.197,
+            "relativeOffsetMm": 1.449
+          },
+          "frameCoveragePct": 98.147,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 66,
+          "floor": 568,
+          "blankRows": [
+            401,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.886,
+          "baseToSeamMm": 40,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 98.041,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 68,
+          "floor": 568,
+          "blankRows": null,
+          "fullGap": false,
+          "apparentGapMm": null,
+          "centerDeltaMm": null,
+          "baseToSeamMm": null,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 19.419,
+            "measuredLength": 30.061,
+            "p90": 0.114,
+            "paperYAtScreenMm": 21.415,
+            "baseAxisPx": 272.212,
+            "relativeOffsetMm": -1.55
+          },
+          "frameCoveragePct": 97.883,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [
+        "right 未找到贯通的白缝"
+      ],
+      "advice": []
+    }
+  },
+  {
+    "id": "v15",
+    "hash": "8adba1eb61326db323b7c480aec43d7eee57c27870121352f6efa25c96b87d39",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          -0.132,
+          0.016
+        ],
+        "offsetMm": 0.133,
+        "frameDiameterMm": 55.035,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 52,
+          "floor": 567,
+          "blankRows": [
+            403,
+            407
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.402,
+          "baseToSeamMm": 39.273,
+          "baseOffsetMm": -1.545,
+          "rim": null,
+          "frameCoveragePct": 98.245,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 65,
+          "floor": 567,
+          "blankRows": [
+            403,
+            407
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.402,
+          "baseToSeamMm": 39.273,
+          "baseOffsetMm": -1.545,
+          "rim": {
+            "deg": 18.324,
+            "measuredLength": 23.758,
+            "p90": 0.101,
+            "paperYAtScreenMm": 15.404,
+            "baseAxisPx": 316.591,
+            "relativeOffsetMm": 1.699
+          },
+          "frameCoveragePct": 97.845,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 66,
+          "floor": 568,
+          "blankRows": [
+            400,
+            404
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -1.129,
+          "baseToSeamMm": 40.242,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 97.918,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 68,
+          "floor": 568,
+          "blankRows": [
+            400,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": -1.008,
+          "baseToSeamMm": 40.121,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 19.653,
+            "measuredLength": 29.818,
+            "p90": 0.112,
+            "paperYAtScreenMm": 21.685,
+            "baseAxisPx": 272.758,
+            "relativeOffsetMm": -1.148
+          },
+          "frameCoveragePct": 97.419,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [],
+      "advice": []
+    },
+    "suggestions": [
+      "头套前片分件后出现脱离主体的部分。把顶饰、翻边或叶片的窄根放宽，与邻近主体自然连成一体。左右侧视同步补足根部，避免只靠一点相接。",
+      "优先核对朝左侧面。当前该方向的外轮廓重合约 86.4%。以同一角度检查遮挡、前后比例和顶部高度，勿单独拉伸画面。"
+    ],
+    "angle": 16.787,
+    "offset": 0.43551,
+    "drive": 0.0,
+    "reprojected": 0.9164
+  },
+  {
+    "id": "v16",
+    "hash": "c9e8eed91cd6975b993719ac04f0427fb3d34d29067e073ec5e5fd23db387eef",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.324,
+          -0.988
+        ],
+        "offsetMm": 1.04,
+        "frameDiameterMm": 54.51,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 53,
+          "floor": 567,
+          "blankRows": [
+            403,
+            407
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.402,
+          "baseToSeamMm": 39.273,
+          "baseOffsetMm": -1.545,
+          "rim": null,
+          "frameCoveragePct": 98.245,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 66,
+          "floor": 567,
+          "blankRows": [
+            404,
+            407
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.28,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.545,
+          "rim": {
+            "deg": 17.948,
+            "measuredLength": 22.303,
+            "p90": 0.112,
+            "paperYAtScreenMm": 17.045,
+            "baseAxisPx": 315.121,
+            "relativeOffsetMm": 3.696
+          },
+          "frameCoveragePct": 97.845,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 57,
+          "floor": 568,
+          "blankRows": [
+            401,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.886,
+          "baseToSeamMm": 40,
+          "baseOffsetMm": -1.303,
+          "rim": null,
+          "frameCoveragePct": 98.041,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 65,
+          "floor": 568,
+          "blankRows": [
+            403,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.485,
+          "centerDeltaMm": -0.644,
+          "baseToSeamMm": 39.758,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 20.008,
+            "measuredLength": 23.03,
+            "p90": 0.111,
+            "paperYAtScreenMm": 24.22,
+            "baseAxisPx": 275.091,
+            "relativeOffsetMm": 1.953
+          },
+          "frameCoveragePct": 97.576,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [],
+      "advice": [
+        "右上格按底座中点估算，建议保持头部不动，将底座向右移约 15 像素，避免把后脑压薄。"
+      ]
+    }
+  },
+  {
+    "id": "v17",
+    "hash": "408295dd5a825e688dfee8c1162c1990e1f6ecc054d4b542159be51297282af3",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          0.007,
+          -0.683
+        ],
+        "offsetMm": 0.683,
+        "frameDiameterMm": 54.964,
+        "supportPct": 99.722
+      },
+      "views": {
+        "front": {
+          "top": 52,
+          "floor": 566,
+          "blankRows": [
+            402,
+            407
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": -0.523,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.788,
+          "rim": null,
+          "frameCoveragePct": 97.811,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 65,
+          "floor": 567,
+          "blankRows": [
+            403,
+            407
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.402,
+          "baseToSeamMm": 39.273,
+          "baseOffsetMm": -1.545,
+          "rim": {
+            "deg": 17.903,
+            "measuredLength": 23.273,
+            "p90": 0.11,
+            "paperYAtScreenMm": 17.395,
+            "baseAxisPx": 313.652,
+            "relativeOffsetMm": 4.403
+          },
+          "frameCoveragePct": 97.845,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 59,
+          "floor": 567,
+          "blankRows": [
+            400,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": -1.008,
+          "baseToSeamMm": 39.879,
+          "baseOffsetMm": -1.545,
+          "rim": null,
+          "frameCoveragePct": 97.76,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 68,
+          "floor": 568,
+          "blankRows": [
+            401,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.886,
+          "baseToSeamMm": 40,
+          "baseOffsetMm": -1.303,
+          "rim": {
+            "deg": 20.133,
+            "measuredLength": 26.909,
+            "p90": 0.112,
+            "paperYAtScreenMm": 25.454,
+            "baseAxisPx": 274.379,
+            "relativeOffsetMm": 3.014
+          },
+          "frameCoveragePct": 97.419,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [],
+      "advice": [
+        "右上格按底座中点估算，建议保持头部不动，将底座向右移约 18 像素，避免把后脑压薄。",
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 12 像素，避免把后脑压薄。"
+      ]
+    },
+    "suggestions": [
+      "生成原模需在屏幕处回收约 6.3 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。",
+      "优先核对朝左侧面。当前该方向的外轮廓重合约 87.1%。以同一角度检查遮挡、前后比例和顶部高度，勿单独拉伸画面。"
+    ],
+    "front_near_2mm": 0.8756356875581005,
+    "front_distance_p90": 2.2749,
+    "angle": 20.15,
+    "offset": 8.25055,
+    "drive": 6.30055,
+    "reprojected": 0.93332,
+    "outline": 0.92492,
+    "raw": 0.9459599999999999,
+    "thinnest": 1.44125,
+    "geometric": true
+  },
+  {
+    "id": "v18",
+    "hash": "da16c6650bf47a5c266e4a2e4e72e2536047ad2f9e61561f6eb7b6a8dfe03131",
+    "paper": {
+      "cellSize": 627,
+      "referenceSeamZ": 40.417,
+      "referenceScreen": 55.152,
+      "front": {
+        "centerMm": [
+          -0.046,
+          -0.809
+        ],
+        "offsetMm": 0.811,
+        "frameDiameterMm": 55.609,
+        "supportPct": 100
+      },
+      "views": {
+        "front": {
+          "top": 53,
+          "floor": 566,
+          "blankRows": [
+            403,
+            406
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.727,
+          "centerDeltaMm": -0.523,
+          "baseToSeamMm": 39.152,
+          "baseOffsetMm": -1.788,
+          "rim": null,
+          "frameCoveragePct": 97.93,
+          "maxLocalShortfallMm": 0
+        },
+        "left": {
+          "top": 65,
+          "floor": 566,
+          "blankRows": [
+            403,
+            407
+          ],
+          "fullGap": true,
+          "apparentGapMm": 0.97,
+          "centerDeltaMm": -0.402,
+          "baseToSeamMm": 39.03,
+          "baseOffsetMm": -1.788,
+          "rim": {
+            "deg": 18.74,
+            "measuredLength": 30.061,
+            "p90": 0.113,
+            "paperYAtScreenMm": 16.761,
+            "baseAxisPx": 313.576,
+            "relativeOffsetMm": 3.787
+          },
+          "frameCoveragePct": 97.463,
+          "maxLocalShortfallMm": 0
+        },
+        "back": {
+          "top": 59,
+          "floor": 567,
+          "blankRows": [
+            400,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": -1.008,
+          "baseToSeamMm": 39.879,
+          "baseOffsetMm": -1.545,
+          "rim": null,
+          "frameCoveragePct": 97.76,
+          "maxLocalShortfallMm": 0
+        },
+        "right": {
+          "top": 67,
+          "floor": 567,
+          "blankRows": [
+            400,
+            405
+          ],
+          "fullGap": true,
+          "apparentGapMm": 1.212,
+          "centerDeltaMm": -1.008,
+          "baseToSeamMm": 39.879,
+          "baseOffsetMm": -1.545,
+          "rim": {
+            "deg": 20.482,
+            "measuredLength": 30.061,
+            "p90": 0.133,
+            "paperYAtScreenMm": 26.341,
+            "baseAxisPx": 272.53,
+            "relativeOffsetMm": 3.453
+          },
+          "frameCoveragePct": 97.229,
+          "maxLocalShortfallMm": 0
+        }
+      },
+      "issues": [],
+      "advice": [
+        "右上格按底座中点估算，建议保持头部不动，将底座向右移约 16 像素，避免把后脑压薄。",
+        "右下格按底座中点估算，建议保持头部不动，将底座向左移约 14 像素，避免把后脑压薄。"
+      ]
+    },
+    "suggestions": [
+      "头套前片分件后出现脱离主体的部分。把顶饰、翻边或叶片的窄根放宽，与邻近主体自然连成一体。左右侧视同步补足根部，避免只靠一点相接。",
+      "生成原模需在屏幕处回收约 6.6 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。"
+    ],
+    "angle": 18.802,
+    "offset": 8.55848,
+    "drive": 6.60848,
+    "reprojected": 0.93454
+  }
+]

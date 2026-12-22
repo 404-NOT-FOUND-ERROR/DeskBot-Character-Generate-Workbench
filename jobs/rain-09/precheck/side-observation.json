@@ -1,0 +1,13 @@
+{
+  "view": {
+    "left": {
+      "detected": false
+    },
+    "right": {
+      "detected": false
+    }
+  },
+  "estimate_y_mm": null,
+  "advisory_only": true,
+  "basis": "以衣身投影中轴和桌面为基准，量取侧图露出的深色玻璃条。测不到时返回未知。偏差包括投影误差，不能当作打印公差。"
+}

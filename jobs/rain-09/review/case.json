@@ -1,0 +1,333 @@
+{
+  "case": "rain-09",
+  "tag": "v17",
+  "plate": "rain-09-A1mini.zip",
+  "movie": true,
+  "hash": "408295dd5a825e688dfee8c1162c1990e1f6ecc054d4b542159be51297282af3",
+  "preliminary_measurements_reproduced": true,
+  "physical_verified": false,
+  "magnet_measured": false,
+  "geometry_validated": true,
+  "projection_validated": true,
+  "plate_recheck": true,
+  "source": {
+    "inputs": [
+      "drawing/07/v16/sheet.png",
+      "drawing/07/v15/sheet.png",
+      "drawing/07/plates/original.png"
+    ],
+    "method": "ImageGen built-in, standard image references; dedicated mask channel unavailable",
+    "nativeMask": false,
+    "postEdited": false
+  },
+  "trialCount": 18,
+  "rawPlane": {
+    "center_y_offset_mm": 8.25055,
+    "samples": 13364,
+    "mad_mm": 0.02982,
+    "tilt_fit_deg": 20.15,
+    "drive_mm": 6.30055,
+    "definition": "正面深度图中真实屏幕中央 61% 半径内，生成面到目标玻璃沿 Y 的距离中位数。"
+  },
+  "grams": 141.21,
+  "seconds": 18926,
+  "head": 78.911,
+  "finalist": [
+    {
+      "id": "v11",
+      "front_near_2mm": 0.8279255498141737,
+      "front_distance_p90": 3.5959,
+      "angle": 21.16,
+      "drive": 1.48287,
+      "outline": 0.93005
+    },
+    {
+      "id": "v12",
+      "front_near_2mm": 0.8967213114754098,
+      "front_distance_p90": 2.0466,
+      "angle": 14.511,
+      "drive": 2.88912,
+      "outline": 0.93156
+    },
+    {
+      "id": "v17",
+      "front_near_2mm": 0.8756356875581005,
+      "front_distance_p90": 2.2749,
+      "angle": 20.15,
+      "drive": 6.30055,
+      "outline": 0.92492
+    }
+  ],
+  "comparison": {
+    "one": {
+      "silhouette": {
+        "front": 0.96209,
+        "left": 0.83131,
+        "back": 0.94651,
+        "right": 0.80238
+      },
+      "mean": 0.88557,
+      "worst": 0.80238,
+      "including_holes": {
+        "front": 0.96209,
+        "left": 0.83131,
+        "back": 0.94651,
+        "right": 0.80238
+      }
+    },
+    "four": {
+      "silhouette": {
+        "front": 0.96631,
+        "left": 0.90765,
+        "back": 0.96146,
+        "right": 0.89787
+      },
+      "mean": 0.93332,
+      "worst": 0.89787,
+      "including_holes": {
+        "front": 0.96631,
+        "left": 0.90765,
+        "back": 0.96146,
+        "right": 0.89787
+      }
+    }
+  },
+  "fidelity": {
+    "target_to_assembly": {
+      "silhouette": {
+        "front": 0.97266,
+        "left": 0.89957,
+        "back": 0.95649,
+        "right": 0.87096
+      },
+      "mean": 0.92492,
+      "worst": 0.87096,
+      "including_holes": {
+        "front": 0.97266,
+        "left": 0.89957,
+        "back": 0.95649,
+        "right": 0.87096
+      }
+    },
+    "raw_to_assembly": {
+      "front": {
+        "iou": 0.9853,
+        "added_mm2": 0.375,
+        "removed_mm2": 160.4375,
+        "median_depth_change_mm": 1.609919548034668,
+        "p90_depth_change_mm": 8.53647518157959,
+        "within_1mm": 0.42671421530254267,
+        "within_2mm": 0.5538430315154678,
+        "pixels_compared": 172455
+      },
+      "left": {
+        "iou": 0.90662,
+        "added_mm2": 54.375,
+        "removed_mm2": 790.125,
+        "median_depth_change_mm": 0.0188751220703125,
+        "p90_depth_change_mm": 0.963967502117157,
+        "within_1mm": 0.9028614113450311,
+        "within_2mm": 0.9442200100614357,
+        "pixels_compared": 131194
+      },
+      "back": {
+        "iou": 0.9853,
+        "added_mm2": 0.375,
+        "removed_mm2": 160.4375,
+        "median_depth_change_mm": 0.021375656127929688,
+        "p90_depth_change_mm": 20.21361541748047,
+        "within_1mm": 0.8260589719057145,
+        "within_2mm": 0.8397784929401872,
+        "pixels_compared": 172455
+      },
+      "right": {
+        "iou": 0.90662,
+        "added_mm2": 54.375,
+        "removed_mm2": 790.125,
+        "median_depth_change_mm": 0.018495559692382812,
+        "p90_depth_change_mm": 0.9489504098892212,
+        "within_1mm": 0.9038980441178712,
+        "within_2mm": 0.9443114776590393,
+        "pixels_compared": 131194
+      }
+    },
+    "raw_to_assembly_avg": 0.9459599999999999,
+    "passed": true,
+    "definition": "固定相机、同一物理尺度。剪影填洞。共同可见像素的首交点包含屏幕与真实内核。"
+  },
+  "stats": {
+    "objects": 18,
+    "vertices": 465461,
+    "error": 0.0
+  },
+  "magnets": {
+    "algorithm": "inner-xz-v2",
+    "points": [
+      [
+        7.59,
+        11.61
+      ],
+      [
+        15.07,
+        18.94
+      ]
+    ],
+    "count": 2,
+    "variant": 55,
+    "side": "body_front",
+    "mount": "沿 +Y 从衣身内侧压入盲孔并固持，外观面连续",
+    "meaning": "坐标只用于制造。安装后在各自设备上测量三轴磁场，确认后登记。",
+    "separation_prior_pairs_xz_mm": 9.372,
+    "compared_sets": 16
+  },
+  "board": 55.72297082309806,
+  "dims": [
+    108.212,
+    98.65,
+    127.841
+  ],
+  "wall": 1.44125,
+  "field": "s17-7061aa15f862f9f6",
+  "gap": 1.6475,
+  "cone": 53.143,
+  "renderHash": "7ecab8a5dc520b85ae6788c741c7061dbf47f49fafada632d13156e73a1fdb26",
+  "packageHash": "34cc123f7fd9e92251ac0fb6eb170ab868d556c271ecaa182101020144626588",
+  "digitalOnly": true,
+  "nearest": {
+    "front": {
+      "n": 128011,
+      "median_mm": 0.2746,
+      "p90_mm": 2.2749,
+      "p95_mm": 3.4495,
+      "max_mm": 14.2282,
+      "within_1mm": 90256,
+      "within_2mm": 112091,
+      "within_4mm": 123101,
+      "head": {
+        "n": 75939,
+        "median_mm": 0.9763,
+        "p90_mm": 3.1341,
+        "p95_mm": 4.7406,
+        "max_mm": 14.2282,
+        "within_1mm": 38569,
+        "within_2mm": 60019,
+        "within_4mm": 71029
+      },
+      "body": {
+        "n": 52072,
+        "median_mm": 0.0107,
+        "p90_mm": 0.0375,
+        "p95_mm": 0.0906,
+        "max_mm": 1.4456,
+        "within_1mm": 51687,
+        "within_2mm": 52072,
+        "within_4mm": 52072
+      },
+      "over4_z_mm_q10_50_90": [
+        91.62,
+        100.12,
+        104.38
+      ]
+    },
+    "left": {
+      "n": 130554,
+      "median_mm": 0.0128,
+      "p90_mm": 0.5699,
+      "p95_mm": 1.0337,
+      "max_mm": 3.9347,
+      "within_1mm": 123714,
+      "within_2mm": 129028,
+      "within_4mm": 130554,
+      "head": {
+        "n": 80321,
+        "median_mm": 0.017,
+        "p90_mm": 0.88,
+        "p95_mm": 1.3931,
+        "max_mm": 3.9347,
+        "within_1mm": 73533,
+        "within_2mm": 78795,
+        "within_4mm": 80321
+      },
+      "body": {
+        "n": 50233,
+        "median_mm": 0.0102,
+        "p90_mm": 0.043,
+        "p95_mm": 0.0814,
+        "max_mm": 1.092,
+        "within_1mm": 50181,
+        "within_2mm": 50233,
+        "within_4mm": 50233
+      }
+    },
+    "back": {
+      "n": 153848,
+      "median_mm": 0.0115,
+      "p90_mm": 0.2223,
+      "p95_mm": 1.4871,
+      "max_mm": 29.1305,
+      "within_1mm": 144864,
+      "within_2mm": 146697,
+      "within_4mm": 147710,
+      "head": {
+        "n": 106210,
+        "median_mm": 0.0118,
+        "p90_mm": 0.4007,
+        "p95_mm": 4.9279,
+        "max_mm": 29.1305,
+        "within_1mm": 98325,
+        "within_2mm": 99766,
+        "within_4mm": 100602
+      },
+      "body": {
+        "n": 47638,
+        "median_mm": 0.0109,
+        "p90_mm": 0.0992,
+        "p95_mm": 0.3303,
+        "max_mm": 12.4324,
+        "within_1mm": 46539,
+        "within_2mm": 46931,
+        "within_4mm": 47108
+      },
+      "over4_z_mm_q10_50_90": [
+        47.12,
+        76.38,
+        86.12
+      ]
+    },
+    "right": {
+      "n": 130554,
+      "median_mm": 0.0126,
+      "p90_mm": 0.5658,
+      "p95_mm": 1.0206,
+      "max_mm": 4.0809,
+      "within_1mm": 123840,
+      "within_2mm": 129112,
+      "within_4mm": 130549,
+      "head": {
+        "n": 80321,
+        "median_mm": 0.0169,
+        "p90_mm": 0.8723,
+        "p95_mm": 1.3859,
+        "max_mm": 4.0809,
+        "within_1mm": 73649,
+        "within_2mm": 78879,
+        "within_4mm": 80316
+      },
+      "body": {
+        "n": 50233,
+        "median_mm": 0.0098,
+        "p90_mm": 0.0388,
+        "p95_mm": 0.0829,
+        "max_mm": 1.0706,
+        "within_1mm": 50191,
+        "within_2mm": 50233,
+        "within_4mm": 50233
+      },
+      "over4_z_mm_q10_50_90": [
+        72.47,
+        72.88,
+        73.03
+      ]
+    }
+  }
+}
