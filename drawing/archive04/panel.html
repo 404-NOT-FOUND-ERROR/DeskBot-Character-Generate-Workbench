@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S17 · 二维意向工坊</title>
+<style>
+:root{--ink:#153c36;--sub:#4f6862;--bord:#dce5df;--paper:#f4f5ef;--dark:#12483d;--warn:#975923;--soft:#f9efd9;--mint:#dff0e6;--key:#087360}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}header{background:#113e37;color:#fffefa}h1,h2,p{margin:0}h1{font-size:clamp(24px,2.3vw,33px);letter-spacing:-.035em}h2{font-size:18px}b{font-weight:600}.bar,main{width:min(1490px,95%);margin:auto}.bar,.row,.between,.btns{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.bar,.between{justify-content:space-between}.bar{padding:12px 0}.bar b{letter-spacing:.05em}.bar span{color:#c0dbce;font-size:13px}main{padding:22px 0 35px}.title{margin-bottom:15px}.small,small{font-size:13px;color:var(--sub)}button,.file,a.button{font:inherit;text-decoration:none;border:1px solid #cad7cf;background:#fff;color:var(--ink);border-radius:9px;padding:7px 13px;cursor:pointer;line-height:1.5;font-size:14px;display:inline-block}button:hover,.file:hover,a.button:hover{border-color:#54907b}button:disabled{cursor:default;opacity:.46}.primary,button[aria-pressed=true],button[aria-selected=true],.file.primary{background:var(--ink);border-color:var(--ink);color:white}.file input{display:none}button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #dd922c;outline-offset:2px}.work{display:grid;grid-template-columns:minmax(0,1fr) 334px;align-items:start;gap:16px}.board,.panel{background:white;border:1px solid var(--bord);border-radius:17px;overflow:hidden}.panel{padding:19px}.panel>*+*{margin-top:13px}.panel details{font-size:13px;color:var(--sub)}summary{cursor:pointer;color:var(--dark);font-weight:600}.panel .row>*{flex-grow:1}.panel textarea{width:100%;padding:10px 12px;resize:vertical;font:14px/1.6 inherit;font-family:inherit;font-size:14px;line-height:1.6;color:var(--ink);background:#f7f9f6;border:1px solid #c3d1c8;border-radius:8px;display:block;margin-top:6px}.btns{gap:5px}.stage{position:relative;width:100%;aspect-ratio:2;overflow:hidden;background:#fff}.stage img,.stage svg,.stage canvas{position:absolute;left:0;top:0;display:block;width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none}.stage canvas{pointer-events:auto}.stage canvas.draw{cursor:crosshair;touch-action:none}.cap{padding:13px 16px;border-bottom:1px solid var(--bord)}.tools{padding:13px 16px;border-top:1px solid var(--bord)}.legend{display:flex;flex-wrap:wrap;gap:13px;font-size:13px;color:var(--sub);align-items:center}.legend span:before{content:'';display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--sw);margin-right:5px}.remark{background:var(--soft);border-radius:10px;padding:12px 14px;color:#704515;font-size:14px}.block{width:100%}input{accent-color:var(--key)}input[type=range]{width:100%;margin:0}input[type=color]{height:30px;width:44px;padding:1px;background:none;border:0}.section{margin-top:16px}.section .small{margin-top:6px}.note{background:#e9f3ed;border-radius:12px;padding:15px 17px;margin-top:16px}.subhead{color:var(--key);font-size:12px;letter-spacing:.08em;font-weight:700}.mono,td,output{font-variant-numeric:tabular-nums}table{border-collapse:collapse;width:100%;font-size:13px}td,th{text-align:left;padding:8px 0;border-bottom:1px solid var(--bord)}td:last-child,th:last-child{text-align:right}td:last-child{font-weight:600}.reason{padding-top:8px;line-height:1.7;color:var(--warn);font-size:13px}label{cursor:pointer}.range{display:block;font-size:13px;margin-top:7px}output{color:var(--key)}.between div+div{max-width:100%}#msg{min-height:22px;font-size:13px;overflow-wrap:anywhere;color:var(--key);margin-top:12px}a{color:var(--key);text-underline-offset:4px}.sep{border-top:1px solid var(--bord);padding-top:12px}#fullprompt{font-size:12px}.end{color:var(--sub);font-size:13px;margin-top:18px}.crop{display:grid;grid-template-columns:1fr 1fr;gap:5px}.crop>div{aspect-ratio:2.9;background:white;overflow:hidden;position:relative}.crop img{position:absolute;top:-188%;width:200%;max-width:none}.crop>div:last-child img{left:-100%}#compare{margin-top:16px}#detail{padding:12px 16px}.flag{background:var(--soft);padding:2px 9px;border-radius:6px;font-size:12px;color:var(--warn)}[hidden]{display:none!important}
+@media(max-width:1020px){.work{grid-template-columns:1fr}.panel{padding:16px}.panel textarea{min-height:100px}.stage{max-height:none}}
+@media(max-width:600px){.bar span{font-size:11px}.bar{padding:9px 0}.work{gap:12px}.panel{padding:14px}.cap,.tools{padding:11px}.btns{gap:4px}button,.file,a.button{font-size:13px;padding:7px 10px}.btns button{min-height:39px}.legend{font-size:12px;gap:9px}.title{gap:13px}.bar,main{width:94%}main{padding-top:14px}}
+</style></head>
+<body><header><div class="bar"><b>S17　/　二维意向工坊</b><span>本机运行　·　不联网　·　仅限二维</span></div></header>
+<main>
+<div class="between title"><div><span class="subhead" id="sub">RAIN　/　04</span><h1 id="headline">听雨 · 荷叶小蛙</h1></div>
+<nav class="btns" aria-label="步骤"><button data-step="base">01　看约束</button><button data-step="sketch">02　画底图</button><button data-step="check">03　检查原稿</button></nav></div>
+<div class="work">
+<div>
+<div class="board">
+<div class="between cap"><b id="artName">ImageGen 首次返回</b><div class="btns" id="inspectButtons"><button id="raw">原图</button><button id="trace">叠加内核</button><button id="blank">黑屏预览</button></div>
+<div class="btns" id="modes" hidden><button data-layer="base">内核</button><button data-layer="edge">轮廓</button><button data-layer="protect">保护区</button><button data-layer="ignore">忽略区</button></div>
+<div class="btns" id="pens" hidden><button id="draw">涂鸦</button><input id="color" type="color" aria-label="笔刷颜色" value="#6eb59a"><select aria-label="笔刷粗细" id="thick"><option value="1">细</option><option selected value="4">中</option><option value="10">粗</option></select><button id="undo">撤销</button><button id="redo">恢复</button></div></div>
+<div class="stage" id="sheet"><div id="paper"></div><img id="concept" alt="二维原稿，左正面、右侧面" hidden><div id="outline"></div><canvas width="1824" height="912" id="ink" aria-label="在底图上自由画轮廓" hidden></canvas></div>
+<div class="between tools"><div class="legend" id="key"><span style="--sw:#087477">原内核</span><span style="--sw:#dd712b">玻璃和双麦</span><span style="--sw:#7967ce">颈缝</span><span style="--sw:#4564a2">轴与桌面</span></div>
+<small id="caption"></small></div></div>
+<div id="compare" class="board"><div id="detail"><b>看底部的交叠方向</b><p class="small" id="cross">正面和侧面的两片叶子几乎按同样的方向交叉。需要确认转过 90° 后看见的花瓣关系。</p></div><div class="crop"><div><img alt="正面下半部"></div><div><img alt="侧面下半部"></div></div></div>
+<div id="reason" class="note"></div>
+</div>
+<aside>
+<section class="panel" id="explain" hidden>
+<h2>固定位置，放开造型</h2>
+<p class="small">沿用 S17 的二维投影。每格对应 152 mm，桌面距顶边 139 mm，转轴在格宽中点。正侧面共用标尺。</p>
+<div id="layerNote" class="remark"></div>
+<p class="small">双麦和玻璃锁定在底图坐标里。画图模型仍可能改变位置。颈缝用设计预留带标示，未验证运动间隙。</p>
+<button class="block" id="layerSave">导出当前图层 PNG</button>
+<button class="primary block" data-go="sketch">下一步　画底图 →</button>
+</section>
+<section class="panel" id="draft" hidden>
+<div class="between"><h2>角色愿望</h2><button id="new">另起一套</button></div>
+<textarea id="wish" rows="5" aria-label="输入角色愿望" placeholder="用自己的话写愿望、颜色、造型和姿态。"></textarea>
+<p class="small">换角色只改这段话即可。涂鸦和调整外形均可跳过。已经输入的文字不会自动发送。</p>
+<details><summary>调整外形余量</summary><div id="sliders"></div><button id="reset">恢复默认轮廓</button></details>
+<div class="row"><button id="download" class="primary">保存底图 PNG</button><button id="copy">复制提示词</button></div>
+<details><summary>完整提示词</summary><textarea id="fullprompt" rows="7" readonly aria-label="实际画图提示"></textarea><button id="saveText">保存文本</button></details>
+<p class="small">把底图和提示词一起交给图像模型。拿到 2:1 原稿后回到这里检查。未使用专用 ControlNet 通道。</p>
+<div class="row"><button id="saveDraft">保存草稿</button><button id="loadDraft">载入草稿</button></div>
+<input type="file" accept=".json" hidden id="loadFile">
+<button class="block" data-go="check">检查意向图 →</button>
+</section>
+<section class="panel" id="checks">
+<div class="between"><h2>图上估算</h2><span class="flag" id="verdict">待检查</span></div>
+<div id="numbers"></div>
+<div class="row"><button id="import" class="primary">导入双联原图</button><button id="example">看听雨原稿</button></div>
+<input type="file" id="pick" accept="image/png,image/jpeg,image/webp" hidden>
+<button id="saveReport" class="block">保存检查记录</button>
+<p class="small">检查只看屏幕边缘、双麦标记、颈缝、落地和侧边。偏移量依赖整张图的留白，不能作为加工公差。黑屏预览不修改文件。</p>
+<div class="row sep"><button id="reference">看实际输入</button><button data-go="sketch">编辑底图</button></div>
+</section>
+<div id="msg" role="status" aria-live="polite"></div>
+</aside></div>
+<footer class="between end"><span>此页没有三维生成、上传或打印功能。关闭前可保存草稿。</span><span>正面　/　朝右侧面</span></footer>
+</main>
+<script>
+/*FUNCTIONS*/
+/*MEASURE*/
+const data=/*DATA*/{},exampleWish=/*WISH*/"",examplePicture=/*EXAMPLE*/"";
+const $=s=>document.getElementById(s), all=s=>[...document.querySelectorAll(s)];
+const custom={width:[41,37,52,'正面头部半宽'],back:[37,32,52,'后脑距转轴'],base:[34,29,50,'正面底部半宽'],front:[32,28,46,'侧面底部半宽']};
+const layerInfo={
+ base:['原件投影','直接使用现成的二维原件外沿。外壳可以长出这条线，屏幕边缘和麦孔保持在原位。'],
+ edge:['轮廓线','提供两格同尺度的外形草图。决定体量，不规定发饰、五官、脚或裙摆。轮廓随外形余量改变。'],
+ protect:['拟保护区域','黑色标出玻璃与窄边、侧面玻璃线和颈缝，白色是候选绘制区。它仅供定位，接入局部重绘前需适配工具的黑白语义。'],
+ ignore:['不评分的屏幕中心','黑色中心完全不读。只保留靠近玻璃边缘的搜索带，用来定位边框。表情和亮度不作为角色质量评分。']
+};
+const state={step:'check',mode:'base',lines:[],redo:[],paint:false,settings:{},look:'raw',kind:'example',picture:examplePicture,report:null};
+const msg=t=>$('msg').textContent=t;
+const press=(e,b)=>e.setAttribute('aria-pressed',String(b));
+const set=(id,v)=>{$(id).hidden=!v};
+function paper(mode,original=false){return createPlate(data,original?{}:state.settings,original?[]:state.lines,mode)}
+function update(){
+ const m=state.step,check=m==='check',sk=m==='sketch',base=m==='base',ref=m==='ref';
+ const example=state.kind==='example';
+ for(const button of all('[data-step]'))press(button,button.dataset.step===(ref?'check':m));
+ for(const button of all('[data-layer]'))press(button,button.dataset.layer===state.mode);
+ set('explain',base);set('checks',check||ref);set('draft',sk);set('inspectButtons',check||ref);set('pens',sk);set('modes',base);
+ const pending=check&&state.kind==='pending';
+ set('paper',!check||pending);set('concept',check&&!pending);set('ink',sk&&state.paint);set('key',check&&!pending&&state.look==='trace');
+ set('compare',check&&!pending);
+ if(pending)set('inspectButtons',false);
+ $('sub').textContent=sk?'S17　/　通用底图':base?'S17　/　约束图层':example?'RAIN　/　04':'S17　/　自选图稿';
+ $('headline').textContent=sk?'把愿望画在底图上':base?'先定下内核的位置':example?'听雨 · 荷叶小蛙':'意向图复核';
+ $('artName').textContent=base?layerInfo[state.mode][0]:sk?'双联底图':ref?'听雨实际输入 · 未加涂鸦':example?'ImageGen 首次返回':'导入的原图';
+ $('caption').textContent=check?'正面与侧面按整张画幅对齐':sk?'涂鸦会避开玻璃、麦孔和颈缝':ref?'画图时只附了这一张参考图':'左格正面，右格朝右';
+ $('layerNote').textContent=layerInfo[state.mode][1];
+ $('cross').textContent=example?'正面和侧面的两片叶子几乎按同样的方向交叉。需要确认转过 90° 后看见的花瓣关系。':'核对相同装饰到了侧面是否应有缩短、遮挡或位置变化。';
+ $('detail').firstElementChild.textContent=example?'看底部的交叠方向':'正面和侧面局部';
+ $('reason').textContent=base?'起稿只用通用色块图和角色描述。线稿、保护区和忽略区便于核对，各自有独立用途。':sk?'画笔只在纸上标记造型意向。麦孔和玻璃优先显示。画笔笔画不自动复制到另一侧，以免把一个视角误当成另一个视角。':ref?'这张色块底图由二维曲线绘制。实际提示词可在编辑底图时查看，初始为听雨示例。':'只看外壳的形体关系。屏幕内容不计分，暗点只代表图上位置。背面、避让、声音与装配都尚未验证。';
+ $('paper').innerHTML=check&&!pending?'':paper(base?state.mode:'guide',ref);
+ if(pending){$('artName').textContent='当前底图 · 等待原稿';$('caption').textContent='请导入双联图或查看听雨原稿'}
+ $('outline').innerHTML='';
+ if(check&&state.look==='trace')$('outline').innerHTML=paper('overlay');
+ if(check&&state.look==='blank'&&state.report?.ring){
+  const t=state.report.ring;
+  $('outline').innerHTML='<svg viewBox="0 0 304 152"><ellipse cx="'+(76+t.cx)+'" cy="'+(139-t.z)+'" rx="'+(t.diameter/2-.45)+'" ry="'+((t.diameter/2-.45)*Math.cos(data.a.tilt*Math.PI/180))+'" fill="#101b22"/></svg>';
+ }
+ $('blank').disabled=!state.report?.ring;
+ $('ink').classList.toggle('draw',state.paint);
+ $('undo').disabled=!state.lines.length;$('redo').disabled=!state.redo.length;
+ press($('draw'),state.paint);
+ for(const [name,look] of [['raw','raw'],['trace','trace'],['blank','blank']])press($(name),check&&state.look===look);
+ $('reference').textContent=ref?'返回成图':'看实际输入';
+ $('reference').hidden=!example;
+ $('fullprompt').value=makeBrief($('wish').value);
+ $('copy').disabled=$('saveText').disabled=!$('wish').value.trim();
+}
+function step(value){state.step=value;msg('');update()}
+function show(report){
+ const n=(v,s='')=>v==null?'未确定':v.toFixed(1)+s;
+ const v=report,sorted=v.mics.slice().sort((a,b)=>(a?.x??0)-(b?.x??0));
+ const row=(l,t,val)=>'<tr><td>'+l+'</td><td>'+t+'</td><td>'+val+'</td></tr>';
+ $('numbers').innerHTML='<table><thead><tr><th>单位 mm</th><th>基准</th><th>图上</th></tr></thead><tbody>'+
+ row('屏幕宽度','55.15',n(v.ring?.diameter))+row('屏心偏移','0',n(v.ring?.offset))+
+ row('两处麦孔偏移','0',sorted.map(t=>n(t?.delta)).join(' / '))+
+ row('侧面玻璃倾角','20°',n(v.side?.angle,'°'))+
+ row('颈缝距桌面¹','40.4',n(v.bodyByGlass))+
+ row('两格落地高度','0',v.lower.map(t=>n(t.floor)).join(' / '))+
+ '</tbody></table><div class="reason">'+(v.remarks.join(' · ')||'请继续核对相邻视角的造型关系。')+'</div><p class="small">¹ 正面按玻璃直径反算，其他读数按固定画幅。</p>';
+ $('verdict').textContent=v.remarks.length?'建议修图':'待目视复核';
+ $('saveReport').disabled=false
+}
+let ticket=0;
+async function openImage(src,kind){
+ const id=++ticket;
+ try{
+  const im=new Image();im.src=src;await im.decode();
+  if(id!==ticket)return;
+  const w=im.naturalWidth,h=im.naturalHeight;
+  if(w*h>18000000||Math.abs(w-2*h)>2||h<400)throw Error('请选用 2:1、每格至少 400 像素、全图不超过 1800 万像素的正侧双联图。');
+  const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.drawImage(im,0,0);
+  const report=inspectSheet(x.getImageData(0,0,w,h).data,w,h,data.a);
+  state.report=report;state.kind=kind;state.picture=src;state.look='raw';
+  $('concept').src=src;all('.crop img').forEach(el=>el.src=src);
+  show(report);step('check');
+ }catch(e){if(id===ticket)msg(e.message||'未能读取文件。')}
+}
+function download(value,name){
+ const url=URL.createObjectURL(value),link=document.createElement('a');link.href=url;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(url),4000)
+}
+async function png(mode){
+ const url=URL.createObjectURL(new Blob([paper(mode)],{type:'image/svg+xml;charset=utf-8'}));
+ try{
+  const im=new Image();im.src=url;await im.decode();
+  const c=document.createElement('canvas');c.width=1824;c.height=912;
+  c.getContext('2d').drawImage(im,0,0,1824,912);
+  const file=await new Promise(done=>c.toBlob(done,'image/png'));if(!file)throw Error();
+  download(file,'S17-'+mode+'.png');msg('已准备 1824 × 912 PNG');
+ }catch{msg('底图转换失败，请使用本地现代浏览器打开。')}finally{URL.revokeObjectURL(url)}
+}
+const saveJson=(obj,name)=>download(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}),name);
+const area=$('ink');
+let pen=null;
+function xy(e){const b=area.getBoundingClientRect();return [Math.round((e.clientX-b.left)/b.width*3040)/10,Math.round((e.clientY-b.top)/b.height*1520)/10]}
+function refreshPaint(){$('paper').innerHTML=paper('guide')}
+area.onpointerdown=e=>{
+ if(pen||!state.paint||e.button!==0||state.lines.length>=500)return;
+ pen={points:[xy(e)],color:$('color').value,size:Number($('thick').value)};
+ state.lines.push(pen);state.redo=[];area.setPointerCapture(e.pointerId);refreshPaint();
+};
+area.onpointermove=e=>{if(!pen||!area.hasPointerCapture(e.pointerId))return;const q=xy(e);if(q[0]<0||q[0]>304||q[1]<0||q[1]>152)return;pen.points.push(q);refreshPaint()};
+area.onpointerup=area.onpointercancel=area.onlostpointercapture=()=>{if(pen){pen=null;update()}};
+for(const b of all('[data-step]'))b.onclick=()=>step(b.dataset.step);
+for(const b of all('[data-go]'))b.onclick=()=>step(b.dataset.go);
+for(const b of all('[data-layer]'))b.onclick=()=>{state.mode=b.dataset.layer;update()};
+for(const [b,look] of [['raw','raw'],['trace','trace'],['blank','blank']])$(b).onclick=()=>{state.look=look;step('check')};
+$('reference').onclick=()=>step(state.step==='ref'?'check':'ref');
+$('draw').onclick=()=>{state.paint=!state.paint;update()};
+$('undo').onclick=()=>{if(state.lines.length)state.redo.push(state.lines.pop());update()};
+$('redo').onclick=()=>{if(state.redo.length)state.lines.push(state.redo.pop());update()};
+function sliders(){
+ $('sliders').innerHTML='';
+ for(const [key,[def,min,max,label]] of Object.entries(custom)){
+  const v=state.settings[key]??def,lab=document.createElement('label');lab.className='range';
+  lab.innerHTML='<span class="between"><span>'+label+'</span><output>'+v+' mm</output></span><input type="range" min="'+min+'" max="'+max+'" value="'+v+'">';
+  lab.querySelector('input').oninput=e=>{state.settings[key]=Number(e.target.value);lab.querySelector('output').textContent=state.settings[key]+' mm';refreshPaint()};
+  $('sliders').append(lab);
+ }
+}
+$('reset').onclick=()=>{state.settings={};sliders();update()};
+$('wish').oninput=()=>{$('fullprompt').value=makeBrief($('wish').value);$('copy').disabled=$('saveText').disabled=!$('wish').value.trim()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('fullprompt').value);msg('已复制完整提示词。')}catch{$('fullprompt').closest('details').open=true;$('fullprompt').select();msg('提示词已选中，可按 Ctrl + C。')}};
+$('download').onclick=()=>png('guide');$('layerSave').onclick=()=>png(state.mode);
+$('saveText').onclick=()=>download(new Blob([$('fullprompt').value],{type:'text/plain;charset=utf-8'}),'S17-prompt.txt');
+$('saveDraft').onclick=()=>saveJson({format:'S17-paper-1',settings:state.settings,lines:state.lines,wish:$('wish').value},'S17-paper.json');
+$('loadDraft').onclick=()=>$('loadFile').click();
+$('loadFile').onchange=async e=>{
+ try{
+  const f=e.target.files[0];if(!f)return;if(f.size>5000000)throw Error();
+  const v=JSON.parse(await f.text());
+  if(v.format!=='S17-paper-1'||typeof v.wish!=='string'||!Array.isArray(v.lines)||v.lines.length>500)throw Error();
+  for(const [k,val] of Object.entries(v.settings))if(!Object.hasOwn(custom,k)||!Number.isFinite(val)||val<custom[k][1]||val>custom[k][2])throw Error();
+  for(const p of v.lines)if(!Array.isArray(p.points)||!p.points.every(q=>Array.isArray(q)&&q.length===2&&q.every(Number.isFinite))||typeof p.color!=='string'||!/^#[0-9a-f]{6}$/i.test(p.color)||!Number.isFinite(p.size)||p.size<.4||p.size>22)throw Error();
+  state.lines=v.lines;state.redo=[];state.settings=v.settings;$('wish').value=v.wish;sliders();update();msg('已载入草稿。');
+ }catch{msg('无法载入，请选择本页保存的草稿。')}finally{e.target.value=''}
+};
+$('new').onclick=()=>{
+ if((state.lines.length||($('wish').value!==exampleWish&&$('wish').value.trim()))&&!confirm('新愿望会清空当前编辑区。尚未保存的笔画和文字会丢失，继续吗？'))return;
+ ticket++;state.kind='pending';state.picture='';state.report=null;state.look='raw';
+ $('saveReport').disabled=true;$('numbers').textContent='在此导入图像模型返回的 2:1 正侧双联图。';$('verdict').textContent='待导入';
+ state.settings={};state.lines=[];state.redo=[];$('wish').value='';sliders();update();$('wish').focus();
+};
+$('import').onclick=()=>$('pick').click();
+$('pick').onchange=e=>{
+ const f=e.target.files[0];if(!f)return;e.target.value='';
+ if(f.size>24000000||!['image/png','image/jpeg','image/webp'].includes(f.type)){msg('请选择不超过 24 MB 的 PNG、JPEG 或 WebP。');return}
+ const r=new FileReader();r.onload=()=>openImage(r.result,'own');r.readAsDataURL(f);
+};
+$('example').onclick=()=>openImage(examplePicture,'example');
+$('saveReport').onclick=()=>saveJson({scope:'固定画幅二维检查，单位 mm。未验证装配。',source:state.kind,...state.report},'S17-check.json');
+const initialWish=/*PREFILL*/null;
+$('wish').value=initialWish??exampleWish;$('saveReport').disabled=true;sliders();
+if(examplePicture&&initialWish===null){$('concept').src=examplePicture;update();openImage(examplePicture,'example')}else{
+ state.kind='pending';state.picture='';$('verdict').textContent='待导入';$('numbers').textContent='在此导入图像模型返回的 2:1 正侧双联图。';step('sketch')
+}
+</script>
+</body></html>

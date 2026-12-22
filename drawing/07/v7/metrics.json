@@ -1,0 +1,95 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      0.093,
+      -0.049
+    ],
+    "offsetMm": 0.105,
+    "frameDiameterMm": 55.806,
+    "supportPct": 100
+  },
+  "views": {
+    "front": {
+      "top": 65,
+      "floor": 569,
+      "blankRows": [
+        406,
+        410
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": 0.326,
+      "baseToSeamMm": 39.03,
+      "baseOffsetMm": -1.061,
+      "rim": null,
+      "frameCoveragePct": 98.835,
+      "maxLocalShortfallMm": 0
+    },
+    "left": {
+      "top": 77,
+      "floor": 569,
+      "blankRows": [
+        406,
+        409
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": 0.205,
+      "baseToSeamMm": 39.152,
+      "baseOffsetMm": -1.061,
+      "rim": {
+        "deg": 20.97,
+        "measuredLength": 29.576,
+        "p90": 0.151,
+        "paperYAtScreenMm": 12.756,
+        "baseAxisPx": 289.773,
+        "relativeOffsetMm": 5.552
+      },
+      "frameCoveragePct": 98.55,
+      "maxLocalShortfallMm": 0
+    },
+    "back": {
+      "top": 70,
+      "floor": 569,
+      "blankRows": [
+        402,
+        406
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": -0.644,
+      "baseToSeamMm": 40,
+      "baseOffsetMm": -1.061,
+      "rim": null,
+      "frameCoveragePct": 98.598,
+      "maxLocalShortfallMm": 0
+    },
+    "right": {
+      "top": 71,
+      "floor": 569,
+      "blankRows": [
+        403,
+        406
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.523,
+      "baseToSeamMm": 39.879,
+      "baseOffsetMm": -1.061,
+      "rim": {
+        "deg": 20.097,
+        "measuredLength": 23.515,
+        "p90": 0.127,
+        "paperYAtScreenMm": 24.087,
+        "baseAxisPx": 292.909,
+        "relativeOffsetMm": 6.14
+      },
+      "frameCoveragePct": 98.264,
+      "maxLocalShortfallMm": 0
+    }
+  },
+  "issues": []
+}

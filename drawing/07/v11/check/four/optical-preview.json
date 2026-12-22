@@ -1,0 +1,8 @@
+{
+  "center_y_offset_mm": 3.43287,
+  "samples": 13364,
+  "mad_mm": 0.20231,
+  "tilt_fit_deg": 21.16,
+  "drive_mm": 1.48287,
+  "definition": "正面深度图中真实屏幕中央 61% 半径内，生成面到目标玻璃沿 Y 的距离中位数。"
+}

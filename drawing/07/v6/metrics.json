@@ -1,0 +1,97 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      0.07,
+      -0.085
+    ],
+    "offsetMm": 0.11,
+    "frameDiameterMm": 55.77,
+    "supportPct": 100
+  },
+  "views": {
+    "front": {
+      "top": 54,
+      "floor": 569,
+      "blankRows": [
+        404,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.242,
+      "centerDeltaMm": -0.523,
+      "baseToSeamMm": 39.879,
+      "baseOffsetMm": -1.061,
+      "rim": null,
+      "frameCoveragePct": 98.717,
+      "maxLocalShortfallMm": 0
+    },
+    "left": {
+      "top": 68,
+      "floor": 569,
+      "blankRows": [
+        405,
+        406
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.242,
+      "centerDeltaMm": -0.28,
+      "baseToSeamMm": 39.636,
+      "baseOffsetMm": -1.061,
+      "rim": {
+        "deg": 20.878,
+        "measuredLength": 29.576,
+        "p90": 0.127,
+        "paperYAtScreenMm": 12.926,
+        "baseAxisPx": 290.061,
+        "relativeOffsetMm": 5.653
+      },
+      "frameCoveragePct": 98.859,
+      "maxLocalShortfallMm": 0
+    },
+    "back": {
+      "top": 59,
+      "floor": 570,
+      "blankRows": [
+        399,
+        401
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.485,
+      "centerDeltaMm": -1.614,
+      "baseToSeamMm": 41.212,
+      "baseOffsetMm": -0.818,
+      "rim": null,
+      "frameCoveragePct": 98.844,
+      "maxLocalShortfallMm": 0
+    },
+    "right": {
+      "top": 65,
+      "floor": 570,
+      "blankRows": [
+        401,
+        402
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.242,
+      "centerDeltaMm": -1.25,
+      "baseToSeamMm": 40.848,
+      "baseOffsetMm": -0.818,
+      "rim": {
+        "deg": 19.648,
+        "measuredLength": 29.576,
+        "p90": 0.121,
+        "paperYAtScreenMm": 24.446,
+        "baseAxisPx": 293.121,
+        "relativeOffsetMm": 6.55
+      },
+      "frameCoveragePct": 98.592,
+      "maxLocalShortfallMm": 0
+    }
+  },
+  "issues": [
+    "back 白缝偏离原位置超过 1.5 mm"
+  ]
+}

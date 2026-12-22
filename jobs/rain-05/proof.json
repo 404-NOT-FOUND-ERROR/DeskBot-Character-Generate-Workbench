@@ -1,0 +1,202 @@
+{
+  "source": "DeskBot-定型头部与弧面侧锁底座.blend",
+  "scene": "方案 17  弧面侧锁底座 · 柔弧头部",
+  "hashes": {
+    "DeskBot-定型头部与弧面侧锁底座.blend": "545f09fe77a3ca80e8949204de749a42b903e28f7f20e6abfd47ad49fd1def66",
+    "s17.npz": "5665f18abc0d75051f66edadf0e2ae88dd44cac74eb12ca427297ceead728abc",
+    "s17_internals.npz": "5f46a30088747fa1767dc44d11c2921bdae4bfb06e062ff397151ed962528fbe"
+  },
+  "files": {
+    "core-classes.png": "ada8e5b72b803a08190cf0ef43dcbfd47c2ea197156b66b70c85f6fb3b880bec",
+    "core-depth.png": "6ed56a350b2ad4b82b279b7fd9cc19597381621ef70a253b7723bf455f95cdf0",
+    "core.png": "6f0f22ab544c473f2cf803b567ddedbc624e2d40b823d0f5d419a8b50b9c3784",
+    "rear-classes.png": "f1ca32900cf780728892c0c6e105649b39c432837a57ba453580c6f416db2dfe",
+    "rear-depth.png": "a292f3db2da0ea373d9b2f2315f4b1325644f2b55eaf2e162878fe3a2fc954d1",
+    "rear.png": "ad6988f4f2db65ff6812d8997d5749766b2123ef07a78dc3fa48995636459d7e"
+  },
+  "coordinates": "+Y 向前，+Z 向上。XY 原点在转轴，Z 原点在桌面。单位 mm。",
+  "orthographic": true,
+  "px_per_mm": 6,
+  "axis_px": [
+    456,
+    1368
+  ],
+  "table_px": 834,
+  "sampled_positions": "pixel centres, 2x2 subsamples",
+  "views": {
+    "front": [
+      0,
+      -1
+    ],
+    "left": [
+      1,
+      1
+    ],
+    "back": [
+      0,
+      1
+    ],
+    "right": [
+      1,
+      -1
+    ]
+  },
+  "order": [
+    "front",
+    "left",
+    "back",
+    "right"
+  ],
+  "parts": [
+    "front",
+    "glass",
+    "rear",
+    "base",
+    "lid",
+    "mag_hi",
+    "mag_lo",
+    "internal_02",
+    "internal_03",
+    "internal_05",
+    "internal_07",
+    "internal_08",
+    "internal_11",
+    "internal_12",
+    "internal_13",
+    "internal_14",
+    "internal_15"
+  ],
+  "physicalGap": 0.8234405517578125,
+  "newShape": false,
+  "measurements": {
+    "front": {
+      "head": {
+        "raster_xz": [
+          -31.8333,
+          40.8333,
+          31.3333,
+          100.0
+        ],
+        "source_xz": [
+          -31.8375,
+          40.8463,
+          31.3615,
+          99.9532
+        ],
+        "max_delta_mm": 0.0468
+      },
+      "body": {
+        "raster_xz": [
+          -23.8333,
+          0.0,
+          23.8333,
+          40.0
+        ],
+        "source_xz": [
+          -23.7656,
+          0.0,
+          23.8344,
+          40.0228
+        ],
+        "max_delta_mm": 0.06773
+      }
+    },
+    "left": {
+      "head": {
+        "raster_xz": [
+          -25.8333,
+          40.8333,
+          22.8333,
+          100.0
+        ],
+        "source_xz": [
+          -25.8448,
+          40.8463,
+          22.7525,
+          99.9532
+        ],
+        "max_delta_mm": 0.08087
+      },
+      "body": {
+        "raster_xz": [
+          -22.1667,
+          0.0,
+          22.1667,
+          40.0
+        ],
+        "source_xz": [
+          -22.11,
+          0.0,
+          22.1052,
+          40.0228
+        ],
+        "max_delta_mm": 0.06146
+      }
+    },
+    "back": {
+      "head": {
+        "raster_xz": [
+          -31.3333,
+          40.8333,
+          31.8333,
+          100.0
+        ],
+        "source_xz": [
+          -31.3615,
+          40.8463,
+          31.8375,
+          99.9532
+        ],
+        "max_delta_mm": 0.0468
+      },
+      "body": {
+        "raster_xz": [
+          -23.8333,
+          0.0,
+          23.8333,
+          40.0
+        ],
+        "source_xz": [
+          -23.8344,
+          0.0,
+          23.7656,
+          40.0228
+        ],
+        "max_delta_mm": 0.06773
+      }
+    },
+    "right": {
+      "head": {
+        "raster_xz": [
+          -22.8333,
+          40.8333,
+          25.8333,
+          100.0
+        ],
+        "source_xz": [
+          -22.7525,
+          40.8463,
+          25.8448,
+          99.9532
+        ],
+        "max_delta_mm": 0.08087
+      },
+      "body": {
+        "raster_xz": [
+          -22.1667,
+          0.0,
+          22.1667,
+          40.0
+        ],
+        "source_xz": [
+          -22.1052,
+          0.0,
+          22.11,
+          40.0228
+        ],
+        "max_delta_mm": 0.06146
+      }
+    }
+  },
+  "description": "core 为真实正面与朝右侧面。rear 为真实背面与朝左侧面。深度越亮越靠近相机。classes 三通道依次为头部、底部、玻璃的可见投影覆盖率。"
+}

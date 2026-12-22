@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>听雨 03　·　荷叶托起一滴雨</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;color:#163f3b;background:#f6f6ee;margin:0}main{width:min(1160px,94%);margin:24px auto 48px}header,.tools,.buttons,footer{display:flex;align-items:center;flex-wrap:wrap;gap:9px}header,.tools{justify-content:space-between}header{font-size:13px;color:#40716a;border-bottom:1px solid #cddbd1;padding:0 0 12px}h1{font-size:clamp(25px,3.3vw,44px);margin:16px 0 3px;line-height:1.28}p{margin:5px 0;color:#46635f}a{color:#15675d;text-underline-offset:4px}a:hover{color:#984f05}.tools{margin:18px 0 10px}button{font:inherit;font-size:14px;cursor:pointer;border-radius:22px;padding:7px 14px;border:1px solid #bed3cc;color:inherit;background:#fff}button[aria-pressed=true]{background:#124840;border-color:#124840;color:white}button:hover{border-color:#124840}button:focus-visible{outline:3px solid #d48a36}.panel{position:relative;aspect-ratio:2/1;background:white;overflow:hidden;border-radius:15px;isolation:isolate}img,svg{position:absolute;width:100%;height:100%;top:0;left:0;display:block}img{object-fit:contain}.panel svg{pointer-events:none;fill:none;stroke:#107676;stroke-width:.34}.panel .datum{stroke:#885daa;stroke-dasharray:1.7 1.4;stroke-width:.31}.panel .face{stroke:#e77c18;stroke-width:.38}.panel .core{stroke:#036c7c;stroke-dasharray:1 .7;fill:#0376810c}.panel .ext{stroke:#bc4b2d;stroke-width:.6}.panel [hidden],main [hidden]{display:none!important}#slider{display:flex;align-items:center;gap:12px;margin:8px 12px}input{accent-color:#166752}input[type=range]{flex:1;min-width:40px}#divide{position:absolute;inset-block:0;width:2px;background:#20574b;left:50%}#key,footer,small{font-size:14px}#key{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:12px}.k1{color:#036c7c}.k2{color:#af580b}.k3{color:#774594}.k4{color:#ad452a}.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,3vw,42px);margin-top:24px;padding-top:20px;border-top:1px solid #cddbd1}.notes h2{font-size:18px;margin:0}.notes p{font-size:15px}footer{border-top:1px solid #cddbd1;margin-top:20px;padding-top:16px;gap:16px}small{display:block;color:#49726d;margin-top:12px}label{font-size:14px}#legend{color:#245d52;font-size:14px;margin-top:6px}#screen-test{font-variant-numeric:tabular-nums}
+@media(max-width:760px){.notes{grid-template-columns:1fr;margin-top:15px}.buttons{gap:4px}button{padding:7px 10px}main{margin-top:14px}footer{gap:12px}.tools{margin-top:12px}}
+</style></head>
+<body><main>
+<header><b>S17　/　愿望工坊　·　听雨 03</b><span>起稿实验　·　正面与朝右侧面</span></header>
+<h1>荷叶托起一滴雨，水波托住小蛙。</h1>
+<p>沿用「听雨」的愿望，把脚和坐姿换成水面。屏幕内的表情由角色档案决定。</p>
+<div class="tools"><div class="buttons" role="group" aria-label="对比模式">
+<button type="button" data-mode="base" aria-pressed="false">Blender 草模</button>
+<button type="button" data-mode="idea" aria-pressed="true">意向图</button>
+<button type="button" data-mode="slide" aria-pressed="false">滑动对比</button>
+<button type="button" data-mode="mix" aria-pressed="false">半透明叠合</button></div>
+<label><input type="checkbox" id="show"> 显示 S17 原件与功能线</label></div>
+<div class="panel">
+<img src="guide.png" alt="同一套零件和体块投影的 Blender 双联图">
+<img src="concept.png" alt="ImageGen 荷叶雨蛙和水波意向图" id="idea">
+<div id="divide" hidden></div>
+<svg id="reference" viewBox="0 0 304 152" role="img" aria-label="实际内核轮廓和屏幕、麦孔、颈缝目标" hidden>
+<g transform="translate(76 139)"><path class="core" id="front"></path><ellipse class="face" cx="-.238" cy="-72.762" rx="27.576" ry="25.913"></ellipse>
+<g class="face"><circle cx="-25.107" cy="-86.893" r="1.25"/><circle cx="24.631" cy="-86.893" r="1.25"/></g>
+<path class="datum" d="M-55 -40.405 H55 M0 0V-39.58 M-54 0H54"></path></g>
+<g transform="translate(228 139)"><path class="core" id="side"></path><path class="face" d="M3.52 -98.68L22.39 -46.85"/><path class="datum" d="M-55 -40.405H55 M0 0V-106 M-54 0H54"/>
+<path id="rear" class="ext" d="M-40.099 -71.18H-32.317M-40.099 -73V-69M-32.317 -73V-69"/></g>
+</svg></div>
+<label id="slider" hidden>草模<input aria-label="调节草模占比" type="range" id="pct" min="0" max="100" value="50">意向图</label>
+<div id="key" hidden><span class="k1">青色虚线 · S17 原件</span><span class="k2">橙线 · 玻璃与双麦目标</span><span class="k3">紫虚线 · 颈缝、转轴和桌面</span><span class="k4">红线 · 后脑相对草模的变化</span></div>
+<div id="legend" aria-live="polite"></div>
+<section class="notes">
+<div><h2>固定位置</h2><p id="screen-test">以整幅画为尺，屏心偏移约 0.22 mm，两个麦孔暗点偏移约 0.19 和 0.26 mm。屏幕内部不计分，侧面橙线表示目标倾角。</p></div>
+<div><h2>允许变化</h2><p>保留托住雨滴的凹口，叶缘自由卷曲。扬声器高度处，成图的后脑比草模向后多约 7.8 mm。下部浪峰的方向和泡泡位置仍可调整。</p></div>
+<div><h2>下一步要复核</h2><p>两格中的浪峰都偏向画面右边，需要确认同一道浪怎样绕到侧面。后背声道、插头路径、头部旋转和实际壁厚还没有验证。</p></div>
+</section>
+<small>本轮只给内置 ImageGen 一张草模参考与文字。没有接入 ControlNet 或像素蒙版。读数反映图上位置，不能用作制造公差。</small>
+<footer><a href="guide.png">草模原图</a><a href="guide.blend">Blender 草模</a><a href="concept.png">意向原图</a><a href="concept-prompt.txt">完整提示词</a><a href="check.json">测量记录</a><a href="check.py">检查程序</a><a href="guide.py">草模脚本</a></footer>
+<script>
+const boundaries={"left":"M-17.25,-95.10 -20.50,-92.70 -21.80,-91.40 -23.20,-89.45 -24.40,-86.60 -25.35,-81.00 -25.85,-71.40 -25.80,-64.85 -25.50,-59.30 -24.50,-51.20 -24.00,-50.75 -22.70,-48.05 -20.55,-45.60 -17.65,-43.30 -17.65,-41.10 -17.25,-40.85 16.95,-40.95 19.95,-43.10 22.75,-45.70 22.75,-45.95 3.20,-99.65 3.05,-99.80 -1.50,-99.95 -4.15,-99.75 -7.30,-99.20 -10.40,-98.35 -13.00,-97.35ZM-16.90,-40.00 -18.30,-38.25 -19.70,-35.20 -20.50,-32.15 -21.10,-28.00 -21.80,-19.95 -22.10,-13.50 -22.10,-1.60 -21.75,-0.10 21.70,-0.05 22.10,-1.60 22.10,-13.30 21.85,-19.10 21.25,-26.65 20.55,-31.95 19.85,-34.85 18.50,-38.05 17.30,-39.75 17.00,-40.00Z","front":"M21.00,-94.80 22.55,-93.60 24.45,-91.80 26.45,-89.30 27.90,-86.85 29.25,-83.70 29.80,-82.00 30.90,-76.85 31.30,-72.45 31.35,-65.00 31.20,-61.85 30.80,-58.60 30.15,-56.00 29.45,-54.05 28.20,-51.70 26.85,-49.75 23.60,-46.30 21.25,-44.20 18.10,-41.70 16.75,-40.85 -17.25,-40.85 -20.50,-43.15 -25.85,-48.05 -28.45,-51.30 -29.80,-53.80 -30.35,-55.20 -31.10,-57.75 -31.55,-60.60 -31.80,-64.20 -31.85,-69.95 -31.60,-74.80 -31.05,-78.80 -30.35,-81.75 -29.20,-85.05 -27.95,-87.65 -25.80,-90.80 -22.55,-94.00 -20.90,-95.20 -17.70,-96.95 -15.50,-97.85 -12.30,-98.80 -9.45,-99.35 -6.00,-99.75 -1.60,-99.95 4.15,-99.85 9.85,-99.20 12.95,-98.50 15.55,-97.65 18.90,-96.10ZM18.30,-38.45 19.40,-36.50 20.50,-33.70 22.00,-27.45 23.05,-21.25 23.55,-17.15 23.85,-11.55 23.85,-2.45 23.65,-0.70 23.30,0.00 -23.25,0.00 -23.50,-0.50 -23.75,-2.00 -23.75,-12.85 -23.50,-16.95 -22.95,-21.50 -21.45,-29.80 -20.30,-34.10 -18.85,-37.45 -18.15,-38.60 -16.95,-40.00 17.00,-40.00Z"};
+const id=k=>document.getElementById(k);
+id('front').setAttribute('d',boundaries.front);id('side').setAttribute('d',boundaries.left);
+const modes={base:'同一套网格，绕竖轴旋转 90°。每格宽 152 mm，轴居中。',idea:'两格是一次图像生成的结果。图像模型可以改变参考形体。',slide:'滑块左边为草模，右边为意向图。',mix:'两图只按画幅对齐，没有按肚子或脚重新居中。'};
+const buttons=document.querySelectorAll('button');
+let mode='idea';
+function show(){
+ const pos=id('pct').value,dual=mode==='slide';
+ for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
+ id('idea').style.opacity=mode==='base'?'0':mode==='mix'?'.5':'1';
+ id('idea').style.clipPath=dual?'inset(0 0 0 '+pos+'%)':'none';
+ id('slider').hidden=id('divide').hidden=!dual;
+ id('divide').style.left=pos+'%';
+ id('reference').toggleAttribute('hidden',!id('show').checked);
+ id('key').hidden=!id('show').checked;
+ id('legend').textContent=modes[mode];
+}
+for (const b of buttons)b.onclick=()=>{mode=b.dataset.mode;show()};
+id('pct').oninput=show;id('show').onchange=show;show();
+</script></main></body></html>

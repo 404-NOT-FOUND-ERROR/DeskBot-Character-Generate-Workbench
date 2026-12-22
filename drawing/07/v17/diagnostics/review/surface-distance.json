@@ -1,0 +1,146 @@
+{
+  "raw_aligned_sha256": "9ef3c6a94dbc3f748b36848f2b4053ae767d3227ffad6abf5324e7e093ee4021",
+  "inputs": {
+    "masks.npz": "4699c94433904581310f143d907014e0e5798db6d62a4d65cf77a58cc138133c",
+    "raw_maps.npz": "5ead62ebf7845eee3ff47aaa1e92d3f755d4f5e4a209c2079483a8ee8e7c7089",
+    "projection.npz": "18517f7d8c47846cf09104699497a8ca89f630d840ace254bef5d2fc225089a2"
+  },
+  "views": {
+    "front": {
+      "n": 128011,
+      "median_mm": 0.2746,
+      "p90_mm": 2.2749,
+      "p95_mm": 3.4495,
+      "max_mm": 14.2282,
+      "within_1mm": 90256,
+      "within_2mm": 112091,
+      "within_4mm": 123101,
+      "head": {
+        "n": 75939,
+        "median_mm": 0.9763,
+        "p90_mm": 3.1341,
+        "p95_mm": 4.7406,
+        "max_mm": 14.2282,
+        "within_1mm": 38569,
+        "within_2mm": 60019,
+        "within_4mm": 71029
+      },
+      "body": {
+        "n": 52072,
+        "median_mm": 0.0107,
+        "p90_mm": 0.0375,
+        "p95_mm": 0.0906,
+        "max_mm": 1.4456,
+        "within_1mm": 51687,
+        "within_2mm": 52072,
+        "within_4mm": 52072
+      },
+      "over4_z_mm_q10_50_90": [
+        91.62,
+        100.12,
+        104.38
+      ]
+    },
+    "left": {
+      "n": 130554,
+      "median_mm": 0.0128,
+      "p90_mm": 0.5699,
+      "p95_mm": 1.0337,
+      "max_mm": 3.9347,
+      "within_1mm": 123714,
+      "within_2mm": 129028,
+      "within_4mm": 130554,
+      "head": {
+        "n": 80321,
+        "median_mm": 0.017,
+        "p90_mm": 0.88,
+        "p95_mm": 1.3931,
+        "max_mm": 3.9347,
+        "within_1mm": 73533,
+        "within_2mm": 78795,
+        "within_4mm": 80321
+      },
+      "body": {
+        "n": 50233,
+        "median_mm": 0.0102,
+        "p90_mm": 0.043,
+        "p95_mm": 0.0814,
+        "max_mm": 1.092,
+        "within_1mm": 50181,
+        "within_2mm": 50233,
+        "within_4mm": 50233
+      }
+    },
+    "back": {
+      "n": 153848,
+      "median_mm": 0.0115,
+      "p90_mm": 0.2223,
+      "p95_mm": 1.4871,
+      "max_mm": 29.1305,
+      "within_1mm": 144864,
+      "within_2mm": 146697,
+      "within_4mm": 147710,
+      "head": {
+        "n": 106210,
+        "median_mm": 0.0118,
+        "p90_mm": 0.4007,
+        "p95_mm": 4.9279,
+        "max_mm": 29.1305,
+        "within_1mm": 98325,
+        "within_2mm": 99766,
+        "within_4mm": 100602
+      },
+      "body": {
+        "n": 47638,
+        "median_mm": 0.0109,
+        "p90_mm": 0.0992,
+        "p95_mm": 0.3303,
+        "max_mm": 12.4324,
+        "within_1mm": 46539,
+        "within_2mm": 46931,
+        "within_4mm": 47108
+      },
+      "over4_z_mm_q10_50_90": [
+        47.12,
+        76.38,
+        86.12
+      ]
+    },
+    "right": {
+      "n": 130554,
+      "median_mm": 0.0126,
+      "p90_mm": 0.5658,
+      "p95_mm": 1.0206,
+      "max_mm": 4.0809,
+      "within_1mm": 123840,
+      "within_2mm": 129112,
+      "within_4mm": 130549,
+      "head": {
+        "n": 80321,
+        "median_mm": 0.0169,
+        "p90_mm": 0.8723,
+        "p95_mm": 1.3859,
+        "max_mm": 4.0809,
+        "within_1mm": 73649,
+        "within_2mm": 78879,
+        "within_4mm": 80316
+      },
+      "body": {
+        "n": 50233,
+        "median_mm": 0.0098,
+        "p90_mm": 0.0388,
+        "p95_mm": 0.0829,
+        "max_mm": 1.0706,
+        "within_1mm": 50191,
+        "within_2mm": 50233,
+        "within_4mm": 50233
+      },
+      "over4_z_mm_q10_50_90": [
+        72.47,
+        72.88,
+        73.03
+      ]
+    }
+  },
+  "definition": "对前后都命中、装配后最先看到外壳的投影点，计算它到已对齐的混元原模全部三角面的最短欧氏距离。单向测量，未命中与露出内核不计，不能证明每个细节都被保留。"
+}

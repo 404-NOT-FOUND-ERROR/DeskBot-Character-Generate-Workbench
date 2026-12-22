@@ -1,0 +1,32 @@
+{
+  "renderer": "flat SVG via resvg",
+  "art_source": "guide.png",
+  "prompt": "concept-prompt.txt",
+  "agents": false,
+  "modeling": false,
+  "inputs": {
+    "guides/anchors.json": "785e5dc1f1367f58518b79cb3d300f8076edf022ac4bead8890f909416b32512",
+    "audit/rain-02-before3d/layers.json": "401701dc9c975414c5fafc7e19edcba02e3a81dee50f6ed64e088ec064efb4bf",
+    "drawing/wish.txt": "a792535797e381c123eddc964a36faf7fd43c15553e2fa26aa4004ae0f6c6bc0",
+    "drawing/plate.js": "282580f562d9a66947f5bec0f6bce2b0d2b5af1aa906ef125e1aaadb37e90d32"
+  },
+  "template": {
+    "base": "1bcde098c81a06bd5175ae763cd4d8c48cfbd527cb7e1b5fb3d21730c6e23695",
+    "edge": "c3884fae360a9d06a9027d74b9a039279496e78219e1f7775515e3cc39b27510",
+    "protect": "c4713c70c4b63cc4b6827f0cab0aa5fe228b13af17495617c7583fc2e99cd430",
+    "ignore": "7486b67e7d694a202902a2efe1abfa9e84fd2b4076dcf15f89c754b0750b8ac5",
+    "guide": "3165836b206eac9c77f8a3a63ba0555d749492f4261c4004afc3a029a53f75d5",
+    "overlay": "227d9394bd9e4b4547e6322a444d54b6de391ab93b6ac9fd85ee77dbaecfb6df"
+  },
+  "generation": {
+    "tool": "ImageGen built-in",
+    "reference": [
+      "guide.png"
+    ],
+    "maskSupplied": false,
+    "controlNet": false,
+    "postEdit": false
+  },
+  "output_sha256": "8a65cdb0d13b26e532dcb621147ddab8f9fdf21cbab1dc1726ca712457547dac",
+  "prompt_sha256": "51f8a81de817f5bd3de0160d0e2c54c94bad3475381520dd0fed3c3215d58f3e"
+}

@@ -1,0 +1,96 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      -0.132,
+      0.016
+    ],
+    "offsetMm": 0.133,
+    "frameDiameterMm": 55.035,
+    "supportPct": 100
+  },
+  "views": {
+    "front": {
+      "top": 52,
+      "floor": 567,
+      "blankRows": [
+        403,
+        407
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": -0.402,
+      "baseToSeamMm": 39.273,
+      "baseOffsetMm": -1.545,
+      "rim": null,
+      "frameCoveragePct": 98.245,
+      "maxLocalShortfallMm": 0
+    },
+    "left": {
+      "top": 65,
+      "floor": 567,
+      "blankRows": [
+        403,
+        407
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": -0.402,
+      "baseToSeamMm": 39.273,
+      "baseOffsetMm": -1.545,
+      "rim": {
+        "deg": 18.324,
+        "measuredLength": 23.758,
+        "p90": 0.101,
+        "paperYAtScreenMm": 15.404,
+        "baseAxisPx": 316.591,
+        "relativeOffsetMm": 1.699
+      },
+      "frameCoveragePct": 97.845,
+      "maxLocalShortfallMm": 0
+    },
+    "back": {
+      "top": 66,
+      "floor": 568,
+      "blankRows": [
+        400,
+        404
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": -1.129,
+      "baseToSeamMm": 40.242,
+      "baseOffsetMm": -1.303,
+      "rim": null,
+      "frameCoveragePct": 97.918,
+      "maxLocalShortfallMm": 0
+    },
+    "right": {
+      "top": 68,
+      "floor": 568,
+      "blankRows": [
+        400,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 1.212,
+      "centerDeltaMm": -1.008,
+      "baseToSeamMm": 40.121,
+      "baseOffsetMm": -1.303,
+      "rim": {
+        "deg": 19.653,
+        "measuredLength": 29.818,
+        "p90": 0.112,
+        "paperYAtScreenMm": 21.685,
+        "baseAxisPx": 272.758,
+        "relativeOffsetMm": -1.148
+      },
+      "frameCoveragePct": 97.419,
+      "maxLocalShortfallMm": 0
+    }
+  },
+  "issues": [],
+  "advice": []
+}

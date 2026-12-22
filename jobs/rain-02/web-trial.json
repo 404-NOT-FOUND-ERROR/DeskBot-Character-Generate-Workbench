@@ -1,0 +1,36 @@
+{
+  "source": "页面查看，未取得网格文件",
+  "jobs": [
+    {
+      "job": "trial-1",
+      "model": "Tencent Hunyuan 3D Studio V3.6",
+      "mode": "multiview 2M texture",
+      "observed_web_faces": 1990996,
+      "observed_web_vertices": 1141372,
+      "downloaded": false,
+      "assembly_verified": false,
+      "inputs": {
+        "front": "e0a16ab1c1c801e59fc62f6b39759688a9e4cad26b7ba3cbfa9b4bc8c8451344",
+        "back": "bfd56799d9d2eb07957462bab099ea5642b83edb5df0a880e406db4bac3987f8",
+        "left": "dd4b516847d65345e7ac5d181f4a866f9adc49c785418a2489852f1031c1eec2",
+        "right": "3ff525991008b906b0387744392172ea57daac6eb64010f3b4ddfdc242098ec8"
+      }
+    },
+    {
+      "job": "trial-2",
+      "model": "Tencent Hunyuan 3D Studio V3.6",
+      "mode": "multiview 2M texture",
+      "observed_web_faces": 1997690,
+      "observed_web_vertices": 1174853,
+      "downloaded": false,
+      "assembly_verified": false,
+      "inputs": {
+        "front": "c2cdab688d92969ad9b3017038fe5ae8767814bccb256420ed8f65d03333594b",
+        "back": "53e69236e405176c698d580193bed6391d307553763d4357e9ec0b895b282ce4",
+        "left": "10608c0d566d030a7b4a170b289b64b7d7cf9508b31f1025d627a3323dc33618",
+        "right": "6a3e1ec99a4c2479a6c2637857b7a342493e0d5e6956d0134e2aeecddce90ca5"
+      }
+    }
+  ],
+  "printed": false
+}

@@ -1,0 +1,300 @@
+{
+  "method": "2D frame v2. 正面与朝右侧面同幅等比，按画幅归一，不回调位置。屏幕中心不评分。侧面拟合可见前缘。轮廓覆盖率按每行最左至最右像素估计。越区面积按分区外有色像素统计。",
+  "limits": "单位为原画布毫米与平方毫米。白色装饰、投影、前景遮挡及暗色贴花可能误判。没有检测三维装配和实际声路。",
+  "postEdited": false,
+  "checks": {
+    "core": {
+      "width": 1824,
+      "height": 912,
+      "screenContentScored": false,
+      "ignoredCenterRadius": 24.726,
+      "ring": {
+        "cx": -0.249,
+        "z": 72.748,
+        "diameter": 55.218,
+        "offset": 0.018,
+        "coverage": 1
+      },
+      "mics": [
+        {
+          "x": 24.583,
+          "z": 86.917,
+          "delta": 0.053,
+          "method": "source patch",
+          "correlation": 1
+        },
+        {
+          "x": -25.083,
+          "z": 86.917,
+          "delta": 0.033,
+          "method": "source patch",
+          "correlation": 1
+        }
+      ],
+      "lower": [
+        {
+          "floor": 0,
+          "seam": 40.417,
+          "height": 40.417,
+          "visible_gap": 0.833
+        },
+        {
+          "floor": 0,
+          "seam": 40.417,
+          "height": 40.417,
+          "visible_gap": 0.833
+        }
+      ],
+      "side": {
+        "type": "visible rim only",
+        "angle": 20.017,
+        "x": 13.014,
+        "offset": 0.058
+      },
+      "rearY": -25.75,
+      "bodyByGlass": 40.369,
+      "referenceBody": 40.405,
+      "remarks": [],
+      "physicalVerified": false,
+      "projection": [
+        {
+          "view": "front",
+          "part": "head",
+          "required": 116296,
+          "uncovered": 0,
+          "extra": 136,
+          "overflow": 2,
+          "coveredPct": 100,
+          "overflowMm2": 0.06
+        },
+        {
+          "view": "front",
+          "part": "body",
+          "required": 64485,
+          "uncovered": 0,
+          "extra": 39,
+          "overflow": 3,
+          "coveredPct": 100,
+          "overflowMm2": 0.08
+        },
+        {
+          "view": "profile",
+          "part": "head",
+          "required": 77716,
+          "uncovered": 3,
+          "extra": 106,
+          "overflow": 6,
+          "coveredPct": 100,
+          "overflowMm2": 0.17
+        },
+        {
+          "view": "profile",
+          "part": "body",
+          "required": 61247,
+          "uncovered": 0,
+          "extra": 39,
+          "overflow": 2,
+          "coveredPct": 100,
+          "overflowMm2": 0.06
+        }
+      ]
+    },
+    "A": {
+      "width": 1774,
+      "height": 887,
+      "screenContentScored": false,
+      "ignoredCenterRadius": 24.726,
+      "ring": {
+        "cx": -1.342,
+        "z": 72.471,
+        "diameter": 56.608,
+        "offset": 1.142,
+        "coverage": 1
+      },
+      "mics": [
+        {
+          "x": 23.95,
+          "z": 87.053,
+          "delta": 0.699
+        },
+        {
+          "x": -26.733,
+          "z": 86.991,
+          "delta": 1.629,
+          "method": "source patch",
+          "correlation": 0.737
+        }
+      ],
+      "lower": [
+        {
+          "floor": -0.662,
+          "seam": 40.209,
+          "height": 40.87,
+          "visible_gap": 0.514
+        },
+        {
+          "floor": -0.662,
+          "seam": 40.209,
+          "height": 40.87,
+          "visible_gap": 0.514
+        }
+      ],
+      "side": null,
+      "rearY": -41.813,
+      "bodyByGlass": 39.819,
+      "referenceBody": 40.405,
+      "remarks": [
+        "未能确认足够长的侧面前缘",
+        "麦孔图像标记偏离参考位置",
+        "正面头部超出建议区",
+        "正面底座超出建议区",
+        "侧面头部超出建议区",
+        "侧面底座超出建议区"
+      ],
+      "physicalVerified": false,
+      "projection": [
+        {
+          "view": "front",
+          "part": "head",
+          "required": 116296,
+          "uncovered": 0,
+          "extra": 109316,
+          "overflow": 14800,
+          "coveredPct": 100,
+          "overflowMm2": 411.11
+        },
+        {
+          "view": "front",
+          "part": "body",
+          "required": 64485,
+          "uncovered": 0,
+          "extra": 28314,
+          "overflow": 2536,
+          "coveredPct": 100,
+          "overflowMm2": 70.44
+        },
+        {
+          "view": "profile",
+          "part": "head",
+          "required": 77716,
+          "uncovered": 0,
+          "extra": 83315,
+          "overflow": 22182,
+          "coveredPct": 100,
+          "overflowMm2": 616.17
+        },
+        {
+          "view": "profile",
+          "part": "body",
+          "required": 61247,
+          "uncovered": 0,
+          "extra": 24513,
+          "overflow": 1359,
+          "coveredPct": 100,
+          "overflowMm2": 37.75
+        }
+      ]
+    },
+    "B": {
+      "width": 1774,
+      "height": 887,
+      "screenContentScored": false,
+      "ignoredCenterRadius": 24.726,
+      "ring": {
+        "cx": -0.36,
+        "z": 72.788,
+        "diameter": 55.205,
+        "offset": 0.124,
+        "coverage": 1
+      },
+      "mics": [
+        {
+          "x": 24.505,
+          "z": 86.82,
+          "delta": 0.146,
+          "method": "source patch",
+          "correlation": 0.845
+        },
+        {
+          "x": -25.191,
+          "z": 86.991,
+          "delta": 0.129,
+          "method": "source patch",
+          "correlation": 0.932
+        }
+      ],
+      "lower": [
+        {
+          "floor": -0.148,
+          "seam": 40.38,
+          "height": 40.528,
+          "visible_gap": 0.857
+        },
+        {
+          "floor": -0.148,
+          "seam": 40.38,
+          "height": 40.528,
+          "visible_gap": 0.857
+        }
+      ],
+      "side": {
+        "type": "visible rim only",
+        "angle": 20.094,
+        "x": 13.01,
+        "offset": 0.054
+      },
+      "rearY": -47.639,
+      "bodyByGlass": 40.489,
+      "referenceBody": 40.405,
+      "remarks": [
+        "正面头部超出建议区",
+        "正面底座超出建议区",
+        "侧面头部超出建议区",
+        "侧面底座超出建议区"
+      ],
+      "physicalVerified": false,
+      "projection": [
+        {
+          "view": "front",
+          "part": "head",
+          "required": 116296,
+          "uncovered": 0,
+          "extra": 112716,
+          "overflow": 11823,
+          "coveredPct": 100,
+          "overflowMm2": 328.42
+        },
+        {
+          "view": "front",
+          "part": "body",
+          "required": 64485,
+          "uncovered": 0,
+          "extra": 35946,
+          "overflow": 3628,
+          "coveredPct": 100,
+          "overflowMm2": 100.78
+        },
+        {
+          "view": "profile",
+          "part": "head",
+          "required": 77716,
+          "uncovered": 23,
+          "extra": 89626,
+          "overflow": 19836,
+          "coveredPct": 99.97,
+          "overflowMm2": 551
+        },
+        {
+          "view": "profile",
+          "part": "body",
+          "required": 61247,
+          "uncovered": 0,
+          "extra": 33859,
+          "overflow": 2512,
+          "coveredPct": 100,
+          "overflowMm2": 69.78
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      0.222,
+      -0.378
+    ],
+    "offsetMm": 0.439,
+    "frameDiameterMm": 56.377,
+    "supportPct": 100
+  },
+  "views": {
+    "front": {
+      "top": 58,
+      "floor": 569,
+      "blankRows": [
+        405,
+        409
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": 0.083,
+      "baseToSeamMm": 39.273,
+      "baseOffsetMm": -1.061,
+      "rim": null,
+      "frameCoveragePct": 98.828,
+      "maxLocalShortfallMm": 0.03
+    },
+    "left": {
+      "top": 73,
+      "floor": 569,
+      "blankRows": [
+        405,
+        410
+      ],
+      "fullGap": true,
+      "apparentGapMm": 1.212,
+      "centerDeltaMm": 0.205,
+      "baseToSeamMm": 39.152,
+      "baseOffsetMm": -1.061,
+      "rim": {
+        "deg": 19.516,
+        "measuredLength": 30.061,
+        "p90": 0.133,
+        "paperYAtScreenMm": 12.825,
+        "baseAxisPx": 300.652,
+        "relativeOffsetMm": 2.984
+      },
+      "frameCoveragePct": 98.557,
+      "maxLocalShortfallMm": 0.167
+    },
+    "back": {
+      "top": 61,
+      "floor": 568,
+      "blankRows": [
+        405,
+        409
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": 0.083,
+      "baseToSeamMm": 39.03,
+      "baseOffsetMm": -1.303,
+      "rim": null,
+      "frameCoveragePct": 98.634,
+      "maxLocalShortfallMm": 0
+    },
+    "right": {
+      "top": 71,
+      "floor": 568,
+      "blankRows": [
+        405,
+        409
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": 0.083,
+      "baseToSeamMm": 39.03,
+      "baseOffsetMm": -1.303,
+      "rim": {
+        "deg": 16.702,
+        "measuredLength": 28.606,
+        "p90": 0.11,
+        "paperYAtScreenMm": 22.727,
+        "baseAxisPx": 304.667,
+        "relativeOffsetMm": 7.63
+      },
+      "frameCoveragePct": 98.289,
+      "maxLocalShortfallMm": 0.515
+    }
+  },
+  "issues": []
+}

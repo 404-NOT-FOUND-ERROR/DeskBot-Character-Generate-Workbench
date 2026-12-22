@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>听雨 · 初夏第一滴　|　S17 愿望工坊</title>
+<style>
+:root{--ink:#103e34;--green:#007953;--lime:#e0f69e;--mist:#eaf0df;--fade:#5b6c64;--hair:#d6ddd4;--all:#fafbf6;--paper:white;--sun:#ffc453;--g:clamp(14px,1.6vw,25px);color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{background:var(--all);color:var(--ink);max-width:1520px;margin:auto;padding:0 clamp(18px,5vw,84px);font-family:Inter,"Segoe UI","PingFang SC","Microsoft Yahei",sans-serif;line-height:1.72;-webkit-font-smoothing:antialiased}
+a,button{color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation}
+button{padding:0;border:0;font:inherit;background:none}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #c47d00;outline-offset:4px}
+img{display:block;width:100%;height:auto}p,h1,h2,h3,figure{margin:0}p{color:var(--fade)}strong{font-weight:650}h1,h2,h3{line-height:1.24;letter-spacing:-.035em}h1{font-size:clamp(58px,6.7vw,110px);margin:.14em 0 .15em;font-weight:800}
+h2{font-size:clamp(28px,3vw,49px);font-weight:750}h3{font-size:clamp(19px,1.6vw,26px)}
+::selection{background:var(--lime);color:#073d28}.nav,nav,.brand,.row,.tabs,.actions,.end,.legend,.shelf{display:flex;align-items:center}
+.nav,.row,.end,.shelf{justify-content:space-between;gap:var(--g)}
+.nav{min-height:82px}.brand{gap:12px;font-weight:750;letter-spacing:.055em;font-size:18px}.brand svg{width:42px;flex-shrink:0}
+nav{gap:clamp(14px,2.2vw,32px);font-size:14px;font-weight:600}.tag,.kicker,.count,.pill{letter-spacing:.11em;font:600 12px/1.5 Consolas,"Microsoft Yahei",monospace}
+.tag{padding:3px 9px;background:var(--mist);border-radius:6px}
+nav a:hover,.tools a:hover,.foot a:hover{color:var(--green);text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:48% 52%;background:#e6eed6;border-radius:30px;overflow:hidden;align-items:stretch}
+.intro{padding:clamp(28px,4.1vw,69px);align-self:center}.kicker{display:flex;gap:12px;align-items:center;color:#3e6a51}
+.kicker:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--sun);border:1px solid #e0ac34}
+.intro h3{font-weight:500;font-size:clamp(26px,2.4vw,42px);letter-spacing:.1em}.intro p{color:#416151;font-size:clamp(16px,1.3vw,20px);max-width:21em;margin:24px 0 30px;text-wrap:pretty}
+.actions,.tabs,.tools,.legend{flex-wrap:wrap;gap:10px}
+.pill{display:inline-block;font-family:inherit;letter-spacing:0;line-height:1.5;font-weight:650;font-size:14px;border-radius:100px;background:var(--ink);color:white;padding:13px 20px;border:1px solid var(--ink);transition:background .15s,transform .15s}
+.pill:hover{background:var(--green);color:white;transform:translateY(-1px)}.pill.ghost{background:#ffffff50;color:var(--ink);border-color:#96aa8d}.pill.ghost:hover{background:white}
+.mini,small,.slip,.tools{font-size:13px;line-height:1.7;color:var(--fade)}
+.intro .mini{margin-top:20px;display:block}.focus{background:#aca9bb;position:relative;display:flex;align-items:stretch;isolation:isolate;min-width:0}
+.focus img{aspect-ratio:1;object-fit:cover;object-position:50% 55%;align-self:stretch;min-height:100%;max-height:98vh}
+.focus button{display:flex;width:100%;cursor:zoom-in}
+.focus .slip{position:absolute;right:16px;bottom:16px;pointer-events:none;padding:6px 14px;border-radius:40px;background:#ffffffcf;color:var(--ink);font-size:12px}
+.tabs{gap:5px}.tabs button{font-weight:550;font-size:14px;padding:7px 16px;border-radius:30px;transition:background .2s}
+.tabs button:hover{background:var(--mist)}.tabs [aria-pressed=true],.tabs [aria-pressed=true]:hover{color:white;background:var(--ink)}
+.shelf{padding:13px 3px 0;flex-wrap:wrap}.shelf .mini{max-width:49em}.line,.out{font-size:14px;font-weight:650;color:var(--green);display:inline-block;border-bottom:1px solid #96bca3;white-space:nowrap}
+.line:hover,.out:hover{border-color:var(--green)}.out{color:inherit}
+section{margin-top:clamp(58px,6.2vw,102px)}.row{margin:0 0 22px;align-items:end;flex-wrap:wrap}
+.count{color:var(--green);margin-bottom:10px;letter-spacing:.15em;text-transform:uppercase}
+.compare{border:1px solid var(--hair);background:var(--paper);border-radius:24px;overflow:hidden}
+.pick{padding:16px clamp(15px,2vw,30px);border-bottom:1px solid var(--hair);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g)}
+.compare .g4{gap:0}.compare figure{padding:17px 0 20px;min-width:0}
+.compare figure+figure{border-left:1px solid var(--hair)}.compare figcaption,.compare .caption{display:block;padding:0 clamp(13px,1.6vw,22px);text-align:left}
+.compare figcaption{font-weight:650;font-size:16px}.caption{font-size:13px;color:var(--fade);font-variant-numeric:tabular-nums}
+.zoom{display:block;cursor:zoom-in;width:100%;overflow:hidden}.zoom img{transition:transform .2s}.zoom:hover img{transform:scale(1.03)}
+.footnote{border-top:1px solid var(--hair);padding:16px clamp(14px,2vw,30px);background:#f1f5ea;display:flex;align-items:baseline;justify-content:space-between;gap:15px}
+.footnote p{font-size:14px;color:#365744;max-width:70em}.score{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:var(--g);margin:24px 0 0}
+.score>div{border-left:1px solid #c3cfc0;padding-left:clamp(12px,1.6vw,28px)}
+.score>div:first-child{border:0;padding:0}.score b{font-size:clamp(27px,2.8vw,44px);display:block;line-height:1.25;letter-spacing:-.045em;font-weight:650;font-variant-numeric:tabular-nums}
+.score div:last-child b{color:var(--green)}.score .mini{display:block;margin-top:5px}.desc{margin:18px 0 0;font-size:14px;max-width:78em}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:var(--g)}.pane{min-width:0;background:white;border:1px solid var(--hair);border-radius:24px;overflow:hidden}
+.pane .body{padding:clamp(20px,2vw,34px)}.body p{font-size:15px;margin:10px 0 13px}
+.steps{display:grid;grid-template-columns:1fr 1.03fr;gap:var(--g);align-items:start}
+.steps .zoom img{aspect-ratio:1;object-fit:contain}.steps .tabs{padding:14px;border-top:1px solid var(--hair);justify-content:center}
+.sequence{padding-left:clamp(0px,1vw,18px)}.sequence>a{display:grid;grid-template-columns:minmax(46px,15%) 1fr 20px;gap:12px;align-items:center;border-top:1px solid var(--hair);padding:clamp(13px,1.4vw,22px) 0}
+.sequence>a:after{content:"↗";color:var(--green)}.sequence>a:hover strong{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.sequence code,.mono{font:600 12px/1.6 Consolas,monospace;color:var(--green);letter-spacing:.055em}
+.sequence small{display:block;margin-top:4px}.sequence .chosen{border-radius:12px;background:var(--mist);padding:14px;border:0}
+.tools{display:flex;gap:8px 18px;margin-top:14px}.tools a{border-bottom:1px solid #c4d2bc}
+#mechanics .duo{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:start}
+.clip{background:#eaebef;border-radius:22px;overflow:hidden;position:relative}
+video{width:100%;aspect-ratio:1;object-fit:contain;display:block;background:#e8e6ec}.clip img{aspect-ratio:1.46;object-fit:cover}
+.list>div{padding:18px 0;border-bottom:1px solid var(--hair)}.list>div:first-child{padding-top:0}.list p{margin-top:6px;font-size:15px}
+#mechanics .list{padding:clamp(0px,1vw,16px)}.metric{color:var(--green);font-size:1em;font-weight:700}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g);margin-top:24px}
+.photos button{background:#fff;overflow:hidden;border:1px solid var(--hair);border-radius:19px}
+.photos img{aspect-ratio:1.3;object-fit:contain}.photos figure:nth-of-type(2) img{object-fit:cover}
+.photos figcaption{padding-top:9px;font-size:14px;color:var(--fade)}
+.print{background:var(--ink);color:white;border-radius:26px;overflow:hidden;margin-top:50px;padding:clamp(22px,3.5vw,54px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,72px)}
+.print p{color:#e2ebdd;font-size:15px;margin:16px 0}.print .count,.print .line,.print .mini{color:var(--lime)}.print .line{border-color:#82ab91}.print .pill{background:var(--lime);color:var(--ink)}.print .pill:hover{background:white}.print .tools{color:#eef4dd}
+.print article+article{border-left:1px solid #60806f;padding-left:clamp(25px,4vw,60px)}
+.foot{display:flex;gap:20px;align-items:baseline;justify-content:space-between;padding:22px 3px 44px;flex-wrap:wrap}.foot .tools{margin:0}
+dialog{border:none;max-width:95vw;max-height:95vh;padding:0;border-radius:18px;background:var(--paper);color:var(--ink);box-shadow:0 8px 44px #09271b50}dialog::backdrop{background:#06281dd6}
+dialog img{width:auto;max-width:94vw;height:auto;max-height:81vh;object-fit:contain;margin:auto}dialog .bar{display:flex;align-items:center;padding:10px 15px;justify-content:space-between;gap:25px;font-size:14px}
+dialog button{border-radius:30px;background:var(--mist);padding:4px 14px}dialog button:hover{background:var(--lime)}[hidden]{display:none!important}
+@media(max-width:1000px){body{padding:0 3.3vw}.intro{padding:30px}.intro p{font-size:16px;margin:16px 0 20px}.intro .mini{margin-top:11px}.focus img{object-fit:contain;min-height:0;align-self:center}.shelf .mini{max-width:100%}.hero{grid-template-columns:49% 51%}.steps{grid-template-columns:1fr 1fr}.sequence>a{gap:7px}.sequence{padding:0}.sequence strong{font-size:15px}.compare figcaption{font-size:14px}.compare .caption{font-size:12px}}
+@media(max-width:790px){.hero,.steps,#mechanics .duo,.print{grid-template-columns:1fr}.hero{border-radius:22px}.intro{padding:26px}.focus{grid-row:1}.focus img{max-height:72vh}.intro h1,.intro h3{display:inline-block;margin:10px 15px 0 0}.intro h1{font-size:46px}.intro h3{font-size:24px}.intro p{max-width:100%}.g4,.score{grid-template-columns:1fr 1fr}.score>div:nth-of-type(3){border:0;padding:0}.compare figure:nth-child(3){border-left:0}.compare figure:nth-child(n+3){border-top:1px solid var(--hair)}.footnote{flex-wrap:wrap;gap:6px}nav a:nth-child(2),nav a:nth-child(3){display:none}.nav{min-height:66px}.brand{font-size:16px;gap:8px}.brand svg{width:34px}.print article+article{border:0;border-top:1px solid #60806f;padding:22px 0 0}.tabs button{padding:7px 13px}.photos img{aspect-ratio:1.05}.photos figcaption{font-size:12px}.photos button{border-radius:12px}.photos{gap:9px}.sequence>a{padding:14px 4px}section{margin-top:52px}.row{gap:11px}.shelf{gap:8px}}
+@media(max-width:460px){.nav .tag{display:none}.intro{padding:21px}.tabs button{padding:6px 10px;font-size:13px}.pill{padding:11px 15px;font-size:13px}.shelf .tabs{gap:1px}.shelf .tabs button{padding:6px 9px}.compare figure{padding:12px 0}dialog .bar{gap:9px}.brand{font-size:15px}.intro h1{font-size:41px}.intro h3{font-size:21px}.shelf .mini,.mini,.caption,.tools{font-size:12px}.pick{padding:12px}.sequence>a{grid-template-columns:40px 1fr 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.decide{margin-top:32px;padding:clamp(17px,2.4vw,32px);border-radius:22px;border:1px solid var(--hair);background:#fff}
+.decide>p{max-width:72em;font-size:15px;color:var(--fade);margin-top:10px}
+.decide .photos{margin-top:20px}.decide .photos img,.decide .photos figure:nth-of-type(2) img{aspect-ratio:1;object-fit:contain}
+.decide .photos figure{min-width:0}.decide .photos button{border-color:var(--hair)}
+.decide .photos figcaption strong{display:block;color:var(--ink);font-size:16px}
+.decide .photos figcaption a{font-size:13px;text-decoration:underline;text-underline-offset:4px;color:var(--green)}
+.decide .photos figcaption span{display:block;font-variant-numeric:tabular-nums}
+#cost{background:#ebf2e6;border-radius:14px;padding:16px 20px;line-height:1.75}
+@media(max-width:680px){.decide .photos{grid-template-columns:1fr;gap:21px}.decide .photos figure{display:grid;grid-template-columns:minmax(110px,1fr) 1.14fr;gap:15px;align-items:center}.decide .photos figcaption{padding:0;font-size:13px}}
+</style>
+</head>
+<body id="start">
+<header class="nav"><a class="brand" href="#start" aria-label="愿望工坊首页">
+<svg viewBox="0 0 48 42" fill="none" aria-hidden="true"><ellipse cx="23" cy="30" rx="20.5" ry="8.6" stroke="#007953" stroke-width="3.5"/><path d="M23 2C17 10 12 16 12 21a11 11 0 0 0 22 0C34 16 29 10 23 2" fill="#007953"/><circle cx="38" cy="8" r="4.7" fill="#ffbc32"/></svg>
+愿望工坊 <span class="tag">S17</span></a>
+<nav aria-label="项目导航"><a href="#compare">四面对照</a><a href="#drafts">改稿记录</a><a href="#mechanics">装拆与试制</a><a class="out" href="workbench.html#v17">打开工作台 ↗</a></nav></header>
+<main>
+<div class="hero">
+<article class="intro">
+<div class="kicker">WISH 09　/　整套外壳 · 第 17 稿</div>
+<h1>听雨</h1><h3>初夏第一滴</h3>
+<p>“我想变成一只守着荷塘的青蛙，把第一滴夏雨接在帽子上。”</p>
+<div class="actions"><a class="pill" href="#compare">看四面怎么变</a><a class="pill ghost" href="review/assembly.blend" download>装配模型 ↓</a></div>
+<span class="mini">S17 实际内核 · 已试切片 · 尚未实物试装</span>
+</article>
+<figure class="focus"><button class="zoom" aria-label="放大主图"><img id="hero" alt="听雨 · 荷叶帽配色预览" src="review/hero.png"></button><span id="badge" class="slip">STL 回读 · 配色预览</span></figure>
+</div>
+<div class="shelf"><div class="tabs" id="style" role="group" aria-label="装配外观">
+<button data-id="hero">配色</button><button data-id="clay">单色</button><button data-id="quarter">斜侧</button><button data-id="rear">背面</button></div>
+<div class="mini" id="styleNote"></div></div>
+<section id="compare">
+<div class="row"><div><div class="count">01　/　Four views</div><h2>从四面原稿到打印外形</h2></div><div class="actions"><a class="line" href="precheck/index.html">叠加内核 ↗</a><a class="pill" href="changes.html">哪里改动过 ↗</a></div></div>
+<div class="compare">
+<div class="pick"><div id="direction" role="group" class="tabs" aria-label="对照视角"><button data-id="front">正面</button><button data-id="left">朝右</button><button data-id="back">背面</button><button data-id="right">朝左</button></div>
+<div id="source" role="group" class="tabs" aria-label="切换原模对照"><button data-id="four">四图输入</button><button data-id="one">单图对照</button></div></div>
+<div id="frames" class="g4"></div>
+<div class="footnote"><p id="tip" aria-live="polite"></p><a href="sheet.png" class="line">看整张原稿 ↗</a></div>
+</div>
+<div class="score">
+<div><b id="control"></b><span class="mini">单图原模与画稿</span></div>
+<div><b id="multi"></b><span class="mini">四图原模与画稿</span></div>
+<div><b id="assembly"></b><span class="mini">装配后与画稿</span></div>
+<div><b id="retain"></b><span class="mini">装配后与四图原模</span></div>
+</div>
+<p class="desc">以上为四个方向的轮廓交并比均值。相机和毫米比例统一，内孔填平后只比较外轮廓。它能说明大形保留了多少，无法证明孔位、色彩、壁厚或装配合格。切到单图时，仅第二列变为只用正面生成的对照组。</p>
+<p class="desc" id="surface"></p>
+<p class="desc" id="cost"></p>
+<div class="tools"><a href="changes.html">查看四面表面变化图 ↗</a><a href="review/hunyuan-original.glb" download>四图原模 GLB · 仅供检查 ↓</a><a href="review/four-raw.inference.json">本机混元推理记录</a><a href="review/fidelity.json">轮廓数据</a><a href="review/optical-fit.json">屏幕定位</a></div>
+</section>
+<section id="drafts">
+<div class="row"><div><div class="count">02　/　Drawing table</div><h2>先改画稿，再动外壳</h2></div><a class="line" href="workbench.html">查看 18 稿、原始提示词与重绘范围 ↗</a></div>
+<div class="steps">
+<div class="pane">
+<button class="zoom"><img id="draft" loading="lazy" alt="四面保留示意" src="S17-keep.png"></button>
+<div id="plate" class="tabs" role="group" aria-label="起稿依据"><button data-id="core">原投影</button><button data-id="keep">保留区</button><button data-id="idea">意向图</button><button data-id="output">第 17 稿</button></div>
+<div class="body"><h3 id="plateTitle"></h3><p id="plateText"></p><div class="tools"><a href="S17-mask.png" download>透明蒙版 ↓</a><a href="sheet-prompt.txt">最终提示词</a><a href="drawings/v17/reference.json">本稿引用</a><a href="precheck/paper.json">原图实测</a></div></div>
+</div>
+<div class="sequence">
+<a href="workbench.html#v3"><code>03</code><div><strong>正面像了，侧面仍需改</strong><small>通过二维初筛，三维试装发现帽檐与屏幕周边余量太少。回到侧面补足额头和脸颊。</small></div></a>
+<a href="workbench.html#v4"><code>04</code><div><strong>叶片跨缝，头和衣身连成一片</strong><small>四面都找不到贯通白缝，停在二维检查。</small></div></a>
+<a href="workbench.html#v5"><code>05</code><div><strong>留缝过宽，像悬空的帽子</strong><small>把相对模糊的“上下分离”换成有参考高度的细白缝。</small></div></a>
+<a href="workbench.html#v11"><code>11</code><div><strong>第一套试装保留作对照</strong><small>装配轮廓约 93.0%。下沿中央出现一个缺口，帽檐附近的造型也有变化。</small></div></a>
+<a href="workbench.html#v15"><code>15</code><div><strong>间隙贯通，头套前片却分成三块</strong><small>在制壳阶段停止。回到画稿，让眼睛与雨滴根部更宽，侧面也要连起来。</small></div></a>
+<a href="workbench.html#v17" class="chosen"><code>17</code><div><strong>选用完整下沿和连成一体的蛙眼</strong><small>正背面各 5 行、两侧各 4 行贯通白缝。纸面屏心偏差约 0.68 毫米。成壳后最薄处抽样 1.44 毫米。</small></div></a>
+<a href="workbench.html#v18"><code>18</code><div><strong>再试侧面，前片出现两块独立实体</strong><small>没有把断开的零件删掉凑成整壳。保留失败记录，交付第十七稿。</small></div></a>
+<p class="desc">ImageGen 使用图片参考，当前接口没有独立蒙版通道。每稿都从原图测量，未用贴图遮盖误差。第十七稿使用第十六稿、第十五稿和 S17 原投影作参考。筛选兼顾造型和实测，未按单项得分自动选稿。</p>
+</div>
+</div>
+</section>
+<div class="decide" id="selection">
+<h3>为什么保留第十七稿</h3>
+<p>先看屏幕六点钟方向的下沿，再看两个眼睛和中间的雨滴。第十二稿的正面壳面更贴近自己的原模，但圆屏下方仍有断口。第十七稿在这里连续包住了窄框，雨滴和眼睛也各有轮廓。</p>
+<div class="photos" id="finalists"></div>
+<p>每张单色图来自对应的 STL。所列比例是从正面可见的新外壳采样点中，到各自混元原模最近距离在 2 毫米以内的比例，已剔除露出的内核。点开图片可以看原大图。</p>
+<div class="tools"><a href="precheck/geometry-review.json">制壳后的复核结果</a><a href="precheck/revision-brief.txt">程序给下一稿的建议</a><a href="drawings/v17/legacy-measure.json">背面误判记录</a></div>
+</div>
+<section id="mechanics">
+<div class="row"><div><div class="count">03　/　Assembly</div><h2>四片外壳，留出一圈活动空间</h2></div><a href="review/map.svg" class="line">打开磁铁与定位销图 ↗</a></div>
+<div class="duo">
+<div><div id="clip" class="clip"></div>
+<div id="chapters" class="tabs" role="group" aria-label="暂停在装配步骤" hidden style="margin-top:13px">
+<button data-frame="1">整机</button><button data-frame="30">转向一侧</button><button data-frame="90">转向另一侧</button><button data-frame="190">拆开头套</button><button data-frame="230">全部分开</button></div>
+<div class="tools"><a id="movie" href="assembly.mp4" hidden download>转头与拆解视频 ↓</a><a href="review/assembly.blend" download>装配场景 ↓</a><a href="review/explode.png">分件大图</a></div></div>
+<div class="list">
+<div><h3>整机沿用原内核</h3><p id="reg"></p></div>
+<div><h3>前框按实际玻璃和双麦开口</h3><p>两侧和背面给造型留出自由度。成壳后再按内核位置开出喇叭、接口和按键的通道。几何检查通过，插头手感、声学效果仍需实测。</p></div>
+<div><h3>头和衣身分别开合</h3><p>头部与衣身各分前后片，靠定位销和装配磁铁闭合。竖轴整圈扫掠未检出外壳交叠，壳与壳竖向净距约 <span id="gap" class="metric"></span>。动画展示左右各 50°。头套装好预计新增 <span id="mass"></span> 克。原转台已有接触，电机负载、回差和允许行程须另行实测。</p></div>
+<div><h3>识别磁铁藏在衣身里</h3><p>两枚 3 × 1 毫米磁铁从衣身前片内侧装入盲孔。外侧连续，无胸章。整套装好后采集三轴读数，用户确认后登记，穿回旧衣时调回旧外观和表达档案。</p></div>
+<div class="tools"><a href="review/scene_check.json">顶点核对</a><a href="review/sight.json">前框与通道</a><a href="review/report.json">装入与避让</a><a href="review/stress.json">壁厚抽样</a></div>
+</div>
+</div>
+<div class="photos">
+<figure><button class="zoom"><img loading="lazy" src="review/brow.png" alt="屏幕窄框与帽檐细节"></button><figcaption>前框与帽檐</figcaption></figure>
+<figure><button class="zoom"><img loading="lazy" src="review/inside.png" alt="分件内侧与定位结构"></button><figcaption>内侧与定位结构</figcaption></figure>
+<figure><button class="zoom"><img loading="lazy" src="review/detail.png" alt="后部扬声器与接口细节"></button><figcaption>后部开口</figcaption></figure>
+</div>
+</section>
+<section class="print" id="print">
+<article><div class="count">04　/　A1 mini</div><h3>先用配合片验证孔径</h3>
+<p>三盘单色试切片，<span id="estimate"></span>，不含配合片。按 0.4 毫米喷嘴、0.20 毫米层高、PLA、8% 填充估算。彩色外观需要另行上色。首次后头壳切片输出完整，进程未正常退出。用交付包独立复切三盘均正常退出。两次指令有差别，逐层外墙采样一致。</p>
+<div class="actions"><a class="pill" id="kit" download>试制包 3MF + STL ↓</a><a href="READ-ME.md" class="line">查看试制须知</a></div>
+<div class="tools"><a href="review/slice.json">三盘明细</a><a href="review/reslice.json">复切对照</a><a href="review/plate-check.json">3MF 与 STL 逐面核对</a><a href="review/load.json">头部负载估算</a><a href="review/manifest.json">部件清单</a></div>
+</article>
+<article><div class="count">05　/　Memory</div><h3>“嘘，又落了一滴。”</h3>
+<p>池塘边的音乐会被雨打断了。小青蛙听见水珠落在卷叶上，就邀朋友们把余下的曲子交给了雨。</p><p>换装后延续同一份记忆。已用模拟数据验证新旧档案回切。整套编号只记录制造版本，实机能否稳定区分仍需标定。</p>
+<div class="mini mono" id="identity"></div>
+<div class="tools"><a href="set.json">整套档案</a><a href="role.json">音色、口癖与表情设定</a><a href="review/recall-simulated.json">模拟回切记录</a></div></article>
+</section>
+</main>
+<footer class="foot"><span class="mini">愿望工坊　/　S17　·　数字试制记录</span><div class="tools"><a href="review/case.json">关键数值</a><a href="review/trials.json">逐稿数据</a><a href="#start">返回顶部 ↑</a></div></footer>
+<dialog id="viewer" aria-label="查看原图"><img id="full" alt=""><div class="bar"><span id="fullTitle"></span><a class="line" id="original" target="_blank" rel="noopener">原图 ↗</a><button id="close">关闭</button></div></dialog>
+<script>
+const p=/*PROJECT*/null;
+const $=id=>document.getElementById(id),pct=n=>(n*100).toFixed(1)+'%',txt=(id,v)=>$(id).textContent=v;
+const match=p.fidelity.target_to_assembly,src=p.comparison;
+const reasons={v11:'下沿缺口',v12:'帽檐变短',v17:'下沿连续 · 选用'};
+$('finalists').innerHTML=p.finalist.map(t=>'<figure><button class="zoom"><img loading="lazy" src="drawings/'+t.id+'/clay-front.png" alt="第 '+t.id.slice(1)+' 稿单色装配"></button><figcaption><strong>第 '+t.id.slice(1)+' 稿　'+reasons[t.id]+'</strong><span>2 毫米以内　'+pct(t.front_near_2mm)+'</span><span>原模屏面　'+t.angle.toFixed(2)+'°</span><a href="workbench.html#'+t.id+'">核对画稿 ↗</a></figcaption></figure>').join('');
+txt('cost','开窗前，混元代用屏面的倾角为 '+p.rawPlane.tilt_fit_deg.toFixed(2)+'°，接近内核的 20°，但沿前后方向仍偏前约 '+p.rawPlane.center_y_offset_mm.toFixed(2)+' 毫米。程序在屏幕区域回收了 '+p.rawPlane.drive_mm.toFixed(2)+' 毫米，再按原屏和双麦开窗。玻璃与内核坐标保持不变。侧面尤其是朝左的一面，仍是画稿和成壳差异最大的地方。');
+txt('estimate','约用料 '+p.grams.toFixed(2)+' 克、'+Math.floor(p.seconds/3600)+' 小时 '+Math.round(p.seconds%3600/60)+' 分钟');
+txt('mass',p.head.toFixed(1));
+txt('control',pct(src.one.mean));txt('multi',pct(src.four.mean));txt('assembly',pct(match.mean));txt('retain',pct(p.fidelity.raw_to_assembly_avg));
+txt('reg','重新打开装配文件后核对了 '+p.stats.objects+' 个内核对象、'+p.stats.vertices.toLocaleString('en-US')+' 个顶点。最大坐标偏差 '+p.stats.error+' 毫米。外壳组合尺寸约为 '+p.dims.map(n=>n.toFixed(1)).join(' × ')+' 毫米。');
+txt('gap',p.gap.toFixed(2)+' 毫米');txt('identity',p.field);$('kit').href=p.plate;
+if(p.movie){
+ $('clip').innerHTML='<video aria-label="装配视角、头部转动及拆解" controls muted playsinline preload="metadata" poster="review/hero.png" src="assembly.mp4"></video>';
+ $('movie').hidden=false;
+ const clip=$('clip').querySelector('video'),stops=$('chapters').querySelectorAll('button');
+ $('chapters').hidden=false;
+ for(const btn of stops)btn.onclick=()=>{
+  const go=()=>{clip.pause();clip.currentTime=(Number(btn.dataset.frame)-.5)/24;for(const q of stops)q.setAttribute('aria-pressed',String(q===btn))};
+  if(clip.readyState>=1)go();else{clip.addEventListener('loadedmetadata',go,{once:true});clip.load()}
+ };
+ clip.addEventListener('play',()=>{for(const q of stops)q.setAttribute('aria-pressed','false')});
+}else{
+ $('clip').innerHTML='<button class="zoom"><img src="review/explode.png" alt="装配分件示意"></button>';
+ $('movie').removeAttribute('href');
+}
+function bind(id,init,fn){
+ const all=Array.from($(id).querySelectorAll('button'));
+ function choose(k){for(const b of all)b.setAttribute('aria-pressed',String(b.dataset.id===k));fn(k)}
+ for(const b of all)b.onclick=()=>choose(b.dataset.id);choose(init)
+}
+const styles={
+ hero:['STL 回读 · 配色预览','叶帽和眼睛的颜色来自 Blender 材质，屏幕表情仅在内核上显示。'],
+ clay:['STL 回读 · 单色预览','四片外壳采用单色显示，方便检查叶边、接缝和分件。'],
+ quarter:['装配 · 斜视','检查侧面前后体积、叶沿厚度与上下两层的间隔。'],
+ rear:['装配 · 后视','背面按实际内核开孔，能看到扬声器与两层接口。']
+};
+bind('style','hero',k=>{$('hero').src='review/'+k+'.png';$('hero').alt=styles[k][0];txt('styleNote',styles[k][1]);txt('badge',styles[k][0])});
+const papers={
+ core:['S17.png','从定型内核的四张正交投影起稿','每格 912 × 912 像素，每毫米 6 像素。按照原图的屏心、20° 前框和头身间隙画新衣服。'],
+ keep:['S17-keep.png','正面留屏和窄框，四面都留缝','深绿标出玻璃与窄框，橙色标出贯通的头身缝。左右和背面除这条缝外都能重画。图中的色标仅用于说明。'],
+ idea:['concept.png','荷塘里的第一滴夏雨','这张意向图用来定角色和色彩。立体造型参考四面重绘稿，后脑保持饱满，底部是一对交叠的叶片。'],
+ output:['sheet.png','第十七稿 · ImageGen 原始输出','单格 627 × 627 像素，四张输入按原稿四等分。核对每一格的原始 RGB 像素后送入混元的预处理流程。']
+};
+bind('plate','keep',k=>{const a=papers[k];$('draft').src=a[0];$('draft').alt=a[1];txt('plateTitle',a[1]);txt('plateText',a[2])});
+let v='front',model='four';
+const words={front:['正面','观察眼睛、叶边和屏幕下沿。实体打开了窄框与双麦，衣身的两片叶子交叠处比画稿更浅。'],left:['朝右','从侧面看后脑和帽檐。前框斜率以原设备为准，帽檐在双麦外侧收浅。'],right:['朝左','留意叶边下面的空隙。衣身和帽子独立包裹，露出真实转动间隔。'],back:['背面','画稿后脑保持完整。三维阶段按真实内核开出扬声器和接口窗口，避免把假孔一并生成。']};
+function draw(){
+ const mark=words[v][0];
+ const items=[
+ ['precheck/views/'+v,'重绘原稿','ImageGen · 原图分格'],
+ ['review/'+model+'-'+v,model==='one'?'单图原模':'四图原模','混元 · '+pct(src[model].silhouette[v])],
+ ['review/clay-'+v,'单色装配','装配轮廓 · '+pct(match.silhouette[v])],
+ ['review/'+v,'配色预览','同一套 STL · 材质示意']
+ ];
+ $('frames').innerHTML=items.map(a=>'<figure><figcaption>'+a[1]+'</figcaption><button class="zoom"><img src="'+a[0]+'.png" alt="'+mark+' · '+a[1]+'"></button><span class="caption">'+a[2]+'</span></figure>').join('');
+ txt('tip',(model==='one'?'对照组只输入正面，后两列仍是四图方案。':'')+words[v][1])
+ const e=p.nearest[v];
+ txt('surface','从'+mark+'看，'+pct(e.within_2mm/e.n)+' 的可比外壳采样点到四图原模的最近距离不超过 2 毫米。这里排除了露出的原内核，单独计算头套为 '+pct(e.head.within_2mm/e.head.n)+'。切换方向可逐一核对。');
+}
+bind('direction','front',key=>{v=key;draw()});bind('source','four',key=>{model=key;draw()});
+const box=$('viewer');
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button.zoom');if(!b)return;
+ const f=b.querySelector('img');$('original').href=$('full').src=f.getAttribute('src');$('full').alt=f.alt;txt('fullTitle',f.alt);
+ if(box.showModal)box.showModal();else location.href=f.src;
+});
+$('close').onclick=()=>box.close();box.onclick=e=>{if(e.target===box)box.close()};
+</script>
+</body></html>

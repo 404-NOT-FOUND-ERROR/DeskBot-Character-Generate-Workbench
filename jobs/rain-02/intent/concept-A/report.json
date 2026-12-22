@@ -1,0 +1,39 @@
+{
+  "screen_mm": 47.22109868146692,
+  "screen_ratio": 0.9691444416508247,
+  "height_mm": 129.39938428877545,
+  "base_by_screen_mm": 51.46865274275309,
+  "neck_by_center_mm": 44.067419679570946,
+  "side_height_mm": 129.08795376100466,
+  "side_front_mm": 18.848796285922603,
+  "side_residual_mm": 1.3456861470901769,
+  "side_edge_angle": 11.14898969644181,
+  "top_rim_dark_spots": [
+    [
+      352,
+      309
+    ],
+    [
+      629,
+      309
+    ]
+  ],
+  "drawing_targets": {
+    "screen": 55.152,
+    "neck": 40.405,
+    "screen_center": 72.76234794718101,
+    "side_center": 12.955762790083028
+  },
+  "limits": "两种标尺用于检查比例是否自洽。正面按屏心与桌距估屏宽，按玻璃直径估底高。侧面取衣身下部中轴和外边缘，仅作估算。暗点不是实孔。",
+  "errors": [
+    "调整玻璃宽度约 +17%，屏幕中心不动",
+    "按玻璃定标，躯干估高 51.5 mm，颈缝以下高度目标为 40.4 mm",
+    "右格只露屏幕薄边，顶端向左倾 20°",
+    "下半身固定，右格头部整体向左后约 14% 格宽，保留后脑深度"
+  ],
+  "warnings": [],
+  "source": "concept-A.png",
+  "sha256": "7cc080aa703695d5351f6f0d8c122342c92e51e427ee13a055902a020762eaa6",
+  "ready_for_views": false,
+  "physical_verified": false
+}

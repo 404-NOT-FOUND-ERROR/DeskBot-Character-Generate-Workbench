@@ -1,0 +1,192 @@
+{
+  "size": 608,
+  "ppm": 4,
+  "axis_x": 304.0,
+  "table": 552.0,
+  "views": {
+    "front": {
+      "axis": [
+        0,
+        -1
+      ],
+      "pairs": {
+        "art_raw": {
+          "iou": 0.96631,
+          "added": 4298,
+          "removed": 1655,
+          "same": 170724
+        },
+        "art_final": {
+          "iou": 0.97266,
+          "added": 2431,
+          "removed": 2349,
+          "same": 170030
+        },
+        "raw_final": {
+          "iou": 0.9853,
+          "added": 6,
+          "removed": 2567,
+          "same": 172455
+        }
+      },
+      "visible_core": 44444,
+      "surface_pixels": 128011,
+      "common_pixels": 172455,
+      "case_new_pixels": 6,
+      "range_mm": [
+        -34.225337982177734,
+        33.15779495239258
+      ],
+      "median_mm": 0.5541,
+      "p90_mm": 3.9907,
+      "within_1_mm": 73589,
+      "within_2_mm": 94530,
+      "farther_2_mm": 23740,
+      "nearer_2_mm": 9741,
+      "recast_misses": 0,
+      "recast_over_001": 0
+    },
+    "left": {
+      "axis": [
+        1,
+        1
+      ],
+      "pairs": {
+        "art_raw": {
+          "iou": 0.90765,
+          "added": 8743,
+          "removed": 5002,
+          "same": 135093
+        },
+        "art_final": {
+          "iou": 0.89957,
+          "added": 3179,
+          "removed": 11210,
+          "same": 128885
+        },
+        "raw_final": {
+          "iou": 0.90662,
+          "added": 870,
+          "removed": 12642,
+          "same": 131194
+        }
+      },
+      "visible_core": 899,
+      "surface_pixels": 130554,
+      "common_pixels": 131194,
+      "case_new_pixels": 611,
+      "range_mm": [
+        -73.90506744384766,
+        24.72111701965332
+      ],
+      "median_mm": 0.0187,
+      "p90_mm": 0.9021,
+      "within_1_mm": 118450,
+      "within_2_mm": 123876,
+      "farther_2_mm": 3902,
+      "nearer_2_mm": 2776,
+      "recast_misses": 0,
+      "recast_over_001": 0
+    },
+    "back": {
+      "axis": [
+        0,
+        1
+      ],
+      "pairs": {
+        "art_raw": {
+          "iou": 0.96146,
+          "added": 4672,
+          "removed": 2156,
+          "same": 170350
+        },
+        "art_final": {
+          "iou": 0.95649,
+          "added": 3813,
+          "removed": 3858,
+          "same": 168648
+        },
+        "raw_final": {
+          "iou": 0.9853,
+          "added": 6,
+          "removed": 2567,
+          "same": 172455
+        }
+      },
+      "visible_core": 18607,
+      "surface_pixels": 153848,
+      "common_pixels": 172455,
+      "case_new_pixels": 6,
+      "range_mm": [
+        -43.30271911621094,
+        3.9907007217407227
+      ],
+      "median_mm": 0.0182,
+      "p90_mm": 0.3844,
+      "within_1_mm": 142458,
+      "within_2_mm": 144824,
+      "farther_2_mm": 8983,
+      "nearer_2_mm": 41,
+      "recast_misses": 0,
+      "recast_over_001": 0
+    },
+    "right": {
+      "axis": [
+        1,
+        -1
+      ],
+      "pairs": {
+        "art_raw": {
+          "iou": 0.89787,
+          "added": 6234,
+          "removed": 9418,
+          "same": 137602
+        },
+        "art_final": {
+          "iou": 0.87096,
+          "added": 2146,
+          "removed": 17102,
+          "same": 129918
+        },
+        "raw_final": {
+          "iou": 0.90662,
+          "added": 870,
+          "removed": 12642,
+          "same": 131194
+        }
+      },
+      "visible_core": 899,
+      "surface_pixels": 130554,
+      "common_pixels": 131194,
+      "case_new_pixels": 611,
+      "range_mm": [
+        -62.638633728027344,
+        61.43829345703125
+      ],
+      "median_mm": 0.0183,
+      "p90_mm": 0.8862,
+      "within_1_mm": 118587,
+      "within_2_mm": 123888,
+      "farther_2_mm": 3869,
+      "nearer_2_mm": 2797,
+      "recast_misses": 0,
+      "recast_over_001": 0
+    }
+  },
+  "parts": {
+    "head_front": "554902591c116197c87555eb6eac4e1a067dcbfae61d6f0d2cb3b80d4fc4b1e8",
+    "head_back": "a36fe19ee8af61a6cd6357a8f27271e967b92597f5a6b7c88d2c3e2075c17e8c",
+    "body_front": "371439d82a69feb2a1fbc5978e2262cebd98bc19b459039648165f376e15cfc6",
+    "body_back": "368e3db376612566de573797536a4aa0e798d2e5650d3227f199cebb9b093559",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "files": {
+    "masks.npz": "4699c94433904581310f143d907014e0e5798db6d62a4d65cf77a58cc138133c",
+    "raw_maps.npz": "5ead62ebf7845eee3ff47aaa1e92d3f755d4f5e4a209c2079483a8ee8e7c7089",
+    "projection.npz": "18517f7d8c47846cf09104699497a8ca89f630d840ace254bef5d2fc225089a2"
+  },
+  "definition": "正交投影。轮廓比较会填内孔。深度按相同射线在两模型上的第一个交点计算，正值靠近观察者。未命中或只露出原内核不参与外壳表面深度分组。"
+}

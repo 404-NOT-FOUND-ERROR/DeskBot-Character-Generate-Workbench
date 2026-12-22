@@ -1,0 +1,40 @@
+{
+  "method": "S17 正交投影对照。A 给原件投影。B 在相同原件投影之外，加一张指示允许扩展区域的辅助图。没有专用 ControlNet 或蒙版通道。",
+  "defaults": {
+    "head": 12,
+    "rear": 14,
+    "crown": 29,
+    "body": 15
+  },
+  "controlNet": false,
+  "nativeInpaint": false,
+  "agentRuntime": false,
+  "roleMesh": false,
+  "upload3d": false,
+  "variants": {
+    "A": {
+      "prompt": "c560e9a9ef8afc441b5ec11c946fee660826f63e77cc55bc5b53b504a7f1015f",
+      "references": [
+        [
+          "core.png",
+          "6f0f22ab544c473f2cf803b567ddedbc624e2d40b823d0f5d419a8b50b9c3784"
+        ]
+      ],
+      "output": "ca36c8f3d6cdd483393f299b5e4daf44623f7dc9e671fb70e8d982b406acbd8b"
+    },
+    "B": {
+      "prompt": "669a649d6b8c3b4c225657b836d2fadb3edd286993494652fdec002dc69d20bd",
+      "references": [
+        [
+          "core.png",
+          "6f0f22ab544c473f2cf803b567ddedbc624e2d40b823d0f5d419a8b50b9c3784"
+        ],
+        [
+          "regions.png",
+          "b7e9e5182cfde23599405769c4b7c49c3f57373d2023246480ad40bea923dc77"
+        ]
+      ],
+      "output": "65b0c02224ca70b93b4a4d18dcede4314825d0865ae5ad9304e244b674bd7c79"
+    }
+  }
+}

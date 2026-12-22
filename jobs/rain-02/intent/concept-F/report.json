@@ -1,0 +1,34 @@
+{
+  "screen_mm": 54.50885701655341,
+  "screen_ratio": 0.9745322433129936,
+  "height_mm": 132.17384564260493,
+  "base_by_screen_mm": 40.34413844968464,
+  "neck_by_center_mm": 39.873674104473,
+  "side_height_mm": 131.43544427029988,
+  "side_front_mm": 1.8887561314466623,
+  "side_residual_mm": 0.13326115055258617,
+  "side_edge_angle": 22.328656378019158,
+  "top_rim_dark_spots": [
+    [
+      361,
+      350
+    ],
+    [
+      604,
+      350
+    ]
+  ],
+  "drawing_targets": {
+    "screen": 55.152,
+    "neck": 40.405,
+    "screen_center": 72.76234794718101,
+    "side_center": 12.955762790083028
+  },
+  "limits": "两种标尺用于检查比例是否自洽。正面按屏心与桌距估屏宽，按玻璃直径估底高。侧面取衣身下部中轴和外边缘，仅作估算。暗点不是实孔。",
+  "errors": [],
+  "warnings": [],
+  "source": "concept-F.png",
+  "sha256": "e71dc7352747619726d8c53c667943376d75df15da859ff3e77f1ce044a4eb95",
+  "ready_for_views": true,
+  "physical_verified": false
+}

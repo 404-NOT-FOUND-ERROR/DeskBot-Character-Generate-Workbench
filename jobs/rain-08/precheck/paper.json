@@ -1,0 +1,86 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      0.053,
+      -0.249
+    ],
+    "offsetMm": 0.255,
+    "frameDiameterMm": 54.955,
+    "supportPct": 100
+  },
+  "views": {
+    "front": {
+      "top": 40,
+      "floor": 568,
+      "blankRows": [
+        405,
+        408
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.038,
+      "baseToSeamMm": 39.152,
+      "baseOffsetMm": -1.303,
+      "rim": null,
+      "frameCoveragePct": 98.748,
+      "maxLocalShortfallMm": 0
+    },
+    "left": {
+      "top": 66,
+      "floor": 568,
+      "blankRows": [
+        405,
+        408
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.038,
+      "baseToSeamMm": 39.152,
+      "baseOffsetMm": -1.303,
+      "rim": null,
+      "frameCoveragePct": 97.284,
+      "maxLocalShortfallMm": 2.924
+    },
+    "back": {
+      "top": 60,
+      "floor": 569,
+      "blankRows": [
+        402,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.765,
+      "baseToSeamMm": 40.121,
+      "baseOffsetMm": -1.061,
+      "rim": null,
+      "frameCoveragePct": 98.598,
+      "maxLocalShortfallMm": 0
+    },
+    "right": {
+      "top": 65,
+      "floor": 569,
+      "blankRows": [
+        402,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.765,
+      "baseToSeamMm": 40.121,
+      "baseOffsetMm": -1.061,
+      "rim": null,
+      "frameCoveragePct": 98.255,
+      "maxLocalShortfallMm": 0
+    }
+  },
+  "issues": [],
+  "advice": [
+    "右上格的边框受遮挡或证据不足，保留侧面自由度，交给三维复核。",
+    "右下格的边框受遮挡或证据不足，保留侧面自由度，交给三维复核。"
+  ],
+  "source_sha256": "7736917ca7644bf18849c69df42bfbf225e0be9a0faac945e1170e1d43927bdf"
+}

@@ -1,0 +1,17 @@
+{
+  "executed": false,
+  "endpoint": "POST /v1/images/edits",
+  "select_one_only": true,
+  "variants": [
+    {
+      "image": "core.png",
+      "markup": "markup.png",
+      "prompt_file": "markup.txt"
+    },
+    {
+      "image": "core.png",
+      "mask": "mask.png",
+      "prompt_file": "mask.txt"
+    }
+  ]
+}

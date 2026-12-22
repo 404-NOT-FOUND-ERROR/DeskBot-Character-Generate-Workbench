@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>听雨　/　哪里改动过</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0 auto;padding:0 clamp(16px,5vw,75px) 36px;max-width:1390px;font:15px/1.7 "Segoe UI","Microsoft Yahei",sans-serif;background:#f7f9f3;color:#123d33}button{font:inherit;background:none;color:inherit;border:0;cursor:pointer;padding:9px 16px;border-radius:30px;white-space:nowrap}button:hover{background:#e6efdf}[aria-pressed=true],[aria-pressed=true]:hover{background:#103e34;color:white}a{color:#006a50;font-weight:600;text-decoration:none;border-bottom:1px solid #9cbdac}
+header,.buttons,.r,.legend,#points{display:flex;flex-wrap:wrap;align-items:center;gap:7px}header,.r{justify-content:space-between}header{padding:22px 0 35px}header strong{letter-spacing:.16em;font:600 14px/1.6 Consolas,"Microsoft Yahei",monospace}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,3.5vw,54px);line-height:1.25;letter-spacing:-.05em}p{color:#50685e}h1+p{margin:12px 0 22px;max-width:52em}h2{font-size:22px}h3{font-size:17px}
+.wrap{display:grid;grid-template-columns:minmax(0,1.26fr) minmax(340px,1fr);gap:clamp(16px,2.7vw,47px);margin-top:18px;align-items:start}
+.plot{background:#fff;overflow:hidden;border-radius:23px;border:1px solid #d6ded3;min-width:0}
+#v{justify-content:center;border-bottom:1px solid #eef0eb;padding:11px}
+canvas{cursor:crosshair;display:block;max-width:100%;height:auto;aspect-ratio:1;margin:auto;image-rendering:pixelated}
+#points{font:13px/1.7 Consolas,"Microsoft Yahei",monospace;min-height:51px;padding:10px 16px;background:#eef3eb;justify-content:center;gap:8px}
+.legend{gap:8px 18px;padding:8px 18px 16px;justify-content:center}
+.legend span{font-size:13px;display:flex;gap:7px;align-items:center}.legend i{width:12px;height:12px;border-radius:4px}
+aside{min-width:0;padding:16px 0}.big{font-size:clamp(49px,5.3vw,76px);line-height:1.2;font-weight:700;letter-spacing:-.055em}.k{display:block;font-weight:650;color:#08744e;margin-top:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:17px 0 6px;font-variant-numeric:tabular-nums}td,th{padding:10px 3px;border-bottom:1px solid #d2dbd0;text-align:left;font-weight:500}td:last-child,th:last-child{text-align:right;font-weight:600}thead{color:#687e71;font-size:12px}
+note,.hint{font-size:13px;color:#627368}aside p{margin:9px 0 12px}.spot{padding:19px 22px;background:#e6eed6;border-radius:16px;margin:20px 0}.spot p{margin:6px 0 0;font-size:14px}.sources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.sources a{border:0;font-size:13px;text-align:center}.sources img{width:100%;border:1px solid #e4e9df;display:block;border-radius:13px;background:white}
+footer{padding-top:30px;font-size:13px;color:#526b61;max-width:82em}footer a{margin-right:14px}footer p{margin:10px 0}#stage{font-size:14px}button:focus-visible,a:focus-visible{outline:3px solid #d28b00;outline-offset:3px}
+@media(max-width:805px){header{padding-bottom:18px}.wrap{grid-template-columns:1fr;gap:5px}aside{padding:0;margin-top:18px}button{font-size:13px;padding:7px 11px}.buttons{gap:3px}#stage button{flex:1}body{padding-inline:15px}.r{gap:12px}#points{font-size:12px}h2{font-size:20px}.legend{gap:7px 14px}.spot{padding:14px}}
+</style></head>
+<body>
+<header><strong>愿望工坊　/　S17</strong><a href="index.html#compare">← 回四面对照</a></header>
+<h1>哪里改动过</h1>
+<p>前三项比较轮廓，最后一项看真实曲面。选一个方向，再点图中任意位置，就能区分画稿偏差、工程开孔和其他形体变化。</p>
+<div class="r"><div id="stage" class="buttons" role="group" aria-label="对照阶段">
+<button data-state="art_raw">画稿 → 混元</button><button data-state="art_final">画稿 → 装配</button><button data-state="raw_final">混元 → 装配</button><button data-state="surface">表面进退</button></div>
+<a href="workbench.html">核对选用稿 ↗</a></div>
+<main class="wrap"><div class="plot">
+<div id="v" class="buttons" role="group" aria-label="正交方向"><button data-state="front">正面</button><button data-state="left">朝右</button><button data-state="back">背面</button><button data-state="right">朝左</button></div>
+<canvas id="map" width="608" height="608" aria-label="当前视角的几何改动图"></canvas>
+<div class="legend" id="legend"></div><output id="points">移动光标或轻触图面查看位置</output></div>
+<aside><h2 id="heading"></h2><div class="big" id="number"></div><span class="k" id="metric"></span>
+<table><thead><tr><th id="c1"></th><th id="c2"></th></tr></thead><tbody id="rows"></tbody></table>
+<p class="hint" id="scope"></p>
+<div class="spot"><h3 id="explain"></h3><p id="tip"></p></div>
+<div class="sources" id="images"></div></aside></main>
+<footer>
+<h3>读图方法</h3>
+<p>画稿先用屏幕、底座和桌面关系标定，计算时使用同一组正交相机。每格 608 × 608 个采样点，间隔 0.25 毫米。外轮廓按填孔后的二值投影比较，绿色区域占全部有色区域的比例就是交并比。面积以平方毫米计。</p>
+<p>表面进退取同一条视线上，装配后第一个交点相对混元原模第一个交点的深度差。原内核、单侧缺面和空白另行标出。仅对前后均命中且装配后看到新外壳的采样点统计深度。朝向视点为正，远离为负。数值用于检查外形，不能当作壁厚或加工公差。光标取一位小数，分类与表格使用原始精度。</p>
+<p>斜面上一点点侧移也可能改变视线最先遇到的位置。为此还按同一批外壳采样点，测出它们到混元原模三角面的最近距离。这个单向指标可以复核局部形变，无法找到已经消失的细节。</p>
+<a href="review/change.json">四面数据</a><a href="review/surface-distance.json">最近距离复核</a><a href="review/fidelity.json">完整轮廓与深度记录</a><a href="review/sight.json">功能开口复核</a>
+</footer>
+<script>
+'use strict';
+const payload=/*DATA*/null;
+const nearest=/*NEAR*/null;
+const $=id=>document.getElementById(id),s=payload.summary,N=s.size,canvas=$('map'),ctx=canvas.getContext('2d');
+let view='front',mode='raw_final',codes;
+const names={front:'正面',left:'朝右',back:'背面',right:'朝左'};
+const labels={art_raw:'画稿与混元原模',art_final:'画稿与装配',raw_final:'混元原模与装配',surface:'混元原模与成壳表面'};
+const pair={art_raw:[1,2],art_final:[1,4],raw_final:[2,4]};
+const sets=[
+ [['#ffffff','空白'],['#24795d','重合'],['#ed9941','减少'],['#8172c9','新增']],
+ [['#ffffff','空白'],['#287e65','≤ 1 毫米'],['#91c995','1 至 2 毫米'],['#e17728','向外超过 2 毫米'],['#5868b5','向内超过 2 毫米'],['#f1cf64','原内核'],['#b9c3c3','仅一侧命中']]
+];
+const rgb=sets.map(p=>p.map(([c])=>[1,3,5].map(k=>parseInt(c.slice(k,k+2),16))));
+const fmt=n=>n.toLocaleString('zh-CN',{maximumFractionDigits:2}),pct=n=>(n*100).toFixed(1)+'%';
+function decode(k){
+ const binary=atob(payload.values[k]),b=Uint8Array.from(binary,c=>c.charCodeAt(0)),d=new DataView(b.buffer);
+ const c=new Uint32Array(N*N);let i=0;
+ for(let j=0;j<b.length;j+=8){const x=d.getUint32(j,true),n=d.getUint32(j+4,true);c.fill(x,i,i+n);i+=n}
+ if(i!==c.length)throw Error('投影数据长度有误');return c
+}
+function key(n){
+ if(mode==='surface'){
+  if(n&8)return 5;
+  if((n&48)===48)return 1+((n>>6)&3);
+  return (n&48)?6:0
+ }
+ const [a,b]=pair[mode];return (n&a)?((n&b)?1:2):((n&b)?3:0)
+}
+function tx(id,t){$(id).textContent=t}
+function plot(){
+ const surf=mode==='surface',p=+surf,colors=rgb[p],stat=s.views[view];
+ codes=decode(view);
+ const frame=ctx.createImageData(N,N),a=frame.data;
+ for(let j=0;j<codes.length;j++){
+  const c=colors[key(codes[j])];a[j*4]=c[0];a[j*4+1]=c[1];a[j*4+2]=c[2];a[j*4+3]=255
+ }
+ ctx.putImageData(frame,0,0);tx('points','移动光标或轻触图面查看位置');
+ $('legend').innerHTML=sets[p].slice(1).map(([c,l])=>'<span><i style="background:'+c+'"></i>'+l+'</span>').join('');
+ tx('heading',names[view]+' · '+labels[mode]);
+ let rows;
+ if(surf){
+  tx('metric','可比较外壳表面中，前后变化不超过 2 毫米的比例');
+  tx('number',pct(stat.within_2_mm/stat.surface_pixels));tx('c1','可见表面');tx('c2','投影统计');
+  rows=[['比较点数',fmt(stat.surface_pixels)],['深度变化中位数',stat.median_mm.toFixed(2)+' mm'],['90% 的变化不超过',stat.p90_mm.toFixed(2)+' mm'],['向外超过 2 毫米',pct(stat.nearer_2_mm/stat.surface_pixels)],['向内超过 2 毫米',pct(stat.farther_2_mm/stat.surface_pixels)],['露出原内核',fmt(stat.visible_core/s.ppm**2)+' mm²']];
+  const e=nearest?.views[view];
+  if(e)rows.push(['到原模最近距离 ≤ 2 毫米',pct(e.within_2mm/e.n)],['头套单独计算 ≤ 2 毫米',pct(e.head.within_2mm/e.head.n)]);
+  tx('scope','黄色区域由原件和 STL 分别投射后取较近的交点确定。最后两行按三维最近距离复核，可以排除部分斜面的视线偏差。');
+ }else{
+  const g=stat.pairs[mode],sq=x=>fmt(x/(s.ppm**2))+' mm²';
+  tx('metric','当前方向的外轮廓交并比');tx('number',pct(g.iou));tx('c1','投影区域');tx('c2','面积');
+  rows=[['两者重合',sq(g.same)],['后者减少',sq(g.removed)],['后者新增',sq(g.added)],['两者并集',sq(g.same+g.removed+g.added)]];
+  tx('scope','前者为箭头左侧，后者为箭头右侧。彩色细带标出了轮廓的实际变化。');
+ }
+ $('rows').innerHTML=rows.map(q=>'<tr><td>'+q[0]+'</td><td>'+q[1]+'</td></tr>').join('');
+ const tip=surf?(view==='front'?['把真屏幕单独看','圆屏和双麦属于原内核。观察黄色以外的叶边和脸颊，可以分清开窗和外壳本身的变化。']:view==='back'?['检查开孔位置','扬声器、插口和按键在工程阶段加工。孔壁会出现较大的深度差。黄色显示从背面能看到的原内核。']:['检查侧面厚度感','比较帽檐、后脑和衣身外侧的变化。切换到轮廓对照，还能看到上下间隙附近切掉了多少形体。']):
+ mode==='art_raw'?['先看生成','两侧轮廓比正背面更能说明头部进深。大块连续的缺口需要回头核对画稿角度、遮挡和图间一致性。']:
+ mode==='raw_final'?['只看工程加工的影响','这里不再比较画稿。切换两张侧视图检查额头和下缘的收放，再切到表面进退看屏幕及背面开口。']:
+ ['对照目标外形','整套装配包含真实内核。这里保留了前后体积和叶帽轮廓，细节差异请配合下面的三张图查看。'];
+ tx('explain',tip[0]);tx('tip',tip[1]);
+ $('images').innerHTML=[['precheck/views/','重绘原稿'],['review/four-','混元'],['review/clay-','装配']].map(([base,t])=>'<a href="'+base+view+'.png"><img src="'+base+view+'.png" alt="'+names[view]+t+'">'+t+'</a>').join('')
+}
+function sample(ev){
+ const r=canvas.getBoundingClientRect(),x=Math.floor((ev.clientX-r.left)*N/r.width),y=Math.floor((ev.clientY-r.top)*N/r.height);
+ if(x<0||x>=N||y<0||y>=N)return;
+ const n=codes[y*N+x],m=key(n),a=s.views[view].axis;
+ const val=(n<<8)>>16;
+ const text=(a[0]?'Y ':'X ')+((x+.5-s.axis_x)*a[1]/s.ppm).toFixed(1)+'　Z '+((s.table-y-.5)/s.ppm).toFixed(1)+' mm　';
+ const extra=mode==='surface'&&m>=1&&m<=4?'　'+(val>0?'+':'')+(val/10).toFixed(1)+' mm':'';
+ tx('points',text+sets[+(mode==='surface')][m][1]+extra)
+}
+canvas.onpointermove=sample;canvas.onclick=sample;
+function bind(id,initial,fn){
+ const all=Array.from($(id).querySelectorAll('button'));for(const b of all){
+  const k=b.dataset.state;b.setAttribute('aria-pressed',String(k===initial));
+  b.onclick=()=>{for(const x of all)x.setAttribute('aria-pressed',String(x===b));fn(k);plot()}
+ }
+}
+bind('v',view,k=>view=k);bind('stage',mode,k=>mode=k);plot();
+</script></body></html>

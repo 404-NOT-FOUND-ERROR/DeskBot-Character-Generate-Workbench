@@ -1,0 +1,91 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      0.134,
+      0.107
+    ],
+    "offsetMm": 0.171,
+    "frameDiameterMm": 55.658,
+    "supportPct": 100
+  },
+  "views": {
+    "front": {
+      "top": 59,
+      "floor": 568,
+      "blankRows": [
+        405,
+        409
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": 0.083,
+      "baseToSeamMm": 39.03,
+      "baseOffsetMm": -1.303,
+      "rim": null,
+      "frameCoveragePct": 98.635,
+      "maxLocalShortfallMm": 0
+    },
+    "left": {
+      "top": 66,
+      "floor": 568,
+      "blankRows": [
+        405,
+        409
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": 0.083,
+      "baseToSeamMm": 39.03,
+      "baseOffsetMm": -1.303,
+      "rim": {
+        "deg": 20.945,
+        "measuredLength": 16.97,
+        "p90": 0.121,
+        "paperYAtScreenMm": 12.836,
+        "baseAxisPx": 316.045,
+        "relativeOffsetMm": -0.737
+      },
+      "frameCoveragePct": 97.62,
+      "maxLocalShortfallMm": 3.076
+    },
+    "back": {
+      "top": 67,
+      "floor": 569,
+      "blankRows": [
+        402,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.765,
+      "baseToSeamMm": 40.121,
+      "baseOffsetMm": -1.061,
+      "rim": null,
+      "frameCoveragePct": 98.598,
+      "maxLocalShortfallMm": 0
+    },
+    "right": {
+      "top": 64,
+      "floor": 569,
+      "blankRows": [
+        402,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.765,
+      "baseToSeamMm": 40.121,
+      "baseOffsetMm": -1.061,
+      "rim": null,
+      "frameCoveragePct": 98.26,
+      "maxLocalShortfallMm": 0
+    }
+  },
+  "issues": [],
+  "advice": [
+    "右下格的边框受遮挡或证据不足，保留侧面自由度，交给三维复核。"
+  ]
+}

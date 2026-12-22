@@ -1,0 +1,117 @@
+{
+  "method": "正侧各占一格。每格宽 152 mm，轴居中，桌面距顶 139 mm。玻璃沿 360 个方向找暗亮边缘，以 20° 的投影比例拟合。侧边沿直线单独测角。颈缝只检查中间 32 mm。落地线按可见轮廓测。整体偏移用画幅标尺，另以玻璃直径反算颈缝距地。",
+  "limits": "中心不评分。检测只读取设计外圈附近的过渡，无法测出时保留未知。读数是图纸估算，不是实物尺寸。未检验三维、背面和装配。",
+  "methodVersion": "S17-paper-1",
+  "newImages": 1,
+  "postEdited": false,
+  "modeling": false,
+  "upload3d": false,
+  "guide": {
+    "sha256": "3165836b206eac9c77f8a3a63ba0555d749492f4261c4004afc3a029a53f75d5",
+    "width": 1824,
+    "height": 912,
+    "screenContentScored": false,
+    "ignoredCenterRadius": 24.726,
+    "ring": {
+      "cx": -0.242,
+      "z": 72.766,
+      "diameter": 54.969,
+      "offset": 0.006,
+      "coverage": 1
+    },
+    "mics": [
+      {
+        "x": 24.654,
+        "z": 86.894,
+        "delta": 0.023
+      },
+      {
+        "x": -25.122,
+        "z": 86.878,
+        "delta": 0.022
+      }
+    ],
+    "lower": [
+      {
+        "floor": -0.167,
+        "seam": 40.417,
+        "height": 40.583,
+        "visible_gap": 1.167
+      },
+      {
+        "floor": -0.167,
+        "seam": 40.417,
+        "height": 40.583,
+        "visible_gap": 1.167
+      }
+    ],
+    "side": {
+      "angle": 20.003,
+      "x": 12.955,
+      "offset": -0.001
+    },
+    "rearY": -37.083,
+    "bodyByGlass": 40.718,
+    "referenceBody": 40.405,
+    "remarks": [],
+    "physicalVerified": false,
+    "ignoredCenterTests": 3
+  },
+  "concept": {
+    "sha256": "8a65cdb0d13b26e532dcb621147ddab8f9fdf21cbab1dc1726ca712457547dac",
+    "width": 1774,
+    "height": 887,
+    "screenContentScored": false,
+    "ignoredCenterRadius": 24.726,
+    "ring": {
+      "cx": -2.069,
+      "z": 72.537,
+      "diameter": 56.678,
+      "offset": 1.845,
+      "coverage": 0.997
+    },
+    "mics": [
+      {
+        "x": 23.493,
+        "z": 87.039,
+        "delta": 1.147
+      },
+      {
+        "x": -27.551,
+        "z": 87.056,
+        "delta": 2.45
+      }
+    ],
+    "lower": [
+      {
+        "floor": -6.488,
+        "seam": 39.095,
+        "height": 45.583,
+        "visible_gap": 1.028
+      },
+      {
+        "floor": -6.488,
+        "seam": 39.095,
+        "height": 45.583,
+        "visible_gap": 1.028
+      }
+    ],
+    "side": {
+      "angle": 19.826,
+      "x": 12.65,
+      "offset": -0.306
+    },
+    "rearY": -45.24,
+    "bodyByGlass": 44.356,
+    "referenceBody": 40.405,
+    "remarks": [
+      "玻璃外圈偏离底图",
+      "有麦孔标记缺失或偏离",
+      "落地线相对画幅有偏移",
+      "按屏幕直径反算，底部比例需调整"
+    ],
+    "physicalVerified": false,
+    "ignoredCenterTests": 3
+  },
+  "test": "PASS · 模板摘要、屏内变化、越界笔画、未知输入、本地控件和角色预填逻辑"
+}

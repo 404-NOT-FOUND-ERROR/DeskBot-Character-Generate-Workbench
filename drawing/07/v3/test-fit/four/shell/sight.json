@@ -1,0 +1,185 @@
+{
+  "profile": {
+    "width_mm": 94.229,
+    "depth_mm": 65.66,
+    "height_mm": 84.584,
+    "front_extent_mm": 25.187,
+    "back_extent_mm": 40.473,
+    "peak_above_glass_mm": 18.896,
+    "central_brow_mm": 17.484,
+    "max_axis_radius_mm": 49.113,
+    "depth_at_eye_height_mm": 54.124
+  },
+  "sight": {
+    "radius_mm": 27.58,
+    "axial_reference_mm": 14.0462,
+    "triangles": 74253,
+    "guaranteed_cone_half_deg": 36.9,
+    "desired_half_deg": 31.608,
+    "lateral_margin_lower_mm": 2.3734,
+    "azimuth_range": [
+      -25,
+      25
+    ],
+    "elevation_range": [
+      0,
+      40
+    ],
+    "clear": true
+  },
+  "rays": {
+    "points_per_view": 11009,
+    "tested": 275225,
+    "views": [
+      {
+        "az": -25,
+        "el": 0,
+        "blocked": 0
+      },
+      {
+        "az": -12.5,
+        "el": 0,
+        "blocked": 0
+      },
+      {
+        "az": 0,
+        "el": 0,
+        "blocked": 0
+      },
+      {
+        "az": 12.5,
+        "el": 0,
+        "blocked": 0
+      },
+      {
+        "az": 25,
+        "el": 0,
+        "blocked": 0
+      },
+      {
+        "az": -25,
+        "el": 10,
+        "blocked": 0
+      },
+      {
+        "az": -12.5,
+        "el": 10,
+        "blocked": 0
+      },
+      {
+        "az": 0,
+        "el": 10,
+        "blocked": 0
+      },
+      {
+        "az": 12.5,
+        "el": 10,
+        "blocked": 0
+      },
+      {
+        "az": 25,
+        "el": 10,
+        "blocked": 0
+      },
+      {
+        "az": -25,
+        "el": 20,
+        "blocked": 0
+      },
+      {
+        "az": -12.5,
+        "el": 20,
+        "blocked": 0
+      },
+      {
+        "az": 0,
+        "el": 20,
+        "blocked": 0
+      },
+      {
+        "az": 12.5,
+        "el": 20,
+        "blocked": 0
+      },
+      {
+        "az": 25,
+        "el": 20,
+        "blocked": 0
+      },
+      {
+        "az": -25,
+        "el": 30,
+        "blocked": 0
+      },
+      {
+        "az": -12.5,
+        "el": 30,
+        "blocked": 0
+      },
+      {
+        "az": 0,
+        "el": 30,
+        "blocked": 0
+      },
+      {
+        "az": 12.5,
+        "el": 30,
+        "blocked": 0
+      },
+      {
+        "az": 25,
+        "el": 30,
+        "blocked": 0
+      },
+      {
+        "az": -25,
+        "el": 40,
+        "blocked": 0
+      },
+      {
+        "az": -12.5,
+        "el": 40,
+        "blocked": 0
+      },
+      {
+        "az": 0,
+        "el": 40,
+        "blocked": 0
+      },
+      {
+        "az": 12.5,
+        "el": 40,
+        "blocked": 0
+      },
+      {
+        "az": 25,
+        "el": 40,
+        "blocked": 0
+      }
+    ],
+    "blocked": 0
+  },
+  "passages": {
+    "speaker_full": {
+      "collision_mm3": 0.0,
+      "gap_mm": 0.61939,
+      "limit_mm": 6
+    },
+    "USB_SD_extended": {
+      "collision_mm3": 0.0,
+      "gap_mm": 1.13645,
+      "limit_mm": 6
+    },
+    "mic_0": {
+      "collision_mm3": 0.0,
+      "gap_mm": 0.54039,
+      "limit_mm": 6
+    },
+    "mic_1": {
+      "collision_mm3": 0.0,
+      "gap_mm": 0.53992,
+      "limit_mm": 6
+    }
+  },
+  "ok": true
+}

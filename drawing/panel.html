@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>S17 · 投影起稿与核对</title>
+<style>
+:root{--ink:#153b36;--paper:#f4f5ef;--line:#dce3db;--muted:#59706b;--strong:#0e614e;--warm:#efb364;--pale:#e3f0e7}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.65 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper)}
+main,.wrap{width:min(1536px,95%);margin:auto}
+header{background:#113c36;color:#fff}.wrap,.row,.bar,nav,.group, .export{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wrap,.bar{justify-content:space-between}.wrap{padding:13px 0}.wrap b{font-size:16px}.wrap span{letter-spacing:.07em;color:#c6dad1;font-size:12px}
+header b:before{content:"";display:inline-block;width:11px;height:11px;border-radius:12px;background:var(--warm);margin-right:12px}
+main{padding:24px 0 40px}.over{font-size:11px;letter-spacing:.14em;font-weight:700;color:#52766d}h1,h2,h3,p{margin:0}h1{font-size:clamp(21px,2vw,32px);letter-spacing:-.04em}h2{font-size:19px}h3{font-size:14px}
+button,.file,select{border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);font:inherit;font-size:13px;cursor:pointer;padding:7px 12px;min-height:35px}
+button:hover,.file:hover,button.on{background:var(--pale);border-color:#8fbba9}button.on{font-weight:650}button.main,nav button.on{color:white;background:var(--strong);border-color:var(--strong)}button.main:hover{background:#124a3d}
+nav{gap:6px}nav button{padding:10px 15px;font-size:14px;font-weight:550}button:disabled{opacity:.45;cursor:default}
+.grid{margin:18px 0 14px;display:grid;grid-template-columns:minmax(0,1fr) clamp(304px,26vw,398px);gap:16px;align-items:start}
+.panel{border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden;box-shadow:0 3px 8px #123b3610}
+.top,.bottom{padding:14px 16px}.top{border-bottom:1px solid var(--line)}.bottom{border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.stage{position:relative;aspect-ratio:2;isolation:isolate;overflow:hidden;background:#fff}
+.stage>*{width:100%;height:100%;position:absolute;inset:0;display:block;pointer-events:none}
+#overlay{z-index:1}#pen{z-index:2}#pen.paint{pointer-events:auto;cursor:crosshair;touch-action:none}
+aside{padding:19px}aside p,.note,small{font-size:13px;color:var(--muted)}p{margin:7px 0 12px}aside .row{margin-top:10px}.block{padding:13px 0;border-block-start:1px solid var(--line);margin-top:13px}
+.evidence{margin-top:14px;padding:14px 18px;background:#e7efe7;border-radius:13px;font-size:13px} .evidence p{margin:4px 0 0}
+.group {gap:5px}.group button{padding:5px 10px;font-size:13px}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:11px 0}
+.stat{background:#f1f6f1;padding:10px;border-radius:9px}.stat b{display:block;font:600 18px/1.6 system-ui}.stat span{font-size:12px;color:var(--muted)}
+label{font-weight:500}.slider{display:grid;grid-template-columns:70px minmax(60px,1fr) 54px;gap:5px;align-items:center;margin-top:6px}input[type=range]{accent-color:var(--strong);width:100%}output{text-align:right}
+input[type=color]{width:34px;height:30px;background:white;border:1px solid var(--line);padding:1px;border-radius:6px;cursor:pointer}
+textarea{width:100%;resize:vertical;font:13px/1.5 inherit;font-family:inherit;color:var(--ink);padding:8px;border:1px solid var(--line);border-radius:8px;margin:6px 0;line-height:1.5}
+details{margin-top:10px;font-size:13px;color:var(--muted)}summary{cursor:pointer;font-weight:600}
+td,th{text-align:left;padding:6px 1px;border-bottom:1px solid #e7ebe5;font-weight:400}th{font-size:12px;color:var(--muted)}td+td,th+th{text-align:right}table{width:100%;font-size:13px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+legend{display:block}i{display:inline-block;width:10px;height:10px;border-radius:20%;margin:0 5px 0 0}mark{background:#fff0d9;padding:2px 6px;border-radius:4px;color:#754316}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.55 monospace}.warn{background:#fff4e4;color:#744314;padding:10px 12px;font-size:13px;border-radius:9px;margin-top:12px}
+[hidden]{display:none!important}#msg{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#113c36;color:white;padding:10px 18px;border-radius:10px;z-index:10}#msg:empty{display:none}
+@media(max-width:1020px){.grid{grid-template-columns:1fr}main{padding-top:12px}.top,.bottom,aside{padding:12px}.bar{gap:12px}.features{grid-template-columns:repeat(auto-fit,minmax(122px,1fr))}nav button{padding:7px 9px;font-size:13px}.wrap span{font-size:11px}}
+</style></head>
+<body>
+<header><div class="wrap"><b>愿望工坊　/　S17</b><span>二维实验　05　 ·　 本地运行　 ·　 无上传</span></div></header>
+<main><div class="bar"><div><div class="over">S17　/　ORTHOGRAPHIC STUDY</div><h1 id="headline">从定型内核起稿</h1></div>
+<nav aria-label="起稿步骤"><button data-page="source" class="on">01　核对原件</button><button data-page="guide">02　准备输入</button><button data-page="review">03　原稿叠图</button></nav></div>
+<div class="grid"><div><section class="panel">
+<div class="top bar">
+<b id="viewName">原件投影</b>
+<div class="group" data-show="source"><button data-layer="core" class="on">正面与侧面</button><button data-layer="rear">背面与另一侧</button><button data-layer="edges">轮廓</button><button data-layer="core-depth">深度</button><button data-layer="maskView">重绘区</button></div>
+<div class="group" data-show="guide" hidden><button data-plan="A">A　只用投影</button><button data-plan="B">B　附加分区</button></div>
+<div class="group" data-show="review" hidden><button data-trial="A">A　单图</button><button data-trial="B">B　双图</button><button data-trial="custom" id="custom" hidden>我的原稿</button>
+<label class="file">导入原稿<input id="upload" type="file" accept="image/png,image/jpeg,image/webp" hidden></label></div>
+</div>
+<div class="stage"><img id="image" alt="从 S17 定型文件投影的原件"><canvas id="overlay" width="1824" height="912"></canvas><canvas id="pen" width="1824" height="912" aria-label="只在分区外延部分涂鸦"></canvas></div>
+<div class="bottom">
+<div class="bar" data-show="source"><span id="legend"></span><button id="saveLayer">保存当前图层</button></div>
+<div data-show="guide" hidden><div class="bar"><div class="row" id="tools"><button id="brush">涂鸦</button><input type="color" id="color" aria-label="画笔颜色" value="#19704c"><select id="size" aria-label="画笔宽度"><option value="9">细</option><option selected value="20">中</option><option value="42">粗</option></select><button id="undo">撤销</button><button id="redo">重做</button><button id="clear">清笔画</button></div><span id="inkHint"></span></div></div>
+<div data-show="review" hidden><div class="bar"><div class="group"><button data-mode="raw">原图</button><button data-mode="trace">叠加内核</button><button data-mode="heat">看越区</button><button data-mode="black">黑屏预览</button></div><button id="saveResult">保存原稿</button></div><div id="key" style="margin-top:8px"></div></div>
+</div></section>
+<div class="evidence"><b id="detail"></b><p id="caption"></p></div>
+</div>
+<aside class="panel">
+<div data-show="source">
+<h2>先确认这台机器</h2>
+<p>方案 17 · 柔弧头部与弧面侧锁底座。由定型文件归档的三角面直接正交投影，原件的屏幕、双麦、颈缝与落地线都在同一坐标系中。</p>
+<div class="features"><div class="stat"><span>投影比例</span><b>6 px/mm</b></div><div class="stat"><span>前框倾角</span><b>20°</b></div><div class="stat"><span>原件头身间隙</span><b>0.823 mm</b></div><div class="stat"><span>壳体建议留空</span><b>1.65 mm</b></div></div>
+<button class="main" id="saveCore">保存原件投影</button>
+<div class="block"><h3>听雨蛙 · 同一愿望，两次试画</h3><p>A 只给正侧原件图。B 保留第一张原件图，加一张由原件外扩得到的分区提示。每组各生图一次。</p>
+<div class="row"><button data-go="guide">看输入</button><button class="main" data-go="review">看 A / B 叠图</button></div></div>
+<details><summary>核对原文件和投影记录</summary><pre id="sourceProof"></pre><button id="proof">投影记录 JSON</button></details>
+</div>
+<div data-show="guide" hidden>
+<h2 id="planTitle"></h2><p id="planNote"></p>
+<div id="sliders"></div><div id="resetRow"><div class="row"><button id="reset">恢复默认分区</button></div>
+<details><summary>独立控制层 · 另备的接口输入</summary><p>适用于支持相应字段的图像编辑接口。第一张仍用原件 PNG。只选下面一行，两个字段不能合用。</p>
+<div class="row"><button id="saveMarkup">透明涂鸦层</button><button id="markupText">markup 提示词</button></div>
+<div class="row"><button id="saveMask">重绘蒙版</button><button id="maskText">mask 提示词</button></div>
+<p>涂鸦层含彩色扩展区与笔画。蒙版中透明为可改区域，包含非保护壳面。仅导出文件，不发起请求。</p></details></div>
+<div class="block"><div class="bar"><b>角色愿望</b><button id="empty">另起一套</button></div><textarea id="wish" rows="4" placeholder="只写形象、材质与姿态"></textarea>
+<div class="export"><button id="first">1　原件 PNG</button><button id="second">2　辅助 PNG</button><button class="main" id="copy">复制提示词</button></div>
+<details><summary>查看提示词与保存选项</summary><textarea id="prompt" rows="8" readonly></textarea><div class="row"><button id="saveText">下载 TXT</button><button id="saveRecipe">保存草稿</button><label class="file">载入草稿<input id="loadRecipe" type="file" accept=".json" hidden></label></div></details></div>
+<small>涂鸦只能写入原件外的彩色区。导出的透明蒙版单独供支持蒙版的接口使用。本轮没有传入蒙版。</small>
+<div class="row"><button data-go="review">导入并叠图 →</button></div>
+</div>
+<div data-show="review" hidden>
+<h2 id="reviewTitle">原稿核对</h2><p id="trialNote"></p>
+<div id="metrics"></div>
+<div class="warn" id="warnings"></div>
+<details><summary>如何读这些数字</summary><p>沿屏幕外圈拟合中心，忽略表情。侧面只拟合足够长的可见前缘。麦孔按原件局部明暗或圆点估测。越区面积来自分区外的有色像素，覆盖率按逐行轮廓估算。白色装饰或阴影可能造成误判。</p><p>使用原投影画幅换算毫米，未平移或缩放角色对齐。标尺仅用于选图，无法验证装配和声路。</p></details>
+<div class="row"><button id="saveCheck">检测记录</button><button id="back">看这次的输入</button></div>
+<details id="run"><summary>本次原始提示词与输入记录</summary><textarea readonly id="used" rows="7"></textarea><pre id="hashes"></pre></details>
+</div></aside>
+</div>
+<div class="note">本页用本地脚本完成投影分区、画笔限制和检测。图像模型只接收你选择的参考图和文字。没有接入 ControlNet 专用通道，也不会启动混元。</div>
+</main><div id="msg" role="status"></div>
+<script>
+'use strict';
+const project=/*PAYLOAD*/null;
+const prefill=/*PREFILL*/null;
+/*PLATE*/
+/*CHECK*/
+/*UI*/
+</script></body></html>

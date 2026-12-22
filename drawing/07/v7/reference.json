@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    "drawing/07/v6/sheet.png",
+    "drawing/07/plates/original.png",
+    "drawing/07/v3/sheet.png"
+  ],
+  "method": "ImageGen built-in, standard image references; dedicated mask channel unavailable",
+  "nativeMask": false,
+  "postEdited": false
+}

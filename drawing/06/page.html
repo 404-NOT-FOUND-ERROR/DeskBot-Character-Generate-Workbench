@@ -1,0 +1,115 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>S17　·　前框重绘检查</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4ef;color:#183c38;font:14px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main,.wrap{width:min(96%,1550px);margin:auto}header{color:white;background:#103d36;padding:13px 0}header b{font-size:17px}header small{letter-spacing:.09em;color:#c6d9ce}
+main{padding:22px 0}h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,2.3vw,34px);letter-spacing:-.04em}h2{font-size:18px}h3{font-size:15px}
+.row,.wrap,.spread{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.wrap,.spread{justify-content:space-between}
+button,label.file{background:white;border:1px solid #d2ddd7;color:inherit;font:inherit;cursor:pointer;border-radius:8px;padding:7px 12px}button:hover,label.file:hover{background:#eef7ef}
+button.active,button.cta{background:#10604e;color:white;border-color:#10604e}button:disabled{opacity:.45;pointer-events:none}
+small,.note,p{font-size:13px;color:#536d68}p{margin:6px 0 10px}.grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(294px,25vw,366px);gap:16px;margin:16px 0;align-items:start}
+.panel{border-radius:16px;background:white;border:1px solid #dce4db;overflow:hidden;box-shadow:0 2px 4px #18412b08}.pad{padding:14px 16px}
+.stage{position:relative;overflow:hidden;aspect-ratio:2;isolation:isolate;cursor:crosshair}.stage img{display:block;position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+.labels{display:grid;grid-template-columns:1fr 1fr;text-align:center;color:#45625c;background:#f7faf6;border-bottom:1px solid #e1e9e5;font-size:13px;font-weight:600;padding:9px 0}
+.labels span+span{border-left:1px solid #cadad3}.key{border-top:1px solid #e3ece8}.sample{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border-radius:3px;background:#095f55}
+strong{color:#095f55}#cursor{font-variant-numeric:tabular-nums}.sep{border-top:1px solid #e1e9e5;padding-top:13px;margin-top:14px}
+.info{background:#e5eee6;margin-top:12px;border-radius:12px;padding:12px 16px}
+.data{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.data div{background:#f0f6f1;border-radius:9px;padding:9px 12px}
+.data b{font-size:21px;display:block}details{margin-top:12px;color:#47635d;font-size:13px}summary{cursor:pointer}
+textarea{border:1px solid #d5dfd9;border-radius:8px;resize:vertical;width:100%;padding:8px;font:13px/1.5 system-ui;color:#2b4c45}
+#prompt{margin:6px 0}.right{padding:19px}.tag{font-weight:650;color:#42756b;letter-spacing:.11em;font-size:11px}
+[hidden]{display:none!important}button[data-view]{font-size:13px}.stage #trace{opacity:.82;mix-blend-mode:multiply}
+@media(max-width:1040px){.grid{grid-template-columns:1fr}.pad,.right{padding:12px}main{width:94%}.wrap small{font-size:11px}button,label.file{font-size:13px;padding:6px 9px}}
+</style></head>
+<body><header><div class="wrap"><b>愿望工坊　 /　 S17</b><small>二维检查　06　　 本地离线</small></div></header>
+<main>
+<div class="spread"><div><div class="tag">PROJECTED BEZEL　 /　 06</div><h1>哪里保留，哪里重绘</h1></div>
+<div class="row" aria-label="输入方式"><button data-trial="rim" class="active">只保留窄框</button><button data-trial="outline">纯轮廓测试</button></div></div>
+<div class="grid"><div>
+<section class="panel">
+<div class="spread pad"><div class="row"><button data-view="preview">重绘范围</button><button data-view="input">实际底图</button><button data-view="core">原件投影</button><button data-view="contrast">对照原件</button><button data-view="result" hidden>回传叠图</button></div>
+<div class="row"><label class="file">导入回传图<input type="file" id="import" hidden accept="image/png,image/jpeg,image/webp"></label></div></div>
+<div class="labels"><span id="front">正面</span><span id="side">侧面　·　全幅可重绘</span></div>
+<div class="stage" id="stage"><img id="sheet" alt="正面和侧面的同尺度投影"><img hidden id="trace" alt="参考线与保护范围"></div>
+<div class="pad spread key"><span id="legend"></span><strong id="cursor">在图上移动，查看像素是否可重绘</strong></div>
+</section>
+<div class="info"><b id="tip"></b><p id="detail"></p></div>
+</div>
+<aside class="panel right">
+<h2 id="title"></h2><p id="summary"></p>
+<div class="data"><div><small>正面保留像素</small><b id="keep"></b></div><div><small>侧面保留像素</small><b>0</b></div></div>
+<small id="why"></small>
+<div class="sep"><h3>本轮输入</h3><p id="send"></p><div class="row"><button id="save" class="cta">保存底图</button><button id="mask">保存蒙版</button><button id="profile">单独侧视图</button></div>
+<details id="controls"><summary>检查前框边界</summary>
+<p>真实前框在双麦位置加宽，沿屏幕法线量得的主体宽度约 0.8 mm，麦孔处约 2.56 mm。蒙版外缘取自定型网格的 1,152 个连续顶点，内缘取自正视时实际可见的玻璃。</p>
+<label><input type="checkbox" id="glass">同时保留屏内原图</label></details>
+</div>
+<div class="sep"><div class="spread"><h3>角色愿望</h3><button id="new">清空</button></div><p>修改文字不会改变蒙版。</p>
+<textarea rows="4" id="wish" aria-label="角色愿望"></textarea>
+<div class="row"><button id="copy">复制提示词</button><button id="txt">下载 TXT</button></div>
+<details id="read"><summary>实际提示词</summary><textarea id="prompt" readonly rows="8"></textarea></details>
+</div></aside></div>
+<div class="note">只准备底图和控制文件。页面不连接生图服务。头身活动、接口、声路及装配留到后续单独核对。</div>
+</main>
+<script>
+'use strict';
+/*BRIEF*/
+const pack=/*DATA*/null;
+const prefill=/*PREFILL*/null;
+const $=id=>document.getElementById(id),set=(id,v)=>$(id).textContent=v;
+const each=(name,fn)=>document.querySelectorAll('[data-'+name+']').forEach(fn);
+const {photos,settings,runs}=pack;
+let trial='rim',view='preview',user=null;
+const key=()=>trial==='outline'?null:$('glass').checked?'mask-with-glass':'mask';
+const active=()=>!key()?'outline':key()==='mask'?'rim':'glass';
+function isFixed(x,y){
+ if(!key()||x<0||x>=912||y<0||y>=912)return false;
+ return runs[key()][y].filter(v=>v<=x).length%2===1;
+}
+function save(n,url){const a=document.createElement('a');a.href=url;a.download=n;document.body.appendChild(a);a.click();a.remove()}
+function updatePrompt(){$('prompt').value=promptFor($('wish').value,active())}
+function show(){
+ const test=trial==='outline',glass=active()==='glass',ref=test?'outline':glass?'preview-with-glass':'preview';
+ const source=test?'outline':'input';
+ const k=view==='core'||view==='contrast'?'core':view==='input'?source:ref;
+ $('sheet').src=view==='result'?user:photos[k];
+ $('trace').hidden=view!=='contrast'&&view!=='result';$('trace').src=photos[ref];
+ each('view',b=>b.classList.toggle('active',b.dataset.view===view));each('trial',b=>b.classList.toggle('active',b.dataset.trial===trial));
+ set('title',test?'正侧面均可重绘':glass?'保留屏幕及前框':'仅保留露出的前框');
+ set('summary',test?'只给两条来自内核的外轮廓。整张图都可以重新画。':glass?'保留屏幕和前框。框外可以完全包覆，侧面自由重绘。':'双麦随窄框一起保留。屏内表情、框外壳面、底座、颈部及白色背景都可以重绘。');
+ set('front','正面　·　'+(test?'全幅可重绘':glass?'屏幕与前框':'仅窄框保留'));
+ set('keep',(test?0:glass?settings.counts.withGlass:settings.counts.frontKeep).toLocaleString('en-US'));
+ set('why','侧视只有一条外轮廓。它提示内核所占的空间，外壳可以越过这条线。');
+ set('send',test?'使用 outline.png，不传蒙版。':'底图用 input.png，独立蒙版用 '+key()+'.png。蒙版里透明部分允许编辑。');
+ $('mask').hidden=$('controls').hidden=test;
+ $('legend').innerHTML=view==='input'?'底图原件　·　不含检查颜色':view==='core'?'原始投影　·　用于对照':test?'灰线只作参考　·　全图可重绘':'<i class="sample"></i>保留　　 灰线只作参考　　 其余可重绘';
+ set('tip',view==='core'?'S17 定型内核的同尺度正交投影':view==='result'?'回传原图叠加参考层':test?'对照试验不传蒙版':'只让角色包覆在内核之外');
+ set('detail',view==='result'?'原图按 2∶1 画幅叠加，没有移动角色或修补边缘。对照屏幕、两侧麦孔和侧面的空间关系。':view==='core'?'侧面前框挡住了玻璃。制作侧视参考时只提取轮廓，不额外画屏幕边线。':'侧面去掉了接缝、明暗、孔位和材质。外轮廓按原件投影逐行提取，仅在颈缝处连接两侧端点。没有额外限制角色的宽度、后脑厚度或头顶高度。');
+ set('cursor','在图上移动，查看像素是否可重绘');updatePrompt();
+}
+$('stage').onpointermove=e=>{
+ const rect=$('stage').getBoundingClientRect(),x=Math.floor((e.clientX-rect.left)*1824/rect.width),y=Math.floor((e.clientY-rect.top)*912/rect.height);
+ set('cursor',(x<912?'正面':'侧面')+'　'+(isFixed(x,y)?'保留':'可重绘')+'　('+x+', '+y+')');
+};
+$('wish').value=prefill||pack.wish;$('wish').oninput=updatePrompt;
+$('glass').onchange=()=>{view='preview';show()};
+each('trial',btn=>btn.onclick=()=>{trial=btn.dataset.trial;$('glass').checked=false;view='preview';show()});
+each('view',btn=>btn.onclick=()=>{view=btn.dataset.view;show()});
+$('mask').onclick=()=>{if(key())save(key()+'.png',photos[key()])};
+$('save').onclick=()=>{const k=trial==='outline'?'outline':'input';save(k+'.png',photos[k])};
+$('profile').onclick=()=>save('side.png',photos.side);
+$('new').onclick=()=>{$('wish').value='';updatePrompt();$('wish').focus()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('prompt').value);set('copy','已复制');setTimeout(()=>set('copy','复制提示词'),1800)}catch{$('read').open=true;$('prompt').select();set('cursor','按 Ctrl+C 复制已选文本')}};
+$('txt').onclick=()=>{const url=URL.createObjectURL(new Blob([$('prompt').value],{type:'text/plain;charset=utf-8'}));save(active()+'.txt',url);setTimeout(()=>URL.revokeObjectURL(url),5000)};
+$('import').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;
+ const url=URL.createObjectURL(f);const img=new Image();img.src=url;
+ try{await img.decode();if(Math.abs(img.naturalWidth-2*img.naturalHeight)>2)throw Error();
+ if(user)URL.revokeObjectURL(user);user=url;view='result';each('view',btn=>btn.hidden=false);show()}
+ catch{URL.revokeObjectURL(url);set('cursor','请选择未经裁切的 2∶1 正侧双联图')}
+ e.target.value='';
+};
+show();
+</script></body></html>

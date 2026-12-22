@@ -1,0 +1,21 @@
+{
+  "sheet": "8546f20a17f5cd7b515d3b0f9e0669508c6dbd7679ccd788c235c86cfd9299d7",
+  "model": "d90331b6b558e874ec40e54aed2c2f812a077832a200e9adb311b2da9d34ce67",
+  "source": "check",
+  "observations": {
+    "reprojection": {
+      "front": 0.96979,
+      "left": 0.91519,
+      "back": 0.95535,
+      "right": 0.9258
+    },
+    "plane": {
+      "tilt_fit_deg": 18.692,
+      "center_y_offset_mm": 9.36048,
+      "drive_mm": 7.41048
+    }
+  },
+  "suggestions": [
+    "生成原模需在屏幕处回收约 7.4 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。"
+  ]
+}

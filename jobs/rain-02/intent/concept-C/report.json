@@ -1,0 +1,43 @@
+{
+  "screen_mm": 54.76583542992879,
+  "screen_ratio": 0.9726708353518033,
+  "height_mm": 144.79035443099156,
+  "base_by_screen_mm": 39.80053325864677,
+  "neck_by_center_mm": 39.52185694927576,
+  "side_height_mm": 144.79035443099156,
+  "side_front_mm": 16.13170491566114,
+  "side_residual_mm": 0.15077282641901915,
+  "side_edge_angle": 14.25703535965006,
+  "top_rim_dark_spots": [
+    [
+      487,
+      292
+    ],
+    [
+      361,
+      352
+    ],
+    [
+      606,
+      351
+    ]
+  ],
+  "drawing_targets": {
+    "screen": 55.152,
+    "neck": 40.405,
+    "screen_center": 72.76234794718101,
+    "side_center": 12.955762790083028
+  },
+  "limits": "两种标尺用于检查比例是否自洽。正面按屏心与桌距估屏宽，按玻璃直径估底高。侧面取衣身下部中轴和外边缘，仅作估算。暗点不是实孔。",
+  "errors": [
+    "按屏心定标估高 144.8 mm，请调整头顶体量，目标 121–136 mm",
+    "下半身固定，右格头部整体向左后约 10% 格宽，保留后脑深度"
+  ],
+  "warnings": [
+    "上边框检出 3 处疑似暗点，双麦以 S17 坐标为准，重新出图时去除多余点"
+  ],
+  "source": "concept-C.png",
+  "sha256": "8febb209c012050f6f73bf25774f3a83ff416700db37a444687a890793afc288",
+  "ready_for_views": false,
+  "physical_verified": false
+}

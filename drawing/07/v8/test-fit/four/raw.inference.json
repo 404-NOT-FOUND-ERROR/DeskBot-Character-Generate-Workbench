@@ -1,0 +1,35 @@
+{
+  "model": "Tencent Hunyuan3D-2mv",
+  "view_names": [
+    "front",
+    "left",
+    "back",
+    "right"
+  ],
+  "revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+  "model_sha256": "d36f5881bcdc56726b73e517cd444c13c60732431622da7268145355c8d38e9c",
+  "image_input": "7721de86db89254ccacaa8c9e1b4b0951107d4bfc65cc759d0926b1ada04a038",
+  "seed": 17,
+  "steps": 40,
+  "resolution": 384,
+  "guidance": 5.0,
+  "local": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_mib": 2893,
+  "seconds": 150.23,
+  "vertices": 611948,
+  "faces": 1223920,
+  "bounds": [
+    [
+      -0.8739550709724426,
+      -1.0001604557037354,
+      -0.760009765625
+    ],
+    [
+      0.8672677278518677,
+      0.9945761561393738,
+      0.7777547836303711
+    ]
+  ],
+  "glb_sha256": "e94677697daae2b974e68695934af106eeb40b68f0192f360e6176c36c995f0d"
+}

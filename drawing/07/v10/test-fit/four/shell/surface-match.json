@@ -1,0 +1,22 @@
+{
+  "head_front": {
+    "identical_oriented_faces": true,
+    "max_vertex_error_mm": 3.926648704425037e-06,
+    "triangles": 104382
+  },
+  "head_back": {
+    "identical_oriented_faces": true,
+    "max_vertex_error_mm": 4.310007476372071e-06,
+    "triangles": 133308
+  },
+  "body_front": {
+    "identical_oriented_faces": true,
+    "max_vertex_error_mm": 2.083035490961935e-06,
+    "triangles": 58260
+  },
+  "body_back": {
+    "identical_oriented_faces": true,
+    "max_vertex_error_mm": 2.546433992963541e-06,
+    "triangles": 55974
+  }
+}

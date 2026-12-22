@@ -1,0 +1,34 @@
+{
+  "source": "DeskBot-定型头部与弧面侧锁底座.blend",
+  "firstImage": "input.png",
+  "mask": "mask.png",
+  "alpha": "0 = repaint, 255 = preserve",
+  "outlineOnlyTest": "outline.png",
+  "sideOnly": "side.png",
+  "sideMask": null,
+  "guideBridge": [
+    {
+      "view": 0,
+      "rows": [
+        589,
+        593
+      ]
+    },
+    {
+      "view": 1,
+      "rows": [
+        589,
+        593
+      ]
+    }
+  ],
+  "counts": {
+    "frontKeep": 6830,
+    "profileKeep": 0,
+    "withGlass": 88197,
+    "glassOutside": 0
+  },
+  "automaticExpansion": false,
+  "modelInvoked": false,
+  "hunyuan": false
+}

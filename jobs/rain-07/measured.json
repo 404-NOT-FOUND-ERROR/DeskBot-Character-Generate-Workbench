@@ -1,0 +1,125 @@
+{
+  "run": "v8",
+  "sheet": "5be1cc06a977eb96825764dedc17927622d747ba4c2f30999df9729f498ebafb",
+  "frame": {
+    "cellSize": 627,
+    "referenceSeamZ": 40.417,
+    "referenceScreen": 55.152,
+    "front": {
+      "centerMm": [
+        0.062,
+        -0.005
+      ],
+      "offsetMm": 0.062,
+      "frameDiameterMm": 55.899,
+      "supportPct": 100
+    },
+    "views": {
+      "front": {
+        "top": 65,
+        "floor": 568,
+        "blankRows": [
+          406,
+          409
+        ],
+        "fullGap": true,
+        "apparentGapMm": 0.727,
+        "centerDeltaMm": 0.205,
+        "baseToSeamMm": 38.909,
+        "baseOffsetMm": -1.303,
+        "rim": null,
+        "frameCoveragePct": 98.635,
+        "maxLocalShortfallMm": 0
+      },
+      "left": {
+        "top": 76,
+        "floor": 568,
+        "blankRows": [
+          406,
+          409
+        ],
+        "fullGap": true,
+        "apparentGapMm": 0.727,
+        "centerDeltaMm": 0.205,
+        "baseToSeamMm": 38.909,
+        "baseOffsetMm": -1.303,
+        "rim": {
+          "deg": 21.051,
+          "measuredLength": 29.576,
+          "p90": 0.143,
+          "paperYAtScreenMm": 12.74,
+          "baseAxisPx": 316,
+          "relativeOffsetMm": -0.822
+        },
+        "frameCoveragePct": 98.338,
+        "maxLocalShortfallMm": 0
+      },
+      "back": {
+        "top": 69,
+        "floor": 569,
+        "blankRows": [
+          402,
+          405
+        ],
+        "fullGap": true,
+        "apparentGapMm": 0.727,
+        "centerDeltaMm": -0.765,
+        "baseToSeamMm": 40.121,
+        "baseOffsetMm": -1.061,
+        "rim": null,
+        "frameCoveragePct": 98.598,
+        "maxLocalShortfallMm": 0
+      },
+      "right": {
+        "top": 70,
+        "floor": 569,
+        "blankRows": [
+          402,
+          405
+        ],
+        "fullGap": true,
+        "apparentGapMm": 0.727,
+        "centerDeltaMm": -0.765,
+        "baseToSeamMm": 40.121,
+        "baseOffsetMm": -1.061,
+        "rim": {
+          "deg": 20.32,
+          "measuredLength": 25.697,
+          "p90": 0.143,
+          "paperYAtScreenMm": 24.292,
+          "baseAxisPx": 270.924,
+          "relativeOffsetMm": 1.015
+        },
+        "frameCoveragePct": 98.26,
+        "maxLocalShortfallMm": 0
+      }
+    },
+    "issues": [],
+    "advice": []
+  },
+  "projection": {
+    "silhouette": {
+      "front": 0.96352,
+      "left": 0.91701,
+      "back": 0.94763,
+      "right": 0.92989
+    },
+    "mean": 0.93951,
+    "worst": 0.91701,
+    "including_holes": {
+      "front": 0.96352,
+      "left": 0.91701,
+      "back": 0.94763,
+      "right": 0.92989
+    }
+  },
+  "screen": {
+    "center_y_offset_mm": 3.44615,
+    "samples": 13364,
+    "mad_mm": 0.32886,
+    "tilt_fit_deg": 17.649,
+    "drive_mm": 1.49615,
+    "definition": "正面深度图中真实屏幕中央 61% 半径内，生成面到目标玻璃沿 Y 的距离中位数。"
+  },
+  "verified": false
+}

@@ -1,0 +1,55 @@
+{
+  "type": "paired-round-crests",
+  "detected": {
+    "eye_x": 21.125,
+    "eye_z": 113.875,
+    "eye_rx": 8.375,
+    "eye_rz": 8.25,
+    "bead_rx": 8.625,
+    "bead_rz": 8.625,
+    "spot_x": 33.8125,
+    "spot_z": 93.5625,
+    "spot_rx": 6.5625,
+    "spot_rz": 4.6875,
+    "colors": {
+      "face": "#B9EE65",
+      "hood": "#038651",
+      "iris": "#037112",
+      "bead": "#F8C804",
+      "spot": "#FDC58F",
+      "bud": "#03B083",
+      "collar": "#FEF0CD"
+    }
+  },
+  "fitted": {
+    "peak": 127.24069555664063,
+    "x": 21.01744918823242,
+    "cy": -11.597478866577148,
+    "ez": 118.02412414550781,
+    "y": 6.236604251861572,
+    "apex": 127.38358702087402,
+    "halfWidth": 54.026485443115234,
+    "join": {
+      "front": 104.0,
+      "left": 81.25,
+      "back": 67.75,
+      "right": 79.75,
+      "wave": 5.8625
+    },
+    "collar": {
+      "front": 26.537000000000003,
+      "left": 33.25,
+      "back": 24.537000000000003,
+      "right": 34.0,
+      "front_depth": 36.97180938720703,
+      "back_depth": 39.38658142089844
+    }
+  },
+  "source": {
+    "front": "bf4b17bb9ca0bc9af2647133be1905da8d0ec399a95bae4f6780a4c1526934b1",
+    "left": "6454f6ebf940c97559ef9a94f1f344723533dad7bfaffda3627827472bdfcf12",
+    "back": "e1aad9d0abe99b17e5fb310ce3add717e2e24cf23f876e5d6e1a35573ace8c2a",
+    "right": "3b30240dac22b24b514136945b95f47780605429d4a1a6331d17771a5d78a465"
+  },
+  "geometry_edited": false
+}

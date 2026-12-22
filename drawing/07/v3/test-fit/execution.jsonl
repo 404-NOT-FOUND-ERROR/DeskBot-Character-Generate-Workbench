@@ -1,0 +1,4 @@
+{"at": "2026-12-20T16:11:38.622412+00:00", "stage": "04 Shape", "status": "start", "seconds": 0.0, "error": null}
+{"at": "2026-12-20T16:12:40.811396+00:00", "stage": "04 Shape", "status": "done", "seconds": 62.188, "error": null}
+{"at": "2026-12-20T16:12:40.845909+00:00", "stage": "05 Qualification", "status": "start", "seconds": 0.0, "error": null}
+{"at": "2026-12-20T16:13:10.656496+00:00", "stage": "05 Qualification", "status": "failed", "seconds": 29.812, "error": "未通过几何或还原检查。保留诊断文件，禁止试切。"}

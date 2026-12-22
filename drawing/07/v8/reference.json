@@ -1,0 +1,9 @@
+{
+  "inputs": [
+    "drawing/07/v7/sheet.png",
+    "drawing/07/plates/pose.png"
+  ],
+  "method": "ImageGen built-in, standard image references; dedicated mask channel unavailable",
+  "nativeMask": false,
+  "postEdited": false
+}

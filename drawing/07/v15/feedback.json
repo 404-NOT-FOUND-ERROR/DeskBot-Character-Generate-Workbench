@@ -1,0 +1,25 @@
+{
+  "sheet": "8adba1eb61326db323b7c480aec43d7eee57c27870121352f6efa25c96b87d39",
+  "model": "6fb5e5f16bc9dc5cdc414f02a1db72723fbef5f3488ee91213a934e5126f5109",
+  "source": "test-fit",
+  "observations": {
+    "failed_at": "04 Shape",
+    "disconnect": "head_front",
+    "reprojection": {
+      "front": 0.97047,
+      "left": 0.88479,
+      "back": 0.94605,
+      "right": 0.86428
+    },
+    "plane": {
+      "tilt_fit_deg": 16.787,
+      "center_y_offset_mm": 0.43551,
+      "drive_mm": 0.0
+    },
+    "geometry_passed": false
+  },
+  "suggestions": [
+    "头套前片分件后出现脱离主体的部分。把顶饰、翻边或叶片的窄根放宽，与邻近主体自然连成一体。左右侧视同步补足根部，避免只靠一点相接。",
+    "优先核对朝左侧面。当前该方向的外轮廓重合约 86.4%。以同一角度检查遮挡、前后比例和顶部高度，勿单独拉伸画面。"
+  ]
+}

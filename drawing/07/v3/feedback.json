@@ -1,0 +1,40 @@
+{
+  "sheet": "80f35a23331e6f4fed8d5db3f14b69cbaec3d538b8219f9c0d03aad51d77a44b",
+  "model": "cf1b21c7a5893441fd4893d0d861255221b61f468adb42072f9225994a18d4a7",
+  "source": "test-fit",
+  "observations": {
+    "failed_at": "05 Qualification",
+    "reprojection": {
+      "front": 0.96508,
+      "left": 0.91309,
+      "back": 0.9614,
+      "right": 0.92252
+    },
+    "plane": {
+      "tilt_fit_deg": 19.239,
+      "center_y_offset_mm": 7.12498,
+      "drive_mm": 5.17498
+    },
+    "exterior_iou": 0.89634,
+    "target": {
+      "front": 0.91972,
+      "left": 0.89303,
+      "back": 0.92735,
+      "right": 0.86856
+    },
+    "outline_passed": false,
+    "wall": 0.35896,
+    "nominal": 1.2,
+    "geometry_passed": false,
+    "optics_passed": true,
+    "errors": [
+      "head_front 对壁采样 0.3694 mm，低于最小壁厚"
+    ]
+  },
+  "suggestions": [
+    "抽样最小壁厚 0.36 毫米，低于 1.20 毫米。将窄边、深槽与薄尖改成宽根圆边。保持开窗不动，向外补充包裹厚度。",
+    "生成原模需在屏幕处回收约 5.2 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。",
+    "工程开窗和分件后外轮廓有较大变化。保持正面玻璃位置，核对侧面进深、装饰的突出长度与上下转缝。",
+    "优先核对朝左侧面。当前该方向的外轮廓重合约 86.9%。以同一角度检查遮挡、前后比例和顶部高度，勿单独拉伸画面。"
+  ]
+}

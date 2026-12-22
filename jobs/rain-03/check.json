@@ -1,0 +1,107 @@
+{
+  "method": "每格 152 mm，轴在格宽的 50%，桌面距顶 139 mm。按整张图的画幅映射，不用脚、肚子或头的外形重新居中。角度沿用草模相机。屏幕仅拟合外圈明暗边界，内侧半径 26.3 mm 内的像素不评分。孔位为图上暗点，颈缝仅量中央 20 mm 的亮带中线。",
+  "scope": "二维布局对照。侧面没有独立可见的玻璃直边，未测其倾角。没有验证背面、声道、插拔、转动、打印或安装。",
+  "anchor_hash": "785e5dc1f1367f58518b79cb3d300f8076edf022ac4bead8890f909416b32512",
+  "reference": {
+    "diameter": 55.152,
+    "split_center_mm": 40.405,
+    "reference_tilt_deg": 20,
+    "rear_section_z_mm": 71.18
+  },
+  "drawings": {
+    "guide.png": {
+      "file_sha256": "8e024cd5c7496a1f0f60b5aab3799e54749a30b32198e03e3d52849065b2ff0f",
+      "px": [
+        1792,
+        896
+      ],
+      "screen": {
+        "rim_fraction": 1.0,
+        "content_scored": false,
+        "diameter_mm": 55.358,
+        "center_error_mm": 0.039
+      },
+      "mic_marks": [
+        {
+          "target_xz_mm": [
+            24.631,
+            86.893
+          ],
+          "error_mm": 0.076,
+          "detected_xz_mm": [
+            24.64,
+            86.817
+          ]
+        },
+        {
+          "target_xz_mm": [
+            -25.107,
+            86.893
+          ],
+          "error_mm": 0.068,
+          "detected_xz_mm": [
+            -25.044,
+            86.869
+          ]
+        }
+      ],
+      "neck_light_strip_z_mm": {
+        "front": 40.437,
+        "profile": 40.437
+      },
+      "rear_contour_y_mm": -32.317,
+      "ground_z_mm": [
+        0.147,
+        0.147
+      ]
+    },
+    "concept.png": {
+      "file_sha256": "c980dc6c5fc523304b35b3c2005545d2a68fb0940124b3fbe779114ed9b4a956",
+      "px": [
+        1774,
+        887
+      ],
+      "screen": {
+        "rim_fraction": 1.0,
+        "content_scored": false,
+        "diameter_mm": 55.616,
+        "center_error_mm": 0.216
+      },
+      "mic_marks": [
+        {
+          "target_xz_mm": [
+            24.631,
+            86.893
+          ],
+          "error_mm": 0.189,
+          "detected_xz_mm": [
+            24.607,
+            87.08
+          ]
+        },
+        {
+          "target_xz_mm": [
+            -25.107,
+            86.893
+          ],
+          "error_mm": 0.262,
+          "detected_xz_mm": [
+            -25.195,
+            87.139
+          ]
+        }
+      ],
+      "neck_light_strip_z_mm": {
+        "front": 40.551,
+        "profile": 40.551
+      },
+      "rear_contour_y_mm": -40.099,
+      "ground_z_mm": [
+        -0.233,
+        -0.233
+      ]
+    }
+  },
+  "expression_ignore_test": true,
+  "cloud_3d": false
+}

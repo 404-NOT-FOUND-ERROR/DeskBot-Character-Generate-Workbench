@@ -1,0 +1,53 @@
+{
+  "key": "0445f4cee19b4baf50b9ba3d70eb3341edb3fbd8f394440ef4a0106ba2964a78",
+  "known": [
+    {
+      "design": "6ed9699f5f948546",
+      "points": [
+        [
+          -15.22,
+          12.36
+        ],
+        [
+          10.7,
+          29.28
+        ]
+      ]
+    },
+    {
+      "design": "e0a16ab1c1c801e5",
+      "points": [
+        [
+          -15.03,
+          24.31
+        ],
+        [
+          15.24,
+          16.98
+        ]
+      ]
+    }
+  ],
+  "selected": {
+    "algorithm": "inner-xz-v2",
+    "points": [
+      [
+        -15.67,
+        7.98
+      ],
+      [
+        14.65,
+        13.0
+      ]
+    ],
+    "count": 2,
+    "variant": 27,
+    "side": "body_front",
+    "mount": "沿 +Y 从衣身内侧压入盲孔并固持，外观面连续",
+    "meaning": "坐标只用于制造。安装后在各自设备上测量三轴磁场，确认后登记。",
+    "separation_prior_pairs_xz_mm": 8.853,
+    "compared_sets": 14
+  },
+  "rules": "eefafa20c23753906e11a5cd67e9d5cab09187dd5bd26e0895e4bf40ed84d504",
+  "hardware_identity_verified": false
+}

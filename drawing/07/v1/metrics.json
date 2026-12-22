@@ -1,0 +1,97 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      0.749,
+      -2.097
+    ],
+    "offsetMm": 2.227,
+    "frameDiameterMm": 48.859,
+    "supportPct": 100
+  },
+  "views": {
+    "front": {
+      "top": 76,
+      "floor": 568,
+      "blankRows": [
+        400,
+        404
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": -1.129,
+      "baseToSeamMm": 40.242,
+      "baseOffsetMm": -1.303,
+      "rim": null,
+      "frameCoveragePct": 97.822,
+      "maxLocalShortfallMm": 1.212
+    },
+    "left": {
+      "top": 81,
+      "floor": 568,
+      "blankRows": [
+        400,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 1.212,
+      "centerDeltaMm": -1.008,
+      "baseToSeamMm": 40.121,
+      "baseOffsetMm": -1.303,
+      "rim": {
+        "deg": 15.86,
+        "measuredLength": 29.091,
+        "p90": 0.17,
+        "paperYAtScreenMm": 15.237,
+        "baseAxisPx": 300.303,
+        "relativeOffsetMm": 5.481
+      },
+      "frameCoveragePct": 97.292,
+      "maxLocalShortfallMm": 1.045
+    },
+    "back": {
+      "top": 71,
+      "floor": 568,
+      "blankRows": [
+        400,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 1.212,
+      "centerDeltaMm": -1.008,
+      "baseToSeamMm": 40.121,
+      "baseOffsetMm": -1.303,
+      "rim": null,
+      "frameCoveragePct": 97.907,
+      "maxLocalShortfallMm": 0.47
+    },
+    "right": {
+      "top": 78,
+      "floor": 568,
+      "blankRows": [
+        400,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 1.212,
+      "centerDeltaMm": -1.008,
+      "baseToSeamMm": 40.121,
+      "baseOffsetMm": -1.303,
+      "rim": {
+        "deg": 16.011,
+        "measuredLength": 28.848,
+        "p90": 0.124,
+        "paperYAtScreenMm": 18.297,
+        "baseAxisPx": 310.727,
+        "relativeOffsetMm": 4.669
+      },
+      "frameCoveragePct": 97.42,
+      "maxLocalShortfallMm": 0
+    }
+  },
+  "issues": [
+    "屏幕位置或大小需要回到正面重绘"
+  ]
+}

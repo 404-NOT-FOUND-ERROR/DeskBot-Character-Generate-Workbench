@@ -1,0 +1,22 @@
+{
+  "sheet": "a3d44b33627f3f1fd090e825425e3ab81fa4080ef206ea560d82eb06d8d26f68",
+  "model": "c52ce8e3cefec5df65bae32a893a71209bea6838c33d97a9262ef59a75147d8e",
+  "source": "check",
+  "observations": {
+    "reprojection": {
+      "front": 0.96585,
+      "left": 0.93824,
+      "back": 0.9548,
+      "right": 0.94784
+    },
+    "plane": {
+      "tilt_fit_deg": 9.15,
+      "center_y_offset_mm": 6.49073,
+      "drive_mm": 4.54073
+    }
+  },
+  "suggestions": [
+    "生成原模的代用屏面后仰约 9.2°。对齐真实内核两张侧面的直斜线，使前框顶部后倾 20°，避免透视。",
+    "生成原模需在屏幕处回收约 4.5 毫米。先对齐底座中轴与玻璃的相对位置，让侧面额头退到屏幕上沿之后，两颊和后脑保留体积。"
+  ]
+}

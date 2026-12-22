@@ -1,0 +1,46 @@
+{
+  "job": "rain-08",
+  "start_utc": "2026-12-21T16:17:16.760536+00:00",
+  "artwork": "7736917ca7644bf18849c69df42bfbf225e0be9a0faac945e1170e1d43927bdf",
+  "project": "plain",
+  "reuse_raw": null,
+  "models": [
+    "one",
+    "four"
+  ],
+  "agent_runtime": false,
+  "finish_utc": "2026-12-21T16:25:13.689708+00:00",
+  "folder": "runs/rain-08-fit/four/shell",
+  "selection": {
+    "selected": "plain",
+    "reason": "选择基础造型。",
+    "printed": false
+  },
+  "parts": {
+    "head_front": "3fdee257d8da1fd734523e697e55a158eec7958549793bd73cac23e9a6496c69",
+    "head_back": "5023da72d9c6de0c879ef30dceb636e025fd489edfa445fed69932562c5ecc15",
+    "body_front": "2a9987612fa20ded506c6626ac5bb4706903aee7c5b21309888cb1420aceb34d",
+    "body_back": "81f025186607edac326dfcf8aaff8c392fc2d4b2a5253e4a84bb2b087cbeffc7",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "grams": 145.27,
+  "seconds": 19338,
+  "files": {
+    "01-head-front.3mf": "7007856ee4f52ad743e01964ff0c78e84a542d00a10d11ca41ddb748cdad9ff0",
+    "01-head-back.3mf": "82ac778a818e13dc37ecf9a6e725e77ee9990ca087514558ae440b734ed66f0d",
+    "02-body.3mf": "e0e1ad882d8b3999d207082638acaa3c77e85a568a009deb3f139e76505bb2eb"
+  },
+  "physical_verified": false,
+  "magnet_measured": false,
+  "rendered": true,
+  "package": {
+    "file": "rain-08-A1mini.zip",
+    "files": 46,
+    "bytes": 26359261,
+    "sha256": "7378a71be36c7e01e6d08898b6b47ecc0b792b1bffe14d2252ce992986fdaaab",
+    "reopened": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "view": {
+    "left": {
+      "detected": true,
+      "angle_deg": 22.62,
+      "offset_y_mm": 1.668,
+      "spread_mm": 0.707,
+      "rows": 114
+    },
+    "right": {
+      "detected": true,
+      "angle_deg": 22.33,
+      "offset_y_mm": 1.527,
+      "spread_mm": 0.884,
+      "rows": 137
+    }
+  },
+  "estimate_y_mm": 1.5975,
+  "advisory_only": true,
+  "basis": "以衣身投影中轴和桌面为基准，量取侧图露出的深色玻璃条。测不到时返回未知。偏差包括投影误差，不能当作打印公差。"
+}

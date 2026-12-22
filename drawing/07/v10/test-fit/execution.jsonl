@@ -1,0 +1,4 @@
+{"at": "2026-12-21T15:43:34.314773+00:00", "stage": "04 Shape", "status": "start", "seconds": 0.0, "error": null}
+{"at": "2026-12-21T15:44:27.678209+00:00", "stage": "04 Shape", "status": "done", "seconds": 53.359, "error": null}
+{"at": "2026-12-21T15:44:27.704360+00:00", "stage": "05 Qualification", "status": "start", "seconds": 0.0, "error": null}
+{"at": "2026-12-21T15:44:50.451133+00:00", "stage": "05 Qualification", "status": "done", "seconds": 22.75, "error": null}

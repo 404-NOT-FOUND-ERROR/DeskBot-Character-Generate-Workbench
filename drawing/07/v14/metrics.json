@@ -1,0 +1,95 @@
+{
+  "cellSize": 627,
+  "referenceSeamZ": 40.417,
+  "referenceScreen": 55.152,
+  "front": {
+    "centerMm": [
+      -0.07,
+      -0.047
+    ],
+    "offsetMm": 0.084,
+    "frameDiameterMm": 54.804,
+    "supportPct": 100
+  },
+  "views": {
+    "front": {
+      "top": 51,
+      "floor": 567,
+      "blankRows": [
+        404,
+        407
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.727,
+      "centerDeltaMm": -0.28,
+      "baseToSeamMm": 39.152,
+      "baseOffsetMm": -1.545,
+      "rim": null,
+      "frameCoveragePct": 98.477,
+      "maxLocalShortfallMm": 0
+    },
+    "left": {
+      "top": 65,
+      "floor": 567,
+      "blankRows": [
+        404,
+        408
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": -0.159,
+      "baseToSeamMm": 39.03,
+      "baseOffsetMm": -1.545,
+      "rim": {
+        "deg": 17.849,
+        "measuredLength": 26.909,
+        "p90": 0.112,
+        "paperYAtScreenMm": 15.059,
+        "baseAxisPx": 316.197,
+        "relativeOffsetMm": 1.449
+      },
+      "frameCoveragePct": 98.147,
+      "maxLocalShortfallMm": 0
+    },
+    "back": {
+      "top": 66,
+      "floor": 568,
+      "blankRows": [
+        401,
+        405
+      ],
+      "fullGap": true,
+      "apparentGapMm": 0.97,
+      "centerDeltaMm": -0.886,
+      "baseToSeamMm": 40,
+      "baseOffsetMm": -1.303,
+      "rim": null,
+      "frameCoveragePct": 98.041,
+      "maxLocalShortfallMm": 0
+    },
+    "right": {
+      "top": 68,
+      "floor": 568,
+      "blankRows": null,
+      "fullGap": false,
+      "apparentGapMm": null,
+      "centerDeltaMm": null,
+      "baseToSeamMm": null,
+      "baseOffsetMm": -1.303,
+      "rim": {
+        "deg": 19.419,
+        "measuredLength": 30.061,
+        "p90": 0.114,
+        "paperYAtScreenMm": 21.415,
+        "baseAxisPx": 272.212,
+        "relativeOffsetMm": -1.55
+      },
+      "frameCoveragePct": 97.883,
+      "maxLocalShortfallMm": 0
+    }
+  },
+  "issues": [
+    "right 未找到贯通的白缝"
+  ],
+  "advice": []
+}

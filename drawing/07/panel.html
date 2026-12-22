@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S17 · 四面重绘工坊</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#153d36;background:#f6f5ee;font:15px/1.7 "Microsoft YaHei UI","PingFang SC",sans-serif}button,input,textarea{font:inherit;color:inherit}a{color:inherit}button,label[for],.btn{border:1px solid #cddad1;cursor:pointer;background:#fff;border-radius:8px;display:inline-block;text-decoration:none;padding:7px 13px;transition:.16s}button:hover,label[for]:hover,.btn:hover{border-color:#267c6d;box-shadow:0 3px 10px #083b3020}
+button[aria-pressed=true],.solid,label[for].solid{color:#fff;background:#15584b;border-color:#15584b}button:disabled{opacity:.4;pointer-events:none}
+.wrap{max-width:1470px;padding:0 4.6vw 36px;margin:auto}header,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{height:80px;border-bottom:1px solid #cbd6cf;justify-content:space-between;margin-bottom:26px}.word{font-size:19px;font-weight:bold;display:flex;align-items:center;gap:12px}.mark{display:inline-block;width:28px;height:28px;background:#166556;border:7px solid #cae67b;border-radius:42% 58% 54% 46%;transform:rotate(40deg)}.small,small{color:#4f6f67;font-size:13px}.k{letter-spacing:.16em;text-transform:uppercase;font-size:12px;font-weight:700;color:#51736a}
+h1{font:650 clamp(25px,3vw,40px)/1.28 "Microsoft YaHei UI",sans-serif;margin:5px 0 10px;letter-spacing:-.035em}h2{font-size:21px;margin:0 0 9px}h3{font-size:16px;margin:0 0 6px}p{margin:6px 0 14px}.spread{justify-content:space-between}.board{display:grid;grid-template-columns:minmax(400px,1.45fr) minmax(335px,1fr);gap:20px;align-items:start;margin-top:20px}
+.card{background:white;border:1px solid #dbe1d9;border-radius:18px;overflow:hidden}.pad{padding:21px 24px}.controls{padding:13px;border-bottom:1px solid #e1e6de}.controls button{font-size:14px;padding:6px 11px}
+.stage{position:relative;aspect-ratio:1;max-height:74vh;margin:auto;background:#fff;overflow:hidden}.stage img,.stage canvas{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none;transform-origin:0 0}.stage canvas{z-index:1}.legend{display:flex;gap:14px;flex-wrap:wrap;padding:14px 18px;background:#fbfcf9;border-top:1px solid #e1e6de;font-size:13px}.dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:6px}
+.side{display:grid;gap:14px}.side .card{overflow-wrap:anywhere}.soft{background:#ebf1e8;border-color:#dbe5d8}.msg{background:#eff5e8;border-radius:9px;padding:12px 15px;margin:10px 0}.msg.bad{background:#fff0d9;color:#844522}.ui{display:flex;gap:5px;flex-wrap:wrap}.ui button{font-size:14px;padding:5px 10px}.line{border-top:1px solid #dbe2d9;margin:16px 0}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:13px;font-variant-numeric:tabular-nums}th{font-weight:500;color:#58736b}td,th{padding:7px 4px;border-bottom:1px solid #dfe7de}tr>*:first-child{text-align:left}b{font-weight:650}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;font:13px/1.7 "Microsoft YaHei",sans-serif;overflow:auto;max-height:260px;word-break:break-word}textarea{resize:vertical;width:100%;background:#fcfcfa;border:1px solid #cddad1;border-radius:8px;padding:12px;font-size:14px}input[type=checkbox]{accent-color:#176657}input[type=file]{display:none}button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #ebaf5e;outline-offset:2px}
+#zones[hidden],#results[hidden],#history[hidden],#intro[hidden],#custom[hidden],[hidden]{display:none!important}.mute{color:#52655e}.step{letter-spacing:.1em;padding-right:7px}.badge{color:#376458;border:1px solid #bdcfbf;border-radius:100px;font-size:12px;padding:4px 10px}.review{margin-top:19px}.footer{margin-top:18px}
+@media(max-width:920px){.board{grid-template-columns:1fr}.stage{max-height:none}.wrap{padding:0 15px 27px}.pad{padding:18px}.word{font-size:17px}header{margin-bottom:18px;height:68px}}@media(max-width:530px){body{font-size:14px}.badge{display:none}.controls button,.ui button{font-size:13px;padding:5px 9px}.word{font-size:15px}.small{font-size:12px}header{height:auto;padding:15px 0}.legend{gap:7px}.row{gap:6px}}
+</style></head>
+<body><main class="wrap">
+<header><div class="word"><span class="mark"></span>愿望工坊 <span class="k"> / S17</span></div><span class="badge">本机运行 · 不上传画稿</span><a id="home" href="index.html">看整套试制 ↗</a></header>
+<div class="k">Drawing room　 /　07</div><h1>四个方向，一条转动缝</h1>
+<div class="row spread"><span class="mute">从定型内核起稿。正面多保留一块屏幕和原窄框，左右与背面只留缝。</span><div class="row"><button class="solid" id="pick">导入四视图测量</button><input type="file" id="file" accept="image/png,image/jpeg"></div></div>
+<div class="board">
+<section class="card"><div class="row controls spread"><div class="ui" id="mode">
+<button data-mode="original">内核投影</button><button data-mode="preview">保留范围</button><button data-mode="input">重绘底图</button><button data-mode="art">核对画稿</button>
+</div><label class="small"><input type="checkbox" id="overlay"> 叠加投影</label></div>
+<div class="stage" id="stage"><img alt="S17 等比例四向投影" id="sheet"><canvas id="guides" width="1824" height="1824" hidden></canvas></div>
+<div class="legend" id="zones"><span><i class="dot" style="background:#095f55"></i>屏幕与窄框</span><span><i class="dot" style="background:#dc6d23"></i>头身留空</span><span><i class="dot" style="background:#a6b3b0"></i>其余区域可重绘、可外扩</span></div>
+<div class="controls row spread"><div class="ui" id="views"><button data-v="all">总图</button><button data-v="0">正面</button><button data-v="1">朝右</button><button data-v="2">背面</button><button data-v="3">朝左</button></div><a id="save" class="btn small" download>下载原图 ↓</a></div>
+<div class="pad small" id="caption"></div></section>
+<aside class="side"><section class="card pad" id="intro"><div class="k">01　/　真实投影</div><h2>先认准需要露出的部分</h2>
+<p>底图来自定型内核的同尺度正交投影。正面保留 20° 后仰玻璃与窄框，连同框上的两枚麦克风。其他三格让外壳自然包住内核。</p>
+<p>各格白缝都取自内核的实际空隙。画面里不画喇叭和接口，制壳时再按实机坐标切出通道。</p>
+<div class="row"><a id="orig" class="btn solid" download="S17.png">取真实投影</a><a id="key" class="btn" download="S17-keep.png">取保留示意</a><a id="mask" class="btn" download="S17-mask.png">取透明蒙版</a></div>
+<div class="line"></div>
+<details><summary>如何用蒙版</summary><p class="small">有独立蒙版输入时，使用相同尺寸的 S17.png 和 S17-mask.png。透明区允许重绘，不透明区保留。如工具按白色代表重绘，需按工具的约定转换通道。此轮内置 ImageGen 只接收普通参考图，未使用独立蒙版输入，结果靠实测筛选。</p></details>
+</section>
+<section class="card pad" id="results" hidden><div class="k">02　/　原图测量</div><h2 id="name"></h2><div class="ui" id="history"></div>
+<div id="verdict" class="msg" role="status"></div>
+<div style="overflow:auto"><table><thead><tr><th>视角</th><th>白缝宽</th><th>缝高偏移</th><th>侧边倾角</th></tr></thead><tbody id="values"></tbody></table></div>
+<p class="small" id="stats"></p><p id="hint" class="small"></p>
+<details id="record"><summary>看这稿的提示词和来源</summary><p class="small" id="refs"></p><pre id="actual"></pre><button id="savePrompt">保存该稿提示词</button></details>
+<div class="row" id="custom" hidden><button id="download">导出检查记录</button><button id="reset">返回示例</button></div>
+</section>
+<section class="card pad soft"><div class="k">03　/　下一稿</div><h2>把要求带回绘图</h2><p class="small">首稿可附意向图、真实投影和保留示意。返修时附当前四视图和投影。只生成文本，原图保持不动。</p>
+<textarea id="wish" aria-label="愿望或角色设定" rows="3" maxlength="1800"></textarea>
+<div class="row" style="margin:10px 0"><button id="copy" class="solid">复制提示词</button><button id="saveBrief">保存文本</button><small id="done" aria-live="polite"></small></div><details><summary id="briefLabel">展开提示词</summary><pre id="brief"></pre></details></section>
+</aside></div>
+<div class="card pad review"><details><summary>数字怎样读</summary>
+<p id="method"></p><p>白缝宽按全部可见空白行折算，边缘抗锯齿会造成约一个像素的读数差异。缝高偏移取画面向下为正。侧边只测可见的直线段，底座不对称时前后估计也会偏差。玻璃测量只采边界，表情可以保留。制壳前还会独立按圆屏至桌面的距离校准比例。</p>
+<p>缺缝、缝宽超过 2.1 毫米、缝心偏移超过 1.5 毫米、玻璃中心偏差超过 1.2 毫米或拟合直径偏差超过 1.5 毫米时，优先回画稿处理。工程还要检查四格方向、投影覆盖、壁厚、开口、分件和装配。轮廓相似不能证明可安装。</p>
+</details></div>
+<div class="footer small">S17 · 方案 17　 /　毫米为投影折算值。无联网依赖，测量不改变原文件。</div>
+</main><script>
+'use strict';
+/*METRICS*/
+const project=/*PROJECT*/null,prefill=/*PREFILL*/null;
+
+const $=id=>document.getElementById(id),{trials,active,rec,plates}=project,keys=rec.views,names=['正面','朝右','背面','朝左'];
+const why={
+ v1:'先从投影出发。屏心偏离约 2.23 毫米，需回正面校准。',
+ v2:'再加入保留示意。原模的拟合倾角只有约 9°，转回侧视图补斜边。',
+ v3:'窄边角度已接近实机，但帽檐切开后太薄。回画稿扩大脸颊和卷边。',
+ v4:'借用现成通用安装件的投影作为体量提示。下方花瓣顶住头套，四个方向都没有完整的白缝。',
+ v5:'花苞退开过多，头部看起来像悬空。',
+ v6:'上下收拢后背面缝位仍高。用作原模对照。',
+ v7:'试装通过，但在侧面，前框相对底座偏前。下一稿保持屏幕不动，调整两张侧面的花苞位置。',
+ v8:'两侧前后偏差减到约 1 毫米。第一套试切完成，正面仍会遮住部分蛙眼。',
+ v9:'把眼睛抬高后玻璃轮廓也变小了，退回重绘。',
+ v10:'把双眼分开抬高。开窗恢复，侧缝最薄处只比 1.2 毫米下限多约 0.007 毫米。',
+ v11:'把卷边下方的凹口并入脸颊，分开蛙眼和水滴。侧缝余量增加。原模与装配的表面复核发现帽檐仍有较多改动。',
+ v12:'收回中央帽檐。正面新壳到原模 2 毫米内的采样从约 83% 升到约 90%。朝左侧面的屏幕相对底座仍偏前约 5.6 毫米。',
+ v13:'细化侧边仍未纠正前后位置。右下格屏幕相对底座偏前约 6.3 毫米，先调整画稿。',
+ v14:'参考实机侧面斜线后，两侧相对位置接近目标，但后脑下缘遮断了右下格的白缝。',
+ v15:'重新画平后脑下缘，四条缝贯通。三维开窗分件后头套前片出现两块断开的实体，停在分件检查。',
+ v16:'扩大顶部装饰的根部。正面的玻璃中心偏移约 1 毫米，帽檐又有些前探，继续调整轮廓。',
+ v17:'蛙眼根部连通，屏幕下缘完整。原模代用屏面角度 20.15°，仍需回收 6.30 毫米。后脑的暗点在旧检查中被误判为声孔，现按实际开孔验证。',
+ v18:'画稿中四条缝贯通。继续尝试调整侧面后，前片分件又出现两块断开的实体，未将它送去切片。'
+};
+let mode='preview',view='all',rev=trials.find(t=>t.id===active),local=null,seq=0;
+const num=(n,l=2)=>n==null?'—':Number(n).toFixed(l),pct=n=>n==null?'—':num(n*100)+'%',sig=n=>n==null?'—':(n>0?'+':'')+num(n);
+const keyText=s=>keys.reduce((t,k,i)=>t.replace(k,names[i]),s);
+function guidance(){
+ const ctx=$('guides').getContext('2d');
+ let path=list=>{ctx.beginPath();for(const [x,y] of list)ctx.lineTo(x,y);ctx.closePath();ctx.stroke()};
+ ctx.clearRect(0,0,1824,1824);ctx.lineWidth=2;ctx.strokeStyle='#4a7b89';ctx.setLineDash([8,5]);
+ for(let v=0;v<4;v++){
+  const dx=v%2*rec.cell,dy=(v>>1)*rec.cell;
+  const q=project.params.rows[v].map((a,y)=>a?[a[0]+dx,a[1]+1+dx,y+dy+.5]:null);
+  for(const rr of [q.slice(0,589),q.slice(594)]){
+   const t=rr.filter(Boolean);
+   path(t.map(a=>[a[0],a[2]]).concat(t.reverse().map(a=>[a[1],a[2]])));
+  }
+ }
+ ctx.setLineDash([]);ctx.strokeStyle='#007956';ctx.lineWidth=3;path(project.window);
+ ctx.fillStyle='#ec773bbe';for(const g of rec.seams)ctx.fillRect((keys.indexOf(g.name)%2)*912,g.globalStart,912,g.endExclusive-g.first);
+}
+function select(buttons,prop,value){for(const b of $(buttons).querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset[prop]===value))}
+function pickTrial(t){seq++;rev=t;local=null;mode='art';$('overlay').checked=false;show()}
+function link(id,href,name){$(id).href=href;if(name)$(id).download=name}
+function save(file,obj){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([obj],{type:'text/plain;charset=utf-8'}));a.download=file;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+function brief(){
+ let v=$('wish').value.trim();const t=local||rev,m=t.met;
+ if(mode==='art'){
+  const notes=m.issues.map(keyText).concat(m.advice||[],t.feedback||[]);
+  v+='\n附当前四视图和 S17.png，按第二张的屏幕与缝位局部修订，原有造型、配色、姿态与画幅保持一致。'+(notes.length?'\n'+notes.join('\n'):'');
+  v+='\n保留正面玻璃和原窄框，四个方向都在头身之间留一条细白缝。背部不画接口或声孔。保持头部丰满、头饰厚根与双麦视线。'+'\n'+project.brief.split('\n').at(-1);
+ }else v+='\n'+project.brief;
+ $('brief').textContent=v;$('done').textContent='';
+}
+function show(){
+ const t=local||rev,isArt=mode==='art',m=t.met;
+ const src=isArt?t.file:plates[mode];
+ $('sheet').src=src;
+ $('sheet').alt=isArt?'四面画稿 '+t.id:'S17 '+mode;
+ const zoom=view==='all'?'none':'scale(2) translate('+(-(Number(view)%2)*50)+'%, '+(-Math.floor(Number(view)/2)*50)+'%)';
+ for(const id of ['sheet','guides'])$(id).style.transform=zoom;
+ $('guides').hidden=!$('overlay').checked;
+ $('intro').hidden=isArt;$('results').hidden=!isArt;$('zones').hidden=mode!=='preview'&&!$('overlay').checked;
+ $('history').hidden=!!local;$('custom').hidden=!local;$('record').hidden=!!local;
+ select('mode','mode',mode);select('views','v',view);select('history','id',rev.id);
+ link('save',src,isArt?(local?local.fileName:t.id+'-sheet.png'):({original:'S17.png',preview:'S17-keep.png',input:'S17-input.png'}[mode]));
+ $('save').textContent='下载整张原图 ↓';
+ $('caption').textContent=({original:'原始 S17 四方向投影。屏幕、底座、分缝和背面功能区来自同一个定型文件。',preview:'深绿区标出要保留的玻璃与窄框，橙色表示留空。灰色轮廓只供参照，可以向外长出造型。',input:'在原投影上消除侧背面的孔位提示，方便画完整外壳。只保留正面实机窄框、屏幕及四条白缝。',art:'测量使用原图。蓝灰虚线是裸机，绿色线是框的外沿，橙色是实际转缝。叠加层不会写回文件。'})[mode];
+ if(isArt){
+  $('name').textContent=local?local.fileName:('第 '+t.id.slice(1)+' 稿'+(t.id===active?' · 选定':''));
+  const tail=local?(m.issues.length?'需修订原图。':'原图初检通过。仍需独立工程核对。'):(why[t.id]||'按图核对屏幕、分缝与造型。');
+  $('verdict').textContent=[tail,...m.issues.map(keyText),...(t.errors||[])].join(' ');
+  $('verdict').className='msg'+((m.issues.length||t.pass===false||t.completed===false)?' bad':'');
+  const body=$('values');body.replaceChildren();
+  for(const [i,k] of keys.entries()){
+   const r=m.views[k],tr=document.createElement('tr');
+   for(const value of [names[i],num(r.apparentGapMm),sig(r.centerDeltaMm),r.rim?num(r.rim.deg,1)+'°':'—']){
+    const cell=document.createElement('td');cell.textContent=value;tr.appendChild(cell);
+   }
+   body.appendChild(tr);
+  }
+  const stats=['毫米 · 画面向下为正。',m.front?'屏心偏差 '+num(m.front.offsetMm)+'，轮廓拟合直径 '+num(m.front.frameDiameterMm)+'。':'屏幕轮廓未确认。'];
+  if(t.raw)stats.push('图与混元原模 '+pct(t.raw.mean)+'。');
+  if(t.measured)stats.push('原模虚拟屏面 '+num(t.measured.tilt_fit_deg,1)+'°，自动回收 '+num(t.measured.drive_mm)+' 毫米。');
+  if(t.after)stats.push('图与装配 '+pct(t.after.mean)+'，原模与装配 '+pct(t.kept)+'。');
+  if(t.thin!=null)stats.push('最薄采样 '+num(t.thin,3)+' 毫米。');
+  if(t.near!=null)stats.push('正面可比壳面中，距原模不超过 2 毫米的采样占 '+pct(t.near)+'。');
+  $('stats').textContent=stats.join(' ');$('hint').textContent=(m.advice||[]).join(' ');
+  $('refs').textContent=local?'':t.refs.join('　·　')+'\nSHA-256 '+t.hash;
+  $('actual').textContent=t.body||'';
+ }
+ brief();
+}
+for(const t of trials){const btn=document.createElement('button');btn.textContent=t.id.slice(1);btn.dataset.id=t.id;btn.onclick=()=>pickTrial(t);$('history').appendChild(btn)}
+for(const b of $('mode').querySelectorAll('button'))b.onclick=()=>{mode=b.dataset.mode;show()};
+for(const b of $('views').querySelectorAll('button'))b.onclick=()=>{view=b.dataset.v;show()};
+$('overlay').onchange=show;$('wish').oninput=brief;
+$('savePrompt').onclick=()=>save(rev.id+'-prompt.txt',rev.body);
+$('saveBrief').onclick=()=>save('S17-brief.txt',$('brief').textContent);
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('brief').textContent);$('done').textContent='已复制'}catch{save('S17-brief.txt',$('brief').textContent);$('done').textContent='已转为保存文本'}};
+$('download').onclick=()=>{if(local)save('S17-paper.json',JSON.stringify({source:local.fileName,metrics:local.met},null,2))};
+$('reset').onclick=()=>pickTrial(rev);
+$('pick').onclick=()=>$('file').click();
+$('file').onchange=async()=>{
+ const f=$('file').files[0];if(!f)return;const current=++seq;$('file').value='';
+ try{
+  if(f.size>42000000)throw Error('请选择 42 MB 以内的原图。');
+  const src=await new Promise((done,fail)=>{const r=new FileReader();r.onload=()=>done(r.result);r.onerror=()=>fail(Error('无法读取文件'));r.readAsDataURL(f)});
+  if(!/^data:image\/(png|jpe?g);base64,/i.test(src))throw Error('请选择 PNG 或 JPEG');
+  const img=new Image();img.src=src;await img.decode();if(current!==seq)return;
+  const c=document.createElement('canvas'),w=img.naturalWidth,h=img.naturalHeight;
+  if(Math.max(w,h)>8192)throw Error('最多支持 8192 像素的图稿。');
+  c.width=w;c.height=h;const ctx=c.getContext('2d');ctx.drawImage(img,0,0);
+  const met=paperMetrics(ctx.getImageData(0,0,w,h),project.params);
+  local={id:'local',met,file:src,fileName:f.name};mode='art';view='all';$('overlay').checked=true;show();
+ }catch(err){if(current===seq)alert('这张图没有进入核对。'+err.message)}
+};
+$('method').textContent='投影来源为 '+rec.source+'。每格 '+rec.cell+' 像素，每毫米 '+rec.scale+' 像素，实际头身间隔 '+num(rec.rawGapMm,3)+' 毫米。蒙版中的五个像素行是它的栅格投影。';
+$('wish').value=prefill||project.role.title+'。'+project.role.wish;
+$('home').hidden=!!prefill;
+link('orig',plates.original);link('key',plates.preview);link('mask',plates.mask);
+guidance();show();
+if(typeof location!=='undefined'&&!prefill){
+ const openTrial=()=>{const t=trials.find(v=>location.hash==='#'+v.id);if(t){view='all';pickTrial(t)}};
+ openTrial();window.addEventListener('hashchange',openTrial);
+}
+</script></body></html>

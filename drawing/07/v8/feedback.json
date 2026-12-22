@@ -1,0 +1,31 @@
+{
+  "sheet": "5be1cc06a977eb96825764dedc17927622d747ba4c2f30999df9729f498ebafb",
+  "model": "e94677697daae2b974e68695934af106eeb40b68f0192f360e6176c36c995f0d",
+  "source": "test-fit",
+  "observations": {
+    "reprojection": {
+      "front": 0.96352,
+      "left": 0.91701,
+      "back": 0.94763,
+      "right": 0.92989
+    },
+    "plane": {
+      "tilt_fit_deg": 17.649,
+      "center_y_offset_mm": 3.44615,
+      "drive_mm": 1.49615
+    },
+    "exterior_iou": 0.948885,
+    "target": {
+      "front": 0.95595,
+      "left": 0.92245,
+      "back": 0.94305,
+      "right": 0.91566
+    },
+    "outline_passed": true,
+    "wall": 1.47846,
+    "nominal": 1.2,
+    "geometry_passed": true,
+    "optics_passed": true
+  },
+  "suggestions": []
+}
