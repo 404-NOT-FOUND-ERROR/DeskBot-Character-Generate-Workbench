@@ -1,0 +1,98 @@
+{
+  "comparison": {
+    "before": "503f5c8c484319413ab1b58af44c75f305eba53f5e454e3dca1ac7e31b0b9b5e",
+    "after": "a6ab237834ec5beab68bcef1177c5531586531b48c341c944de293f9b08f523f",
+    "pitch": 0.25,
+    "side": {
+      "count": 38862,
+      "coverage": 0.84336,
+      "median_mm": 3.663,
+      "p90_mm": 8.568,
+      "within_one": 0.289537
+    },
+    "cheek": {
+      "count": 5782,
+      "coverage": 0.7856,
+      "median_mm": 9.344,
+      "p90_mm": 12.741,
+      "within_one": 0.028537
+    },
+    "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+  },
+  "drawing": {
+    "available": true,
+    "passed": false,
+    "response": [
+      27.155,
+      13.364
+    ],
+    "interval": [
+      18.0,
+      26.0
+    ],
+    "region": [
+      4.5,
+      11.5
+    ],
+    "window_mm": 5.0,
+    "sigma_mm": 0.5,
+    "unit": "luminance_0_255",
+    "minimum": 18.0,
+    "samples": 48,
+    "rule": "c5fd6182ebc27d311e9c5ea916516642f1ead20606d03f3fedf4c88048a1fafc",
+    "tip": "胸前分层阴影不清楚，请让中间一瓣明显高于两侧，两条圆槽都有接触阴影。",
+    "source": "74d11ca5cdfde2172e9be933d27fbcf1b8ee3d942a132373f1f5dafc066517f2"
+  },
+  "raw": {
+    "available": true,
+    "passed": false,
+    "response": [
+      0.655,
+      0.212
+    ],
+    "interval": [
+      18.0,
+      26.0
+    ],
+    "region": [
+      4.5,
+      11.5
+    ],
+    "window_mm": 5.0,
+    "sigma_mm": 0.5,
+    "unit": "mm",
+    "minimum": 0.25,
+    "samples": 32,
+    "rule": "c5fd6182ebc27d311e9c5ea916516642f1ead20606d03f3fedf4c88048a1fafc",
+    "tip": "胸前两侧未同时测到清晰的起伏。请回到四面重绘，让侧面也看见凸起的中瓣和压低的两道分界。",
+    "central_projection_mm": 3.018,
+    "interpretation": "每行左右各找一处向内弯折，取 5 mm 跨距中点相对弦的落差，再对各行取中位数。不是凹槽绝对深度。",
+    "source": "503f5c8c484319413ab1b58af44c75f305eba53f5e454e3dca1ac7e31b0b9b5e"
+  },
+  "final": {
+    "available": true,
+    "passed": false,
+    "response": [
+      0.711,
+      0.143
+    ],
+    "interval": [
+      18.0,
+      26.0
+    ],
+    "region": [
+      4.5,
+      11.5
+    ],
+    "window_mm": 5.0,
+    "sigma_mm": 0.5,
+    "unit": "mm",
+    "minimum": 0.25,
+    "samples": 32,
+    "rule": "c5fd6182ebc27d311e9c5ea916516642f1ead20606d03f3fedf4c88048a1fafc",
+    "tip": "胸前两侧未同时测到清晰的起伏。请回到四面重绘，让侧面也看见凸起的中瓣和压低的两道分界。",
+    "central_projection_mm": 2.989,
+    "interpretation": "每行左右各找一处向内弯折，取 5 mm 跨距中点相对弦的落差，再对各行取中位数。不是凹槽绝对深度。",
+    "source": "a6ab237834ec5beab68bcef1177c5531586531b48c341c944de293f9b08f523f"
+  }
+}

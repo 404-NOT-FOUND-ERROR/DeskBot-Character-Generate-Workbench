@@ -1,0 +1,435 @@
+{
+  "method": "seat-projection/1",
+  "source": "8177262dde6464b498a975147920bc34d50f2cf0fb245658fd6d35f6fa4b76ed",
+  "settings": "c119583724812960c3173e913c76b4d09336fa500a96d4744d5265db50c72664",
+  "thresholds": [
+    205,
+    220,
+    235
+  ],
+  "ring_samples": 180,
+  "tolerance_mm": 0.5,
+  "rings": [
+    {
+      "view": "front",
+      "group": "head",
+      "label": "正面右头侧",
+      "kind": "latch",
+      "index": 1,
+      "x_mm": -34.86201,
+      "z_mm": 59.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 5.12,
+      "checks_mm": [
+        5.016,
+        5.12,
+        5.183
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "head",
+      "label": "正面右头侧",
+      "kind": "latch",
+      "index": 2,
+      "x_mm": -34.86201,
+      "z_mm": 79.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 6.016,
+      "checks_mm": [
+        6.006,
+        6.016,
+        6.152
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "head",
+      "label": "正面左头侧",
+      "kind": "latch",
+      "index": 3,
+      "x_mm": 35.337990000000005,
+      "z_mm": 59.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 5.509,
+      "checks_mm": [
+        5.373,
+        5.509,
+        5.676
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "head",
+      "label": "正面左头侧",
+      "kind": "latch",
+      "index": 4,
+      "x_mm": 35.337990000000005,
+      "z_mm": 79.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 6.811,
+      "checks_mm": [
+        6.707,
+        6.811,
+        6.843
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "head",
+      "label": "正面右头侧",
+      "kind": "pin",
+      "index": 1,
+      "x_mm": -35.122009999999996,
+      "z_mm": 68.3,
+      "required_radius_mm": 2.88,
+      "margin_mm": 10.806,
+      "checks_mm": [
+        10.776,
+        10.806,
+        10.894
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "head",
+      "label": "正面左头侧",
+      "kind": "pin",
+      "index": 2,
+      "x_mm": 35.59799,
+      "z_mm": 70.6,
+      "required_radius_mm": 3.08,
+      "margin_mm": 10.806,
+      "checks_mm": [
+        10.747,
+        10.806,
+        10.88
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "body",
+      "label": "正面右衣身",
+      "kind": "latch",
+      "index": 1,
+      "x_mm": -27.884400000000003,
+      "z_mm": 7.8,
+      "required_radius_mm": 3.485,
+      "margin_mm": 1.964,
+      "checks_mm": [
+        1.901,
+        1.964,
+        1.964
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "body",
+      "label": "正面右衣身",
+      "kind": "latch",
+      "index": 2,
+      "x_mm": -26.9344,
+      "z_mm": 24.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 1.957,
+      "checks_mm": [
+        1.918,
+        1.957,
+        1.99
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "body",
+      "label": "正面左衣身",
+      "kind": "latch",
+      "index": 3,
+      "x_mm": 27.8156,
+      "z_mm": 7.8,
+      "required_radius_mm": 3.485,
+      "margin_mm": 1.033,
+      "checks_mm": [
+        0.97,
+        1.033,
+        1.041
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "body",
+      "label": "正面左衣身",
+      "kind": "latch",
+      "index": 4,
+      "x_mm": 26.865599999999997,
+      "z_mm": 24.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 1.693,
+      "checks_mm": [
+        1.653,
+        1.693,
+        1.784
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "body",
+      "label": "正面右衣身",
+      "kind": "pin",
+      "index": 1,
+      "x_mm": -27.36,
+      "z_mm": 15.35,
+      "required_radius_mm": 2.88,
+      "margin_mm": 3.234,
+      "checks_mm": [
+        3.179,
+        3.234,
+        3.288
+      ],
+      "passed": true
+    },
+    {
+      "view": "front",
+      "group": "body",
+      "label": "正面左衣身",
+      "kind": "pin",
+      "index": 2,
+      "x_mm": 27.36,
+      "z_mm": 16.15,
+      "required_radius_mm": 3.08,
+      "margin_mm": 2.09,
+      "checks_mm": [
+        2.06,
+        2.09,
+        2.205
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "head",
+      "label": "背面左头侧",
+      "kind": "latch",
+      "index": 1,
+      "x_mm": -34.86201,
+      "z_mm": 59.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 1.839,
+      "checks_mm": [
+        1.824,
+        1.839,
+        1.896
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "head",
+      "label": "背面左头侧",
+      "kind": "latch",
+      "index": 2,
+      "x_mm": -34.86201,
+      "z_mm": 79.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 6.016,
+      "checks_mm": [
+        5.985,
+        6.016,
+        6.135
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "head",
+      "label": "背面右头侧",
+      "kind": "latch",
+      "index": 3,
+      "x_mm": 35.337990000000005,
+      "z_mm": 59.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 1.253,
+      "checks_mm": [
+        1.221,
+        1.253,
+        1.281
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "head",
+      "label": "背面右头侧",
+      "kind": "latch",
+      "index": 4,
+      "x_mm": 35.337990000000005,
+      "z_mm": 79.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 6.03,
+      "checks_mm": [
+        5.977,
+        6.03,
+        6.144
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "head",
+      "label": "背面左头侧",
+      "kind": "pin",
+      "index": 1,
+      "x_mm": -35.122009999999996,
+      "z_mm": 68.3,
+      "required_radius_mm": 2.88,
+      "margin_mm": 11.172,
+      "checks_mm": [
+        11.139,
+        11.172,
+        11.228
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "head",
+      "label": "背面右头侧",
+      "kind": "pin",
+      "index": 2,
+      "x_mm": 35.59799,
+      "z_mm": 70.6,
+      "required_radius_mm": 3.08,
+      "margin_mm": 9.973,
+      "checks_mm": [
+        9.913,
+        9.973,
+        10.056
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "body",
+      "label": "背面左衣身",
+      "kind": "latch",
+      "index": 1,
+      "x_mm": -27.884400000000003,
+      "z_mm": 7.8,
+      "required_radius_mm": 3.485,
+      "margin_mm": 0.551,
+      "checks_mm": [
+        0.507,
+        0.551,
+        0.65
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "body",
+      "label": "背面左衣身",
+      "kind": "latch",
+      "index": 2,
+      "x_mm": -26.9344,
+      "z_mm": 24.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 0.851,
+      "checks_mm": [
+        0.851,
+        0.851,
+        0.918
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "body",
+      "label": "背面右衣身",
+      "kind": "latch",
+      "index": 3,
+      "x_mm": 27.8156,
+      "z_mm": 7.8,
+      "required_radius_mm": 3.485,
+      "margin_mm": 1.699,
+      "checks_mm": [
+        1.699,
+        1.699,
+        1.718
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "body",
+      "label": "背面右衣身",
+      "kind": "latch",
+      "index": 4,
+      "x_mm": 26.865599999999997,
+      "z_mm": 24.0,
+      "required_radius_mm": 3.485,
+      "margin_mm": 1.487,
+      "checks_mm": [
+        1.42,
+        1.487,
+        1.559
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "body",
+      "label": "背面左衣身",
+      "kind": "pin",
+      "index": 1,
+      "x_mm": -27.36,
+      "z_mm": 15.35,
+      "required_radius_mm": 2.88,
+      "margin_mm": 2.593,
+      "checks_mm": [
+        2.47,
+        2.593,
+        2.593
+      ],
+      "passed": true
+    },
+    {
+      "view": "back",
+      "group": "body",
+      "label": "背面右衣身",
+      "kind": "pin",
+      "index": 2,
+      "x_mm": 27.36,
+      "z_mm": 16.15,
+      "required_radius_mm": 3.08,
+      "margin_mm": 3.06,
+      "checks_mm": [
+        3.06,
+        3.06,
+        3.06
+      ],
+      "passed": true
+    }
+  ],
+  "deficits_mm": {
+    "head": 0.0,
+    "body": 0.0
+  },
+  "minimum_mm": 0.551,
+  "failed": 0,
+  "passed": true,
+  "errors": [],
+  "guide": {
+    "head_mm": 0.0,
+    "body_mm": 0.0
+  },
+  "interpretation": "正背投影共检查 24 处外缘。负值表示可能需要在制壳时填入材料，正值不代表深度或强度已通过。"
+}

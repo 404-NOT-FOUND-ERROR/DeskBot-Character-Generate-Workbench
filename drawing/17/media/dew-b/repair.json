@@ -1,0 +1,28 @@
+{
+  "method": "isolated_opposed_faces",
+  "radius_mm": 1.85,
+  "points": [
+    [
+      "head_front",
+      [
+        -19.018549999999998,
+        0.41715,
+        103.69865
+      ],
+      0.6736
+    ]
+  ],
+  "role_specific": false,
+  "original": {
+    "head_front": "e911018b633e16f947929b3ad7f888910b53a0d34a1d0f186efb3f2b6a149a94",
+    "head_back": "5fadaadfe0012362c2f04e4420af559762a61019e850f319d9d9ea09480fd0c4",
+    "body_front": "7be683e5b20a6864d894d4d7cc3e8a1b6fb900592c27398d182b038b2390754b",
+    "body_back": "6959f7e0b6c21711771aa22c616b699395b8e287d6be54857683cc63784b3978",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "source": "7794a702298c48bba4a2844e8d7c856ce70a1707150fe5bb2dbe4a205de812b9",
+  "same_cut": true
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "whole-set-1",
+  "id": "s17-3284522f292a9b99",
+  "role": {
+    "title": "眠梭 · 搭便车",
+    "wish": "我想带一只比梦走得还慢的朋友回家。",
+    "voice": "轻柔、留白多，像贴近说悄悄话。",
+    "expression": "两颗慢慢移动的小光点，偶尔一起望向右上方。",
+    "phrase": "嘘，乘客刚睡着。",
+    "life": "沿用同一个伙伴的经历和记忆",
+    "story": "眠梭在回家的路上遇见一只迷路的蜗牛。它把叶毯拉到下巴，让小乘客睡在发卷里。两人约好，天亮前只走完一片叶子。",
+    "personality": "体贴而好奇，会在长时间安静后轻轻问候。",
+    "profile_status": "角色提案，尚未连接设备音色和表情资源"
+  },
+  "parts": {
+    "head_front": "55018369413735b6a7371a0d689a3b143227858346ceda62103d269c5d01e054",
+    "head_back": "aa4bf7070b2365cbb062259b8b5dd5f8215dfbf6e4537d32d2fe85407ce60d7f",
+    "body_front": "2d412bfa25625960125765f32529266c70e42914ae2a9625cd557feea65191ae",
+    "body_back": "c9d1b35202be571e752ee2ef62b2fc48c127f3a3513a86fd872689e553e34b66",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "core": "S17",
+  "pair": "whole",
+  "note": "这是整套制造身份。现场读数独立登记，不能用几何坐标猜测传感器结果。"
+}

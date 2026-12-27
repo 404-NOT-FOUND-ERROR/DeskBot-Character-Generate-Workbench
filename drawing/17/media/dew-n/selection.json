@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "plain": {
+      "passed": true,
+      "metrics": {
+        "oblique": 0.7887,
+        "ortho": 0.9013,
+        "raw": 0.9169149999999999,
+        "body": 0.486131
+      },
+      "score": 0.761221,
+      "center_median_mm": 1.0848,
+      "center_p90_mm": 3.9032,
+      "sample_count": 25921,
+      "min_wall_mm": 1.47849,
+      "parts": "6b56187cce96dd4d05e6d13fa7a4b6b1539adf7cb6ef344f0c9cfe34533145da",
+      "projection": "302c5559b453b444bce49bd4b1083cd13a222bec75bd03e4de662ac36745b5f6",
+      "raw": "8b285648b6182efcc866113067d6e69310b0a801383ab066b6eca42ea0e1e0c5"
+    },
+    "contour": {
+      "passed": true,
+      "metrics": {
+        "oblique": 0.7948,
+        "ortho": 0.9005,
+        "raw": 0.91791,
+        "body": 0.87323
+      },
+      "score": 0.86017,
+      "center_median_mm": 0.116,
+      "center_p90_mm": 1.4819,
+      "sample_count": 25921,
+      "min_wall_mm": 1.47846,
+      "parts": "3284522f292a9b99632be17b0386ebea87d57e29dd608986986cc128a29b1e5f",
+      "projection": "91254ad9d1e2a82f1944d0391f540610ea3fe4c8a776b385c9dd3f311327ed6c",
+      "raw": "8b285648b6182efcc866113067d6e69310b0a801383ab066b6eca42ea0e1e0c5"
+    }
+  },
+  "mode": "auto",
+  "selected": "contour",
+  "weights": {
+    "oblique": 0.35,
+    "ortho": 0.2,
+    "raw": 0.2,
+    "body": 0.25
+  },
+  "passed": true,
+  "region": "正面重合射线，|X| < 25 mm，4 < Z < 37 mm。统计外表沿 Y 的距离差不超过 1 mm 的占比。",
+  "policy": "工艺检查合格后比较同一输入的两种壳。分数只用于同稿排序。"
+}

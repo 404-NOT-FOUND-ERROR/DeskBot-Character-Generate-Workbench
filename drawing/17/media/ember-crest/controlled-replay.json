@@ -1,0 +1,250 @@
+{
+  "source": "ember-fold",
+  "same_images": true,
+  "same_original": true,
+  "independent_character": false,
+  "reference_zip": "520b9a0e28d44c6f85bc250a30f2285f976a12983654dbb8571bc88b51274caa",
+  "inference": {
+    "model": "Tencent Hunyuan3D-2mv",
+    "view_names": [
+      "front",
+      "left",
+      "back",
+      "right"
+    ],
+    "revision": "3a761b539b29fe4ff64714813aa9560fd66f5de0",
+    "model_sha256": "d36f5881bcdc56726b73e517cd444c13c60732431622da7268145355c8d38e9c",
+    "image_input": "d6d5c8ee80d0364b9b02dc8782b1924c884b4de6f124123db67715ff4a77312b",
+    "seed": 17,
+    "steps": 40,
+    "resolution": 384,
+    "guidance": 5.0,
+    "local": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "peak_mib": 2893,
+    "seconds": 120.59,
+    "vertices": 522036,
+    "faces": 1044092,
+    "bounds": [
+      [
+        -0.8972110152244568,
+        -1.0000865459442139,
+        -0.6594757437705994
+      ],
+      [
+        0.8921390771865845,
+        0.9946853518486023,
+        0.6654084920883179
+      ]
+    ],
+    "glb_sha256": "8b377048dfcd04a706f9a789124dbd29904814c42b53fac6eefff3caf6c4e03c"
+  },
+  "source_glb": "8b377048dfcd04a706f9a789124dbd29904814c42b53fac6eefff3caf6c4e03c",
+  "baseline": {
+    "head_front": "672d3fa64b6ddbdc6be33fc08e8528edb69d0690b094792e4fe0eb2945adf7c2",
+    "head_back": "7fac5ecc4511e05c3a8ec0838cf6e0d29ff40f6ff8e2a65c198dbd4e1bbec684",
+    "body_front": "fdbf7bc331dd0d9367cd28870548264c7e34e03a7ee55a9104bd42f1283e222c",
+    "body_back": "89a2f8c95e38594dbdf8d4940514d2cb97566671f38e2932869cf63981873c77",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "variants": {
+    "variants": {
+      "plain": {
+        "passed": true,
+        "metrics": {
+          "oblique": 0.8294,
+          "ortho": 0.9274,
+          "raw": 0.93492,
+          "body": 0.717238
+        },
+        "score": 0.842064,
+        "center_median_mm": 0.0685,
+        "center_p90_mm": 8.0409,
+        "sample_count": 26029,
+        "min_wall_mm": 1.4785,
+        "parts": "1e96c949d9a534aeffeb740b678db4a384805036f36c3f1a47a1c59a1659e089",
+        "projection": "799b8798e00d33d74ccc01a663d75b9be755971e13da58058369ca650d241709",
+        "raw": "8b377048dfcd04a706f9a789124dbd29904814c42b53fac6eefff3caf6c4e03c"
+      },
+      "contour": {
+        "passed": true,
+        "metrics": {
+          "oblique": 0.8282,
+          "ortho": 0.929,
+          "raw": 0.9409449999999999,
+          "body": 0.76069
+        },
+        "score": 0.854031,
+        "center_median_mm": 0.058,
+        "center_p90_mm": 6.8796,
+        "sample_count": 26029,
+        "min_wall_mm": 1.45543,
+        "parts": "8ed0c5159096c868133cd43765315d5632695b7484a73f20546c4dc29368a394",
+        "projection": "0d511e8c84af98344ceb770ebfcbd068b4485dca8bb3306010a8360e0ecb7e4e",
+        "raw": "8b377048dfcd04a706f9a789124dbd29904814c42b53fac6eefff3caf6c4e03c"
+      },
+      "crown": {
+        "passed": true,
+        "metrics": {
+          "oblique": 0.8273,
+          "ortho": 0.9316,
+          "raw": 0.943995,
+          "body": 0.76069
+        },
+        "score": 0.854847,
+        "center_median_mm": 0.058,
+        "center_p90_mm": 6.8796,
+        "sample_count": 26029,
+        "min_wall_mm": 1.47846,
+        "parts": "33a91c05452f76b12a610902f314dcb24287650b714321e6223515a6ea877068",
+        "projection": "5291a13ffeb63eab001c4b03aaf9ab59eb14b01a4ae7179af70f32ddf9b143fa",
+        "raw": "8b377048dfcd04a706f9a789124dbd29904814c42b53fac6eefff3caf6c4e03c"
+      }
+    },
+    "mode": "auto",
+    "selected": "crown",
+    "weights": {
+      "oblique": 0.35,
+      "ortho": 0.2,
+      "raw": 0.2,
+      "body": 0.25
+    },
+    "passed": true,
+    "region": "正面重合射线，|X| < 25 mm，4 < Z < 37 mm。统计外表沿 Y 的距离差不超过 1 mm 的占比。",
+    "policy": "先比较两种内腔。贴合内腔入选且头顶两侧都有明显损失时，再验证局部接缝。仅在两侧都改善且整体指标保持时采用。",
+    "upper_check": {
+      "accepted": true,
+      "tests": {
+        "minimum": true,
+        "stable": true,
+        "near": true,
+        "both": true,
+        "center": true,
+        "side": true,
+        "upper": true
+      },
+      "limits": {
+        "min_area_mm2": 48.0,
+        "min_before_loss": 0.25,
+        "min_gain": 0.12,
+        "max_main_drop": 0.003,
+        "max_side_drop": 0.01,
+        "minimum_kept": 0.97
+      },
+      "before": {
+        "a": {
+          "rays": 2304,
+          "kept": 2287,
+          "coverage": 0.992622,
+          "area_mm2": 144.0,
+          "within_one": 0.225694,
+          "median_mm": 1.7934
+        },
+        "b": {
+          "rays": 2230,
+          "kept": 2206,
+          "coverage": 0.989238,
+          "area_mm2": 139.375,
+          "within_one": 0.577578,
+          "median_mm": 0.3842
+        },
+        "combined": {
+          "rays": 4534,
+          "kept": 4493,
+          "within_one": 0.398765,
+          "median_mm": 1.6057
+        },
+        "upper": {
+          "rays": 13537,
+          "kept": 13471,
+          "coverage": 0.995124,
+          "area_mm2": 846.0625,
+          "within_one": 0.330649,
+          "median_mm": 1.8936
+        },
+        "middle": {
+          "rays": 3903,
+          "kept": 3881,
+          "coverage": 0.994363,
+          "area_mm2": 243.9375,
+          "within_one": 0.218294,
+          "median_mm": 2.2979
+        },
+        "region": [
+          12.0,
+          25.0,
+          100.0,
+          116.0
+        ],
+        "raw_sha256": "edeae01db2612d4e2e24c98c6a1c4fe9797a33bcebac90ceb577b53fd5fa72e5",
+        "final_sha256": "1b18359365f0e9fb6df9825a30650072214fb76cd9456adfac03fa58ad210bda",
+        "side": {
+          "count": 39138,
+          "coverage": 0.84935,
+          "median_mm": 0.693,
+          "p90_mm": 7.18,
+          "within_one": 0.550514
+        }
+      },
+      "after": {
+        "a": {
+          "rays": 2304,
+          "kept": 2287,
+          "coverage": 0.992622,
+          "area_mm2": 144.0,
+          "within_one": 0.77691,
+          "median_mm": 0.3371
+        },
+        "b": {
+          "rays": 2230,
+          "kept": 2204,
+          "coverage": 0.988341,
+          "area_mm2": 139.375,
+          "within_one": 0.920179,
+          "median_mm": 0.076
+        },
+        "combined": {
+          "rays": 4534,
+          "kept": 4491,
+          "within_one": 0.847375,
+          "median_mm": 0.1339
+        },
+        "upper": {
+          "rays": 13537,
+          "kept": 13468,
+          "coverage": 0.994903,
+          "area_mm2": 846.0625,
+          "within_one": 0.539189,
+          "median_mm": 0.8527
+        },
+        "middle": {
+          "rays": 3903,
+          "kept": 3881,
+          "coverage": 0.994363,
+          "area_mm2": 243.9375,
+          "within_one": 0.248527,
+          "median_mm": 2.1597
+        },
+        "region": [
+          12.0,
+          25.0,
+          100.0,
+          116.0
+        ],
+        "raw_sha256": "edeae01db2612d4e2e24c98c6a1c4fe9797a33bcebac90ceb577b53fd5fa72e5",
+        "final_sha256": "5e10680d0f01516fb9b08c6ee9714fbaa382ccb10401bb47700653fb17583723",
+        "side": {
+          "count": 39034,
+          "coverage": 0.84709,
+          "median_mm": 0.627,
+          "p90_mm": 6.848,
+          "within_one": 0.566506
+        }
+      }
+    }
+  },
+  "hardware_tested": false
+}

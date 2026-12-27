@@ -1,0 +1,28 @@
+{
+  "schema": "whole-set-1",
+  "id": "s17-1b2cf336a5e5b7be",
+  "role": {
+    "title": "烤霞 · 厚耳卷",
+    "wish": "今晚我想把第一只可颂抱成一只暖手炉。",
+    "voice": "热乎乎的，稍微有点急。",
+    "expression": "圆眼睛慢慢眯起来。",
+    "phrase": "快，趁热抱一下。",
+    "life": "沿用同一个伙伴的经历和记忆",
+    "story": "烤霞总把出炉的第一只可颂藏在怀里。你问它为什么舍不得吃，它把两只耳朵慢慢展开，让你听听酥皮还在噼啪作响。今天它想把这段声音留给熬夜的你。",
+    "personality": "有点护食，却肯把最脆的那一角留给你。你专注时，它会安静地用耳朵盖住刚出炉的面包。",
+    "profile_status": "角色提案，尚未连接设备音色和表情资源"
+  },
+  "parts": {
+    "head_front": "715064b8bb587c07e3387b48ba96aab4565d3ed0f60d37757f255910257871bb",
+    "head_back": "e421960c890b10f6d667e1360647800e3f2afc2e94a58d0a372a82d4d4e7d6ce",
+    "body_front": "93c09eb5ef3e33ef8b3ff2e9aea15dcd31c0a7b95d035e1246423f3e96c5b3e2",
+    "body_back": "ae811609dba481f600784c709564a358f5f4fe7a1b4f9b1eb68184fcbd7b342d",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "core": "S17",
+  "pair": "whole",
+  "note": "这是整套制造身份。现场读数独立登记，不能用几何坐标猜测传感器结果。"
+}

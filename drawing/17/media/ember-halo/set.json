@@ -1,0 +1,28 @@
+{
+  "schema": "whole-set-1",
+  "id": "s17-0af6a92123ebd346",
+  "role": {
+    "title": "烤霞 · 黄油卷",
+    "wish": "今晚我想把第一只可颂抱成一只暖手炉。",
+    "voice": "热乎乎的，稍微有点急。",
+    "expression": "圆眼睛慢慢眯起来。",
+    "phrase": "快，趁热抱一下。",
+    "life": "沿用同一个伙伴的经历和记忆",
+    "story": "面包房只剩最后一点余温。烤霞把刚出炉的黄油卷抱在怀里，一路跑到你的书桌旁。它试了三种抱法，终于学会把酥皮朝外，好让你的手也暖一暖。",
+    "personality": "热心又有点笨拙。看见你专注地工作，就把想说的话攒到休息时。",
+    "profile_status": "角色提案，尚未连接设备音色和表情资源"
+  },
+  "parts": {
+    "head_front": "5b6534819566de46e2ffe4d4060301c02538ccd78165e5673f0392f39d12d50e",
+    "head_back": "40cc91bd5e4fcd5d862d912fc555a99b814bc8bf1a5d2576d8b1144f11f1da2e",
+    "body_front": "28e9c3c5a3b8e933d9ff1215fcfda550fa9336b08f2d63a53530481e4e590aef",
+    "body_back": "dfd8d06fdcb56f769abaf08b94f7b05f4b096ffd8a192ab76d5db5771e8021b0",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "core": "S17",
+  "pair": "whole",
+  "note": "这是整套制造身份。现场读数独立登记，不能用几何坐标猜测传感器结果。"
+}

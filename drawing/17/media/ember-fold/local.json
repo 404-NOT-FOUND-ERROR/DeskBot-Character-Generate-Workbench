@@ -1,0 +1,98 @@
+{
+  "comparison": {
+    "before": "edeae01db2612d4e2e24c98c6a1c4fe9797a33bcebac90ceb577b53fd5fa72e5",
+    "after": "1b18359365f0e9fb6df9825a30650072214fb76cd9456adfac03fa58ad210bda",
+    "pitch": 0.25,
+    "side": {
+      "count": 39138,
+      "coverage": 0.84935,
+      "median_mm": 0.693,
+      "p90_mm": 7.18,
+      "within_one": 0.550514
+    },
+    "cheek": {
+      "count": 7099,
+      "coverage": 0.96454,
+      "median_mm": 3.188,
+      "p90_mm": 6.912,
+      "within_one": 0.255952
+    },
+    "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+  },
+  "drawing": {
+    "available": true,
+    "passed": true,
+    "response": [
+      36.742,
+      36.077
+    ],
+    "interval": [
+      18.0,
+      26.0
+    ],
+    "region": [
+      4.5,
+      11.5
+    ],
+    "window_mm": 5.0,
+    "sigma_mm": 0.5,
+    "unit": "luminance_0_255",
+    "minimum": 18.0,
+    "samples": 48,
+    "rule": "c5fd6182ebc27d311e9c5ea916516642f1ead20606d03f3fedf4c88048a1fafc",
+    "tip": "",
+    "source": "8177262dde6464b498a975147920bc34d50f2cf0fb245658fd6d35f6fa4b76ed"
+  },
+  "raw": {
+    "available": true,
+    "passed": true,
+    "response": [
+      0.52,
+      1.412
+    ],
+    "interval": [
+      18.0,
+      26.0
+    ],
+    "region": [
+      4.5,
+      11.5
+    ],
+    "window_mm": 5.0,
+    "sigma_mm": 0.5,
+    "unit": "mm",
+    "minimum": 0.25,
+    "samples": 32,
+    "rule": "c5fd6182ebc27d311e9c5ea916516642f1ead20606d03f3fedf4c88048a1fafc",
+    "tip": "",
+    "central_projection_mm": 4.686,
+    "interpretation": "每行左右各找一处向内弯折，取 5 mm 跨距中点相对弦的落差，再对各行取中位数。不是凹槽绝对深度。",
+    "source": "edeae01db2612d4e2e24c98c6a1c4fe9797a33bcebac90ceb577b53fd5fa72e5"
+  },
+  "final": {
+    "available": true,
+    "passed": true,
+    "response": [
+      0.41,
+      1.285
+    ],
+    "interval": [
+      18.0,
+      26.0
+    ],
+    "region": [
+      4.5,
+      11.5
+    ],
+    "window_mm": 5.0,
+    "sigma_mm": 0.5,
+    "unit": "mm",
+    "minimum": 0.25,
+    "samples": 32,
+    "rule": "c5fd6182ebc27d311e9c5ea916516642f1ead20606d03f3fedf4c88048a1fafc",
+    "tip": "",
+    "central_projection_mm": 4.639,
+    "interpretation": "每行左右各找一处向内弯折，取 5 mm 跨距中点相对弦的落差，再对各行取中位数。不是凹槽绝对深度。",
+    "source": "1b18359365f0e9fb6df9825a30650072214fb76cd9456adfac03fa58ad210bda"
+  }
+}

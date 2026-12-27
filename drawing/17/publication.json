@@ -1,0 +1,87 @@
+{
+  "scenes": {
+    "runs/turn-sprig-b/contour/four/shell/display/assembly.blend": {
+      "source": "82c0d06a67cdd9bb399f047e2f4e221f8c052e086c5d44a67f2cb9cbe2b35cff",
+      "public": "7770f2b211a9fdb7642fa200b63d61fd4fcb8bd29fea148a844eb19f74950ca4"
+    },
+    "runs/turn-ember-g/contour/four/shell/display/assembly.blend": {
+      "source": "ad846f831462eb26bceb3a90768ea5a30b136189c84063f7408137f61c432fe8",
+      "public": "21b148f579608e2e0c290f0ee83af0632a8543a810a84fa2b532aabb0d3093a1"
+    },
+    "runs/turn-dew-n/contour/four/shell/display/assembly.blend": {
+      "source": "edc15a8284f77b8762221dafc6aabb4b3b1247ef49c1ac7e1c13f170d16174e8",
+      "public": "b8c58bb4900132f093abd62364380a4630601d27bada4d380ce7949be29ec5da"
+    },
+    "runs/turn-dew-i/contour/four/shell/display/assembly.blend": {
+      "source": "c31d0f6dec6f838355d241189bc04a635613509fadd1678388f6c866f8ce6814",
+      "public": "36ee4dae7758f130e3fce5cc2a33a7078b299f884a629df0b75a2a8d6423edce"
+    },
+    "runs/turn-dew-b/contour/four/shell/display/assembly.blend": {
+      "source": "a57a78ad9f9dd789da3e3019539cb44807bc6bdcc7eddd6462ba23f17df58ca2",
+      "public": "c9f2e1e8b352863b236716c1f898d925773117c97d268ce0d6bd7a7f93339e2e"
+    },
+    "runs/ember-halo-turn/contour/four/shell/display/assembly.blend": {
+      "source": "5193e72410574a8e77d6f9efa8f138283d1f9525ee772f38032096453be7a848",
+      "public": "a99ef32215680346ba4f590d25c554cb0122cfebe962be25de20003aca3205db"
+    },
+    "runs/ember-halo-turn/contour/four/shell/preview-accent/assembly.blend": {
+      "source": "afc3541c72969e2956d853c8290b09d856eccc56f3315f0d2642ba40e7f128b6",
+      "public": "a8adb34a6d3fb9ddf556677068805238e7dd0bf005c6e790a2df620219878acf"
+    },
+    "runs/ember-roll-turn/contour/four/shell/display/assembly.blend": {
+      "source": "780b5159395c8a22e39446605cce3372fb5f88a9ab6e40c0ca86ea3aa81383c7",
+      "public": "b19b3648e78f03ea3cdb9e86cabd8e129050b4c7d461d2cdc2272b432902b391"
+    },
+    "runs/ember-roll-turn/contour/four/shell/preview-accent/assembly.blend": {
+      "source": "49a4a50633d1b389f68db9ff75237ff3575ded9abf60dfbae13262b86ed876da",
+      "public": "a89b7dd21339e0cc8d58cfacd5caa484bc181eab9b554eb778c7c93a9afafaae"
+    },
+    "runs/ember-fold-turn/contour/four/shell/display/assembly.blend": {
+      "source": "1dfe45644670a81d83438e63405622193352d0d8cc73458fa5c1a9a985912a85",
+      "public": "b2ef408d395249b1f1df91cda2108887235a4a7d528e3ec3d6158c63b00a9086"
+    },
+    "runs/ember-crest-turn/crown/four/shell/display/assembly.blend": {
+      "source": "41206126a8712428fe6749d1960d6e6dbdedb946dae7b39eb380c33e7a651c2c",
+      "public": "5cbcbd9547913ec58c4d40992472cd24e4cb960ada97d52f8cbe66679b66b2b3"
+    }
+  },
+  "kits": {
+    "sprig-b": {
+      "source": "1bb963b51bb9aff0f599aa56091fb8948b0d63272f585321dd91123692fb583b",
+      "public": "0245dd61d7d3384c2ab91ea256fe0a74a7e0cf30d8e05b4b6479214122365bab"
+    },
+    "ember-g": {
+      "source": "a072f33e50d5e85de633bb6b875b1bec693c10ff398740c7039f5165fdaab6c0",
+      "public": "5e9d016df0caff938080a172920e345d0166a244f3944ad82f7023d1a42c8389"
+    },
+    "dew-n": {
+      "source": "b64e92d5bb6ec789abebfd259825c65ee5c52ba67248543f575679ce2791a87e",
+      "public": "9a32944c80ae08fa3f14a96ed8f3374b272926361104e7b12740a71c5fc0c29c"
+    },
+    "dew-i": {
+      "source": "2402407c0df95769c897503d32a0a6dae2b9596631896055bba1af668f075c87",
+      "public": "f53a911c7f4dd6a06348b9ca0300c6759e3280985017d9cd798925e667f818ff"
+    },
+    "dew-b": {
+      "source": "c5c09e756ed933513cafa1043e9156cab1e62a4d04b7c75ab2cf4a0d5bedac6d",
+      "public": "22b9aed9460c8196be01c9b0c8b086ccc7a6bf175a2d63f5273b163a5c8fd2f3"
+    },
+    "ember-halo": {
+      "source": "f51e1330f0640a59cf4a242e8180ac0a7b4f1dd30e608dc08060a9a55de7e1aa",
+      "public": "7492e5c9b468d775149b6c95091748a00c7ac28092aca1f7589afe18a3d31b8f"
+    },
+    "ember-roll": {
+      "source": "bd6d3eca03e21affd78bf4fbe79dfb10e9808f46e89715c1c5fc4b7928c5129a",
+      "public": "573a351de4fa471e10af63d0947ff54cc79a5fbdb115ee0d8efb1eea44c3ac05"
+    },
+    "ember-fold": {
+      "source": "520b9a0e28d44c6f85bc250a30f2285f976a12983654dbb8571bc88b51274caa",
+      "public": "0256ac1b1af7baa0780df1b51922db04a3d6dda7401f210be26ab1b603e98653"
+    },
+    "ember-crest": {
+      "source": "2994e300ef5a643b69d3174af2d1e69b212483a4958d765d3c88ae303dfe1037",
+      "public": "72a77d1f9d3ac88b3da07e564cdd869e11fea89b6c0af3a95a9484c73dc88a4d"
+    }
+  },
+  "workbench": "4c7a87926649ce17d7dfded551d2d13342f4fa0611ea0587dacea4bc0c881db6"
+}
