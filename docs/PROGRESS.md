@@ -1,10 +1,26 @@
-# S17 愿望工坊进度
+# S17 · 设计与试制记录
 
-[回到首页](../README.md) · [第十七稿评审说明](../jobs/rain-09/READ-ME.md) · [发布文件](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/tag/s17-rain-17) · [下载校验表](SHA256SUMS.txt)
+[项目首页](../README.zh-CN.md) · [制作新角色](QUICKSTART.zh-CN.md) · [八款评审](../drawing/17/README.md) · [新版发布](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/tag/s17-wishlab-1)
 
-## 现在可以走到哪一步
+## 从听雨到烤霞
 
-角色愿望经过意向图、四面图、原图检查、混元三维生成、自动对位与制壳，已经走到可在 Bambu Studio 打开项目并**准备数字试制**的阶段。每套独立收藏，重新安装时恢复该套的故事表现。现阶段只保存角色档案并模拟识别，持续生活、语音和设备端的实际联动仍需接入。
+听雨把夏天的第一滴雨接在帽檐上。我们为它画了十八稿，也发现正面画得像，侧面和装进去的效果仍会差得很远。烤霞抱着一只三瓣可颂，让我们有机会追踪每一道分界在什么时候消失。
+
+| 阶段 | 做出的改变 | 对照 |
+| --- | --- | --- |
+| 角色设计 | 从故事里选一个动作，让单色轮廓也能表达它 | [造型研究](character-study/README.md) · [旧样件分片实验](character-study/fit-test/README.md) |
+| 正侧意向 | 用实际内核投影核对屏幕和头身比例 | [额前研究](../drawing/09/README.md) · [正侧校准](../drawing/11/README.md) |
+| 斜侧意向 | 用 45° 观察前后厚度。屏幕、边框及麦位合在同一块暗窗中 | [投影](../drawing/15/README.md) · [打印细节](../drawing/16/README.md) |
+| 四面与原模 | 留出 45° 作对照，回到最早产生误差的环节重画或改工艺 | [31 份四视原稿与 13 组原模记录](../drawing/17/index.html#archive) |
+| 数字试制 | 八款样件、九套工程。三瓣酥提供原接缝和角纹版，衣身与识别磁位相同 | [装配图](../drawing/17/media/ember-crest/explode.png) · [发布校验](S17-WishLab-SHA256SUMS.txt) |
+
+本轮采用 A1 mini、0.4 mm 喷嘴、0.12 mm 层高、3 道墙和 12% 填充。三瓣酥角纹版头部增加约 39.4 g，三盘耗材合计约 85.29 g。重量与时间为试切估算。
+
+## 归档 · 听雨第十七稿
+
+[第十七稿评审说明](../jobs/rain-09/READ-ME.md) · [当时的发布文件](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/tag/s17-rain-17) · [听雨校验表](SHA256SUMS.txt)
+
+下文记录听雨的输入、工艺和测量数据。
 
 | 阶段 | 已经保存的工作 | 怎样检查 |
 | --- | --- | --- |
@@ -14,10 +30,10 @@
 | 二维方法 | 从自由意向到以现有几何限制重绘。已归档不同阶段的底图、提示词与预检 | 本地打开 `jobs/rain-02` 到 `jobs/rain-06` 各自的 `index.html` |
 | 四面重绘 | 18 稿输入、参考来源、原始提示词、纸面检查、失败记录 | [四面方法](../drawing/07/README.md) · [各稿目录](../jobs/rain-09/drawings) · [第十七稿原图](../jobs/rain-09/sheet.png) |
 | 原模和试穿 | 11 稿留下混元四面结果，9 稿进入制壳试验。第 8、11、17 稿另有单图对照 | [14 个输入原模](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-rain-17/S17-Shape-Trials.zip) · [第十一稿评审](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-rain-17/S17-Rain-Four-Views.zip) |
-| 当前交付 | 第 17 稿，任务 `rain-09`，工程选项 `plain`，四片壳、四根定位销、三盘项目和一盘配合片 | [第十七稿整包](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-rain-17/S17-Rain-17-Full.zip) · [试制包](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-rain-17/rain-09-A1mini.zip) · [运行数据](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-rain-17/S17-Rain-17-Run.zip) |
+| 听雨交付 | 第 17 稿，任务 `rain-09`，工程选项 `plain`，四片壳、四根定位销、三盘项目和一盘配合片 | [第十七稿整包](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-rain-17/S17-Rain-17-Full.zip) · [试制包](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-rain-17/rain-09-A1mini.zip) · [运行数据](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-rain-17/S17-Rain-17-Run.zip) |
 | 设备识别 | 16 个合壳磁位、2 个内嵌识别磁位。合成读数验证安装、切换、穿回旧壳和运动过滤 | [磁位图](../jobs/rain-09/review/map.svg) · [整套档案](../jobs/rain-09/set.json) · [回认模拟](../jobs/rain-09/review/recall-simulated.json) |
 
-## 为什么选第十七稿
+## 听雨为什么选第十七稿
 
 第 11 和 12 稿的屏幕下沿有缺口。第 17 稿把开窗下沿连起来，顶饰的两眼与雨滴也能分辨。第 18 稿在几何加工后出现断开的实体，保留[失败记录](../drawing/07/v18/feedback.json)。序号从 `rain-07`、`rain-08` 到 `rain-09` 对应第 8、11、17 稿的正式任务，和 `drawing/07/v1` 至 `v18` 的画稿编号分开。
 
@@ -42,7 +58,7 @@
 - [发布摘要](SHA256SUMS.txt)用于逐包检查。`jobs/rain-09/SHA256SUMS.txt` 对应评审包的 235 个输入，重建时先逐文件验证。Blender 公开副本只重置文件浏览器本机目录，旧渲染证据保留当时摘要，[发布核对表](../jobs/rain-09/review/publication.json)连接两份记录。
 - 本地的 `config/local.json`、`local/`、推理权重、程序、缓存、调试日志和 G-code 不参与发布。新任务按默认忽略规则保存到本地。发布新角色前应明确选择文件并检查是否含设备或个人信息。
 
-## 下一次实物验证
+## 听雨的实物验证清单
 
 1. 按使用的喷嘴和耗材复核配置，先打配合片，记录定位销和磁铁的实际配合，再决定是否调整局部公差。
 2. 核对四片装拆、屏幕可视范围、双麦、扬声器、按键和插拔路径，检查转动时的间隙、线束、温升及新增约 78.9 g 头部质量对电机的影响。

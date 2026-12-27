@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN" data-assets="github">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>愿望成形 · DeskBot S17 试制工坊</title>
+<link rel="stylesheet" href="studio.css">
+<script src="data.js" defer></script>
+<script src="studio.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="mark" viewBox="0 0 48 48"><path fill="currentColor" d="M9 14C4 4 17 2 21 10c2-.4 4-.4 6 0 4-8 17-6 12 4 5 4 7 12 4 19-4 9-12 10-19 10S9 42 5 33c-3-7-1-15 4-19Z"/><rect x="10" y="16" width="28" height="19" rx="9.5" fill="var(--paper)"/><path d="M18 24v3m12-3v3" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header id="top"><div class="container bar">
+ <a href="../../index.html" class="brand"><svg><use href="#mark"/></svg>DeskBot <i>/</i> 愿望工坊</a>
+ <nav><a href="#draw">画稿</a><a href="#project">回投</a><a href="#machine">装配</a><a href="#matrix">八版对照</a><a href="#archive">实验记录</a></nav>
+ <a href="#print" class="smallbtn green">试制文件 <svg><use href="#down"/></svg></a>
+</div></header>
+<main class="container">
+ <div class="choose"><span class="eyebrow">S17　/　整套外壳</span><div id="chooser" role="group" aria-label="选择角色"></div><small id="counter"></small></div>
+ <section class="lead" id="look">
+  <div class="intro">
+   <div class="kicker"><span class="dot"></span><span id="approval"></span></div>
+   <div class="toggle" id="editions" role="group" aria-label="切换三瓣酥的制壳工艺"></div>
+   <h1 id="name"></h1>
+   <p id="wish"></p><p id="why"></p>
+   <div class="heroStats" id="mainMetrics"></div>
+   <div class="actions"><a class="green" id="goBlend"><span id="blendLabel">Blender 装配</span> <svg><use href="#arrow"/></svg></a><a href="#draw" class="linebtn">看设计过程 ↓</a></div>
+   <small>单色 PLA · 配色为网格涂装预演 · 未实物试装</small>
+  </div>
+  <div class="showcase">
+   <div class="compare" id="compare">
+     <img id="second" alt="所选模型的同机位渲染">
+     <div id="crop"><img id="first" alt="45° 原意向"></div>
+     <div class="rail"><b>‹　›</b></div>
+     <input type="range" min="0" max="100" step="1" id="slider" value="43" aria-label="原意向显示比例">
+     <span class="flag before">45° 原意向</span><span class="flag after" id="flag"></span>
+   </div>
+   <div class="compareBottom"><small>拖动分隔线看差异</small><div id="stages" class="toggle" role="group" aria-label="对照阶段"></div></div>
+  </div>
+ </section>
+ <noscript>请在启用本地脚本的浏览器中打开，或直接查看各试制包的 index.html。</noscript>
+ <div class="ribbon" id="ribbon"></div>
+ <section class="block" id="draw">
+  <div class="head"><div><div class="eyebrow">01　/　图像控制</div><h2>先把四个方向画对</h2></div><p>45° 提供角色和体积参考，四面投影固定比例。屏幕、窄框和两侧麦位共用一整块深色空窗。到制壳阶段才按内核坐标开孔。</p></div>
+  <div class="duo">
+   <article class="card picture"><div class="toggle wrap" id="drawOptions" role="group" aria-label="查看绘图输入"></div>
+   <a id="artOpen" class="zoom" target="_blank"><img id="art" alt="当前绘图输入"></a>
+   <footer id="artNote"></footer></article>
+   <article class="card info"><div class="eyebrow" id="artId"></div><h3 id="artTitle"></h3>
+   <div id="guards" class="measure"></div><p id="guardNote"></p><p id="seatNote"></p>
+   <div id="exportViews" class="thumbs"></div><small>点开单张原图。左右以角色自身为准。实际输入不含拼图和 45° 图。</small></article>
+  </div>
+ </section>
+ <details class="card tutorial" id="lesson" open>
+  <summary>该重画，还是该改接缝？</summary>
+  <p>空窗通过后，衣身、耳根和酥皮三次重画都沿用同一张小牛意向。最后一组保留同一份原模，只修改头顶的接缝过渡。点图可查原件。</p>
+  <div class="toggle wrap" id="lessonTabs" role="group" aria-label="选择回退实例"></div>
+  <div id="lessonBody" class="lessonbody"></div>
+ </details>
+ <section class="block" id="project">
+  <div class="head"><div><div class="eyebrow">02　/　混元原模</div><h2>换个角度，检查还原度</h2></div>
+   <p>四面通过后，在本机生成一次完整外形。对位只允许旋转、平移和统一缩放。保留的 45° 画稿不参与对位，专门检查前后厚度及偏移。</p></div>
+  <article class="card evidence">
+   <div class="split"><div class="toggle wrap" role="group" aria-label="选择相机" id="cameras"></div>
+   <div class="toggle" role="group" aria-label="选择几何阶段" id="models"></div></div>
+   <div class="views">
+    <figure><a class="zoom" id="viewRefA" target="_blank"><img id="viewRef" alt="参考视图"></a><figcaption id="refLabel"></figcaption></figure>
+    <figure><a class="zoom" id="viewMeshA" target="_blank"><img id="viewMesh" alt="单色模型"><span id="geometry"></span></a><figcaption id="meshLabel"></figcaption></figure>
+    <figure><div id="overlay" aria-label="意向轮廓与模型轮廓叠加"></div><figcaption><i class="greenLine"></i>参考轮廓　<i class="amberLine"></i>网格回投</figcaption></figure>
+   </div>
+   <div id="scores" class="numbers"></div>
+   <p class="fine" id="scoreNote"></p>
+  </article>
+  <div class="duo tooltest">
+   <article class="card info"><div class="eyebrow">同稿工艺比较</div><h3>胸前的动作还在吗？</h3>
+   <div id="localScores"></div><p>在正面中间 50 × 33 mm 区域，比对同一条视线上原模和成品外表面的位置。条形越长，深度偏差在 1 mm 以内的采样点越多。</p>
+   <a id="decision" target="_blank">查看工艺选择记录 ↗</a></article>
+   <article class="card ink"><div class="eyebrow">交叉检查</div><h3 id="failedTitle">四面看起来都很像，仍可能退回</h3>
+   <p id="failedNote"></p><div id="badRecord"></div><a href="#archive">查看被退回的记录 ↓</a></article>
+  </div>
+ </section>
+ <section class="block" id="machine">
+  <div class="head"><div><div class="eyebrow">03　/　真实工程件</div><h2>从装配看到内侧</h2></div><p>预览使用重新读入的 STL 和原内核。头套、衣身各分前后片，闭合磁铁和识别磁铁分开。切换到单色看实际浮雕，颜色只作涂装参考。</p></div>
+  <div class="duo">
+   <article class="card picture" id="scene">
+    <div class="toggle wrap" role="group" aria-label="装配视图" id="assemblyTabs"></div>
+    <a id="assemblyLink" class="zoom" target="_blank"><img id="assembly" alt="实际装配视图"></a>
+    <footer id="assemblyNote"></footer>
+   </article>
+   <article class="card info"><div class="eyebrow">数字验证</div><h3>一套外壳，八件打印件</h3>
+    <div id="mechanics" class="measure"></div><p id="actual"></p>
+    <div class="refs"><a id="report" target="_blank">装配报告 ↗</a><a id="access" target="_blank">通道与视野 ↗</a><a id="geo" target="_blank">原始 GLB ↗</a></div>
+   </article>
+  </div>
+ </section>
+ <section class="block" id="matrix">
+  <div class="head"><div><div class="eyebrow">S17　/　八版对照</div><h2>如果先试一套</h2></div><p>建议先试「三瓣酥 · 角纹版」。酥皮的两道起伏和角根都留下了，头部比厚耳卷轻约 3.1 克。最轻的头套仍是黄油卷。两种三瓣酥共用一份原模，在页首切换。</p></div>
+  <div class="samples" id="samples" role="group" aria-label="切换待试装的整套外壳"></div>
+  <p class="fine">点选样件切换整页。45° 和正交轮廓与画稿比较。头侧与前胸比较制壳前后的同一条射线，显示深度差不超过 1 mm 的比例。轮廓重合无法证明星星的闭眼纹或蜗牛螺旋都在。</p>
+ </section>
+ <section class="block" id="print">
+  <div class="head"><div><div class="eyebrow">04　/　BAMBU LAB A1 MINI</div><h2>先试配，再打印整套</h2></div>
+   <p>按 0.4 mm 喷嘴、Bambu PLA Matte、0.12 mm 层高、3 圈墙与 12% 填充估算。主件耗材和时间含支撑，配合试片另计。</p></div>
+  <article class="card delivery">
+    <div class="package"><div class="eyebrow" id="setID"></div><h3 id="packageTitle"></h3><div id="filament"></div>
+     <div class="actions"><a id="download" class="green">整套试制包 <svg><use href="#down"/></svg></a><a id="coupon" class="linebtn">配合试片</a></div>
+     <small id="kitNote"></small>
+    </div><div><div id="plates"></div><p id="kitWarning"></p></div>
+  </article>
+  <details class="passport card"><summary id="character"></summary><div class="duo">
+   <div><blockquote id="quote"></blockquote><p id="story"></p><a id="identity" target="_blank">查看整套档案 ↗</a></div>
+   <div id="traits"></div></div><small id="personaNote"></small>
+  </details>
+  <p class="fine">打开压缩包内的 index.html 查看孔位与装配。核对小件固定、触控、声音、插拔、转动负载后，再用同一设备至少三次独立复装，实测磁场并确认整套身份。坐标本身不能代替识别。</p>
+ </section>
+ <section class="block" id="archive">
+  <div class="head"><div><div class="eyebrow">05　/　实验记录</div><h2>哪里出了偏差</h2></div><p>留下每张原稿和对应的检查结果。点选任一稿号查看失败原因、实际输入与重绘参考。这里的多次试验来自同三个愿望，不能据此推算一般成功率。</p></div>
+  <article class="card log">
+   <div class="split"><h3>四视原稿</h3><div class="toggle wrap" id="archiveTabs" role="group" aria-label="筛选原稿"></div></div>
+   <div id="attempts"></div><div class="case" id="caseDetail"></div>
+  </article>
+  <article class="card log journal"><h3>模型与淘汰原因</h3><p id="routes"></p>
+   <div class="overflow"><table><thead><tr><th>稿号 · 方式</th><th>四面均值</th><th>右前 45°</th><th>斜面拟合</th><th>去向</th><th>复核</th></tr></thead><tbody id="auditLog"></tbody></table></div>
+  </article>
+ </section>
+ <footer class="end"><a href="../16/index.html">回顾意向与 PLA 细节研究 ↗</a><a href="README.md" target="_blank">方法、阈值与局限 ↗</a><a href="#top">返回顶部 ↑</a></footer>
+</main>
+</body></html>

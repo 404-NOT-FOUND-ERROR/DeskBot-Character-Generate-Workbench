@@ -13,17 +13,24 @@ const assets = new Set(read('docs/SHA256SUMS.txt').trim().split(/\r?\n/).map(lin
   return pair[1];
 }));
 assert.equal(assets.size, 9);
+const current = new Set(read('docs/S17-WishLab-SHA256SUMS.txt').trim().split(/\r?\n/).map(line => {
+  const [hash, name] = line.split('  ');
+  assert.match(hash, /^[a-f0-9]{64}$/);
+  return name;
+}));
+assert.equal(current.size, 20);
 function check(link, dir = root) {
   if (link.startsWith('https://')) {
     if (link.includes('/releases/download/')) {
-      assert(link.includes('/releases/download/s17-rain-17/'));
-      assert(assets.has(link.split('/').at(-1)), link);
+      const [tag, name] = link.split('/').slice(-2);
+      const release = tag === 's17-wishlab-1' ? current : tag === 's17-rain-17' ? assets : null;
+      assert(release && release.has(name), link);
     }
     return;
   }
   const [relative, fragment] = link.split('#');
   if (!relative) return assert(document.getElementById(fragment), link);
-  const file = path.resolve(dir, decodeURIComponent(relative));
+  const file = path.resolve(dir, decodeURIComponent(relative.split('?')[0]));
   assert(file.startsWith(root + path.sep) && fs.existsSync(file), link);
   if (fragment && file.endsWith('index.html')) {
     assert(fs.readFileSync(file, 'utf8').includes('id="' + fragment + '"'), link);
@@ -41,15 +48,24 @@ for (const b of buttons) {
   states.add(document.getElementById('hint').textContent);
   const figures = document.querySelectorAll('figure');
   assert.equal(figures.length, 4);
-  for (const figure of figures) {
+  const camera = {front:'front', left:'side', back:'back', holdout:'intent45'}[b.dataset.view];
+  const expected = b.dataset.view === 'holdout' ? ['intent','four-45'] : ['input-' + b.dataset.view, 'raw-' + b.dataset.view];
+  expected.push('clay-' + camera, camera);
+  for (const [i, figure] of figures.entries()) {
     const src = figure.querySelector('img').getAttribute('src');
-    assert(src.endsWith(b.dataset.view + '.png'));
+    assert.equal(path.basename(src), expected[i] + '.png');
     assert.equal(src, figure.querySelector('a').getAttribute('href'));
     check(src);
   }
 }
 assert.equal(states.size, 4);
-for (const p of ['README.md', 'docs/PROGRESS.md', 'drawing/07/README.md', 'jobs/rain-09/READ-ME.md']) {
+for (const stem of ['README','docs/QUICKSTART']) {
+  const file=path.basename(stem);
+  assert(read(stem+'.md').includes('[简体中文]('+file+'.zh-CN.md)'));
+  assert(read(stem+'.zh-CN.md').includes('[English]('+file+'.md)'));
+}
+for (const p of ['README.md','README.zh-CN.md','docs/QUICKSTART.md','docs/QUICKSTART.zh-CN.md','docs/本机引擎.md','docs/PROGRESS.md','drawing/07/README.md','drawing/17/README.md','jobs/rain-09/READ-ME.md']) {
+  for (const m of read(p).matchAll(/<img src="([^"]+)"/g)) check(m[1], path.dirname(path.join(root,p)));
   for (const m of read(p).matchAll(/\]\(([^)]+)\)/g)) check(m[1], path.dirname(path.join(root,p)));
 }
 console.log('PASS overview, 16 image states, documentation links and release filenames');
