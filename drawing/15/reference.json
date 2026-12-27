@@ -1,0 +1,62 @@
+{
+  "policy": "s17-unified-window-1",
+  "reference": "S17-window-45.png",
+  "sha256": "68fbb661d8e41ff44a9bad537396355b5b6e0c46ddc46ce8fb31f3851527cc6f",
+  "color": [
+    26,
+    31,
+    38
+  ],
+  "coverage_sha256": "7a37f9d6e9798a10323515d79b10d4dd6a164643f22d08a88cdbfb97582f71b0",
+  "alpha_sha256": "31191b0c5af911e43f05c8abcdd7cab007a4ce01cce1b76310d142c2e95301a8",
+  "brow": {
+    "halfWidth": 26.5,
+    "bottom": 16.6
+  },
+  "alpha": "S17-keep-45.png",
+  "alpha_semantics": "opaque_keep",
+  "cad_sha256": "545f09fe77a3ca80e8949204de749a42b903e28f7f20e6abfd47ad49fd1def66",
+  "projection_sha256": "e4c6a0ff801a43bcec1d496d64a01f2484aa887a5dc94fb5f5cd8dab7a6074c7",
+  "render_sha256": "cd672d58f8536053b6806ead9bf39bbc715290ae58ed46fd52d164d8c84d7bdb",
+  "camera": {
+    "model": "perspective",
+    "azimuth": 45,
+    "elevation": 0,
+    "focal_mm": 84,
+    "sensor_mm": 36,
+    "mm_from_target": 376,
+    "position": [
+      265.87213134765625,
+      265.87213134765625,
+      58.5
+    ],
+    "lookat": [
+      0,
+      0,
+      58.5
+    ],
+    "P": [
+      [
+        -2051.5526123046875,
+        1327.4752197265625,
+        -0.00024076904022270662,
+        192512.01539423582
+      ],
+      [
+        -362.0385840654344,
+        -362.0389562146811,
+        -2389.333310953101,
+        332288.0455729167
+      ],
+      [
+        -0.7071068286895752,
+        -0.7071068286895752,
+        4.371139183945161e-8,
+        376
+      ]
+    ]
+  },
+  "views": 1,
+  "native_mask": false,
+  "dispatch": false
+}

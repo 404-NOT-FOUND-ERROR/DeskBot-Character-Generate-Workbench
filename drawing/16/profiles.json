@@ -1,0 +1,113 @@
+{
+  "local": true,
+  "installed_nozzle_confirmed": false,
+  "live_printer": false,
+  "sliced": false,
+  "filament": "Bambu PLA Matte",
+  "profiles": [
+    {
+      "name": "0.12mm High Quality @BBL A1M",
+      "layer_height": "0.12",
+      "line_width": "0.42",
+      "outer_wall_line_width": "0.42",
+      "wall_loops": "2",
+      "wall_generator": "classic",
+      "outer_wall_speed": [
+        "60"
+      ],
+      "compatible_printers": [
+        "Bambu Lab A1 mini 0.4 nozzle"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "filament": "Bambu PLA Matte @BBL A1M",
+      "filament_id": "GFA01",
+      "diameter": [
+        "0.4"
+      ],
+      "max_height": [
+        "0.28"
+      ],
+      "min_height": [
+        "0.08"
+      ]
+    },
+    {
+      "name": "0.08mm High Quality @BBL A1M",
+      "layer_height": "0.08",
+      "line_width": "0.42",
+      "outer_wall_line_width": "0.42",
+      "wall_loops": "2",
+      "wall_generator": "classic",
+      "outer_wall_speed": [
+        "60"
+      ],
+      "compatible_printers": [
+        "Bambu Lab A1 mini 0.4 nozzle"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "filament": "Bambu PLA Matte @BBL A1M",
+      "filament_id": "GFA01",
+      "diameter": [
+        "0.4"
+      ],
+      "max_height": [
+        "0.28"
+      ],
+      "min_height": [
+        "0.08"
+      ]
+    },
+    {
+      "name": "0.08mm High Quality @BBL A1M 0.2 nozzle",
+      "layer_height": "0.08",
+      "line_width": "0.22",
+      "outer_wall_line_width": "0.22",
+      "wall_loops": "4",
+      "wall_generator": "classic",
+      "outer_wall_speed": [
+        "60"
+      ],
+      "compatible_printers": [
+        "Bambu Lab A1 mini 0.2 nozzle"
+      ],
+      "machine": "Bambu Lab A1 mini 0.2 nozzle",
+      "filament": "Bambu PLA Matte @BBL A1M 0.2 nozzle",
+      "filament_id": "GFA01",
+      "diameter": [
+        "0.2"
+      ],
+      "max_height": [
+        "0.14"
+      ],
+      "min_height": [
+        "0.04"
+      ]
+    },
+    {
+      "name": "0.06mm High Quality @BBL A1M 0.2 nozzle",
+      "layer_height": "0.06",
+      "line_width": "0.22",
+      "outer_wall_line_width": "0.22",
+      "wall_loops": "4",
+      "wall_generator": "classic",
+      "outer_wall_speed": [
+        "60"
+      ],
+      "compatible_printers": [
+        "Bambu Lab A1 mini 0.2 nozzle"
+      ],
+      "machine": "Bambu Lab A1 mini 0.2 nozzle",
+      "filament": "Bambu PLA Matte @BBL A1M 0.2 nozzle",
+      "filament_id": "GFA01",
+      "diameter": [
+        "0.2"
+      ],
+      "max_height": [
+        "0.14"
+      ],
+      "min_height": [
+        "0.04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schema": "S17-intent-11.1",
+  "revision": "b9e8cc6e7128992d33f6f04d3decac4b88d62e6a59c5c3f257d10f23f4be0dae",
+  "label": "M02   暮邮 · 短钩",
+  "sha256": "91ba3f3ac7b7fbf147c28f117f3dcd788bf44e441065926c39622a2f05c43f7f",
+  "physical_verified": false,
+  "warnings": [],
+  "before": {
+    "sha": "91ba3f3ac7b7fbf147c28f117f3dcd788bf44e441065926c39622a2f05c43f7f",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 20.63,
+    "x_shift_px": -38.61,
+    "glass_center_x": 403.5,
+    "tilt": {
+      "deg": 17.01,
+      "p90_px": 0.63,
+      "threshold_range": [
+        17.01,
+        17.06
+      ],
+      "at_glass_center_x": 1418.45
+    },
+    "gaps": [
+      {
+        "mid": 570.5,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            642,
+            689
+          ]
+        ],
+        "best_y": 569
+      },
+      {
+        "mid": 569.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            187,
+            207
+          ]
+        ],
+        "best_y": 568
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        851,
+        852,
+        852
+      ],
+      [
+        850,
+        850,
+        850
+      ]
+    ],
+    "floor_error_px": [
+      40.86,
+      38.86
+    ],
+    "body_error_pct": [
+      19.3,
+      19.09
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.3271
+      ],
+      "bore": [
+        1.0,
+        0.18174
+      ],
+      "upper_pct": 0.49,
+      "glass_out_pct": 0.49
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.95,
+      "glass_out_pct": 0.95
+    },
+    "nominal_core_pct": [
+      [
+        99.52,
+        100.0
+      ],
+      [
+        98.52,
+        99.97
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -38.61,
+        -5.43
+      ],
+      [
+        10.68,
+        -5.43
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        98.12,
+        99.41
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 1.02,
+      "glass_out_pct": 1.02
+    },
+    "side_obstacle_mm": 0.23,
+    "projection_ratio": 0.247
+  },
+  "errors": [
+    "正面有装饰或大块阴影跨缝，请把它收回头部或底座一侧。",
+    "侧面有装饰或大块阴影跨缝，请把它收回头部或底座一侧。",
+    "窗口偏大约 21%，恢复底图深色面的外沿。",
+    "底座高度与原机不符，请把脚底和转缝同时对齐底图。"
+  ],
+  "trials": [],
+  "ready_for_views": false,
+  "route": "redraw",
+  "original": "original.png",
+  "advice": "只改第一张意向图出现问题的区域。第二张为原机正侧投影。保持角色、配色和其余造型。\n· 正面有装饰或大块阴影跨缝，请把它收回头部或底座一侧。\n· 侧面有装饰或大块阴影跨缝，请把它收回头部或底座一侧。\n· 窗口偏大约 21%，恢复底图深色面的外沿。\n· 底座高度与原机不符，请把脚底和转缝同时对齐底图。\n白底 2:1，左格正面，右格朝右正侧面。窗口留空，额发只可从中央轻搭，头身之间留贯通的白缝，两格平齐落地。无文字。",
+  "request": "request.json",
+  "calibrated": null
+}

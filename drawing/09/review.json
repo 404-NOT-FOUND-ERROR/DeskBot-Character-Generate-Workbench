@@ -1,0 +1,446 @@
+{
+  "s17": {
+    "size": [
+      1824,
+      912
+    ],
+    "sha256": "793f8a0d3fbcce97addde39492aec3dee58c4f95ecb95ae4e08570bb53a18af8",
+    "seam": [
+      591.5,
+      591.5
+    ],
+    "origin": [
+      [
+        454.5,
+        397.53
+      ],
+      [
+        1445.73,
+        397.53
+      ]
+    ],
+    "upper_overlap_pct": 0.0,
+    "window_width_offset_pct": -0.0,
+    "overlap_sensitivity_3px": [
+      0.0,
+      0.0
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      0.973,
+      0.991
+    ],
+    "front_extension_pct_of_window_width": 0.2,
+    "side_tip": [
+      1399,
+      267
+    ]
+  },
+  "m01": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "846f4a5c099139bcfe45a2d4f63b179df0cf54d94c364de32b799d48c2d294ff",
+    "seam": [
+      568.5,
+      568.0
+    ],
+    "origin": [
+      [
+        403.0,
+        379.85
+      ],
+      [
+        1402.48,
+        379.35
+      ]
+    ],
+    "upper_overlap_pct": 0.0,
+    "window_width_offset_pct": 7.0,
+    "overlap_sensitivity_3px": [
+      0.0,
+      0.0
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      1.0,
+      1.0
+    ],
+    "front_extension_pct_of_window_width": 22.3,
+    "side_tip": [
+      1401,
+      170
+    ]
+  },
+  "m02": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "91ba3f3ac7b7fbf147c28f117f3dcd788bf44e441065926c39622a2f05c43f7f",
+    "seam": [
+      570.5,
+      569.0
+    ],
+    "origin": [
+      [
+        403.5,
+        381.85
+      ],
+      [
+        1412.51,
+        380.35
+      ]
+    ],
+    "upper_overlap_pct": 0.95,
+    "window_width_offset_pct": 20.6,
+    "overlap_sensitivity_3px": [
+      0.7,
+      1.22
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      1.0,
+      1.0
+    ],
+    "front_extension_pct_of_window_width": 28.9,
+    "side_tip": [
+      1447,
+      210
+    ]
+  },
+  "m03": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "d44b84a7b9ca0dfb33f29dafe3386c181fa28ecb68b34991ac2510a0fdcb41dd",
+    "seam": [
+      570.0,
+      570.0
+    ],
+    "origin": [
+      [
+        405.5,
+        381.35
+      ],
+      [
+        1403.24,
+        381.35
+      ]
+    ],
+    "upper_overlap_pct": 12.14,
+    "window_width_offset_pct": 4.6,
+    "overlap_sensitivity_3px": [
+      11.01,
+      13.3
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      0.0,
+      0.208
+    ],
+    "front_extension_pct_of_window_width": 33.4,
+    "side_tip": [
+      1455,
+      217
+    ]
+  },
+  "m04": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "0cdfb739628faadea3ba10aa2f930df02a92d3c767e1fe62abafbbb8d25cecc6",
+    "seam": [
+      570.0,
+      568.5
+    ],
+    "origin": [
+      [
+        406.5,
+        381.35
+      ],
+      [
+        1406.2,
+        379.85
+      ]
+    ],
+    "upper_overlap_pct": 9.57,
+    "window_width_offset_pct": 21.4,
+    "overlap_sensitivity_3px": [
+      9.0,
+      10.16
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      1.0,
+      1.0
+    ],
+    "front_extension_pct_of_window_width": 37.5,
+    "side_tip": [
+      1478,
+      233
+    ]
+  },
+  "m05": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "a2950918387f0cc486a4e5f7affdd73a12200cfc707a7606ca2f17110723cd06",
+    "seam": [
+      568.5,
+      568.5
+    ],
+    "origin": [
+      [
+        403.0,
+        379.85
+      ],
+      [
+        1399.29,
+        379.85
+      ]
+    ],
+    "upper_overlap_pct": 0.5,
+    "window_width_offset_pct": 12.4,
+    "overlap_sensitivity_3px": [
+      0.18,
+      0.91
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      1.0,
+      1.0
+    ],
+    "front_extension_pct_of_window_width": 99.9,
+    "side_tip": [
+      1657,
+      172
+    ]
+  },
+  "w01": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "d71af7cf3f5c01cdcbea2b098dd9953bce975537d97a1bd375c432c8469c7dfa",
+    "seam": [
+      574.5,
+      575.0
+    ],
+    "origin": [
+      [
+        433.0,
+        385.85
+      ],
+      [
+        1414.38,
+        386.35
+      ]
+    ],
+    "upper_overlap_pct": 0.0,
+    "window_width_offset_pct": 1.9,
+    "overlap_sensitivity_3px": [
+      0.0,
+      0.0
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      1.0,
+      1.0
+    ],
+    "front_extension_pct_of_window_width": 15.2,
+    "side_tip": [
+      1389,
+      177
+    ]
+  },
+  "r01": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "c31db0df4a545a4cbe82c11199cac5a7c1c2ef43facfb5ee664c31fa75fbc4f2",
+    "seam": [
+      576.0,
+      576.0
+    ],
+    "origin": [
+      [
+        416.0,
+        387.35
+      ],
+      [
+        1409.79,
+        387.35
+      ]
+    ],
+    "upper_overlap_pct": 1.37,
+    "window_width_offset_pct": -2.9,
+    "overlap_sensitivity_3px": [
+      1.03,
+      1.91
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      0.62,
+      0.704
+    ],
+    "front_extension_pct_of_window_width": 44.1,
+    "side_tip": [
+      1502,
+      236
+    ]
+  },
+  "w00": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "972476e12d2943e9a21783b9c83d196818df28da3ce11244c9d49aec7a4faefc",
+    "seam": [
+      575.0,
+      575.0
+    ],
+    "origin": [
+      [
+        434.0,
+        386.35
+      ],
+      [
+        1414.57,
+        386.35
+      ]
+    ],
+    "upper_overlap_pct": 0.0,
+    "window_width_offset_pct": 1.9,
+    "overlap_sensitivity_3px": [
+      0.0,
+      0.0
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      1.0,
+      1.0
+    ],
+    "front_extension_pct_of_window_width": 92.4,
+    "side_tip": [
+      1647,
+      177
+    ]
+  },
+  "m06": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "2843c4b29897599283ecad681b2b09ea438e3d06b19d9eeb5b99e06ef71caba5",
+    "seam": [
+      570.5,
+      570.5
+    ],
+    "origin": [
+      [
+        407.0,
+        381.85
+      ],
+      [
+        1406.46,
+        381.85
+      ]
+    ],
+    "upper_overlap_pct": 0.51,
+    "window_width_offset_pct": 10.0,
+    "overlap_sensitivity_3px": [
+      0.4,
+      0.61
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      1.0,
+      1.0
+    ],
+    "front_extension_pct_of_window_width": 38.9,
+    "side_tip": [
+      1473,
+      208
+    ]
+  },
+  "r02": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "f10baf233204b68b49a8f2ddb9e470d8acb7178051d380d633340af326e1db63",
+    "seam": [
+      576.0,
+      576.0
+    ],
+    "origin": [
+      [
+        413.0,
+        387.35
+      ],
+      [
+        1410.93,
+        387.35
+      ]
+    ],
+    "upper_overlap_pct": 1.51,
+    "window_width_offset_pct": 5.3,
+    "overlap_sensitivity_3px": [
+      1.06,
+      2.01
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      1.0,
+      1.0
+    ],
+    "front_extension_pct_of_window_width": 41.2,
+    "side_tip": [
+      1477,
+      191
+    ]
+  },
+  "m07": {
+    "size": [
+      1774,
+      887
+    ],
+    "sha256": "c3eee3c5d4d867e6b0946c1748e522a3ac225445a4de14d3f05fa353a4f7da11",
+    "seam": [
+      571.0,
+      571.0
+    ],
+    "origin": [
+      [
+        426.5,
+        382.35
+      ],
+      [
+        1434.32,
+        382.35
+      ]
+    ],
+    "upper_overlap_pct": 1.25,
+    "window_width_offset_pct": 3.1,
+    "overlap_sensitivity_3px": [
+      1.04,
+      1.47
+    ],
+    "mic_probe_radius_mm": 1.0,
+    "mic_dark_fraction_left_right": [
+      1.0,
+      1.0
+    ],
+    "front_extension_pct_of_window_width": 12.4,
+    "side_tip": [
+      1404,
+      185
+    ]
+  }
+}

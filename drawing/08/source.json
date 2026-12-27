@@ -1,0 +1,149 @@
+{
+  "source": "DeskBot-定型头部与弧面侧锁底座.blend",
+  "scene": "方案 17  弧面侧锁底座 · 柔弧头部",
+  "sha256": "545f09fe77a3ca80e8949204de749a42b903e28f7f20e6abfd47ad49fd1def66",
+  "checked": {
+    "front": {
+      "name": "S17 · 01 前壳 · 柔弧边框内双麦",
+      "vertices": 92051,
+      "max_export_delta_mm": 4e-06
+    },
+    "glass": {
+      "name": "S17 · 03 圆屏 · 原件",
+      "vertices": 1053,
+      "max_export_delta_mm": 4e-06
+    },
+    "internal_02": {
+      "name": "S17 · 04 双麦板 · 贴近前框",
+      "vertices": 6193,
+      "max_export_delta_mm": 4e-06
+    },
+    "internal_03": {
+      "name": "S17 · 05 双麦转接架 · 背托",
+      "vertices": 3710,
+      "max_export_delta_mm": 3.9e-06
+    },
+    "rear": {
+      "name": "S17 · 02 后壳 · 浅弧背与原开口",
+      "vertices": 41008,
+      "max_export_delta_mm": 4e-06
+    },
+    "internal_05": {
+      "name": "S17 · speaker · 扬声器",
+      "vertices": 344,
+      "max_export_delta_mm": 3.9e-06
+    },
+    "internal_06": {
+      "name": "S17 · battery · 电池占位",
+      "vertices": 8,
+      "max_export_delta_mm": 3.9e-06
+    },
+    "internal_07": {
+      "name": "S17 · core_board · 主板",
+      "vertices": 36342,
+      "max_export_delta_mm": 3.4e-06
+    },
+    "internal_08": {
+      "name": "S17 · body_base_board · 下层板",
+      "vertices": 31787,
+      "max_export_delta_mm": 2.2e-06
+    },
+    "base": {
+      "name": "S17 · 底座外壳 · 弧面侧锁双磁座",
+      "vertices": 191706,
+      "max_export_delta_mm": 3.5e-06
+    },
+    "lid": {
+      "name": "S17 · 双磁底盖 · 双凹位侧锁",
+      "vertices": 13185,
+      "max_export_delta_mm": 2.2e-06
+    },
+    "internal_11": {
+      "name": "S17 · 转台上盖 · Platform Top",
+      "vertices": 2234,
+      "max_export_delta_mm": 2.2e-06
+    },
+    "internal_12": {
+      "name": "S17 · 转台下盖 · Platform Bottom",
+      "vertices": 3474,
+      "max_export_delta_mm": 2.2e-06
+    },
+    "internal_13": {
+      "name": "S17 · 电机 · Motor",
+      "vertices": 1360,
+      "max_export_delta_mm": 1.1e-06
+    },
+    "internal_14": {
+      "name": "S17 · 底座主板 · MainBoard",
+      "vertices": 33774,
+      "max_export_delta_mm": 3.1e-06
+    },
+    "internal_15": {
+      "name": "S17 · 转台副板 · SubBoard",
+      "vertices": 3776,
+      "max_export_delta_mm": 2e-06
+    },
+    "mag_hi": {
+      "name": "S17 · 上位磁铁 · Ø10 × 1.5",
+      "vertices": 1728,
+      "max_export_delta_mm": 2.8e-06
+    },
+    "mag_lo": {
+      "name": "S17 · 下位磁铁 · Ø10 × 1.5",
+      "vertices": 1728,
+      "max_export_delta_mm": 2.4e-06
+    }
+  },
+  "all_vertices": 465461,
+  "file": "S17-front-profile.png",
+  "png_sha256": "e1aa75f28b2484c136f8c4584e7e4b0fc62d4ec3dcd6a4e42ea8f6366f65eed4",
+  "width_px": 1824,
+  "height_px": 912,
+  "px_per_mm": 6,
+  "turntable_x_px": [
+    456,
+    1368
+  ],
+  "table_y_px": 834,
+  "views": [
+    "front",
+    "profile_facing_right"
+  ],
+  "appearance": "neutral materials, no active screen, white background",
+  "glass_center_mm": [
+    0.23799000000000003,
+    12.955763235166264,
+    72.76234810338123
+  ],
+  "tilt_deg": 20.0,
+  "glass_center_front_px": [
+    454.57206,
+    397.4259113797126
+  ],
+  "glass_center_side_px": [
+    1445.7345794109976,
+    397.4259113797126
+  ],
+  "glass_diameters_front_px": [
+    330.90911865234375,
+    310.96540233861083
+  ],
+  "microphones_px": [
+    [
+      603.7850216336387,
+      312.6427704021004
+    ],
+    [
+      305.35909836636125,
+      312.6427704021004
+    ]
+  ],
+  "raw_seam_interval_y_px": [
+    588.9222793579102,
+    593.862922668457
+  ],
+  "target_shell_seam_interval_y_px": [
+    586.62,
+    596.52
+  ]
+}

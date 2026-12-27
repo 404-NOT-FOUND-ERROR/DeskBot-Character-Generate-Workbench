@@ -1,0 +1,64 @@
+{
+  "step": "01 · 角色意向底图",
+  "mode": "unified_front",
+  "model_sent": false,
+  "images": [
+    "feed/S17-front-profile.png"
+  ],
+  "prompt": "feed/intent.txt",
+  "sha256": "793f8a0d3fbcce97addde39492aec3dee58c4f95ecb95ae4e08570bb53a18af8",
+  "source_sha256": "e1aa75f28b2484c136f8c4584e7e4b0fc62d4ec3dcd6a4e42ea8f6366f65eed4",
+  "prompt_sha256": "53ceebf4e6f7190795f96208be1d95d1eb7a54b6298f03e3c3b9e476f417b1cf",
+  "registration": {
+    "canvas_px": [
+      1824,
+      912
+    ],
+    "cell_px": 912,
+    "px_per_mm": 6,
+    "tilt_deg": 20,
+    "front_reference": "outer_bezel",
+    "outer_bezel_span_px": [
+      343.06288100000006,
+      321.93871300000006
+    ],
+    "front_contour": "optional/S17-bezel.json",
+    "outer_bezel_width_mm": 57.177146833333346,
+    "glass_width_mm": 55.151519775390625,
+    "glass_center_front_px": [
+      454.57206,
+      397.4259113797126
+    ],
+    "glass_center_profile_px": [
+      1445.7345794109976,
+      397.4259113797126
+    ],
+    "table_y_px": 834,
+    "seam_y_px": [
+      588.9222793579102,
+      593.862922668457
+    ],
+    "turntable_axis_px": [
+      456,
+      1368
+    ],
+    "microphone_centres_px": [
+      [
+        603.7850216336387,
+        312.6427704021004
+      ],
+      [
+        305.35909836636125,
+        312.6427704021004
+      ]
+    ]
+  },
+  "expression": "blank",
+  "style_references": [],
+  "prior_shell_references": [],
+  "frame": "true S17 two-view",
+  "nativeMask": "optional/S17-native-mask.png",
+  "mask_policy": "dedicated mask parameter only, never as a second image",
+  "require_registered_restore": true,
+  "restore_layer": "optional/S17-original-window.png"
+}

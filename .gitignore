@@ -59,3 +59,6 @@ audit/**/*.zip
 /drawing/07/v*/diagnostics/changes.html
 /drawing/07/v*/test-magnets/
 /drawing/07/v*/check/views/
+# Local exports duplicate the individual drawings tracked below.
+/drawing/*/*.zip
+/drawing/17/**/measure/*.npz

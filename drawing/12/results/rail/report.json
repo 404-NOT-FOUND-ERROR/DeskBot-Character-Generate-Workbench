@@ -1,0 +1,158 @@
+{
+  "schema": "S17-intent-11.1",
+  "revision": "b9e8cc6e7128992d33f6f04d3decac4b88d62e6a59c5c3f257d10f23f4be0dae",
+  "label": "枕云站",
+  "sha256": "781feaa68bf38bba48e7fef6905f2abc93c372e08ba8b2688792eef48fdeee7d",
+  "physical_verified": false,
+  "warnings": [],
+  "before": {
+    "sha": "781feaa68bf38bba48e7fef6905f2abc93c372e08ba8b2688792eef48fdeee7d",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": -9.19,
+    "x_shift_px": -28.61,
+    "glass_center_x": 413.5,
+    "tilt": {
+      "deg": 20.56,
+      "p90_px": 0.5,
+      "threshold_range": [
+        20.56,
+        20.56
+      ],
+      "at_glass_center_x": 1419.26
+    },
+    "gaps": [
+      {
+        "mid": 578.5,
+        "rows": 5,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 576
+      },
+      {
+        "mid": 579.5,
+        "rows": 5,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 577
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      true,
+      true,
+      true
+    ],
+    "ground": [
+      [
+        816,
+        816,
+        817
+      ],
+      [
+        816,
+        816,
+        817
+      ]
+    ],
+    "floor_error_px": [
+      4.86,
+      4.86
+    ],
+    "body_error_pct": [
+      0.65,
+      0.23
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        0.9821,
+        0.0
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 9.34,
+      "glass_out_pct": 15.28
+    },
+    "shifted": {
+      "mic_center": [
+        false,
+        false
+      ],
+      "mic_disc": [
+        0.0,
+        0.0
+      ],
+      "bore": [
+        0.0,
+        0.0
+      ],
+      "upper_pct": 5.26,
+      "glass_out_pct": 7.22
+    },
+    "nominal_core_pct": [
+      [
+        100.0,
+        99.0
+      ],
+      [
+        100.0,
+        98.94
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -28.61,
+        3.82
+      ],
+      [
+        14.59,
+        3.82
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        99.76,
+        100.0
+      ],
+      [
+        99.97,
+        98.18
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        false,
+        false
+      ],
+      "mic_disc": [
+        0.0,
+        0.0
+      ],
+      "bore": [
+        0.0,
+        0.0
+      ],
+      "upper_pct": 5.04,
+      "glass_out_pct": 7.16
+    },
+    "side_obstacle_mm": 0.19,
+    "projection_ratio": 0.102
+  },
+  "errors": [
+    "平移后麦孔仍大幅被挡，请抬高两侧发束或帽沿。",
+    "额前或两侧覆盖过多，请只在玻璃正上方留下短小装饰。"
+  ],
+  "trials": [],
+  "ready_for_views": false,
+  "route": "redraw",
+  "original": "records/781feaa68bf38bba-b9e8cc6e71/original.png",
+  "advice": "只改第一张意向图出现问题的区域。第二张为原机正侧投影。保持角色、配色和其余造型。\n· 平移后麦孔仍大幅被挡，请抬高两侧发束或帽沿。\n· 额前或两侧覆盖过多，请只在玻璃正上方留下短小装饰。\n白底 2:1，左格正面，右格朝右正侧面。窗口留空，额发只可从中央轻搭，头身之间留贯通的白缝，两格平齐落地。无文字。",
+  "request": "records/781feaa68bf38bba-b9e8cc6e71/request.json"
+}

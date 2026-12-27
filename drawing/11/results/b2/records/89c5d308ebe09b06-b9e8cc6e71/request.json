@@ -1,0 +1,13 @@
+{
+  "route": "views",
+  "source_sha256": "89c5d308ebe09b06d342f337c5f949271ee47bb588e7caea89c66dbad0447f70",
+  "revision": "b9e8cc6e7128992d33f6f04d3decac4b88d62e6a59c5c3f257d10f23f4be0dae",
+  "local_only": true,
+  "images": [
+    "calibrated.png"
+  ],
+  "hashes": {
+    "calibrated.png": "71f671601dd1cf359a1567ad7482c905064042d04eead2f2626de0d70112eafb"
+  },
+  "instructions": "以校准后的正侧图作为角色参考。保留主轮廓、配色和额前造型，四面沿用原机尺寸和完整的水平白缝。"
+}

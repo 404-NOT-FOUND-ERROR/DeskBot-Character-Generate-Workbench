@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>意向图校准 · S17 愿望工坊</title>
+<style>
+:root{--ink:#172f2e;--soft:#536c67;--green:#085d50;--line:#d7e0da;--paper:#f4f6f3;--white:#fff;--warm:#8a401f;--ok:#d9eee4}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,'Microsoft YaHei UI',sans-serif;color:var(--ink);background:var(--paper)}
+main,header{max-width:1480px;margin:auto;padding:0 clamp(16px,3.4vw,58px)}
+header,.row,.left,.tabs,.commands,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row{justify-content:space-between}header{padding-block:23px;border-bottom:1px solid var(--line)}
+header b{letter-spacing:.07em}header span,.note{font-size:13px;color:var(--soft)}
+.brand{display:inline-flex;align-items:center;gap:11px}.brand i{width:26px;height:26px;border-radius:41% 41% 45% 45%;background:var(--green);display:grid;place-items:center}.brand i:before{content:"";width:13px;height:13px;border:2px solid white;border-radius:50%}
+main{padding-block:20px 36px}h1,h2,p{margin:0}h1{font-size:clamp(23px,2.5vw,32px);letter-spacing:-.03em}h2{font-size:18px}
+.row{margin-bottom:16px}.tabs{gap:3px}.pane,.side{border:1px solid var(--line);border-radius:18px;background:white;min-width:0}
+.layout{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(330px,1fr);gap:18px;align-items:start}
+.pane{padding:14px;overflow:hidden}.side{padding:20px;display:grid;gap:14px}.controls{margin:0 0 10px}
+button,.btn{font:inherit;font-weight:600;font-size:14px;display:inline-flex;align-items:center;justify-content:center;color:var(--ink);background:transparent;text-decoration:none;cursor:pointer;border:0;border-radius:9px;padding:8px 13px}
+.tabs{background:#f0f3ef;padding:3px;border-radius:11px}.tabs button{font-size:13px;padding:6px 12px}
+button[aria-pressed=true],.primary{color:white;background:var(--green)}
+button:hover:not(:disabled),a:hover{filter:brightness(.91);text-decoration:underline}
+button:disabled{opacity:.37;cursor:default}
+[hidden]{display:none!important}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b55528;outline-offset:3px}
+.check{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:500;cursor:pointer}input{accent-color:var(--green);width:16px;height:16px}
+.stage{position:relative;aspect-ratio:2;overflow:hidden;background:white;border-radius:10px}
+.stage img{position:absolute;max-width:none}.stage svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stage path{fill:none;stroke-width:1.7;stroke:#068a99;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.stage .marker{stroke:#fc9c23;stroke-width:1.8;fill:#ffbe4338}.stage .line{stroke-width:1.2;stroke-dasharray:6 5}
+.stage .shell{stroke:#8055b9;stroke-width:1.25;stroke-dasharray:3 3}.legend .shell{border-color:#8055b9}
+.legend{margin-top:11px;border-top:1px solid #eef1ed;padding:13px 2px 0;color:var(--soft);font-size:12px;gap:14px}
+.legend b{font-weight:500;display:flex;align-items:center;gap:6px}.trace{display:inline-block;width:19px;border-top:2px solid #068a99}.hole{display:inline-block;border:2px solid #dd831a;width:12px;height:10px;border-radius:50%}.dash{border-top-style:dashed}
+.tag{background:var(--ok);color:var(--green);border-radius:30px;display:inline-flex;align-items:center;font-weight:650;padding:5px 12px;font-size:13px}.tag.no{color:var(--warm);background:#fae7db}
+table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.55;font-variant-numeric:tabular-nums}td,th{padding:8px 0;border-bottom:1px solid #e7eeea;text-align:right}td:first-child,th:first-child{text-align:left}th{color:var(--soft);font-weight:500}td:last-child{font-weight:600}
+#issues{padding-left:18px;margin:0;font-size:13px}#issues li+li{margin-top:7px}.commands{gap:6px}.secondary{background:#eef3f0}.commands a{font-size:13px}
+#list{margin-top:24px}.tiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(138px,1fr))}.tiles button{display:grid;justify-content:stretch;gap:5px;background:white;color:var(--ink);border:1px solid var(--line);border-radius:13px;padding:10px;text-align:left;font-size:13px}.tiles button[aria-pressed=true]{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}.tiles img{display:block;width:100%;aspect-ratio:2;object-fit:contain}.tiles .route{font-size:12px;font-weight:500;color:var(--green)}.tiles .route.no{color:var(--warm)}
+details{margin-top:16px;color:var(--soft);font-size:13px}summary{cursor:pointer;font-weight:600}details p{margin-top:8px;max-width:950px}a{color:var(--green)}
+#instructions{white-space:pre-wrap;font:inherit;word-wrap:break-word}.sub{margin-top:7px}.side .row{margin:0}
+@media(max-width:960px){.layout{grid-template-columns:1fr}.pane{padding:10px}.side{padding:16px}.tiles{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}}
+@media(max-width:520px){header{padding-block:12px}.tabs button{font-size:12px;padding:7px 9px}.controls{gap:7px}.legend{font-size:11px;gap:7px}.row{gap:9px}.stage{border-radius:3px}.commands{gap:8px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><i></i><b>愿望工坊</b><span> /　S17　意向图校准</span></div><span id="total"></span></header>
+<main>
+<div class="row"><h1 id="title"></h1><span id="badge" class="tag"></span></div>
+<div class="layout">
+<section class="pane">
+<div class="row controls">
+<div class="tabs" role="group" aria-label="对照"><button id="raw">原始意向图</button><button id="placed">校准后</button></div>
+<div class="left">
+<div class="tabs" role="group" aria-label="检查局部"><button data-view="all">整机</button><button data-view="mic">双麦</button><button data-view="gap">转缝</button></div>
+<label class="check"><input type="checkbox" id="show" checked>内核投影</label></div></div>
+<div class="stage" id="stage"><img id="photo" alt="意向图正面与侧面"><svg id="marks" preserveAspectRatio="none" aria-hidden="true"><path id="silhouette" class="shell"></path><path id="rim"></path><path id="line" class="line"></path><path id="markers" class="marker"></path></svg></div>
+<div class="legend"><b><i class="trace"></i><span id="legend">前框与屏面</span></b><b><i class="hole"></i>麦孔投影</b><b><i class="trace dash"></i>转缝与落地线</b><b><i class="trace dash shell"></i>原机轮廓</b><span id="size"></span></div>
+</section>
+<section class="side" aria-live="polite">
+<h2 id="outcome"></h2>
+<table><thead><tr><th>原机坐标复核</th><th>原稿</th><th>校准后</th></tr></thead><tbody id="metrics"></tbody></table>
+<ul id="issues"></ul>
+<div class="commands">
+<a id="get" class="btn primary" download>下载校准图</a>
+<button id="copy" class="primary">复制重绘建议</button>
+<a class="btn secondary" id="original" download>原图</a><a class="btn secondary" id="request">任务记录</a>
+</div>
+<p class="note" id="notice">意向图通过后还需四面预检。图中开口只核对投影位置，收音与装配待验证。</p>
+<details><summary>查看交接说明</summary><p id="instructions"></p></details>
+</section>
+</div>
+<section id="list">
+<div class="row"><h2>样本复核</h2><div class="tabs" role="group" aria-label="筛选"><button data-filter="any">全部</button><button data-filter="views">可扩四面</button><button data-filter="redraw">退回重绘</button></div></div>
+<div class="tiles" id="cards"></div>
+</section>
+<details><summary>测量依据与限制</summary>
+<p id="policy"></p>
+<p>窗口宽度以整圈前框外沿为基准。额前重叠为玻璃上半部被非窗口像素占据的面积除以整块玻璃面积。原位麦孔按实际孔轴及 1.5 毫米标称直径投影。完整白行按每格全宽统计。侧面实际可见深色边独立拟合，图上的青色斜线固定为原机的 20°。像素数据采用各自图幅的分辨率。</p>
+<p>最低覆盖率取正、侧两格各自头部和底座的四个测量值中最小的一项。紫线是原机投影，落在角色外侧的部分需要重点检查。覆盖率只衡量二维外轮廓，内腔还要另做三维检查。</p>
+<p>校准仅平移、等比缩放并调整空白间隔。原图单独保留。两格共用一个头部倍率和一个底座倍率。结果只供下一步生成多视图参考，未验证壁厚、旋转扫掠、声学或实际安装。退回重绘的原稿不会生成可用的校准图。</p>
+</details>
+</main>
+<script>
+'use strict';
+const D=/*REPORTS*/null;
+const by=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
+const items=D.items, R=D.reg, lim=D.limits, n=R.cell_px;
+const set=(el,x)=>el.setAttribute('aria-pressed',String(x));
+const count=items.filter(i=>i.ready_for_views).length;
+let current,post=false,mode='all',filter='any';
+const titleOf=r=>r.label;
+by('total').textContent=items.length>1?items.length+' 张　·　'+count+' 张可扩四面　·　'+(items.length-count)+' 张退回重绘':'本地检查　·　不上传图片';
+by('list').hidden=items.length===1;
+by('policy').textContent='当前试验设置　单个部件最多调整 '+lim.scale_change_pct+'%，前框宽允许偏差 '+lim.width_error_mm+' 毫米，侧面倾角容差 ±'+lim.apparent_tilt_error_deg+'°，上缘中央装饰最多重叠 '+lim.maximum_glass_overlap_pct+'%。这些是二维筛查参数。';
+function showPhoto(){
+ const c=current,r=post?c.after:c.before,pic=by('photo'),stage=by('stage');
+ const src=post?c.calibrated:c.original;
+ if(pic.getAttribute('src')!==src)pic.setAttribute('src',src);
+ pic.alt=c.label+(post?'校准后':'原图');
+ set(by('raw'),!post);set(by('placed'),post);by('placed').disabled=!c.after;
+ all('[data-view]').forEach(b=>{set(b,b.dataset.view===mode);b.disabled=!r});
+ const z=r?r.size[1]/n:1;
+ let x=0,y=0,w=n*2,h=n;
+ if(r&&mode==='mic'){x=183;y=152;w=520;h=246}
+ if(r&&mode==='gap'){
+  const g=r.gaps[0],issue=g.overlap_runs[0];
+  w=285;h=112;x=Math.max(0,Math.min(n-w,(issue?(issue[0]+issue[1])/2:r.glass_center_x)/z-w/2));
+  y=(g.mid?g.mid/z:591)-h/2;
+ }
+ stage.style.aspectRatio=String(w/h);
+ pic.style.width=(2*n/w*100)+'%';pic.style.left=(-100*x/w)+'%';pic.style.top=(-100*y/h)+'%';
+ by('size').textContent=r?r.size.join(' × '):'';
+ by('show').disabled=!r;by('marks').style.display=r&&by('show').checked?'block':'none';
+ const part=(a,b)=>'M'+a.join(',')+'L'+b.join(',');
+ const line=b=>part([0,b],[n*2,b]);
+ by('marks').setAttribute('viewBox',[x,y,w,h].join(' '));
+ const side=t=>[R.glass_center_profile_px[0]+t*Math.tan(R.tilt_deg*Math.PI/180),R.glass_center_profile_px[1]+t];
+ by('rim').setAttribute('d','M'+D.loop.map(p=>p.join(',')).join('L')+'Z'+part(side(-155),side(155)));
+ by('line').setAttribute('d',R.seam_y_px.map(line).join(' ')+line(R.table_y_px));
+ const loops=parts=>parts.map(points=>'M'+points.map(p=>p.join(',')).join('L')+'Z').join(' ');
+ by('silhouette').setAttribute('d',loops(D.outlines));
+ by('markers').setAttribute('d',loops(D.holes));
+}
+const desc=p=>p.map(v=>v===1?'露出':v===0?'遮住':'压边').join(' / ');
+const fields=[
+ ['窗心偏移',r=>r.x_shift_px.toFixed(1)+' px'],
+ ['窗宽偏差',r=>(r.window_width_error_pct>0?'+':'')+r.window_width_error_pct.toFixed(1)+'%'],
+ ['左麦 / 右麦',r=>desc(r.fixed.bore)],
+ ['额前重叠',r=>r.fixed.upper_pct.toFixed(2)+'%'],
+ ['正 / 侧白行',r=>r.gaps.map(g=>g.rows).join(' / ')],
+ ['侧面倾角',r=>r.tilt?r.tilt.deg.toFixed(1)+'°':'未识别'],
+ ['底线偏移上限',r=>Math.max(...r.floor_error_px.map(Math.abs)).toFixed(1)+' px'],
+ ['最低轮廓覆盖率',r=>Math.min(...r.nominal_core_pct.flat()).toFixed(2)+'%']
+];
+function select(c){
+ current=c;post=c.ready_for_views;
+ by('title').textContent=titleOf(c);
+ by('badge').textContent=post?'可扩展为四视图':'退回重绘';
+ by('badge').className=post?'tag':'tag no';
+ by('outcome').textContent=post?'校准完成，已复测':'需要调整原稿';
+ by('metrics').replaceChildren();
+ fields.forEach(([label,fmt])=>{
+   const tr=document.createElement('tr');
+   for(const val of [label,c.before?fmt(c.before):'—',c.after?fmt(c.after):'—']){
+    const td=document.createElement('td');td.textContent=val;tr.append(td)
+   }
+   by('metrics').append(tr)
+ });
+ by('issues').replaceChildren();
+ for(const msg of [...c.errors,...c.warnings]){const li=document.createElement('li');li.textContent=msg;by('issues').append(li)}
+ by('issues').hidden=!(c.errors.length+c.warnings.length);
+ by('instructions').textContent=c.advice;
+ by('get').hidden=!post;by('copy').hidden=post;by('copy').textContent='复制重绘建议';
+ if(post)by('get').href=c.calibrated;else by('get').removeAttribute('href');
+ by('original').href=c.original;by('request').href=c.request;
+ all('[data-key]').forEach(b=>set(b,b.dataset.key===c.key));
+ if(!c.before)mode='all';
+ showPhoto();
+}
+function pick(c){select(c);if(c.key)location.hash=c.key}
+function filtering(name){
+ filter=name;all('[data-filter]').forEach(b=>set(b,b.dataset.filter===name));
+ all('[data-key]').forEach(b=>b.hidden=name!=='any'&&b.dataset.route!==name);
+}
+if(items.length>1) for(const c of items){
+ const b=document.createElement('button'), img=document.createElement('img'), text=document.createElement('span'),status=document.createElement('span');
+ b.dataset.key=c.key;b.dataset.route=c.route;img.src=c.calibrated||c.original;img.alt='';img.loading='lazy';
+ text.textContent=c.label;status.className='route'+(c.ready_for_views?'':' no');status.textContent=c.ready_for_views?'可扩四面':'退回重绘';
+ b.append(img,text,status);b.onclick=()=>{pick(c);by('title').scrollIntoView({block:'start'})};by('cards').append(b);
+}
+all('[data-filter]').forEach(b=>b.onclick=()=>{filtering(b.dataset.filter);if(filter!=='any'&&current.route!==filter)pick(items.find(c=>c.route===filter))});
+all('[data-view]').forEach(b=>b.onclick=()=>{mode=b.dataset.view;showPhoto()});
+by('show').onchange=showPhoto;
+by('raw').onclick=()=>{post=false;showPhoto()};
+by('placed').onclick=()=>{if(current.after){post=true;showPhoto()}};
+by('copy').onclick=async()=>{try{await navigator.clipboard.writeText(current.advice);by('copy').textContent='已复制'}catch{by('instructions').parentElement.open=true;const r=document.createRange();r.selectNodeContents(by('instructions'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);by('copy').textContent='已选中，请复制'}};
+function jump(){let c=items.find(i=>i.key===location.hash.slice(1))||items[0];if(filter!=='any'&&filter!==c.route)filtering('any');if(current!==c)select(c)}
+window.addEventListener('hashchange',jump);filtering('any');jump();
+</script>
+</body></html>

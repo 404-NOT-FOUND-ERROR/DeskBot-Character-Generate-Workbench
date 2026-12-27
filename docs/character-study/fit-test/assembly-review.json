@@ -1,0 +1,881 @@
+{
+  "parting": {
+    "mode": "reassign",
+    "kept_with_root": [
+      {
+        "projected_mm2": 221.9372410882769,
+        "inflated_projection_overlap_mm2": 0.0,
+        "transferred_with_seam_mm3": 959.3949807314855,
+        "bounds_mm": [
+          [
+            -29.59857,
+            -0.12,
+            107.14014
+          ],
+          [
+            -10.37302,
+            5.44705,
+            122.59028
+          ]
+        ]
+      },
+      {
+        "projected_mm2": 189.77988216410705,
+        "inflated_projection_overlap_mm2": 0.0,
+        "transferred_with_seam_mm3": 787.3012811714609,
+        "bounds_mm": [
+          [
+            12.75057,
+            -0.12,
+            107.26601
+          ],
+          [
+            30.23743,
+            5.12745,
+            121.84425
+          ]
+        ]
+      }
+    ],
+    "volume_outside_original_mm3": 4.74363810628849e-14,
+    "xz_margin_mm": 0.25,
+    "front_unchanged_mm3": -1.6653345369377348e-15,
+    "remaining_seam_mm3": 615.3331756967273,
+    "horizontal_sections_mm2_by_height_mm": {
+      "old_flat_rear": {
+        "0.1": 2973.5089,
+        "0.2": 2977.9714,
+        "0.4": 2978.7104,
+        "1.0": 2981.1929
+      },
+      "new_rear_same_pose": {
+        "0.1": 16.1025,
+        "0.2": 26.8819,
+        "0.4": 61.4652,
+        "1.0": 176.8886
+      },
+      "new_rear_neck_down": {
+        "0.1": 712.0085,
+        "0.2": 770.4381,
+        "0.4": 1120.5803,
+        "1.0": 1766.0332
+      }
+    },
+    "reloaded_caps_xz_overlap_mm2": [
+      0.0,
+      0.0
+    ],
+    "reloaded_caps_clearance_mm": [
+      1.6347704184654719,
+      2.3388235083571955
+    ]
+  },
+  "checks": {
+    "role": "V18 parting study",
+    "units": "mm",
+    "geometry_ok": true,
+    "errors": [],
+    "parts": {
+      "body_front": {
+        "shape": {
+          "faces": 52884,
+          "bounds": [
+            [
+              -44.5367,
+              0.12,
+              0.5196
+            ],
+            [
+              43.9229,
+              44.6347,
+              39.5813
+            ]
+          ],
+          "size_mm": [
+            88.46,
+            44.515,
+            39.062
+          ],
+          "volume_mm3": 82348.821,
+          "watertight": true
+        },
+        "wall": {
+          "samples": 119884,
+          "opposed": 66139,
+          "min_mm": 1.547,
+          "p01_mm": 5.229,
+          "at": [
+            -24.2144,
+            2.0154,
+            7.7592
+          ],
+          "other": [
+            -25.7614,
+            2.0154,
+            7.7592
+          ],
+          "method": "法向反射方向采样，筛选两面法向点积小于 −0.84 的对应面，含全部面心"
+        },
+        "mold": {
+          "collision_mm3": 0.0,
+          "gap_mm": 0.37992,
+          "limit_mm": 1.5
+        },
+        "functions": {
+          "base_io": {
+            "collision_mm3": 0.0,
+            "gap_mm": 6.0,
+            "limit_mm": 6
+          }
+        },
+        "seats": {
+          "total": 1924,
+          "missing": 0,
+          "first_miss": [],
+          "test_wall_mm": 1.18
+        },
+        "insertion": {
+          "collision_mm3": 0.0,
+          "gap_mm": 0.37992,
+          "limit_mm": 2
+        }
+      },
+      "body_back": {
+        "shape": {
+          "faces": 54766,
+          "bounds": [
+            [
+              -44.5767,
+              -49.5657,
+              0.5196
+            ],
+            [
+              43.9201,
+              -0.12,
+              39.5812
+            ]
+          ],
+          "size_mm": [
+            88.497,
+            49.446,
+            39.062
+          ],
+          "volume_mm3": 90140.843,
+          "watertight": true
+        },
+        "wall": {
+          "samples": 121766,
+          "opposed": 63089,
+          "min_mm": 1.5472,
+          "p01_mm": 5.2311,
+          "at": [
+            24.1456,
+            -1.7547,
+            7.7545
+          ],
+          "other": [
+            25.6928,
+            -1.7547,
+            7.7545
+          ],
+          "method": "法向反射方向采样，筛选两面法向点积小于 −0.84 的对应面，含全部面心"
+        },
+        "mold": {
+          "collision_mm3": 0.0,
+          "gap_mm": 0.38,
+          "limit_mm": 1.5
+        },
+        "functions": {
+          "base_io": {
+            "collision_mm3": 0.0,
+            "gap_mm": 1.42991,
+            "limit_mm": 6
+          }
+        },
+        "seats": {
+          "total": 1764,
+          "missing": 0,
+          "first_miss": [],
+          "test_wall_mm": 1.18
+        },
+        "insertion": {
+          "collision_mm3": 0.0,
+          "gap_mm": 0.38,
+          "limit_mm": 2
+        }
+      },
+      "head_front": {
+        "shape": {
+          "faces": 78610,
+          "bounds": [
+            [
+              -53.0653,
+              0.12,
+              41.23
+            ],
+            [
+              53.1273,
+              27.1215,
+              124.7405
+            ]
+          ],
+          "size_mm": [
+            106.193,
+            27.001,
+            83.511
+          ],
+          "volume_mm3": 31478.258,
+          "watertight": true
+        },
+        "wall": {
+          "samples": 145610,
+          "opposed": 59462,
+          "min_mm": 1.4785,
+          "p01_mm": 2.409,
+          "at": [
+            31.7594,
+            0.8303,
+            59.4156
+          ],
+          "other": [
+            33.2237,
+            0.8303,
+            59.2116
+          ],
+          "method": "法向反射方向采样，筛选两面法向点积小于 −0.84 的对应面，含全部面心"
+        },
+        "mold": {
+          "collision_mm3": 0.0,
+          "gap_mm": 0.38,
+          "limit_mm": 1.5
+        },
+        "functions": {
+          "screen": {
+            "collision_mm3": 0.0,
+            "gap_mm": 2.5145,
+            "limit_mm": 6
+          },
+          "speaker": {
+            "collision_mm3": 0.0,
+            "gap_mm": 6.0,
+            "limit_mm": 6
+          },
+          "head_usb_sd": {
+            "collision_mm3": 0.0,
+            "gap_mm": 6.0,
+            "limit_mm": 6
+          },
+          "mic_left": {
+            "collision_mm3": 0.0,
+            "gap_mm": 0.54216,
+            "limit_mm": 6
+          },
+          "mic_right": {
+            "collision_mm3": 0.0,
+            "gap_mm": 0.55626,
+            "limit_mm": 6
+          }
+        },
+        "seats": {
+          "total": 1764,
+          "missing": 0,
+          "first_miss": [],
+          "test_wall_mm": 1.18
+        },
+        "insertion": {
+          "collision_mm3": 0.0,
+          "gap_mm": 0.38,
+          "limit_mm": 2
+        }
+      },
+      "head_back": {
+        "shape": {
+          "faces": 157200,
+          "bounds": [
+            [
+              -54.3156,
+              -55.8427,
+              41.2299
+            ],
+            [
+              54.4192,
+              5.447,
+              129.1008
+            ]
+          ],
+          "size_mm": [
+            108.735,
+            61.29,
+            87.871
+          ],
+          "volume_mm3": 210023.97,
+          "watertight": true
+        },
+        "wall": {
+          "samples": 224200,
+          "opposed": 101770,
+          "min_mm": 1.4785,
+          "p01_mm": 2.6232,
+          "at": [
+            -31.283,
+            -0.2843,
+            59.413
+          ],
+          "other": [
+            -32.7474,
+            -0.2843,
+            59.2091
+          ],
+          "method": "法向反射方向采样，筛选两面法向点积小于 −0.84 的对应面，含全部面心"
+        },
+        "mold": {
+          "collision_mm3": 0.0,
+          "gap_mm": 0.37992,
+          "limit_mm": 1.5
+        },
+        "functions": {
+          "screen": {
+            "collision_mm3": 0.0,
+            "gap_mm": 3.71803,
+            "limit_mm": 6
+          },
+          "speaker": {
+            "collision_mm3": 0.0,
+            "gap_mm": 0.62315,
+            "limit_mm": 6
+          },
+          "head_usb_sd": {
+            "collision_mm3": 0.0,
+            "gap_mm": 1.13645,
+            "limit_mm": 6
+          },
+          "mic_left": {
+            "collision_mm3": 0.0,
+            "gap_mm": 6.0,
+            "limit_mm": 6
+          },
+          "mic_right": {
+            "collision_mm3": 0.0,
+            "gap_mm": 6.0,
+            "limit_mm": 6
+          }
+        },
+        "seats": {
+          "total": 1764,
+          "missing": 0,
+          "first_miss": [],
+          "test_wall_mm": 1.18
+        },
+        "insertion": {
+          "collision_mm3": 0.0,
+          "gap_mm": 0.37992,
+          "limit_mm": 2
+        }
+      }
+    },
+    "motion": {
+      "axis": "Z",
+      "degrees": [
+        -180,
+        180
+      ],
+      "min_requested_mm": 1.0,
+      "head_shell_vs_body_core_vertical_mm": 1.207,
+      "body_shell_vs_head_core_vertical_mm": 1.2649,
+      "shell_to_shell_vertical_mm": 1.6485,
+      "sweep_intersection_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass_clearance": true,
+      "note": "竖直轴整圈连续保守包络。含装好的外壳、定位销及磁体。衣身正面封闭，原外置滑块取下。实机回差和负载另测。"
+    },
+    "joins": {
+      "body": {
+        "join": {
+          "collision_mm3": 0.0,
+          "gap_mm": 0.24,
+          "limit_mm": 1
+        },
+        "hardware_pairs": 91,
+        "max_intersection_mm3": 0.0,
+        "insert_intersection_mm3": 0.0,
+        "fasteners": {
+          "latch_centers": [
+            [
+              -27.884400000000003,
+              0,
+              7.8
+            ],
+            [
+              -26.9344,
+              0,
+              24.0
+            ],
+            [
+              27.8156,
+              0,
+              7.8
+            ],
+            [
+              26.865599999999997,
+              0,
+              24.0
+            ]
+          ],
+          "holes": {
+            "diameter": 4.25,
+            "depth": 2.16,
+            "mouth_chamfer": 0.15
+          },
+          "pin_centers": [
+            [
+              -27.36,
+              0,
+              15.35
+            ],
+            [
+              27.36,
+              0,
+              16.15
+            ]
+          ],
+          "pin_diameters": [
+            2.6,
+            3.0
+          ],
+          "pin_length": 4.8,
+          "pin_diametral_play": 0.36,
+          "pin_receiver_depth": 2.52,
+          "pockets": [
+            {
+              "index": 1,
+              "reference_face": [
+                -15.2,
+                22.284321541268426,
+                10.9
+              ],
+              "bore": 3.25,
+              "depth": 1.16
+            },
+            {
+              "index": 2,
+              "reference_face": [
+                -13.88,
+                21.76782033138769,
+                21.08
+              ],
+              "bore": 3.25,
+              "depth": 1.16
+            }
+          ]
+        }
+      },
+      "head": {
+        "join": {
+          "collision_mm3": 0.0,
+          "gap_mm": 0.24,
+          "limit_mm": 1
+        },
+        "hardware_pairs": 66,
+        "max_intersection_mm3": 0.0,
+        "insert_intersection_mm3": 0.0,
+        "fasteners": {
+          "latch_centers": [
+            [
+              -34.86201,
+              0,
+              59.0
+            ],
+            [
+              -34.86201,
+              0,
+              79.0
+            ],
+            [
+              35.337990000000005,
+              0,
+              59.0
+            ],
+            [
+              35.337990000000005,
+              0,
+              79.0
+            ]
+          ],
+          "holes": {
+            "diameter": 4.25,
+            "depth": 2.16,
+            "mouth_chamfer": 0.15
+          },
+          "pin_centers": [
+            [
+              -35.122009999999996,
+              0,
+              68.3
+            ],
+            [
+              35.59799,
+              0,
+              70.6
+            ]
+          ],
+          "pin_diameters": [
+            2.6,
+            3.0
+          ],
+          "pin_length": 4.8,
+          "pin_diametral_play": 0.36,
+          "pin_receiver_depth": 2.52,
+          "pockets": []
+        }
+      }
+    },
+    "front": {
+      "continuous": true,
+      "region_x_mm": [
+        -7.6,
+        7.6
+      ],
+      "region_z_mm": [
+        10.0,
+        37.9
+      ],
+      "test_thickness_y_mm": 1.22,
+      "missing_mm3": [
+        0.0,
+        0.0
+      ],
+      "pockets": [
+        {
+          "index": 1,
+          "backing_mm": 1.22,
+          "missing_mm3": 0.0,
+          "insertion_overlap_mm3": 0.0,
+          "reference_face": [
+            -15.2,
+            22.284321541268426,
+            10.9
+          ]
+        },
+        {
+          "index": 2,
+          "backing_mm": 1.22,
+          "missing_mm3": 0.0,
+          "insertion_overlap_mm3": 0.0,
+          "reference_face": [
+            -13.88,
+            21.76782033138769,
+            21.08
+          ]
+        }
+      ],
+      "through_slot": false,
+      "note": "STL 回读后核对原胸前槽区域的连续实体、盲孔外壁与从内侧装入路径。"
+    },
+    "physical_status": "待试装",
+    "release_status": "试制",
+    "limitations": [
+      "穿壳时取下原外置磁吸滑块，内核双磁铁保留。磁场识别需实测",
+      "原转台已有接触需核对，未验证电机、线束、配重和转动范围",
+      "壁厚为对面法向采样，未覆盖全部锐边、弹性和支撑清理难度",
+      "声学、温升和打印机尺寸误差需实物验证"
+    ]
+  },
+  "extended_base": {
+    "collision_mm3": 0.0,
+    "gap_mm": 1.42991,
+    "limit_mm": 6
+  },
+  "optics": {
+    "profile": {
+      "width_mm": 108.735,
+      "depth_mm": 82.964,
+      "height_mm": 87.871,
+      "front_extent_mm": 27.121,
+      "back_extent_mm": 55.843,
+      "peak_above_glass_mm": 8.494,
+      "central_brow_mm": 8.219,
+      "max_axis_radius_mm": 60.231,
+      "depth_at_eye_height_mm": 67.813
+    },
+    "sight": {
+      "radius_mm": 27.58,
+      "axial_reference_mm": 14.0462,
+      "triangles": 56747,
+      "guaranteed_cone_half_deg": 52.117,
+      "desired_half_deg": 31.608,
+      "lateral_margin_lower_mm": 2.6857,
+      "azimuth_range": [
+        -25,
+        25
+      ],
+      "elevation_range": [
+        0,
+        40
+      ],
+      "clear": true
+    },
+    "rays": {
+      "points_per_view": 11009,
+      "tested": 275225,
+      "views": [
+        {
+          "az": -25,
+          "el": 0,
+          "blocked": 0
+        },
+        {
+          "az": -12.5,
+          "el": 0,
+          "blocked": 0
+        },
+        {
+          "az": 0,
+          "el": 0,
+          "blocked": 0
+        },
+        {
+          "az": 12.5,
+          "el": 0,
+          "blocked": 0
+        },
+        {
+          "az": 25,
+          "el": 0,
+          "blocked": 0
+        },
+        {
+          "az": -25,
+          "el": 10,
+          "blocked": 0
+        },
+        {
+          "az": -12.5,
+          "el": 10,
+          "blocked": 0
+        },
+        {
+          "az": 0,
+          "el": 10,
+          "blocked": 0
+        },
+        {
+          "az": 12.5,
+          "el": 10,
+          "blocked": 0
+        },
+        {
+          "az": 25,
+          "el": 10,
+          "blocked": 0
+        },
+        {
+          "az": -25,
+          "el": 20,
+          "blocked": 0
+        },
+        {
+          "az": -12.5,
+          "el": 20,
+          "blocked": 0
+        },
+        {
+          "az": 0,
+          "el": 20,
+          "blocked": 0
+        },
+        {
+          "az": 12.5,
+          "el": 20,
+          "blocked": 0
+        },
+        {
+          "az": 25,
+          "el": 20,
+          "blocked": 0
+        },
+        {
+          "az": -25,
+          "el": 30,
+          "blocked": 0
+        },
+        {
+          "az": -12.5,
+          "el": 30,
+          "blocked": 0
+        },
+        {
+          "az": 0,
+          "el": 30,
+          "blocked": 0
+        },
+        {
+          "az": 12.5,
+          "el": 30,
+          "blocked": 0
+        },
+        {
+          "az": 25,
+          "el": 30,
+          "blocked": 0
+        },
+        {
+          "az": -25,
+          "el": 40,
+          "blocked": 0
+        },
+        {
+          "az": -12.5,
+          "el": 40,
+          "blocked": 0
+        },
+        {
+          "az": 0,
+          "el": 40,
+          "blocked": 0
+        },
+        {
+          "az": 12.5,
+          "el": 40,
+          "blocked": 0
+        },
+        {
+          "az": 25,
+          "el": 40,
+          "blocked": 0
+        }
+      ],
+      "blocked": 0
+    },
+    "passages": {
+      "speaker_full": {
+        "collision_mm3": 0.0,
+        "gap_mm": 0.62148,
+        "limit_mm": 6
+      },
+      "USB_SD_extended": {
+        "collision_mm3": 0.0,
+        "gap_mm": 1.13645,
+        "limit_mm": 6
+      },
+      "mic_0": {
+        "collision_mm3": 0.0,
+        "gap_mm": 0.54216,
+        "limit_mm": 6
+      },
+      "mic_1": {
+        "collision_mm3": 0.0,
+        "gap_mm": 0.55626,
+        "limit_mm": 6
+      }
+    },
+    "ok": true
+  },
+  "thickness": {
+    "head_front": {
+      "rays": 636000,
+      "seed": [
+        2923,
+        2936,
+        2949
+      ],
+      "opposed": 268023,
+      "min_mm": 1.47847,
+      "points": [
+        [
+          -31.28309,
+          0.89105,
+          59.41348
+        ],
+        [
+          -32.74743,
+          0.89105,
+          59.20952
+        ]
+      ],
+      "sha256": "8a7e05086424eea8842e8b190fabffef5bf856e021443ad956f912bea035a218"
+    },
+    "head_back": {
+      "rays": 636000,
+      "seed": [
+        2923,
+        2936,
+        2949
+      ],
+      "opposed": 301180,
+      "min_mm": 1.47915,
+      "points": [
+        [
+          -31.29381,
+          -0.35694,
+          59.49039
+        ],
+        [
+          -32.75882,
+          -0.35694,
+          59.28633
+        ]
+      ],
+      "sha256": "3d47dddd073fd141164f00915dfb9581c9c12cd009dfd1744072fa79d0b6e4d8"
+    },
+    "body_front": {
+      "rays": 636000,
+      "seed": [
+        2923,
+        2936,
+        2949
+      ],
+      "opposed": 369502,
+      "min_mm": 1.54506,
+      "points": [
+        [
+          -24.2144,
+          1.48284,
+          7.79883
+        ],
+        [
+          -25.75946,
+          1.48284,
+          7.79883
+        ]
+      ],
+      "sha256": "9d815839711e607ed1cc5968e7f2201526988214c5dc47d47ca39804a564cc54"
+    },
+    "body_back": {
+      "rays": 636000,
+      "seed": [
+        2923,
+        2936,
+        2949
+      ],
+      "opposed": 350862,
+      "min_mm": 1.54511,
+      "points": [
+        [
+          24.1456,
+          -0.88315,
+          7.79781
+        ],
+        [
+          25.69071,
+          -0.88315,
+          7.79781
+        ]
+      ],
+      "sha256": "caa71f08afe832122303a9112d1dbaea7f21fb8924a66d81d9fa9e1681d35744"
+    }
+  }
+}

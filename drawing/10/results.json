@@ -1,0 +1,2045 @@
+{
+  "s17": {
+    "sha": "793f8a0d3fbcce97addde39492aec3dee58c4f95ecb95ae4e08570bb53a18af8",
+    "size": [
+      1824,
+      912
+    ],
+    "window_width_error_pct": -0.02,
+    "x_shift_px": -0.07,
+    "glass_center_x": 454.5,
+    "tilt": null,
+    "gaps": [
+      {
+        "mid": 591.5,
+        "rows": 5,
+        "at_target": true,
+        "overlap_runs": [],
+        "best_y": 589
+      },
+      {
+        "mid": 591.5,
+        "rows": 5,
+        "at_target": true,
+        "overlap_runs": [],
+        "best_y": 589
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      true,
+      true,
+      true
+    ],
+    "ground": [
+      [
+        588,
+        834,
+        834
+      ],
+      [
+        588,
+        834,
+        834
+      ]
+    ],
+    "floor_error_px": [
+      0.0,
+      0.0
+    ],
+    "body_error_pct": [
+      -0.04,
+      -0.04
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.9735,
+        0.9911
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.9735,
+        0.9912
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    },
+    "nominal_core_pct": [
+      [
+        99.98,
+        100.0
+      ],
+      [
+        99.99,
+        100.0
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -0.07,
+        0.11
+      ],
+      [
+        0.0,
+        0.11
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        99.98,
+        100.0
+      ],
+      [
+        99.99,
+        100.0
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.9735,
+        0.9912
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    }
+  },
+  "m01": {
+    "sha": "846f4a5c099139bcfe45a2d4f63b179df0cf54d94c364de32b799d48c2d294ff",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 7.0,
+    "x_shift_px": -39.11,
+    "glass_center_x": 403.0,
+    "tilt": {
+      "deg": 19.54,
+      "p90_px": 0.48,
+      "threshold_range": [
+        19.5,
+        19.54
+      ],
+      "at_glass_center_x": 1405.85
+    },
+    "gaps": [
+      {
+        "mid": 568.5,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            648,
+            684
+          ]
+        ],
+        "best_y": 567
+      },
+      {
+        "mid": 568.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            194,
+            200
+          ]
+        ],
+        "best_y": 567
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        851,
+        851,
+        851
+      ],
+      [
+        850,
+        850,
+        850
+      ]
+    ],
+    "floor_error_px": [
+      39.86,
+      38.86
+    ],
+    "body_error_pct": [
+      19.73,
+      19.51
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.0
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 1.96,
+      "glass_out_pct": 6.54
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    },
+    "nominal_core_pct": [
+      [
+        99.42,
+        100.0
+      ],
+      [
+        98.18,
+        99.98
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -39.11,
+        -6.93
+      ],
+      [
+        -2.71,
+        -6.93
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.51,
+        99.85
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    }
+  },
+  "m02": {
+    "sha": "91ba3f3ac7b7fbf147c28f117f3dcd788bf44e441065926c39622a2f05c43f7f",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 20.63,
+    "x_shift_px": -38.61,
+    "glass_center_x": 403.5,
+    "tilt": {
+      "deg": 17.01,
+      "p90_px": 0.63,
+      "threshold_range": [
+        17.01,
+        17.06
+      ],
+      "at_glass_center_x": 1418.45
+    },
+    "gaps": [
+      {
+        "mid": 570.5,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            642,
+            689
+          ]
+        ],
+        "best_y": 569
+      },
+      {
+        "mid": 569.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            187,
+            207
+          ]
+        ],
+        "best_y": 568
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        851,
+        852,
+        852
+      ],
+      [
+        850,
+        850,
+        850
+      ]
+    ],
+    "floor_error_px": [
+      40.86,
+      38.86
+    ],
+    "body_error_pct": [
+      19.3,
+      19.09
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.3271
+      ],
+      "bore": [
+        1.0,
+        0.18174
+      ],
+      "upper_pct": 0.49,
+      "glass_out_pct": 0.49
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.95,
+      "glass_out_pct": 0.95
+    },
+    "nominal_core_pct": [
+      [
+        99.52,
+        100.0
+      ],
+      [
+        98.52,
+        99.97
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -38.61,
+        -5.43
+      ],
+      [
+        10.68,
+        -5.43
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        98.12,
+        99.41
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 1.02,
+      "glass_out_pct": 1.02
+    }
+  },
+  "m03": {
+    "sha": "d44b84a7b9ca0dfb33f29dafe3386c181fa28ecb68b34991ac2510a0fdcb41dd",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 4.6,
+    "x_shift_px": -36.61,
+    "glass_center_x": 405.5,
+    "tilt": {
+      "deg": 19.36,
+      "p90_px": 0.5,
+      "threshold_range": [
+        19.34,
+        19.44
+      ],
+      "at_glass_center_x": 1406.12
+    },
+    "gaps": [
+      {
+        "mid": 570.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            644,
+            683
+          ]
+        ],
+        "best_y": 568
+      },
+      {
+        "mid": 570.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            191,
+            205
+          ]
+        ],
+        "best_y": 568
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        851,
+        851,
+        852
+      ],
+      [
+        850,
+        850,
+        850
+      ]
+    ],
+    "floor_error_px": [
+      39.86,
+      38.86
+    ],
+    "body_error_pct": [
+      19.09,
+      18.67
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.0
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 12.89,
+      "glass_out_pct": 16.71
+    },
+    "shifted": {
+      "mic_center": [
+        false,
+        false
+      ],
+      "mic_disc": [
+        0.0,
+        0.2075
+      ],
+      "bore": [
+        0.0,
+        0.0
+      ],
+      "upper_pct": 12.14,
+      "glass_out_pct": 12.14
+    },
+    "nominal_core_pct": [
+      [
+        99.36,
+        100.0
+      ],
+      [
+        98.45,
+        99.95
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -36.61,
+        -5.18
+      ],
+      [
+        -1.8,
+        -5.18
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.63,
+        99.82
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        false,
+        false
+      ],
+      "mic_disc": [
+        0.0,
+        0.2075
+      ],
+      "bore": [
+        0.0,
+        0.0
+      ],
+      "upper_pct": 12.14,
+      "glass_out_pct": 12.14
+    }
+  },
+  "m04": {
+    "sha": "0cdfb739628faadea3ba10aa2f930df02a92d3c767e1fe62abafbbb8d25cecc6",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 21.38,
+    "x_shift_px": -35.61,
+    "glass_center_x": 406.5,
+    "tilt": {
+      "deg": 18.43,
+      "p90_px": 0.33,
+      "threshold_range": [
+        18.43,
+        18.43
+      ],
+      "at_glass_center_x": 1410.68
+    },
+    "gaps": [
+      {
+        "mid": 570.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            642,
+            690
+          ]
+        ],
+        "best_y": 569
+      },
+      {
+        "mid": 568.5,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            300,
+            318
+          ]
+        ],
+        "best_y": 567
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        851,
+        851,
+        851
+      ],
+      [
+        850,
+        850,
+        850
+      ]
+    ],
+    "floor_error_px": [
+      39.86,
+      38.86
+    ],
+    "body_error_pct": [
+      19.09,
+      19.3
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 7.99,
+      "glass_out_pct": 7.99
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 9.57,
+      "glass_out_pct": 9.57
+    },
+    "nominal_core_pct": [
+      [
+        99.62,
+        100.0
+      ],
+      [
+        98.25,
+        99.97
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -35.61,
+        -5.93
+      ],
+      [
+        2.6,
+        -5.93
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        98.98,
+        99.71
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 9.71,
+      "glass_out_pct": 9.71
+    }
+  },
+  "m05": {
+    "sha": "a2950918387f0cc486a4e5f7affdd73a12200cfc707a7606ca2f17110723cd06",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 12.39,
+    "x_shift_px": -39.11,
+    "glass_center_x": 403.0,
+    "tilt": {
+      "deg": 19.06,
+      "p90_px": 0.45,
+      "threshold_range": [
+        19.03,
+        19.06
+      ],
+      "at_glass_center_x": 1402.97
+    },
+    "gaps": [
+      {
+        "mid": 568.5,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            538,
+            542
+          ],
+          [
+            645,
+            685
+          ]
+        ],
+        "best_y": 567
+      },
+      {
+        "mid": 568.5,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            195,
+            200
+          ],
+          [
+            300,
+            315
+          ]
+        ],
+        "best_y": 567
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        851,
+        851,
+        851
+      ],
+      [
+        850,
+        850,
+        850
+      ]
+    ],
+    "floor_error_px": [
+      39.86,
+      38.86
+    ],
+    "body_error_pct": [
+      19.73,
+      19.3
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.0
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 1.59,
+      "glass_out_pct": 4.83
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.5,
+      "glass_out_pct": 0.5
+    },
+    "nominal_core_pct": [
+      [
+        99.43,
+        100.0
+      ],
+      [
+        97.28,
+        99.98
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -39.11,
+        -6.68
+      ],
+      [
+        -5.44,
+        -6.68
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.44,
+        99.93
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.5,
+      "glass_out_pct": 0.5
+    }
+  },
+  "w01": {
+    "sha": "d71af7cf3f5c01cdcbea2b098dd9953bce975537d97a1bd375c432c8469c7dfa",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 1.9,
+    "x_shift_px": -9.11,
+    "glass_center_x": 433.0,
+    "tilt": {
+      "deg": 20.17,
+      "p90_px": 0.51,
+      "threshold_range": [
+        20.12,
+        20.19
+      ],
+      "at_glass_center_x": 1414.42
+    },
+    "gaps": [
+      {
+        "mid": 574.5,
+        "rows": 5,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 572
+      },
+      {
+        "mid": 575.0,
+        "rows": 4,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 573
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      true,
+      true,
+      true
+    ],
+    "ground": [
+      [
+        834,
+        834,
+        834
+      ],
+      [
+        834,
+        834,
+        835
+      ]
+    ],
+    "floor_error_px": [
+      22.86,
+      22.86
+    ],
+    "body_error_pct": [
+      9.98,
+      9.77
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        0.8411
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 1.28
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.02
+    },
+    "nominal_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        100.0,
+        100.0
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -9.11,
+        -0.43
+      ],
+      [
+        8.16,
+        -0.43
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.75,
+        99.7
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.07
+    }
+  },
+  "r01": {
+    "sha": "c31db0df4a545a4cbe82c11199cac5a7c1c2ef43facfb5ee664c31fa75fbc4f2",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": -2.89,
+    "x_shift_px": -26.11,
+    "glass_center_x": 416.0,
+    "tilt": {
+      "deg": 18.43,
+      "p90_px": 0.67,
+      "threshold_range": [
+        18.26,
+        18.43
+      ],
+      "at_glass_center_x": 1411.68
+    },
+    "gaps": [
+      {
+        "mid": 576.0,
+        "rows": 4,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 574
+      },
+      {
+        "mid": 576.0,
+        "rows": 4,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 574
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      true,
+      true,
+      true
+    ],
+    "ground": [
+      [
+        824,
+        824,
+        824
+      ],
+      [
+        824,
+        825,
+        825
+      ]
+    ],
+    "floor_error_px": [
+      12.86,
+      13.86
+    ],
+    "body_error_pct": [
+      5.1,
+      5.53
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.0
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 3.99,
+      "glass_out_pct": 8.42
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.6204,
+        0.7037
+      ],
+      "bore": [
+        0.75291,
+        0.90556
+      ],
+      "upper_pct": 1.37,
+      "glass_out_pct": 1.37
+    },
+    "nominal_core_pct": [
+      [
+        99.81,
+        99.13
+      ],
+      [
+        99.95,
+        99.85
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -26.11,
+        0.82
+      ],
+      [
+        5.85,
+        0.82
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.22,
+        99.31
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.6204,
+        0.7037
+      ],
+      "bore": [
+        0.75291,
+        0.90556
+      ],
+      "upper_pct": 1.37,
+      "glass_out_pct": 1.37
+    }
+  },
+  "w00": {
+    "sha": "972476e12d2943e9a21783b9c83d196818df28da3ce11244c9d49aec7a4faefc",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 1.9,
+    "x_shift_px": -8.11,
+    "glass_center_x": 434.0,
+    "tilt": {
+      "deg": 20.05,
+      "p90_px": 0.75,
+      "threshold_range": [
+        19.98,
+        20.05
+      ],
+      "at_glass_center_x": 1414.8
+    },
+    "gaps": [
+      {
+        "mid": 575.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            115,
+            142
+          ],
+          [
+            725,
+            752
+          ]
+        ],
+        "best_y": 576
+      },
+      {
+        "mid": 575.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            326,
+            353
+          ]
+        ],
+        "best_y": 576
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        834,
+        834,
+        834
+      ],
+      [
+        834,
+        834,
+        834
+      ]
+    ],
+    "floor_error_px": [
+      22.86,
+      22.86
+    ],
+    "body_error_pct": [
+      9.77,
+      9.77
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        0.785
+      ],
+      "bore": [
+        1.0,
+        0.99526
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.82
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    },
+    "nominal_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        100.0,
+        100.0
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -8.11,
+        -0.18
+      ],
+      [
+        8.63,
+        -0.18
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.76,
+        99.79
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    }
+  },
+  "m06": {
+    "sha": "2843c4b29897599283ecad681b2b09ea438e3d06b19d9eeb5b99e06ef71caba5",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 9.99,
+    "x_shift_px": -35.11,
+    "glass_center_x": 407.0,
+    "tilt": {
+      "deg": 19.09,
+      "p90_px": 0.58,
+      "threshold_range": [
+        19.09,
+        19.18
+      ],
+      "at_glass_center_x": 1409.55
+    },
+    "gaps": [
+      {
+        "mid": 570.5,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            640,
+            687
+          ]
+        ],
+        "best_y": 569
+      },
+      {
+        "mid": 570.5,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            185,
+            212
+          ]
+        ],
+        "best_y": 569
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        852,
+        852,
+        852
+      ],
+      [
+        850,
+        850,
+        850
+      ]
+    ],
+    "floor_error_px": [
+      40.86,
+      38.86
+    ],
+    "body_error_pct": [
+      19.3,
+      18.45
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.0
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 1.37,
+      "glass_out_pct": 3.65
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.51,
+      "glass_out_pct": 0.51
+    },
+    "nominal_core_pct": [
+      [
+        99.4,
+        100.0
+      ],
+      [
+        98.63,
+        99.94
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -35.11,
+        -4.68
+      ],
+      [
+        1.83,
+        -4.68
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.52,
+        99.73
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.51,
+      "glass_out_pct": 0.51
+    }
+  },
+  "r02": {
+    "sha": "f10baf233204b68b49a8f2ddb9e470d8acb7178051d380d633340af326e1db63",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 5.35,
+    "x_shift_px": -29.11,
+    "glass_center_x": 413.0,
+    "tilt": {
+      "deg": 19.08,
+      "p90_px": 0.57,
+      "threshold_range": [
+        19.05,
+        19.08
+      ],
+      "at_glass_center_x": 1411.92
+    },
+    "gaps": [
+      {
+        "mid": 576.0,
+        "rows": 4,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 574
+      },
+      {
+        "mid": 576.0,
+        "rows": 4,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 574
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      true,
+      true,
+      true
+    ],
+    "ground": [
+      [
+        825,
+        825,
+        825
+      ],
+      [
+        825,
+        825,
+        825
+      ]
+    ],
+    "floor_error_px": [
+      13.86,
+      13.86
+    ],
+    "body_error_pct": [
+      5.53,
+      5.53
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.0
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 2.7,
+      "glass_out_pct": 5.23
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 1.51,
+      "glass_out_pct": 1.51
+    },
+    "nominal_core_pct": [
+      [
+        99.8,
+        99.35
+      ],
+      [
+        99.97,
+        99.99
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -29.11,
+        0.82
+      ],
+      [
+        6.1,
+        0.82
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.45,
+        99.8
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 1.51,
+      "glass_out_pct": 1.51
+    }
+  },
+  "m07": {
+    "sha": "c3eee3c5d4d867e6b0946c1748e522a3ac225445a4de14d3f05fa353a4f7da11",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 3.1,
+    "x_shift_px": -15.61,
+    "glass_center_x": 426.5,
+    "tilt": {
+      "deg": 18.87,
+      "p90_px": 0.51,
+      "threshold_range": [
+        18.87,
+        18.89
+      ],
+      "at_glass_center_x": 1438.3
+    },
+    "gaps": [
+      {
+        "mid": 571.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            427,
+            429
+          ]
+        ],
+        "best_y": 569
+      },
+      {
+        "mid": 571.0,
+        "rows": 1,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 569
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        816,
+        817,
+        817
+      ],
+      [
+        816,
+        816,
+        816
+      ]
+    ],
+    "floor_error_px": [
+      5.86,
+      4.86
+    ],
+    "body_error_pct": [
+      4.26,
+      3.83
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.0
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 1.06,
+      "glass_out_pct": 1.24
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 1.25,
+      "glass_out_pct": 1.25
+    },
+    "nominal_core_pct": [
+      [
+        99.27,
+        100.0
+      ],
+      [
+        98.89,
+        100.0
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -15.61,
+        -4.18
+      ],
+      [
+        30.77,
+        -4.18
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.48,
+        98.72
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 1.25,
+      "glass_out_pct": 1.25
+    }
+  },
+  "a1": {
+    "sha": "595e0abd66e46698e0d0b8421f3045182f913e80cc60b4e8f3c6e50f9c9c5cfc",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 4.0,
+    "x_shift_px": -3.61,
+    "glass_center_x": 438.5,
+    "tilt": {
+      "deg": 2.49,
+      "p90_px": 0.7,
+      "threshold_range": [
+        1.66,
+        2.79
+      ],
+      "at_glass_center_x": 1436.74
+    },
+    "gaps": [
+      {
+        "mid": null,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": []
+      },
+      {
+        "mid": null,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": []
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        844,
+        844,
+        844
+      ],
+      [
+        845,
+        846,
+        846
+      ]
+    ],
+    "floor_error_px": [
+      32.86,
+      34.86
+    ],
+    "body_error_pct": [
+      null,
+      null
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 2.58,
+      "glass_out_pct": 2.59
+    },
+    "shifted": null,
+    "nominal_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.13,
+        100.0
+      ]
+    ]
+  },
+  "a2": {
+    "sha": "265fcac554abc27079df98678191bb1477d10d69d3df50f11986ea9f7bc6f978",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 2.5,
+    "x_shift_px": -17.11,
+    "glass_center_x": 425.0,
+    "tilt": {
+      "deg": 13.67,
+      "p90_px": 0.81,
+      "threshold_range": [
+        13.66,
+        13.68
+      ],
+      "at_glass_center_x": 1418.06
+    },
+    "gaps": [
+      {
+        "mid": null,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": []
+      },
+      {
+        "mid": null,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": []
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        828,
+        828,
+        829
+      ],
+      [
+        827,
+        828,
+        828
+      ]
+    ],
+    "floor_error_px": [
+      16.86,
+      16.86
+    ],
+    "body_error_pct": [
+      null,
+      null
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.0
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 2.71,
+      "glass_out_pct": 3.37
+    },
+    "shifted": null,
+    "nominal_core_pct": [
+      [
+        99.99,
+        100.0
+      ],
+      [
+        99.1,
+        100.0
+      ]
+    ]
+  },
+  "b2": {
+    "sha": "89c5d308ebe09b06d342f337c5f949271ee47bb588e7caea89c66dbad0447f70",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": -1.1,
+    "x_shift_px": -10.11,
+    "glass_center_x": 432.0,
+    "tilt": {
+      "deg": 18.43,
+      "p90_px": 0.67,
+      "threshold_range": [
+        18.43,
+        18.43
+      ],
+      "at_glass_center_x": 1415.68
+    },
+    "gaps": [
+      {
+        "mid": 572.5,
+        "rows": 3,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 571
+      },
+      {
+        "mid": 573.0,
+        "rows": 2,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 571
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      true,
+      true,
+      true
+    ],
+    "ground": [
+      [
+        815,
+        815,
+        815
+      ],
+      [
+        812,
+        812,
+        812
+      ]
+    ],
+    "floor_error_px": [
+      3.86,
+      0.86
+    ],
+    "body_error_pct": [
+      2.77,
+      1.29
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.0561
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 1.25,
+      "glass_out_pct": 2.06
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.6415,
+        0.783
+      ],
+      "bore": [
+        0.77188,
+        0.98404
+      ],
+      "upper_pct": 1.26,
+      "glass_out_pct": 1.26
+    },
+    "nominal_core_pct": [
+      [
+        99.63,
+        100.0
+      ],
+      [
+        99.23,
+        99.53
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -10.11,
+        -2.43
+      ],
+      [
+        8.77,
+        -2.43
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.15,
+        98.39
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.6355,
+        0.785
+      ],
+      "bore": [
+        0.79776,
+        0.99138
+      ],
+      "upper_pct": 1.25,
+      "glass_out_pct": 1.25
+    }
+  }
+}

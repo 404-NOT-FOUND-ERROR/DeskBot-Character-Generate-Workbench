@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一体空窗 · S17 愿望工坊</title>
+<style>
+*{box-sizing:border-box}:root{--fg:#203831;--dim:#52665f;--leaf:#155847;--line:#dedfd8;--paper:#f5f4ef}
+body{margin:0;background:var(--paper);color:var(--fg);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(1440px,94%);margin:auto;padding:20px 0 30px}h1,h2,p{margin:0}h1{font-size:clamp(25px,2.5vw,38px);line-height:1.3;letter-spacing:.03em}h2{font-size:23px;font-weight:660}a{color:var(--leaf);text-underline-offset:4px}small,.sm,summary{font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+header,section,.row,footer,.controls,.modes{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{margin:0 0 14px;padding-bottom:15px;border-bottom:1px solid var(--line)}header b{letter-spacing:.06em}header i{display:inline-block;background:var(--leaf);width:25px;height:25px;border-radius:10px;vertical-align:middle;margin-right:10px;border:6px solid var(--leaf);box-shadow:inset 0 0 0 7px #d8e8bf}
+section{margin:18px 0}.modes{background:#e6e9e2;border-radius:13px;padding:4px;gap:4px}.modes button,article button{font:inherit;font-size:14px;color:inherit;border:0;border-radius:10px;padding:9px 15px;cursor:pointer;background:transparent;font-weight:610}.modes button[aria-pressed=true]{background:var(--leaf);color:white}button:focus-visible,a:focus-visible{outline:3px solid #aa672c;outline-offset:3px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}article{border-radius:19px;background:white;border:1px solid var(--line);padding:8px 14px 16px;overflow:hidden;min-width:0}
+.art{position:relative;width:100%;aspect-ratio:1;display:block;overflow:hidden}.art img,.art svg{width:100%;height:100%;display:block;position:absolute;inset:0}.art path{vector-effect:non-scaling-stroke;stroke-linejoin:round}.content{padding:0 8px}.speaker{font-family:Georgia,serif;color:#7b8c7f;margin-right:10px;font-weight:400;font-size:16px}article a{font-size:13px}article p{font-size:14px;margin-top:5px}#caption{min-height:24px;font-size:14px;color:var(--dim);margin-bottom:12px}
+.explain{padding-top:10px;border-top:1px solid #e1e5df;margin-top:11px;font-size:13px;color:var(--dim)}
+.foot{border-top:1px solid var(--line);margin-top:19px;padding:11px 0}details{border-bottom:1px solid var(--line);padding:11px 0}summary{cursor:pointer;font-weight:600}
+details p{font-size:14px;margin-top:10px;max-width:1020px}footer{margin-top:15px;font-size:13px}.opt{display:inline-flex;gap:18px;flex-wrap:wrap}
+@media(max-width:880px){.gallery{grid-template-columns:1fr}.art{margin:auto;max-width:475px}.controls{width:100%}.modes{justify-content:start}.modes button{font-size:13px;padding:9px 11px}}
+
+[hidden]{display:none!important}
+a:hover{color:#924521}header small{letter-spacing:.04em}header b{font-size:16px}
+.micro{display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--dim);font-size:14px}input{accent-color:#155847;width:17px;height:17px}
+#base{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:2.2vw;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 32px 16px 16px}
+#base:not([hidden]){display:grid}#base .art{width:min(100%,580px);justify-self:center}#base p{margin:12px 0;color:var(--dim);max-width:30em}
+#download{display:inline-block;margin:12px 0;background:#155847;color:#fff;border-radius:12px;padding:10px 18px;text-decoration:none}
+.art img,.art svg{transform-origin:41.5% 31.25%}
+.closeup .art img,.closeup .art svg{transform:scale(3.9)}
+#cards .art{border-radius:12px}.content{padding-top:2px}.row h2{letter-spacing:.04em}.story{min-height:24px}#legend{padding:0 0 10px}
+.art svg{pointer-events:none}.badge{font-size:12px;color:#416258;border-bottom:1px solid #a7c3ac;padding-bottom:3px}.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.info{font-size:13px;color:var(--dim);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}section{margin:19px 0 15px}
+@media(max-width:880px){#base:not([hidden]){display:block;padding:14px 18px}#base .art{margin:auto}.modes button{min-height:42px}.meta{margin-bottom:10px}}
+</style>
+</head>
+<body>
+<main>
+<header><b><i></i>愿望工坊 <span class="sm">　/　S17</span></b><a href="../16/index.html">新版额发与 PLA 细节对比 →</a><small>右前 45°　·　单张透视意向　·　平视</small></header>
+<section>
+<h1>同一扇窗，三个愿望</h1>
+<div class="modes" role="group" aria-label="画稿模式">
+<button data-mode="art">空窗稿</button><button data-mode="raw">生成原稿</button><button data-mode="check">核对范围</button><button data-mode="base">生图底图</button>
+</div>
+</section>
+<div class="meta"><p id="caption" aria-live="polite"></p><label class="micro"><input type="checkbox" id="zoom">放大近侧窗沿</label></div>
+<div id="display">
+<div id="cards" class="gallery"></div>
+<div id="base" hidden>
+<div class="art"><img src="S17-window-45.png" alt="沿真实前框外缘闭合的 45 度空窗底图"></div>
+<div><span class="badge">唯一的图像参考</span><h2 style="margin-top:14px">从前框最外缘收口</h2>
+<p>在 S17 定型机的同一透视下，把玻璃、窄框和双麦区域投影成一片纯色。灰色机身可以重绘和向外扩展。头身之间保留分界。</p>
+<p>放大左上方可以看到给近侧麦位留出的弧度。两侧不画识别点、声孔或单独的玻璃内圈。</p>
+<a id="download" download href="S17-window-45.png">保存生图底图 ↓</a>
+<p class="sm">本次只传这张底图和角色文字。支持独立蒙版时才使用<a href="S17-keep-45.png" download>透明保护蒙版</a>，不透明区域保留，透明区域可重绘。</p></div>
+</div>
+</div>
+<div class="foot sm">只检查右前 45° 的二维空窗与滑动区。实机双麦、背部接口与开孔仍由内核坐标决定。转动、收音、壁厚和装配尚未验证。</div>
+<details><summary>怎样确认模型没有重新画出麦孔</summary>
+<p>生成原稿先独立检查。按实际相机把前框外缘、麦位与中央滑动区投影到每张原稿。近侧的完整麦位须落在同一块暗色面里。远侧麦位背向镜头，只检查它与窗沿的距离。程序也会检查内部有无异常颜色和亮点。额饰可以从上方探入。</p>
+<p>通过后，在保护范围内使用一致的底图色值。额饰留在前景。每张空窗稿均重新核对，生成原稿同时保留。上轮按玻璃单独留黑的三张画稿均未通过这次检查。</p>
+</details>
+<footer><div class="opt"><a href="S17-window-45.png" download>底图 PNG</a><a href="audit.json">检查记录</a><a href="README.md">输入与检查说明</a></div><span>本轮到单张意向为止</span></footer>
+</main>
+<script>
+const D=/*DATA*/null;
+const by=id=>document.getElementById(id);
+const captions={art:'屏幕、窄框和麦位合成整块深色空窗。额饰可以从上缘自然搭入。',raw:'这是图像模型直接返回的三张原稿。可放大窗沿核对，未做合成。',check:'原稿上叠加青色前框外沿和绿色滑动区。叠图只用于核对。',base:'所有角色共用这一张定型内核投影。'};
+function project(x,y){
+ const q=D.H.map(row=>row[0]*x+row[1]*y+row[2]);return [q[0]/q[2],q[1]/q[2]];
+}
+const band=[[-20,6],[20,6],[20,-6],[-20,-6]].map(p=>project(...p));
+function poly(points,stroke,fill,dash=''){return '<polygon points="'+points.map(p=>p.join(',')).join(' ')+'" stroke="'+stroke+'" vector-effect="non-scaling-stroke" stroke-width="1.7" stroke-dasharray="'+dash+'" fill="'+fill+'"/>'}
+function show(mode){
+ const isBase=mode==='base',check=mode==='check';
+ by('cards').hidden=isBase; by('base').hidden=!isBase;
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+ by('caption').textContent=captions[mode];
+ by('cards').replaceChildren();
+ if(isBase)return;
+ for(const [i,r] of D.items.entries()){
+  const card=document.createElement('article');
+  const f=mode==='art'?r.output:r.raw;
+  const overlay=check?poly(D.rim,'#00a7ac','none','5 4')+poly(band,'#51e9aa','#51e9aa3a'):'';
+  card.innerHTML='<div class="art"><img alt=""><svg aria-hidden="true" viewBox="0 0 '+D.size+' '+D.size+'">'+overlay+'</svg></div><div class="content"><div class="row"><h2></h2><a download></a></div><p class="story"></p><div class="explain info"><span></span><a></a></div></div>';
+  const img=card.querySelector('img');img.src=f;img.alt=r.title;
+  const a=card.querySelector('.row a');a.href=f;a.textContent=(mode==='art'?'空窗稿':'原稿')+' ↓';
+  card.querySelector('h2').textContent='0'+(i+1)+'　'+r.title;
+  card.querySelector('.story').textContent='「'+r.wish+'」';
+  const detail=card.querySelector('.info a');detail.href=r.prompt;detail.textContent='输入记录';
+  card.querySelector('.info span').textContent=check?'近侧麦位完整留空　·　40 × 12 毫米':'右前 45°　/　'+r.actual.size+' px';
+  by('cards').append(card);
+ }
+}
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>show(b.dataset.mode));
+by('zoom').onchange=()=>by('display').classList.toggle('closeup',by('zoom').checked);
+show('art');
+</script></body></html>

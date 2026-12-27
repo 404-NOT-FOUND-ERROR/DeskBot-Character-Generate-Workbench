@@ -1,0 +1,50 @@
+{
+  "reference": "S17-perspective.png",
+  "sha256": "83221c83ed13770a72d0ef48508e0c31b93dd3650ee19b5ed6991b71f0c347b3",
+  "cad_sha256": "545f09fe77a3ca80e8949204de749a42b903e28f7f20e6abfd47ad49fd1def66",
+  "render_sha256": "14b058f32b5c7283a1e63da31afc527bee4760ffdf39ced80a61d8c347fcf751",
+  "projection_sha256": "5e14eb52c11e90d117f0c29fdce805fce49a43f2d6481f3b819c250767ccfa0f",
+  "pose": {
+    "model": "perspective",
+    "azimuth": 34,
+    "elevation": 11,
+    "focal_mm": 70,
+    "sensor_mm": 36,
+    "mm_from_target": 315,
+    "position": [
+      172.9094696044922,
+      256.3488464355469,
+      118.6048355102539
+    ],
+    "lookat": [
+      0,
+      0,
+      58.5
+    ],
+    "P": [
+      [
+        -1931.752468532986,
+        696.7464904785156,
+        -97.69434059990778,
+        166995.19129353802
+      ],
+      [
+        -68.5967263115777,
+        -101.69899071587457,
+        -2052.2231131659614,
+        281335.0208333333
+      ],
+      [
+        -0.5489189028739929,
+        -0.8138058185577393,
+        -0.19080905616283417,
+        326.162353515625
+      ]
+    ]
+  },
+  "source": "DeskBot-定型头部与弧面侧锁底座.blend",
+  "views": 1,
+  "native_mask": false,
+  "stage": "single_perspective_intent",
+  "dispatch": false
+}

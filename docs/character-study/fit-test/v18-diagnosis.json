@@ -1,0 +1,232 @@
+{
+  "version": 18,
+  "model": "9f67584baf4a5c7b7775ba47b9bcca94a86280a5b097e28876b75b3da27babd0",
+  "field_source_sha256": "56099cf0c909ae77351d4b72a2549040f472e381059cd7f19671c675c0cc1c81",
+  "field_sha256": "01d37bd7c1b2d632bd521b6f5664eebda02ecc2c0f6066f416d8c3f6370709f0",
+  "outer_sha256": "5ec2417f69a422fa148f8fc13d10f210f7dd7c9bd2be13e93ba44353726ecae4",
+  "offset": {
+    "center_y_offset_mm": 8.55848,
+    "samples": 13364,
+    "mad_mm": 0.164,
+    "tilt_fit_deg": 18.802,
+    "drive_mm": 6.60848,
+    "definition": "正面深度图中真实屏幕中央 61% 半径内，生成面到目标玻璃沿 Y 的距离中位数。"
+  },
+  "pre_split": {
+    "before_mm3": 319694.3782587735,
+    "retained_mm3": 319694.3782587735,
+    "discarded_mm3": 0,
+    "disconnected": [],
+    "shape": {
+      "faces": 229048,
+      "bounds": [
+        [
+          -54.3156,
+          -55.8427,
+          41.2298
+        ],
+        [
+          54.4192,
+          27.1215,
+          129.1008
+        ]
+      ],
+      "size_mm": [
+        108.735,
+        82.964,
+        87.871
+      ],
+      "volume_mm3": 319694.378,
+      "watertight": true
+    }
+  },
+  "split_at_y_mm": 0.12,
+  "outside_whole": {
+    "components": 1,
+    "large_mm3": 319694.37826,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "outside_front": {
+    "components": 3,
+    "large_mm3": 50452.61623,
+    "rest_mm3": 1647.8974641,
+    "others": [
+      {
+        "volume_mm3": 906.1326395,
+        "bounds_mm": [
+          [
+            -29.598365,
+            0.12,
+            107.140143
+          ],
+          [
+            -10.379621,
+            5.447048,
+            122.589849
+          ]
+        ],
+        "center_mm": [
+          -20.900973,
+          2.261183,
+          115.003388
+        ],
+        "triangles": 5040
+      },
+      {
+        "volume_mm3": 741.7648246,
+        "bounds_mm": [
+          [
+            12.750573,
+            0.12,
+            107.266007
+          ],
+          [
+            30.236753,
+            5.127453,
+            121.843822
+          ]
+        ],
+        "center_mm": [
+          22.288925,
+          2.162494,
+          114.621668
+        ],
+        "triangles": 4418
+      }
+    ]
+  },
+  "outside_back": {
+    "components": 1,
+    "large_mm3": 266229.82892,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "inside_whole": {
+    "components": 1,
+    "large_mm3": 242713.20598,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "inside_front": {
+    "components": 3,
+    "large_mm3": 31727.73302,
+    "rest_mm3": 1647.8974641,
+    "others": [
+      {
+        "volume_mm3": 906.1326395,
+        "bounds_mm": [
+          [
+            -29.598365,
+            0.12,
+            107.140143
+          ],
+          [
+            -10.379621,
+            5.447048,
+            122.589849
+          ]
+        ],
+        "center_mm": [
+          -20.900973,
+          2.261183,
+          115.003388
+        ],
+        "triangles": 5040
+      },
+      {
+        "volume_mm3": 741.7648246,
+        "bounds_mm": [
+          [
+            12.750573,
+            0.12,
+            107.266007
+          ],
+          [
+            30.236753,
+            5.127453,
+            121.843822
+          ]
+        ],
+        "center_mm": [
+          22.288925,
+          2.162494,
+          114.621668
+        ],
+        "triangles": 4418
+      }
+    ]
+  },
+  "inside_back": {
+    "components": 1,
+    "large_mm3": 208604.54158,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "bored_front": {
+    "components": 3,
+    "large_mm3": 31478.20454,
+    "rest_mm3": 1647.8974641,
+    "others": [
+      {
+        "volume_mm3": 906.1326395,
+        "bounds_mm": [
+          [
+            -29.598365,
+            0.12,
+            107.140143
+          ],
+          [
+            -10.379621,
+            5.447048,
+            122.589849
+          ]
+        ],
+        "center_mm": [
+          -20.900973,
+          2.261183,
+          115.003388
+        ],
+        "triangles": 5040,
+        "separation_from_main": {
+          "collision_mm3": 0.0,
+          "gap_mm": 1.63477,
+          "limit_mm": 6
+        }
+      },
+      {
+        "volume_mm3": 741.7648246,
+        "bounds_mm": [
+          [
+            12.750573,
+            0.12,
+            107.266007
+          ],
+          [
+            30.236753,
+            5.127453,
+            121.843822
+          ]
+        ],
+        "center_mm": [
+          22.288925,
+          2.162494,
+          114.621668
+        ],
+        "triangles": 4418,
+        "separation_from_main": {
+          "collision_mm3": 0.0,
+          "gap_mm": 2.34272,
+          "limit_mm": 6
+        }
+      }
+    ]
+  },
+  "front_pass": false,
+  "bored_back": {
+    "components": 1,
+    "large_mm3": 208277.10956,
+    "rest_mm3": 0,
+    "others": []
+  }
+}

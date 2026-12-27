@@ -1,0 +1,93 @@
+{
+  "version": 17,
+  "model": "fc580696582d28b173ba76406f7a473a127b4dd5e6e3a07bce7c8d3bc0c46ca6",
+  "field_source_sha256": "9ef3c6a94dbc3f748b36848f2b4053ae767d3227ffad6abf5324e7e093ee4021",
+  "field_sha256": "adc1f98a5c44ac1cc00e6b577e578bf12830f81ad4c24d64bc25f4a44c17e6df",
+  "outer_sha256": "e556d864c19100fc35fafcafdf75cd3da068452d447cfba1342c0aea3b7f18c9",
+  "offset": {
+    "center_y_offset_mm": 8.25055,
+    "samples": 13364,
+    "mad_mm": 0.02982,
+    "tilt_fit_deg": 20.15,
+    "drive_mm": 6.30055,
+    "definition": "正面深度图中真实屏幕中央 61% 半径内，生成面到目标玻璃沿 Y 的距离中位数。"
+  },
+  "pre_split": {
+    "before_mm3": 308636.57588123466,
+    "retained_mm3": 308636.57588123466,
+    "discarded_mm3": 0,
+    "disconnected": [],
+    "shape": {
+      "faces": 214008,
+      "bounds": [
+        [
+          -54.0071,
+          -55.9675,
+          41.2297
+        ],
+        [
+          54.205,
+          24.3026,
+          128.361
+        ]
+      ],
+      "size_mm": [
+        108.212,
+        80.27,
+        87.131
+      ],
+      "volume_mm3": 308636.576,
+      "watertight": true
+    }
+  },
+  "split_at_y_mm": 0.12,
+  "outside_whole": {
+    "components": 1,
+    "large_mm3": 308636.57588,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "outside_front": {
+    "components": 1,
+    "large_mm3": 48012.38033,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "outside_back": {
+    "components": 1,
+    "large_mm3": 259199.29107,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "inside_whole": {
+    "components": 1,
+    "large_mm3": 231654.52905,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "inside_front": {
+    "components": 1,
+    "large_mm3": 29288.68804,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "inside_back": {
+    "components": 1,
+    "large_mm3": 201572.753,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "bored_front": {
+    "components": 1,
+    "large_mm3": 29039.12472,
+    "rest_mm3": 0,
+    "others": []
+  },
+  "front_pass": true,
+  "bored_back": {
+    "components": 1,
+    "large_mm3": 201244.72369,
+    "rest_mm3": 0,
+    "others": []
+  }
+}

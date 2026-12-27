@@ -1,0 +1,23 @@
+{
+  "mask_only_if_supported": true,
+  "alpha_255": "retain",
+  "alpha_0": "redraw",
+  "measured_seam_rows_end_exclusive": [
+    589,
+    594
+  ],
+  "protected_pixels": [
+    92757,
+    4560
+  ],
+  "released_pixels": 0,
+  "face_region": "glass + entire physical rim + both microphones",
+  "face_pixels": 88197,
+  "rgb": [
+    29,
+    35,
+    42
+  ],
+  "sha256": "8b449ef557e3c733a7c67ed924a9be8d0cc709cbc10f6a7f9e0dbfb88c3c5718",
+  "source_layer_sha256": "cffde179f6cb07f23fac7c9ee8507298b26205d78e58409062cedf3803e51160"
+}

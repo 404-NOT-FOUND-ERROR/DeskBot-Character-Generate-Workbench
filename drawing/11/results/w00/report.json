@@ -1,0 +1,174 @@
+{
+  "schema": "S17-intent-11.1",
+  "revision": "b9e8cc6e7128992d33f6f04d3decac4b88d62e6a59c5c3f257d10f23f4be0dae",
+  "label": "W00   潮汐小夜灯 · 错向尾鳍",
+  "sha256": "972476e12d2943e9a21783b9c83d196818df28da3ce11244c9d49aec7a4faefc",
+  "physical_verified": false,
+  "warnings": [],
+  "before": {
+    "sha": "972476e12d2943e9a21783b9c83d196818df28da3ce11244c9d49aec7a4faefc",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 1.9,
+    "x_shift_px": -8.11,
+    "glass_center_x": 434.0,
+    "tilt": {
+      "deg": 20.05,
+      "p90_px": 0.75,
+      "threshold_range": [
+        19.98,
+        20.05
+      ],
+      "at_glass_center_x": 1414.8
+    },
+    "gaps": [
+      {
+        "mid": 575.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            115,
+            142
+          ],
+          [
+            725,
+            752
+          ]
+        ],
+        "best_y": 576
+      },
+      {
+        "mid": 575.0,
+        "rows": 0,
+        "at_target": false,
+        "overlap_runs": [
+          [
+            326,
+            353
+          ]
+        ],
+        "best_y": 576
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      false,
+      false,
+      false
+    ],
+    "ground": [
+      [
+        834,
+        834,
+        834
+      ],
+      [
+        834,
+        834,
+        834
+      ]
+    ],
+    "floor_error_px": [
+      22.86,
+      22.86
+    ],
+    "body_error_pct": [
+      9.77,
+      9.77
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        0.785
+      ],
+      "bore": [
+        1.0,
+        0.99526
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.82
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    },
+    "nominal_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        100.0,
+        100.0
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -8.11,
+        -0.18
+      ],
+      [
+        8.63,
+        -0.18
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.76,
+        99.79
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    },
+    "side_obstacle_mm": 21.19,
+    "projection_ratio": 0.925
+  },
+  "errors": [
+    "正面有装饰或大块阴影跨缝，请把它收回头部或底座一侧。",
+    "侧面有装饰或大块阴影跨缝，请把它收回头部或底座一侧。",
+    "侧面玻璃前方出现大块造型，请移到头后方。",
+    "额前伸出过长，请在侧面收短，保留正面的造型。"
+  ],
+  "trials": [],
+  "ready_for_views": false,
+  "route": "redraw",
+  "original": "records/972476e12d2943e9-b9e8cc6e71/original.png",
+  "advice": "只改第一张意向图出现问题的区域。第二张为原机正侧投影。保持角色、配色和其余造型。\n· 正面有装饰或大块阴影跨缝，请把它收回头部或底座一侧。\n· 侧面有装饰或大块阴影跨缝，请把它收回头部或底座一侧。\n· 侧面玻璃前方出现大块造型，请移到头后方。\n· 额前伸出过长，请在侧面收短，保留正面的造型。\n白底 2:1，左格正面，右格朝右正侧面。窗口留空，额发只可从中央轻搭，头身之间留贯通的白缝，两格平齐落地。无文字。",
+  "request": "records/972476e12d2943e9-b9e8cc6e71/request.json"
+}

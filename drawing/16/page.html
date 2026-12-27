@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>额发与叶脉 · S17 愿望工坊</title>
+<style>
+*{box-sizing:border-box}:root{--fg:#203831;--dim:#52665f;--leaf:#155847;--line:#dedfd8;--paper:#f5f4ef}
+body{margin:0;background:var(--paper);color:var(--fg);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(1440px,94%);margin:auto;padding:20px 0 30px}h1,h2,p{margin:0}h1{font-size:clamp(25px,2.5vw,38px);line-height:1.3;letter-spacing:.03em}h2{font-size:23px;font-weight:660}a{color:var(--leaf);text-underline-offset:4px}small,.sm,summary{font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+header,section,.row,footer,.controls,.modes{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{margin:0 0 14px;padding-bottom:15px;border-bottom:1px solid var(--line)}header b{letter-spacing:.06em}header i{display:inline-block;background:var(--leaf);width:25px;height:25px;border-radius:10px;vertical-align:middle;margin-right:10px;border:6px solid var(--leaf);box-shadow:inset 0 0 0 7px #d8e8bf}
+section{margin:18px 0}.modes{background:#e6e9e2;border-radius:13px;padding:4px;gap:4px}.modes button,article button{font:inherit;font-size:14px;color:inherit;border:0;border-radius:10px;padding:9px 15px;cursor:pointer;background:transparent;font-weight:610}.modes button[aria-pressed=true]{background:var(--leaf);color:white}button:focus-visible,a:focus-visible{outline:3px solid #aa672c;outline-offset:3px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}article{border-radius:19px;background:white;border:1px solid var(--line);padding:8px 14px 16px;overflow:hidden;min-width:0}
+.art{position:relative;width:100%;aspect-ratio:1;display:block;overflow:hidden}.art img,.art svg{width:100%;height:100%;display:block;position:absolute;inset:0}.art path{vector-effect:non-scaling-stroke;stroke-linejoin:round}.content{padding:0 8px}.speaker{font-family:Georgia,serif;color:#7b8c7f;margin-right:10px;font-weight:400;font-size:16px}article a{font-size:13px}article p{font-size:14px;margin-top:5px}#caption{min-height:24px;font-size:14px;color:var(--dim);margin-bottom:12px}
+.explain{padding-top:10px;border-top:1px solid #e1e5df;margin-top:11px;font-size:13px;color:var(--dim)}
+.foot{border-top:1px solid var(--line);margin-top:19px;padding:11px 0}details{border-bottom:1px solid var(--line);padding:11px 0}summary{cursor:pointer;font-weight:600}
+details p{font-size:14px;margin-top:10px;max-width:1020px}footer{margin-top:15px;font-size:13px}.opt{display:inline-flex;gap:18px;flex-wrap:wrap}
+@media(max-width:880px){.gallery{grid-template-columns:1fr}.art{margin:auto;max-width:475px}.controls{width:100%}.modes{justify-content:start}.modes button{font-size:13px;padding:9px 11px}}
+
+
+[hidden]{display:none!important}
+header{margin-bottom:21px}nav{display:flex;flex-wrap:wrap;gap:18px;align-items:center;font-size:14px}header i{border-radius:98% 28%;transform:rotate(-15deg)}p.lead{color:#546963;margin:6px 0 0}
+#top{margin-bottom:12px;align-items:flex-end}#tools{margin:12px 0}#tools .modes{border-radius:0;background:none;padding:0 0 1px;gap:5px}
+#tools button{border:1px solid #d7ded7;padding:5px 13px;border-radius:24px;font-size:13px;font-weight:500}
+#tools button[aria-pressed=true]{background:#e2ecd8;color:#214937;border-color:#81977a}
+#caption{margin:0;min-height:0}.art{border-radius:13px}.art img{object-fit:contain}
+.art img,.art svg{transform-origin:0 0}.gallery[data-zoom=brow] .art>*{transform:translate(-41%,-1%) scale(1.84)}
+.gallery[data-zoom=neck] .art>*{transform:translate(-78%,-109%) scale(2.56)}
+.gallery[data-zoom=side] .art>*{transform:translate(-15%,-32%) scale(2.05)}
+.art polygon,.art rect{vector-effect:non-scaling-stroke;stroke-width:1.6}
+.row h2{font-size:clamp(20px,1.55vw,23px)}.row a{text-decoration:none}#cards article{padding:8px 12px 15px}
+.kicker{font-size:12px;color:#547062;font-weight:550;letter-spacing:.11em}.content{padding:0 7px}.note{color:#446154;min-height:42px}
+#cards article:nth-child(2) .kicker{color:#80562d}a:hover{text-decoration:underline;color:#9c6025}
+#stock{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}#stock p{margin:5px 0 10px;max-width:980px;font-size:14px}
+#stock h2{font-size:21px;margin-top:5px}#stock .two{display:grid;grid-template-columns:1fr 1.04fr;gap:32px;align-items:center}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:9px 10px;border-bottom:1px solid var(--line)}th{font-weight:550;font-size:13px;color:var(--dim)}tr.rec{background:#e7efdc}
+summary{font-size:14px;cursor:pointer}.input{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;align-items:center;margin-top:12px;font-size:13px}.input a{font-size:12px}
+@media(max-width:940px){#stock .two{grid-template-columns:1fr;gap:4px}th,td{padding:8px 5px;font-size:12px}.note{min-height:0}#tools{gap:9px}#top .modes{margin-top:8px}#tools button{padding:7px 10px}.modes button{min-height:41px}.content{padding-top:4px}nav{gap:12px}}
+</style></head>
+<body><main>
+<header><b><i></i>愿望工坊 <span class="sm">　/　S17　·　16</span></b>
+<nav><a href="#stock">PLA 打印细节</a><a href="../15/S17-window-45.png">45° 一体空窗底图</a><a href="audit.json">检查记录</a></nav></header>
+<section id="top"><div><h1>一撮卷发，两个小秘密</h1>
+<p class="lead">一颗打瞌睡的星星，一只搭便车的蜗牛。还有一份给你留的早餐。</p></div>
+<div class="modes" role="group" aria-label="选择比较方式"><button data-mode="art">三款新稿</button><button data-mode="sprig">初醒对比</button><button data-mode="dew">蜗牛对比</button><button data-mode="ember">小牛对比</button><button data-mode="audit">核对投影</button></div></section>
+<section id="tools"><p id="caption" aria-live="polite"></p>
+<div class="modes" role="group" aria-label="放大细节"><button data-zoom="all">全身</button><button data-zoom="brow">额发</button><button data-zoom="side">头侧</button><button data-zoom="neck">转缝</button></div></section>
+<div class="gallery" id="cards"></div>
+<div id="stock">
+<div class="two"><div><p class="kicker">A1 MINI　/　PLA MATTE</p><h2>先试 0.4 毫米喷嘴，0.12 毫米层高</h2>
+<p>额发弧面、月牙和叶脉都可以做出高低差。首版建议把凸纹做成约 1.0 至 1.4 毫米宽，起伏约 0.48 至 0.72 毫米。把浮雕朝上平放时，按 0.12 毫米层高约有 4 至 6 层。这是试样起点，曲面和侧立面需按摆放方向重新判断。</p>
+<p>大弧面若仍显台阶，先试 0.08 毫米层高。小蜗牛的闭眼线和螺旋若在切片中断开，优先加宽、加深或简化，再考虑换细喷嘴。把触角收短、贴住发束，叶毯的暗面留给支撑接触。</p></div>
+<div><table><thead><tr><th>喷嘴</th><th>层高</th><th>外墙线宽</th><th>建议试印部位</th></tr></thead><tbody id="profiles"></tbody></table>
+<p class="sm">表中尺寸均为毫米。前三列来自<a href="profiles.json">本机 Bambu Studio 高质量预设</a>。外墙线宽不能直接当成最小成型尺寸。</p></div></div></div>
+<details><summary>实打效果与材质参考</summary>
+<p>拓竹的<a href="https://blog.bambulab.com/best-3d-printer-for-miniatures/">微缩模型指南</a>介绍了 A1 mini 和细喷嘴的选择。<a href="https://store.bblcdn.eu/s8/default/82bab351a9494e318ab485f7c31a01b3/Bambu_PLA_Matte_Technical_Data_Sheet.pdf#page=1">PLA Matte 技术表</a>列出 0.4 和 0.2 毫米两种适用喷嘴。</p>
+<p>放大<a href="https://forum.bambulab.com/t/resin2fdm-a1-mini-0-2-nozzle-looking-for-feedback-quality-settings/257353/23">创作者分享的哑光 PLA 原色与涂装实物</a>，能看到层叠轮廓和凹纹。另有<a href="https://forum.bambulab.com/t/a1m-best-printer-for-2mm-nozzle/261993">A1 mini 未完成后处理的实拍</a>，可以对照细小凸起和表面层纹。这些作品是个别案例。</p>
+<p>小蜗牛款可以尝试把蜗牛身体与螺壳统一为杏黄，靠螺旋起伏区别。其余采用奶白、薄荷、豆绿。配色可通过分件安排，未假定装有多色系统。</p></details>
+<details><summary>如何判断空窗和转缝</summary>
+<p>六张原稿使用相同的单张 S17 底图和文字，没有额外套壳。先测原稿，沿前框外缘保留玻璃、边框和麦位组成的深色空窗。额饰可以从中上部伸入。中央 40 × 12 毫米按 48,000 个采样点检查。近侧麦位须落在空窗内，远侧只核对与窗沿的距离。通过后才统一空窗底色。</p>
+<p>转缝按底图的接缝蒙版确定取样带。检查带内相连暗线的最长水平跨度占比，按三个亮度阈值复核，页面展示中间一档。这个指标只用于提示二维稿中的遮挡，深色衣领、浅色接缝都可能影响读数。尚未核对真实活动范围。</p></details>
+<footer><span>右前 45°　·　单张意向图　·　尚未生成三维、切片或试印</span><a href="README.md">设计说明与资料</a></footer>
+</main><script>
+const D=/*DATA*/null;
+const by=id=>document.getElementById(id),all=q=>Array.from(document.querySelectorAll(q));
+const notes={
+ sprig:['额毛从头顶长出，奶白小卷和两枚短羽角分开。小手把打盹的星星收进睡袋。','原来的叶片遮出一条连续帽檐。','额发立起，星星最上面的尖角碰到转缝。','翅脉做浅浮雕，星星的闭眼用短弧凹线。'],
+ dew:['薄荷色额发往前卷，奶白鬓发在侧面托着睡着的蜗牛。叶脉只留在毯子上。','头顶的叶片像一顶小帽子。','蜗牛已经藏进鬓发，小手和毯角还太高。','发梢收厚，蜗牛触角尽量贴头，翅片根部连成一体。'],
+ ember:['保留一撮橙色上翘毛。牛角添两道生长纹，近侧耳朵下露出奶油色的绒毛。','单卷额毛是这一版最有辨识度的地方。','最右侧的发尖伸到保护区，可颂贴到下巴。','可颂压两圈浅槽，围兜和袖口靠高低差分层。']};
+function pt(x,y){const q=D.H.map(a=>a[0]*x+a[1]*y+a[2]);return [q[0]/q[2],q[1]/q[2]]}
+function poly(pts,color,fill='none'){return '<polygon points="'+pts.map(p=>p.join(',')).join(' ')+'" fill="'+fill+'" stroke="'+color+'" stroke-dasharray="5 3"/>'}
+function overlay(r){
+ const [x,y,w,h]=r.second.checks.joint.strip;
+ return poly(D.rim,'#2bafaa')+poly([pt(-20,-6),pt(-20,6),pt(20,6),pt(20,-6)],'#68d7a2','#68d7a235')+'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" stroke="#b75d28" fill="#ffbc6833"/>';
+}
+function span(t){return t.checks.joint.span_pct[1]+'%'}
+function card(r,type){
+ const a=document.createElement('article'),n=notes[r.key];
+ const old=type==='base',first=type==='first',audit=type==='audit';
+ const src=old?r.baseline:first?r.first.image:audit?r.second.image:r.art;
+ const step=old?'上一版':first?'细节首稿':audit?'新稿原图　/　投影核对':'细节修订稿';
+ const title=old?(r.key==='ember'?'烤霞':'眠梭'):r.title;
+ const desc=old?n[1]:first?n[2]:audit?'原稿通过空窗和中央滑动区检查。相连暗线的水平跨度由 '+span(r.first)+' 增至 '+span(r.second)+'。':n[0];
+ const foot=old?'旧稿只作造型对照。':first?(r.first.checks.passed?'空窗通过，头身分界需要调整。':'空窗退回，右侧额发需要收拢。'):audit?'青色为窗沿，绿色为滑动区，橙色框为转缝取样带。':n[3];
+ a.innerHTML='<div class="art"><img alt=""><svg aria-hidden="true" viewBox="0 0 '+D.size+' '+D.size+'">'+(audit?overlay(r):'')+'</svg></div><div class="content"><div class="kicker"></div><div class="row"><h2></h2><a download>原尺寸 ↓</a></div><p class="note"></p><p class="explain"></p><div class="input"></div></div>';
+ const img=a.querySelector('img');img.alt=step+' · '+title;img.src=src;
+ a.querySelector('.kicker').textContent=step;a.querySelector('h2').textContent=title;
+ a.querySelector('.note').textContent=desc;a.querySelector('.explain').textContent=foot;
+ a.querySelector('.row a').href=src;
+ if(!old){
+  const take=first?r.first:r.second;
+  const controls=a.querySelector('.input');
+  for (const [label,url] of [['文字与底图记录',take.request],['未合成原稿',take.image]]){
+   const link=document.createElement('a');link.href=url;link.textContent=label;controls.append(link);
+  }
+ }
+ by('cards').append(a);
+}
+function show(mode){
+ all('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+ const r=D.rows.find(t=>t.key===mode);by('cards').replaceChildren();
+ by('caption').textContent=r?'「'+r.wish+'」':mode==='audit'?'叠图仅供检查。下载的原稿不含彩色标记。':'两种绿色额发和一款橙色单卷。切换上方对比可看上一版、首稿与修订稿。';
+ if(r){for(const k of ['base','first','art'])card(r,k)}
+ else for(const t of D.rows)card(t,mode);
+}
+function zoom(k){by('cards').dataset.zoom=k;all('button[data-zoom]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.zoom===k)))}
+all('button[data-mode]').forEach(b=>b.onclick=()=>show(b.dataset.mode));
+all('button[data-zoom]').forEach(b=>b.onclick=()=>zoom(b.dataset.zoom));
+D.profiles.profiles.forEach((p,i)=>{
+ const row=document.createElement('tr');if(i===0)row.className='rec';
+ for(const v of [p.diameter[0],p.layer_height,p.outer_wall_line_width,['整体与弧形发束','头顶弧面和叶脉','蜗牛壳、闭眼线','小配件精细对照'][i]]){const cell=document.createElement('td');cell.textContent=v;row.append(cell)}
+ by('profiles').append(row);
+});
+show('art');zoom('all');
+</script></body></html>

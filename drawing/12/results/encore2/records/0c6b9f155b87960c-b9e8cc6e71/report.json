@@ -1,0 +1,360 @@
+{
+  "schema": "S17-intent-11.1",
+  "revision": "b9e8cc6e7128992d33f6f04d3decac4b88d62e6a59c5c3f257d10f23f4be0dae",
+  "label": "返场一秒",
+  "sha256": "0c6b9f155b87960c0874acf4c3257b29b04cebd559bc4efb8a255862453a1585",
+  "physical_verified": false,
+  "warnings": [
+    "保留了额前装饰，后续检查斜视时的可见范围。"
+  ],
+  "before": {
+    "sha": "0c6b9f155b87960c0874acf4c3257b29b04cebd559bc4efb8a255862453a1585",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 1.45,
+    "x_shift_px": -34.61,
+    "glass_center_x": 407.5,
+    "tilt": {
+      "deg": 20.34,
+      "p90_px": 0.49,
+      "threshold_range": [
+        20.34,
+        20.38
+      ],
+      "at_glass_center_x": 1411.81
+    },
+    "gaps": [
+      {
+        "mid": 574.5,
+        "rows": 7,
+        "at_target": true,
+        "overlap_runs": [],
+        "best_y": 571
+      },
+      {
+        "mid": 575.0,
+        "rows": 8,
+        "at_target": true,
+        "overlap_runs": [],
+        "best_y": 571
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      true,
+      true,
+      true
+    ],
+    "ground": [
+      [
+        815,
+        815,
+        815
+      ],
+      [
+        815,
+        815,
+        815
+      ]
+    ],
+    "floor_error_px": [
+      3.86,
+      3.86
+    ],
+    "body_error_pct": [
+      1.93,
+      1.71
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        false
+      ],
+      "mic_disc": [
+        1.0,
+        0.0
+      ],
+      "bore": [
+        1.0,
+        0.0
+      ],
+      "upper_pct": 4.06,
+      "glass_out_pct": 8.24
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.8,
+        0.819
+      ],
+      "bore": [
+        0.98448,
+        0.99957
+      ],
+      "upper_pct": 0.62,
+      "glass_out_pct": 0.62
+    },
+    "nominal_core_pct": [
+      [
+        98.85,
+        94.71
+      ],
+      [
+        99.4,
+        99.04
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -34.61,
+        -0.43
+      ],
+      [
+        5.55,
+        -0.43
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        99.83,
+        99.67
+      ],
+      [
+        99.44,
+        97.67
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.8077,
+        0.8269
+      ],
+      "bore": [
+        0.99008,
+        1.0
+      ],
+      "upper_pct": 0.6,
+      "glass_out_pct": 0.6
+    },
+    "side_obstacle_mm": 0.18,
+    "projection_ratio": 0.297
+  },
+  "errors": [],
+  "trials": [
+    {
+      "width_delta_px": 8,
+      "rise_px": 1,
+      "errors": [
+        "原机孔口边缘仍被遮挡，请上提两侧装饰。"
+      ]
+    },
+    {
+      "width_delta_px": 8,
+      "rise_px": 2,
+      "errors": []
+    }
+  ],
+  "after": {
+    "sha": "ac517ae1596ecfe19998b4edbff9bcf0d9f21d8164a98f64dd9edb578e7428b4",
+    "size": [
+      1824,
+      912
+    ],
+    "window_width_error_pct": 2.31,
+    "x_shift_px": -0.07,
+    "glass_center_x": 454.5,
+    "tilt": {
+      "deg": 20.39,
+      "p90_px": 0.46,
+      "threshold_range": [
+        20.38,
+        20.4
+      ],
+      "at_glass_center_x": 1445.63
+    },
+    "gaps": [
+      {
+        "mid": 590.5,
+        "rows": 7,
+        "at_target": true,
+        "overlap_runs": [],
+        "best_y": 587
+      },
+      {
+        "mid": 590.5,
+        "rows": 7,
+        "at_target": true,
+        "overlap_runs": [],
+        "best_y": 587
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      true,
+      true,
+      true
+    ],
+    "ground": [
+      [
+        834,
+        834,
+        834
+      ],
+      [
+        833,
+        833,
+        833
+      ]
+    ],
+    "floor_error_px": [
+      0.0,
+      -1.0
+    ],
+    "body_error_pct": [
+      0.37,
+      -0.04
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.9823,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.36,
+      "glass_out_pct": 0.36
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.9469,
+        0.9735
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.42,
+      "glass_out_pct": 0.42
+    },
+    "nominal_core_pct": [
+      [
+        99.64,
+        100.0
+      ],
+      [
+        99.11,
+        98.64
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -0.07,
+        -0.89
+      ],
+      [
+        -0.44,
+        -0.89
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        99.82,
+        99.68
+      ],
+      [
+        99.42,
+        98.32
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.9469,
+        0.9735
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.42,
+      "glass_out_pct": 0.42
+    },
+    "cap": {
+      "outside_px": 0,
+      "pct": 0.363
+    },
+    "side_obstacle_mm": 0.21,
+    "projection_ratio": 0.3
+  },
+  "transform": {
+    "cell": 912,
+    "sourceCell": 887,
+    "layout": [
+      {
+        "split": "blank",
+        "head": {
+          "start": 0,
+          "end": 571,
+          "scale": 1.0371133855243724,
+          "dx": 31.948355398818308,
+          "dy": -5.191743134416583
+        },
+        "body": {
+          "start": 578,
+          "end": 887,
+          "scale": 1.0126582278481013,
+          "dx": 41.94750301020571,
+          "dy": 8.683544303797476
+        }
+      },
+      {
+        "split": "blank",
+        "head": {
+          "start": 0,
+          "end": 571,
+          "scale": 1.0371133855243724,
+          "dx": -11.198145347445404,
+          "dy": -5.191743134416583
+        },
+        "body": {
+          "start": 579,
+          "end": 887,
+          "scale": 1.0126582278481013,
+          "dx": 6.818397751896043,
+          "dy": 7.670886075949284
+        }
+      }
+    ],
+    "gap": [
+      589,
+      594
+    ],
+    "sha": "0c6b9f155b87960c0874acf4c3257b29b04cebd559bc4efb8a255862453a1585"
+  },
+  "ready_for_views": true,
+  "route": "views",
+  "original": "original.png",
+  "calibrated": "calibrated.png",
+  "advice": "以校准后的正侧图作为角色参考。保留主轮廓、配色和额前造型，四面沿用原机尺寸和完整的水平白缝。",
+  "request": "request.json"
+}

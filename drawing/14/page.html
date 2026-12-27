@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>右前 45° · S17 愿望工坊</title>
+<style>
+*{box-sizing:border-box}:root{--fg:#203831;--dim:#52665f;--leaf:#155847;--line:#dedfd8;--paper:#f5f4ef}
+body{margin:0;background:var(--paper);color:var(--fg);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(1440px,94%);margin:auto;padding:20px 0 30px}h1,h2,p{margin:0}h1{font-size:clamp(25px,2.5vw,38px);line-height:1.3;letter-spacing:.03em}h2{font-size:23px;font-weight:660}a{color:var(--leaf);text-underline-offset:4px}small,.sm,summary{font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+header,section,.row,footer,.controls,.modes{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{margin:0 0 14px;padding-bottom:15px;border-bottom:1px solid var(--line)}header b{letter-spacing:.06em}header i{display:inline-block;background:var(--leaf);width:25px;height:25px;border-radius:10px;vertical-align:middle;margin-right:10px;border:6px solid var(--leaf);box-shadow:inset 0 0 0 7px #d8e8bf}
+section{margin:18px 0}.modes{background:#e6e9e2;border-radius:13px;padding:4px;gap:4px}.modes button,article button{font:inherit;font-size:14px;color:inherit;border:0;border-radius:10px;padding:9px 15px;cursor:pointer;background:transparent;font-weight:610}.modes button[aria-pressed=true]{background:var(--leaf);color:white}button:focus-visible,a:focus-visible{outline:3px solid #aa672c;outline-offset:3px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}article{border-radius:19px;background:white;border:1px solid var(--line);padding:8px 14px 16px;overflow:hidden;min-width:0}
+.art{position:relative;width:100%;aspect-ratio:1;display:block;overflow:hidden}.art img,.art svg{width:100%;height:100%;display:block;position:absolute;inset:0}.art path{vector-effect:non-scaling-stroke;stroke-linejoin:round}.content{padding:0 8px}.speaker{font-family:Georgia,serif;color:#7b8c7f;margin-right:10px;font-weight:400;font-size:16px}article a{font-size:13px}article p{font-size:14px;margin-top:5px}#caption{min-height:24px;font-size:14px;color:var(--dim);margin-bottom:12px}
+.explain{padding-top:10px;border-top:1px solid #e1e5df;margin-top:11px;font-size:13px;color:var(--dim)}
+.foot{border-top:1px solid var(--line);margin-top:19px;padding:11px 0}details{border-bottom:1px solid var(--line);padding:11px 0}summary{cursor:pointer;font-weight:600}
+details p{font-size:14px;margin-top:10px;max-width:1020px}.pair{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}.pair img{width:100%;max-width:300px;display:block;margin:auto;border-radius:14px}figure{margin:0;text-align:center}figcaption{font-size:13px;margin-top:6px}footer{margin-top:15px;font-size:13px}.opt{display:inline-flex;gap:18px;flex-wrap:wrap}
+@media(max-width:880px){.gallery{grid-template-columns:1fr}.art{margin:auto;max-width:475px}.pair{grid-template-columns:1fr}.controls{width:100%}.modes{justify-content:start}.modes button{font-size:13px;padding:9px 11px}}
+</style>
+</head>
+<body><main>
+<p class="foot"><b>历史试验，已停用。</b> 本页把原机测量图误用作底图。<a href="../15/index.html">打开当前的一体空窗版本 →</a></p>
+<header><b><i></i>愿望工坊 <span class="sm">　/　S17</span></b><small>单张意向　·　右前 45°　·　平视　·　84 mm 透视镜头</small></header>
+<section><h1>三个小小的愿望</h1><div class="modes"><button data-mode="art">原稿</button><button data-mode="face">点亮表情</button><button data-mode="check">核对投影</button><button data-mode="base">内核底图</button></div></section>
+<p id="caption" aria-live="polite"></p>
+<div id="cards" class="gallery"></div>
+<div class="foot sm">感知与触控　／　玻璃中央暂留 40 × 12 毫米。当前仅检查这一视角的二维投影，真实声路、手指空间、转动、壁厚与打印支撑尚未验证。</div>
+<details><summary>黑色区域为什么会变化</summary>
+<p>点「内核底图」可以对照。前两张来自同一个相机。旧底图沿前框外沿填深色，包含双麦，区域比玻璃投影大约 9.3%。第三张直接渲染 S17 定型机，玻璃与灰色边框独立，没有加中间壳。玻璃正面的网格投影面积约为 64,698 像素²，深色区域为 64,766 像素，面积相差约 0.11%。</p>
+<p id="alignment"></p>
+<p>青色虚线表示玻璃平面，橙色表示近侧麦孔的原机位置。远侧孔轴背向本次镜头，无法从单张图确认。滑动区按屏幕坐标每 0.1 毫米采样，并在三档深色识别阈值下复核。图上出现的点不等于开孔。玻璃与暗区的差异也包括生成偏移和阴影。</p>
+</details>
+<details><summary>45° 的方向和图位</summary>
+<p>腾讯按角色自身的左右定义视角。本次相机在角色自身的右前方，看到角色右侧，脸朝画面右边。角色自身左前方则相反。45° 指从正前方向侧面水平绕转，平视是本次选择。三张图只用原机作为参考，不能据此确认生成模型精确复现了相机参数。</p>
+<p>旧工作台按观察者一侧给正侧视图命名，未来对应腾讯视角时应根据角色自身方向复核。腾讯的多图模式需要正面主图。这里没有制作或发送多视图。<a href="https://www-sg.tencentcloud.com/zh/document/product/1300/86390">查看腾讯混元 3.6 多视角说明</a></p>
+</details>
+<footer><div class="opt"><a href="S17-right-front-45.png">原机 45° 底图</a><a href="audit.json">测量记录</a><a href="../13/index.html">上一轮 34° 斜侧稿</a><a href="../12/results/index.html">最初的正侧图</a></div><span class="sm">全部原稿可独立保存</span></footer>
+</main>
+<script>
+const D=/*PROJECT*/null;
+document.getElementById('alignment').textContent='在 '+D.n+' 像素宽的原机底图上，玻璃投影与实际黑色区域的交集占并集的 '+D.render_location.iou_pct.toFixed(2)+'%，中心偏差约 '+D.render_location.centroid_shift_px.toFixed(2)+' 像素。这一结果只针对原机底图。点「核对投影」可以看每张角色稿的偏差。';
+const cards=document.getElementById('cards'),cap=document.getElementById('caption');
+const roles=[
+ ['揣在怀里的可颂是主角。胳膊和尾巴都收紧，留一点舍不得分出去的神情。','短角与前额卷的根部需要有足够连接面积。尾巴贴身，留意下侧的悬空。'],
+ ['把一整片叶毯搂在胸前。用一枚月牙和一片刘海来讲睡意。','触角贴头，月牙适合做浅浮雕。近侧翅膀下缘和胸前叶毯需要留出转动间距。'],
+ ['小羊站长把最后一趟车抱在胸前。用一顶歪帽交代身份。','帽檐收短，车轮贴面。火车和双蹄的接触处要能支撑玩具，麦孔要按原机补回。']
+];
+const modes={art:'三张角色稿直接参考同一张定型内核底图，保留空白黑屏。',face:'表情只在这里点亮。它是屏幕预览，不会进入角色原图。',check:'青色虚线是玻璃，绿色是滑动区，橙圈是近侧麦孔，紫色虚线是原机轮廓。',base:'前两张对比上次填色前后。最后一张是这次三款角色共用的唯一底图。'};
+const bases=[
+ ['../13/core.png','34° 原机','上次的原机投影，俯视 11°。','玻璃与窄框分开，可与第二张直接对照。'],
+ ['../13/S17-perspective.png','34° 旧底图','上次把玻璃和窄框一起涂成了深色。','深色面积比同角度的玻璃多约 9.3%，麦孔也落在色块内。'],
+ [D.source_file,'45° 本次底图','平视，镜头在角色右前方。','直接渲染定型内核。窄框仍是灰色，远侧麦孔背向镜头。']
+];
+function pt(x,y){const q=D.P_screen.map(row=>row[0]*x+row[1]*y+row[2]);return [q[0]/q[2],q[1]/q[2]]}
+function path(seq){return 'M'+seq.map(p=>p.join(',')).join('L')+'Z'}
+function shape(d,fill,stroke='none',dash=''){return '<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.6" stroke-dasharray="'+dash+'"/>'}
+function face(j){
+ const cream='#ffefd4';
+ const dot=(x,y,w,h)=>shape(path(Array.from({length:40},(_,k)=>pt(x+w*Math.cos(k*Math.PI/20),y+h*Math.sin(k*Math.PI/20)))),cream);
+ const curve=(x,y,width,h)=>{const a=pt(x-width/2,y),b=pt(x,y+h),c=pt(x+width/2,y);return '<path d="M'+a.join(' ')+' Q'+b.join(' ')+' '+c.join(' ')+'" stroke-linecap="round" fill="none" stroke="'+cream+'" stroke-width="2.7"/>'};
+ if(j===0)return dot(-7.6,1,1.4,2.3)+dot(7.6,1,1.4,2.3)+curve(.4,-1,5,-3.8);
+ if(j===1)return curve(-7.4,1,5,-3.5)+curve(7.4,1,5,-3.5)+dot(0,-3,1,1.2);
+ return dot(-7.7,1,1.45,2.1)+curve(7.6,.2,5,3.4)+curve(0,-1.8,5.5,-3);
+}
+const overlay=shape(path(D.core),'none','#946fa8','3 4')+shape(path(D.glass),'none','#00aeb8','5 4')+shape(path(D.near),'#ffd57377','#fd9816')+shape(path([pt(-20,-6),pt(20,-6),pt(20,6),pt(-20,6)]),'#57e8b041','#4ee6af');
+function show(key){
+ cap.textContent=modes[key];
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===key)));
+ cards.replaceChildren();
+ D.items.forEach((r,i)=>{
+  const article=document.createElement('article');
+  article.innerHTML='<div class="art"><img alt=""><svg aria-hidden="true" viewBox="0 0 '+D.n+' '+D.n+'">'+(key==='face'?face(i):key==='check'?overlay:'')+'</svg></div><div class="content"><div class="row"><h2></h2><a download></a></div><p></p><p class="explain"></p></div>';
+  const [src,title,story,what]=key==='base'?bases[i]:[r.output,r.title,'「'+r.wish+'」',roles[i][0]];
+  const image=article.querySelector('img');image.src=src;image.alt=title;
+  const a=article.querySelector('a');a.href=src;a.textContent='原图 ↓';
+  article.querySelector('h2').textContent='0'+(i+1)+'　'+title;
+  article.querySelector('p').textContent=story;
+  let info=what;
+  if(key==='check')info=(r.clear_all?'滑动区完整。':'滑动区待调。')+'原机玻璃上约 '+r.visible_screen_test.covered_pct.toFixed(1)+'% 未落在画稿暗区。'+roles[i][1];
+  article.querySelector('.explain').textContent=info;cards.append(article);
+ });
+}
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>show(b.dataset.mode));
+show('art');
+</script>
+</body></html>

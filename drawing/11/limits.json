@@ -1,0 +1,20 @@
+{
+  "policy": "S17-intent-11.1",
+  "max_crop_px": 0,
+  "scale_change_pct": 10,
+  "relative_scale_pct": 10,
+  "raw_seam_shift_mm": 1.5,
+  "seam_max_mm": 2.1,
+  "small_edge_fraction": 0.005,
+  "width_error_mm": 1.5,
+  "apparent_tilt_error_deg": 3,
+  "side_fit_error_px": 3,
+  "side_forward_ratio": 0.55,
+  "side_block_mm": 3,
+  "post_center_px": 1.5,
+  "foot_tolerance_px": 5,
+  "minimum_projection_pct": 96.5,
+  "top_allowance_mm": [14, 9.5],
+  "maximum_glass_overlap_pct": 3,
+  "min_mic_probe_fraction": 0.95
+}

@@ -1,0 +1,351 @@
+{
+  "schema": "S17-intent-11.1",
+  "revision": "b9e8cc6e7128992d33f6f04d3decac4b88d62e6a59c5c3f257d10f23f4be0dae",
+  "label": "W01   潮汐小夜灯 · 双鳍",
+  "sha256": "d71af7cf3f5c01cdcbea2b098dd9953bce975537d97a1bd375c432c8469c7dfa",
+  "physical_verified": false,
+  "warnings": [],
+  "before": {
+    "sha": "d71af7cf3f5c01cdcbea2b098dd9953bce975537d97a1bd375c432c8469c7dfa",
+    "size": [
+      1774,
+      887
+    ],
+    "window_width_error_pct": 1.9,
+    "x_shift_px": -9.11,
+    "glass_center_x": 433.0,
+    "tilt": {
+      "deg": 20.17,
+      "p90_px": 0.51,
+      "threshold_range": [
+        20.12,
+        20.19
+      ],
+      "at_glass_center_x": 1414.42
+    },
+    "gaps": [
+      {
+        "mid": 574.5,
+        "rows": 5,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 572
+      },
+      {
+        "mid": 575.0,
+        "rows": 4,
+        "at_target": false,
+        "overlap_runs": [],
+        "best_y": 573
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      true,
+      true,
+      true
+    ],
+    "ground": [
+      [
+        834,
+        834,
+        834
+      ],
+      [
+        834,
+        834,
+        835
+      ]
+    ],
+    "floor_error_px": [
+      22.86,
+      22.86
+    ],
+    "body_error_pct": [
+      9.98,
+      9.77
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        0.8411
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 1.28
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.02
+    },
+    "nominal_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        100.0,
+        100.0
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        -9.11,
+        -0.43
+      ],
+      [
+        8.16,
+        -0.43
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.75,
+        99.7
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.07
+    },
+    "side_obstacle_mm": 0.19,
+    "projection_ratio": 0.154
+  },
+  "errors": [],
+  "trials": [
+    {
+      "width_delta_px": 1,
+      "rise_px": 0,
+      "errors": []
+    }
+  ],
+  "after": {
+    "sha": "58fc9b7d1c4f265a242e2953fd59cea540d52ac6d710dc5dfad0512b54f7c3c5",
+    "size": [
+      1824,
+      912
+    ],
+    "window_width_error_pct": 0.27,
+    "x_shift_px": 0.43,
+    "glass_center_x": 455.0,
+    "tilt": {
+      "deg": 20.22,
+      "p90_px": 0.58,
+      "threshold_range": [
+        20.22,
+        20.22
+      ],
+      "at_glass_center_x": 1445.6
+    },
+    "gaps": [
+      {
+        "mid": 591.5,
+        "rows": 5,
+        "at_target": true,
+        "overlap_runs": [],
+        "best_y": 589
+      },
+      {
+        "mid": 591.5,
+        "rows": 5,
+        "at_target": true,
+        "overlap_runs": [],
+        "best_y": 589
+      }
+    ],
+    "full_gap_at_195_210_225": [
+      true,
+      true,
+      true
+    ],
+    "ground": [
+      [
+        834,
+        834,
+        834
+      ],
+      [
+        834,
+        834,
+        835
+      ]
+    ],
+    "floor_error_px": [
+      0.0,
+      0.0
+    ],
+    "body_error_pct": [
+      -0.04,
+      -0.04
+    ],
+    "fixed": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        0.9823,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    },
+    "shifted": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    },
+    "nominal_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.77,
+        99.69
+      ]
+    ],
+    "rigid_offsets_px": [
+      [
+        0.43,
+        0.11
+      ],
+      [
+        -0.1,
+        0.11
+      ]
+    ],
+    "aligned_core_pct": [
+      [
+        100.0,
+        100.0
+      ],
+      [
+        99.77,
+        99.69
+      ]
+    ],
+    "aligned": {
+      "mic_center": [
+        true,
+        true
+      ],
+      "mic_disc": [
+        1.0,
+        1.0
+      ],
+      "bore": [
+        1.0,
+        1.0
+      ],
+      "upper_pct": 0.0,
+      "glass_out_pct": 0.0
+    },
+    "cap": {
+      "outside_px": 0,
+      "pct": 0.0
+    },
+    "side_obstacle_mm": 0.23,
+    "projection_ratio": 0.158
+  },
+  "transform": {
+    "cell": 912,
+    "sourceCell": 887,
+    "layout": [
+      {
+        "split": "blank",
+        "head": {
+          "start": 0,
+          "end": 572,
+          "scale": 1.0119496500000003,
+          "dx": 16.397861549999902,
+          "dy": 10.164800199999831
+        },
+        "body": {
+          "start": 577,
+          "end": 887,
+          "scale": 0.933852140077821,
+          "dx": 50.32428503303589,
+          "dy": 55.167315175097315
+        }
+      },
+      {
+        "split": "blank",
+        "head": {
+          "start": 0,
+          "end": 573,
+          "scale": 1.0119496500000003,
+          "dx": 1.069068008895215,
+          "dy": 9.152850549999812
+        },
+        "body": {
+          "start": 577,
+          "end": 887,
+          "scale": 0.933852140077821,
+          "dx": 43.17849561241434,
+          "dy": 55.167315175097315
+        }
+      }
+    ],
+    "gap": [
+      589,
+      594
+    ],
+    "sha": "d71af7cf3f5c01cdcbea2b098dd9953bce975537d97a1bd375c432c8469c7dfa"
+  },
+  "ready_for_views": true,
+  "route": "views",
+  "original": "original.png",
+  "calibrated": "calibrated.png",
+  "advice": "以校准后的正侧图作为角色参考。保留主轮廓、配色和额前造型，四面沿用原机尺寸和完整的水平白缝。",
+  "request": "request.json"
+}

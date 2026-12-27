@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>斜侧意向 · 愿望工坊 S17</title>
+<style>
+:root{--fg:#232e2a;--muted:#596862;--edge:#e1e4dc;--paper:#f4f4f0;--green:#155847;--ok:#126651;--warn:#a34020}
+*{box-sizing:border-box}body{margin:0;font:15px/1.62 system-ui,"Microsoft Yahei",sans-serif;color:var(--fg);background:var(--paper)}main{width:min(1360px,95%);margin:0 auto;padding:16px 0 32px}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,2.25vw,34px);line-height:1.3;letter-spacing:.04em}h2{font-size:18px}small,summary,.note{font-size:13px;color:var(--muted)}a{color:var(--green);text-underline-offset:4px}button{color:inherit;cursor:pointer;font:inherit;font-weight:550;line-height:1.4;border:0;background:none;border-radius:9px;padding:8px 13px}button:focus-visible,a:focus-visible{outline:3px solid #ce7332;outline-offset:2px}
+header,.pair,.modes,nav,footer,.options{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}header{padding:2px 0 15px}header strong{font-size:18px;letter-spacing:.06em}header svg{height:29px;width:30px;vertical-align:middle;margin-right:10px}.label{color:var(--muted);font-weight:500;letter-spacing:.04em}.pair>span,.tag{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:15px}
+nav button{display:flex;align-items:center;gap:12px;min-width:0;background:white;padding:5px 12px 5px 7px;text-align:left;border-radius:15px;border:1px solid var(--edge)}nav img{width:clamp(62px,6vw,82px);aspect-ratio:1;object-fit:contain;border-radius:12px}nav b,nav small{display:block}nav b{font-size:16px;letter-spacing:.05em}nav small{margin-top:3px;font-weight:450}nav button[aria-pressed=true]{box-shadow:inset 0 0 0 1.5px var(--green);border-color:var(--green)}button:hover{filter:brightness(.96)}
+.layout{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(360px,1fr);align-items:stretch;gap:16px}.pane,aside{background:white;border:1px solid var(--edge);border-radius:20px;min-width:0}.pane{padding:16px;display:flex;flex-direction:column}.modes{gap:6px}.seg{display:flex;gap:2px;background:#eff1ec;padding:3px;border-radius:12px;justify-content:flex-start;flex-wrap:wrap}.seg button{font-size:13px;font-weight:550}.seg [aria-pressed=true]{background:var(--green);color:white}
+#stage{position:relative;margin:auto;overflow:hidden;width:min(100%,max(52vh,505px));aspect-ratio:1}#plane{position:absolute;inset:0;transform-origin:0 0}#plane img,svg#lines{position:absolute;width:100%;height:100%;display:block;inset:0;object-fit:contain}#lines path,#lines polygon{vector-effect:non-scaling-stroke;stroke-linejoin:round}#glass{stroke:#1eadb9;fill:none;stroke-dasharray:6 4;stroke-width:1.6}#holes{fill:#ffd87877;stroke:#ffac30;stroke-width:2.5}#bar{stroke-width:1.9}#bar.ok{stroke:#61f4c2;fill:#3fce9b50}#bar.no{stroke:#ff7545;fill:#ff75455c}#axis{stroke:white;fill:none;stroke-width:1.4}
+.legend{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);padding-top:4px}.legend i{display:inline-block;width:13px;height:10px;border-radius:2px;background:#64cfac;margin-right:5px}.legend .g{border-top:2px dashed #2295a5;background:none;height:6px}.legend .m{width:10px;border:2px solid #f29a14;border-radius:50%;background:none}.legend .r{background:#f69765}
+aside{padding:clamp(17px,2.2vw,30px);display:flex;flex-direction:column;gap:14px}.wish{font-size:16px;margin-top:7px;color:var(--fg)}#artnote{font-size:14px;color:var(--muted);margin-top:8px}hr{border:0;border-top:1px solid var(--edge);width:100%;margin:0}.options{justify-content:flex-start}.options label{font-size:13px;color:var(--muted)}input{accent-color:var(--green)}
+.slides{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}.slides label{font-size:13px;min-width:0}.slides output{float:right;font-variant-numeric:tabular-nums;font-weight:650}.slides input{margin:7px 0 0 0;width:100%;display:block}.reading{border-radius:12px;background:#f1f5ef;padding:13px 15px;display:grid;gap:6px}.reading .pair{font-size:14px}.reading .pair span{color:var(--muted);font-size:13px}.reading .pair b{font-weight:600}.ok{color:var(--ok)}.no{color:var(--warn)}#all{color:var(--green);font-weight:650}.note{line-height:1.65}.hint{margin-top:auto;display:flex;justify-content:space-between;gap:8px;font-size:13px;flex-wrap:wrap}#roleid{letter-spacing:.09em;font-family:ui-monospace,monospace}
+details{border-bottom:1px solid var(--edge);padding:10px 4px}summary{cursor:pointer;font-size:14px;font-weight:600}details p{color:var(--muted);font-size:14px;max-width:980px;margin:10px 0}#prompt{white-space:pre-wrap}footer{padding:16px 0 8px;font-size:13px}[hidden]{display:none!important}
+@media(max-width:940px){nav{grid-template-columns:1fr 1fr}.layout{grid-template-columns:1fr}#stage{width:min(100%,510px)}nav img{width:62px}}
+@media(max-width:540px){header{gap:5px}header strong{font-size:16px}nav{gap:6px}nav button{gap:5px;padding:4px 3px}nav b{font-size:14px}nav small{font-size:11px}nav img{width:53px}.pane{padding:10px}.seg button{padding:9px 8px;font-size:12px}.legend{gap:8px}.layout{gap:10px}.slides{gap:12px}.reading .pair b{font-size:13px}.label{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#145743" d="M6 12Q5 3 13 6L20 9Q34 0 34 12Q41 20 34 30Q20 41 6 31Q-1 22 6 12Z"/><ellipse fill="#efecc5" cx="20" cy="22" rx="13" ry="10"/><path d="M15 20v3m10-3v3" stroke="#154c3d" stroke-width="3.5" stroke-linecap="round"/></svg><strong>愿望工坊</strong><span class="label">　/　S17　斜侧意向</span></div><small>单张透视图　·　34° 斜侧　·　11° 俯视</small></header>
+<nav id="cards" aria-label="选择角色"></nav>
+<div class="layout">
+<section class="pane">
+<div class="modes"><div class="seg"><button data-mode="art">角色原图</button><button data-mode="scan">叠加投影</button><button data-mode="ref">内核底图</button></div>
+<label class="tag"><input type="checkbox" id="zoom"> 放大屏幕</label></div>
+<div id="stage"><div id="plane"><img id="photo" alt=""><svg id="lines" aria-hidden="true"><path id="glass"/><path id="holes"/><polygon id="bar"/><path id="axis"/></svg></div></div>
+<div class="legend" id="legend"><span><i class="g"></i>玻璃外沿</span><span><i class="m"></i>双麦投影</span><span><i id="swatch"></i>滑动区</span></div>
+<div id="plain" class="legend">角色原图仅用于讨论造型，未做局部拉伸。</div>
+</section>
+<aside>
+<section>
+<div class="pair"><h1 id="name"></h1><span id="roleid"></span></div>
+<p class="wish" id="wish"></p><p id="artnote"></p>
+</section>
+<hr>
+<div class="pair"><h2>左右滑动区</h2><span id="all" aria-live="polite"></span></div>
+<div class="options"><div class="seg"><button id="home">屏幕居中</button><button id="shared">四款共用位置</button></div><span class="tag">单位均为毫米</span></div>
+<div class="slides">
+<label>宽度<output id="vw"></output><input id="w" type="range" min="28" max="48" step="1" value="40"></label>
+<label>高度<output id="vh"></output><input id="h" type="range" min="8" max="18" step="1" value="12"></label>
+<label>水平<output id="vx"></output><input id="x" type="range" min="-8" max="8" step=".5" value="0"></label>
+<label>垂直<output id="vy"></output><input id="y" type="range" min="-8" max="8" step=".5" value="0"></label>
+</div>
+<div class="reading" aria-live="polite">
+<div class="pair"><span>当前滑动区</span><b id="fit"></b></div>
+<div class="pair"><span>玻璃投影未落在暗窗内</span><b id="ratio"></b></div>
+<div class="pair"><span>左麦 / 右麦投影</span><b id="mic"></b></div>
+</div>
+<p id="explain" class="note"></p>
+<div class="hint"><a id="save" download>保存原图 ↓</a><a href="S17-perspective.png">查看透视底图</a><a href="../12/results/index.html">回看正侧图试验 ↗</a></div>
+</aside></div>
+<details><summary>测量方式与局限</summary>
+<p>相机朝向与位置来自定型的 S17 原机。生成图仅按画幅换算，未旋转、缩放局部或移动角色来追求匹配。用玻璃自身坐标每隔 0.1 毫米采样，按真实镜头将各点投回画面。暗窗是最大的近黑色连通区域。全部采样点落入暗窗才显示完整露出。滑动区是待讨论的触控范围，并未更改设备设置。</p>
+<p>四款共用位置仅是这四张图的试验值。固定 40 × 12 毫米，在中心上下左右各 6 毫米内每次移动 0.5 毫米，比较三档暗色识别阈值，选取四张图都完整且到边界最远的位置。点选预设会恢复这组尺寸。方向按面对屏幕的人来读。</p>
+<p>玻璃未落在暗窗内的比例包含造型遮挡、生成时的尺寸和姿态漂移。橙色记号标示原机孔口投影与空窗的相对位置，不能判定声路是否畅通。这里只比较意向，不能确认实际手指空间、另一侧造型、转动或安装。没有生成四视图或三维角色。</p>
+</details>
+<details><summary>本款使用的完整提示与参考</summary><p>仅附一张 S17 原机斜侧底图。旧版正侧画稿未作为输入。图上所有标记都在测量后叠加。</p><p id="prompt"></p></details>
+<footer><span class="note">意向图评审　／　无需联网</span><a href="measurements.json">测量记录</a></footer>
+</main>
+<script>
+const D=/*STUDY*/null, all=s=>[...document.querySelectorAll(s)], g=id=>document.getElementById(id);
+const copy=[
+ '火焰发卷从额头探出来，尾巴从背后盘到画面左侧。要留意远侧的小火舌和脖子后面的飘带。',
+ '偏分花瓣盖住上缘，奶白绒羽从下缘托起脸窗。画面左侧的大翅膀靠近肩膀，后续要查转动空间。',
+ '顺着画面左边的车头，可以读到车厢、轨道与右后的树林。隧道里的叶子和水浪一起构成窗口。',
+ '红帽和发条在近侧，蓝帽退到后面。幕布在右边垂得最深，适合用来试滑动区的极限。'
+];
+let i=0,mode='art';
+const on=(el,v)=>el.setAttribute('aria-pressed',String(v)),fmt=n=>Number(n.toFixed(1)).toString();
+const asset=s=>s.replaceAll('\\','/');
+function loop(pts){return 'M'+pts.map(p=>p.join(',')).join('L')+'Z'}
+function proj(x,y){
+ const t=D.homography.map(row=>x*row[0]+y*row[1]+row[2]);
+ return [t[0]/t[2],t[1]/t[2]]
+}
+function score(j,x,y,w,h){
+ const u=D.units,m=D.side/2,left=m+(x-w/2)*u,right=left+w*u,bottom=m+(y-h/2)*u,top=bottom+h*u;
+ let sum=0;
+ for(let r=bottom;r<top;r++){
+  const spans=D.spans[j][r]||[];
+  for(let j=0;j<spans.length;j+=2)sum+=Math.max(0,Math.min(spans[j+1],right)-Math.max(spans[j],left));
+ }
+ const total=w*h*u*u;
+ return {ok:sum===total,percent:sum/total*100}
+}
+function draw(){
+ const a=D.items[i],ref=mode==='ref',hints=mode!=='art';
+ const file=asset(ref?D.ref:a.image);
+ if(g('photo').getAttribute('src')!==file)g('photo').setAttribute('src',file);
+ g('photo').alt=ref?'S17 原机透视底图':a.title+' 斜侧意向图';
+ g('save').href=a.image;
+ g('name').textContent=a.title;g('roleid').textContent='0'+(i+1)+'  /  04';
+ g('wish').textContent='「'+a.wish+'」';g('artnote').textContent=copy[i];g('prompt').textContent=a.prompt;
+ g('lines').style.display=hints?'block':'none';
+ g('legend').hidden=!hints;g('plain').hidden=hints;
+ g('plane').style.transform=g('zoom').checked?'scale(1.93) translate(-27.8%,-16.5%)':'none';
+ all('[data-mode]').forEach(b=>on(b,b.dataset.mode===mode));
+ const [x,y,w,h]=['x','y','w','h'].map(s=>Number(g(s).value));
+ const shared=D.shared.center_mm;
+ on(g('home'),x===0&&y===0&&w===40&&h===12);
+ on(g('shared'),x===shared[0]&&y===shared[1]&&w===40&&h===12);
+ g('vw').textContent=w;g('vh').textContent=h;
+ g('vx').textContent=x?(x<0?'左 ':'右 ')+fmt(Math.abs(x)):'居中';
+ g('vy').textContent=y?(y<0?'下 ':'上 ')+fmt(Math.abs(y)):'居中';
+ const points=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([u,v])=>proj(x+u*w/2,y+v*h/2));
+ g('bar').setAttribute('points',points.map(pt=>pt.join(',')).join(' '));
+ const arrow=[[1.5,1.2],[0,0],[1.5,-1.2]];
+ const line=(u)=>'M'+arrow.map(([a,b])=>proj(x+u*(w/2-2-a),y+b).join(',')).join('L');
+ g('axis').setAttribute('d','M'+proj(x-w/2+2,y).join(',')+'L'+proj(x+w/2-2,y).join(',')+line(1)+line(-1));
+ const scores=D.items.map((o,j)=>score(j,x,y,w,h));
+ const match=scores[i];
+ const col=match.ok?'ok':'no';
+ g('fit').className=col;g('bar').setAttribute('class',col);g('swatch').className=match.ok?'':'r';
+ g('fit').textContent=match.ok?'完整露出':('碰到边缘 · '+Math.min(99.99,match.percent).toFixed(2)+'% 露出');
+ g('ratio').textContent=a.uncovered_by_dark_pct.toFixed(1)+'%';
+ g('mic').textContent=a.mic_projection.join('  /  ');
+ g('all').textContent=scores.filter(t=>t.ok).length+' / 4 款完整露出';
+ g('explain').textContent=ref?'底图仅显示功能区的原机位置。右侧数据仍是所选角色的测量结果。':
+ (mode==='art'?'点「叠加投影」可查看手势与双麦。':'青色虚线为原机玻璃，橙色标出麦孔。')+'只核对画面，实际触控和声路待验证。';
+ all('[data-role]').forEach((b,j)=>{on(b,i===j);const s=b.querySelector('small');s.className=scores[j].ok?'ok':'no';s.textContent=scores[j].ok?'滑动区完整':'滑动区压边'});
+}
+function choose(j){i=j;draw();location.hash=D.items[j].key}
+function jump(){const j=D.items.findIndex(c=>c.key===location.hash.slice(1));i=j<0?0:j;draw()}
+function preset(x,y){g('w').value=40;g('h').value=12;g('x').value=x;g('y').value=y;mode='scan';draw()}
+D.items.forEach((a,j)=>{
+ const b=document.createElement('button');b.dataset.role=a.key;
+ const pic=document.createElement('img');pic.src=a.image;pic.alt='';
+ const text=document.createElement('span');const name=document.createElement('b');name.textContent=a.title;text.append(name,document.createElement('small'));b.append(pic,text);
+ b.onclick=()=>choose(j);g('cards').append(b);
+});
+g('lines').setAttribute('viewBox','0 0 '+D.n+' '+D.n);
+g('glass').setAttribute('d',loop(D.glass));
+g('holes').setAttribute('d',D.mic.map(o=>loop(o.rim.filter((_,j)=>j%5===0))).join(' '));
+g('home').onclick=()=>preset(0,0);g('shared').onclick=()=>preset(...D.shared.center_mm);
+g('zoom').onchange=draw;all('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;draw()});
+all('input[type=range]').forEach(b=>b.oninput=()=>{mode='scan';draw()});
+window.addEventListener('hashchange',jump);jump();
+</script>
+</body></html>
