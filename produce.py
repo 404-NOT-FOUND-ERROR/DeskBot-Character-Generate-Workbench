@@ -7,28 +7,63 @@ def address(code):
     code=safe_id(code)
     if len(code)>36:raise ValueError('项目编号最长 36 位')
     return ROOT/'jobs'/code, ROOT/'runs'/(code+'-fit'),ROOT/'runs'/(code+'-final')
-def draft(code,title,wish,story=''):
+def draft(code,title,wish,story='',*,rounded=False,folds=False):
     d,*_=address(code)
     d.mkdir(parents=True,exist_ok=False)
     note={'title':title,'wish':wish,'story':story,'voice':'','phrase':'','expression':'','life':'沿用同一个伙伴的经历和记忆'}
+    note['intent_style']='sculpt'
+    note['support_profile']='seats'
+    note['upper_check']='paired-v1'
+    if folds:note['center_folds']=True
+    if rounded:note['body_profile']='rounded'
     dump(d/'role.json',note)
+    from studio.turn_jobs import attach
+    attach(d,note)
     brief(d)
     return d
+FEED=ROOT/'drawing/08/feed'
+from studio import intent_window
+def intent_brief(who):
+    brand='角色名为'+who['title']+'。'+who['wish']+' '+who.get('story','')
+    text=(FEED/'intent.txt').read_text(encoding='utf8').replace('{{角色愿望、经历、主轮廓和标志物}}',brand.strip())
+    return text.replace('前斜面','后仰 20° 的前斜面').replace('左格整块深色面原样保留，外壳贴着它的外沿收口。',
+        '左格深色面含屏幕与边框，保留为一整块空窗，不画表情或孔洞。'+intent_window.FLAT_RULE)
+
+def calibrate_intent(d):
+    from importlib import import_module
+    cal=import_module('drawing.11.calibrate')
+    out=d/'intent/concept'
+    rec=cal.report(d/'concept.png',out,read(d/'role.json')['title'])
+    if digest(d/'concept.png')!=rec['sha256']:raise ValueError('意向图已更新，请重新校准。')
+    return rec
+
 def brief(d):
     who=read(d/'role.json')
     if not who['wish'].strip() or not who['title'].strip():raise ValueError('缺少名字或愿望')
+    intent_window.prepare(d,who)
+    from studio import turn_jobs
+    if turn_jobs.enabled(d):
+        turn_jobs.attach(d,who)
+        return
     guide=ROOT/'guides'
     from paper07 import attach,RULES,LAYOUT
     attach(d)
     shutil.copyfile(guide/'hero.png',d/'S17-hero.png')
     brand='角色名为'+who['title']+'。'+who['wish']+' '+who.get('story','')
     base='只设计一位原创奇幻桌面伙伴的一整套新外壳。可收藏的哑光软胶手办质感，色块清楚，有一个强烈的主轮廓和一个可通过起伏表达的标志性纹样。让经历在形体上可读。不得沿用以前的衣饰组合。'
-    guard='严格依照内核参考图的圆形黑玻璃、窄边双麦孔、20° 后仰角、转轴位置与桌面。屏幕是唯一的脸。保留头身之间完整水平白缝。侧面与背面只留这条缝，背面开孔留给后续加工。不可跨缝，不能靠细线、飞片或额外胸饰连接。头部前后有体积，允许丰盈的刘海、帽檐或羽片探出屏幕平面，始终露出表情与双麦。下半部稳稳着地，坐姿或无足造型均可。大体块有连续曲面，纹样凸起并用圆润边缘区分。'
-    from intent_prompt import tell_brief
-    atomic(d/'concept-brief.txt',brand+'\n'+base+'\n'+guard+'\n'+tell_brief())
+    guard='保持内核 20° 后仰角、转轴位置与桌面。正面'+intent_window.FLAT_RULE+'保留头身之间完整水平白缝。侧面与背面只留这条缝。所有功能孔留给后续加工。不可跨缝，不能靠细线、飞片或额外胸饰连接。头部前后有体积，允许丰盈的刘海、帽檐或羽片向前探。下半部稳稳着地，坐姿或无足造型均可。大体块有连续曲面，纹样凸起并用圆润边缘区分。'
+    shutil.copyfile(FEED/'S17-front-profile.png',d/'S17-front-profile.png')
+    atomic(d/'concept-brief.txt',intent_brief(who))
     atomic(d/'views-brief.txt','\n'.join([brand,base,guard,RULES,LAYOUT]))
     print(d)
 def preflight(d):
+    from studio import turn_jobs
+    if turn_jobs.enabled(d):
+        from flow17 import check
+        verdict=check(d.name)
+        print(d/'precheck/index.html')
+        if not verdict['passed']:raise ValueError('画稿预检未通过。'+' '.join(verdict['errors']))
+        return verdict['source']
     import run,side_check
     from input_review import feedback
     from inspection import build as review
@@ -76,6 +111,15 @@ def build(code,mode,source=None,no_render=False,external=None):
     if not d.is_dir():raise FileNotFoundError(str(d))
     # Never publish old manufacturing data when the input is changed.
     if (d/'result.json').exists():raise FileExistsError('此版本已完成，请建立新编号')
+    from studio import turn_jobs
+    if turn_jobs.enabled(d):
+        if source:raise ValueError('新流程需重新验证本套四面与原模，不跨项目复用。')
+        from flow17 import execute
+        result=execute(code,external=external,render=not no_render,mode=mode)
+        if not result['passed']:
+            reason='工程验证未通过，请先核对失败部位。' if result['route']=='engineering_review' else '原模回投未通过，先修改画稿。'
+            raise ValueError(reason+' '.join(result['errors']))
+        return result
     inp=preflight(d)
     if mode not in ('auto','plain','relief'):raise ValueError('未知制壳模式')
     root=base
@@ -149,21 +193,37 @@ def build(code,mode,source=None,no_render=False,external=None):
     return report
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('step',choices=['new','brief','intent','check','build'])
+    p.add_argument('step',choices=['new','revise','brief','oblique','intent','check','build'])
     p.add_argument('code')
+    p.add_argument('--as-code',help='退回重画时创建新编号，保留原任务')
+    p.add_argument('--rounded',action='store_true',help='对圆润衣身启用单独的斜侧体量预检')
+    p.add_argument('--folds',action='store_true',help='仅对胸前三瓣抱物启用两道凹槽检查')
     p.add_argument('--title');p.add_argument('--wish');p.add_argument('--story',default='')
-    p.add_argument('--mode',choices=['auto','plain','relief'],default='auto')
+    p.add_argument('--mode',choices=['auto','plain','relief','contour'],default='auto')
     p.add_argument('--reuse-raw',help='Optional previous run with exactly the same artwork')
     p.add_argument('--no-render',action='store_true')
     p.add_argument('--import-glb',type=Path,help='匹配本任务四视图的外部原模，不调用本地生成器')
     arg=p.parse_args()
     if arg.step=='new':
         if not arg.title or not arg.wish:p.error('new 需要 --title 和 --wish')
-        draft(arg.code,arg.title,arg.wish,arg.story)
+        draft(arg.code,arg.title,arg.wish,arg.story,rounded=arg.rounded,folds=arg.folds)
+    elif arg.step=='revise':
+        if not arg.as_code:p.error('revise 需要 --as-code 新任务编号')
+        from studio.turn_revision import create
+        print(create(address(arg.code)[0],arg.as_code))
     elif arg.step=='brief':brief(address(arg.code)[0])
+    elif arg.step=='oblique':
+        d=address(arg.code)[0]
+        rec=intent_window.review_job(d)
+        print(rec['output'],rec['errors'])
+        if not rec['passed']:sys.exit(2)
+        from studio import turn_jobs
+        if turn_jobs.enabled(d) and not turn_jobs.approved_intent(d):
+            print('空窗已通过，头身分界仍须重绘。请留出连续水平缝后重新核对意向。')
+            sys.exit(2)
     elif arg.step=='check':preflight(address(arg.code)[0])
     elif arg.step=='intent':
-        from intent_check import report
         d=address(arg.code)[0]
-        print(report(d/'concept.png'))
+        rec=calibrate_intent(d)
+        print(rec['route'],rec['errors'],d/'intent/concept/index.html')
     elif arg.step=='build':build(arg.code,arg.mode,arg.reuse_raw,arg.no_render,arg.import_glb)

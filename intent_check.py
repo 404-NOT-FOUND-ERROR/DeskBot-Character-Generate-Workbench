@@ -46,7 +46,7 @@ def probe(path):
     else:
         if abs(tilt-20)>6:issues.append('右格只露屏幕薄边，顶端向左倾 20°')
         if abs(offset)>8:issues.append('下半身固定，右格头部整体向'+('左后' if offset>0 else '右前')+f'约 {round(abs(offset)*s/w*100)}% 格宽，保留后脑深度')
-    if len(dots)!=2 or sum(u<sc['x'] for u,v in dots)!=1:warn.append(f'上边框检出 {len(dots)} 处疑似暗点，双麦以 S17 坐标为准，重新出图时去除多余点')
+    if dots:warn.append(f'窗沿检出 {len(dots)} 处疑似暗点。请将整圈窄框与屏幕合成一片纯色空窗，不画孔点。')
     return dict(screen_mm=est,screen_ratio=sc['aspect'],height_mm=H,base_by_screen_mm=base,neck_by_center_mm=(F-na['row'])/h,
                 side_height_mm=(f-t)/h,side_front_mm=offset,side_residual_mm=residual,side_edge_angle=tilt,top_rim_dark_spots=dots,
                 drawing_targets=dict(screen=D_GLASS,neck=SEAM,screen_center=CENTER[2],side_center=CENTER[1]),
@@ -58,7 +58,7 @@ def report(path,dest=None):
     rec.update(source=path.name,sha256=digest(path),ready_for_views=not rec['errors'],physical_verified=False)
     d=Path(dest or path.parent/'intent'/path.stem)
     dump(d/'report.json',rec)
-    atomic(d/'advice.txt','以原图为第一参考，保持角色、配色与体块，用 S17.png 上排复核，只修正下列问题。\n'+'\n'.join(rec['errors']+rec['warnings'])+'\n'+tell_brief())
+    atomic(d/'advice.txt','以原图为第一参考，保持角色、配色与体块，用 S17-front-profile.png 的一体空窗复核，只修正下列问题。\n'+'\n'.join(rec['errors']+rec['warnings'])+'\n'+tell_brief())
     return rec
 if __name__=='__main__':
     for p in sys.argv[1:]:

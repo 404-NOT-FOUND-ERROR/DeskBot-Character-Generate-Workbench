@@ -144,7 +144,7 @@ if opt.save:
             obj=make(q['name'],srcInside[id+'_v'],srcInside[id+'_f'],inside,
                      [mat(c,'core') for c in q['colors']],srcInside[id+'_mat'],parent)
             obj.hide_select=True
-    inside.hide_viewport=True;inside.hide_render=True
+    inside.hide_viewport=True;inside.hide_render=not bool(spec.get('display_atlas'))
 parts=[]; keyed=[]
 for item in spec['objects']:
     a=np.load(root/item['npz'])
@@ -153,7 +153,13 @@ for item in spec['objects']:
     materials=[mat(c,{'mag':'metal','screen':'eyes'}.get(kind,'shell')) for c in item['colors']]
     ob=make(item['name'],a['v'],a['f'],col,materials,a['labels'] if 'labels' in a else None,roots.get(group))
     parts.append((ob,item))
-    if 'paint' in item:tint(ob,item,root)
+    if 'paint' in item:
+        tint(ob,item,root)
+        if item['paint'].get('finish')=='matte':
+            shader=bpy.data.materials['色稿 · '+item['name']].node_tree.nodes.get('Principled BSDF')
+            shader.inputs['Roughness'].default_value=.57
+            shader.inputs['Coat Weight'].default_value=.012
+            shader.inputs['Specular IOR Level'].default_value=.21
     if 'projection' in item:
         colors=np.load(root/item['projection'])['color'].astype('f4')/255.
         linear=np.where(colors<=.04045,colors/12.92,((colors+.055)/1.055)**2.4)
@@ -166,7 +172,11 @@ for item in spec['objects']:
         material.node_tree.links.new(source.outputs['Color'],bs.inputs['Base Color'])
         ob.data.materials[0]=material
     ob['打印件']=kind not in ('mag','screen')
-    if kind=='screen':ob.hide_select=True
+    if kind=='screen':
+        ob.hide_select=True
+        if spec.get('blank_window',False):
+            ob.hide_render=True
+            ob.hide_viewport=True
     if item.get('delta') and not still:
         a,b=item.get('frames',[128,180])
         ob.location=(0,0,0);ob.keyframe_insert(data_path='location',frame=a)
@@ -231,6 +241,11 @@ hero_pivot=(3.2 if spec.get('head')=='whale' else 0.,0.,71.5 if high else 66.)
 hero_scale=171. if high else 161.
 camera((107,300,87),hero_pivot,hero_scale)
 s['工艺说明']='颜色仅用于涂装预演。原位保留 18 件 S17 部件，内核与磁铁不入打印件。'
+atlas_view=None
+if spec.get('display_atlas'):
+    from screen_atlas import bind
+    atlas_view=bind(s,root,spec,src,bg,ground)
+    camera((89,300,84),(0,0,63.),151.)
 if opt.save:
     for ob in s.objects:
         if ob.type=='MESH' and not ob.name=='地面':view_color(ob)
@@ -240,6 +255,9 @@ if opt.save:
             space.overlay.show_overlays=False;space.clip_end=2000;space.clip_start=.1
             v=space.region_3d;v.view_perspective='ORTHO';v.view_location=(0,0,height*.5)
             v.view_rotation=cam.rotation_euler.to_quaternion();v.view_distance=height*1.36
+            if atlas_view:
+                space.shading.type='MATERIAL'
+                v.view_location=(0,0,63.);v.view_distance=161.
     original=(cam.location.copy(),cam.rotation_euler.copy(),cam.data.ortho_scale)
     for frame in ([] if still else [1,102,156,230]):
         s.frame_set(frame)
@@ -269,7 +287,7 @@ for view in opt.views.split(','):
     s.render.image_settings.color_mode='RGBA' if view=='cover' else 'RGB'
     s.frame_set(1);corecol.hide_render=lcd.hide_render=hw.hide_render=False
     for ob,item in parts:
-        ob.hide_render=False
+        ob.hide_render=bool(spec.get('blank_window') and item['kind']=='screen')
         if still:ob.location=tuple(item.get('delta') or [0,0,0]) if view in ('explode','inside') else (0,0,0)
     if view in ('hero','cover'):camera(((-104 if spec["id"]=="whale" else 95),256,67),(-9 if spec["id"]=="whale" else 0,1,height*.488),scale*1.055)
     s.view_layers[0].material_override=None
@@ -315,7 +333,26 @@ for view in opt.views.split(','):
         s.render.resolution_percentage=100
     elif view=='hero' and spec['id']=='guide':
         camera((140,288,65),(0,0,60),143.)
+    if atlas_view:
+        if opt.save:inside.hide_render=corecol.hide_render
+        atlas_view(view,camera,dome)
+    if view in ('intent45','clay-intent45'):
+        # The fifth view is not a fifth input to the local reconstruction.
+        # Compare with the approved perspective artwork without refitting the camera.
+        rec=json.loads((Path(__file__).resolve().parents[1]/'drawing/14/projection.json').read_text(encoding='utf8'))['camera']
+        cam.data.type='PERSP'
+        cam.data.lens=rec['focal_mm']
+        cam.data.sensor_width=rec['sensor_mm']
+        cam.data.sensor_fit='HORIZONTAL'
+        cam.location=Vector(rec['position'])
+        aim(cam,rec['lookat'])
+        s.render.resolution_x=s.render.resolution_y=opt.resolution
+        s.render.resolution_percentage=100
+        bg.visible_camera=False
+        dome.inputs['Color'].default_value=(1.,1.,1.,1.)
+        dome.inputs['Strength'].default_value=25.
     bpy.ops.render.render(write_still=True)
+    cam.data.type='ORTHO'
 
 
 

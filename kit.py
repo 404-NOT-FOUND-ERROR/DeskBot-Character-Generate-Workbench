@@ -150,6 +150,8 @@ def pack(f,outfile,extra_guide=False):
         mapping['evidence/selection.json']=f/'selection.json'
     if (f/'hero.png').exists() and (f/'clay.png').exists():
         previews='<div class="pair"><figure><img src="images/clay.png" alt="单色试装"><figcaption>真实打印形体与原屏幕。</figcaption></figure><figure><img src="images/hero.png" alt="涂装模拟"><figcaption>多视图自动配色。当前 3MF 为单色。</figcaption></figure></div>'
+        if (f/'scene.json').is_file() and read(f/'scene.json').get('display_atlas'):
+            previews=previews.replace('多视图自动配色。当前 3MF 为单色。','同一打印网格的参数化涂装和屏幕预演。3MF 为单色，表情仅在原屏显示。')
         mapping['index.html']=mapping['index.html'].replace('<h2>按工程打印</h2>'.encode(),(previews+'<h2>按工程打印</h2>').encode())
     if extra_guide:
         assert profile==read(ROOT/'release/dawn.json') and f==ROOT/'runs/dawn-06/four/shell'
