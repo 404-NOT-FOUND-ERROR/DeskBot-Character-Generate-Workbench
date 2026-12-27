@@ -1,0 +1,9 @@
+{
+  "request": "12a3d6938eebbb7b0d48f385ce44a9c014d64ff5d5317562ae6cc347e851f881",
+  "refs": {
+    "drawing/17/cases/dew-i/sheet.png": "ec8f8f4c203289870c54a2664567d5141d578fd6dbd43041cebf7cb5ea1736bf",
+    "drawing/17/cases/ember-c/sheet.png": "ad3d45b02dc5cbad94a963f410593398745b4edf3a4f964696451ecaf86651df",
+    "drawing/17/guide/S17-four.png": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f"
+  },
+  "sheet": "0758f87c85c8429c70949efe37e9be4194f19a3ce92cf34750f38e4544bbeae1"
+}

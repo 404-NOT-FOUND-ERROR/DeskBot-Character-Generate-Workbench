@@ -1,0 +1,11 @@
+{
+  "id": "plate-c",
+  "job": "ember-halo",
+  "raw": "fee728ce63f80734211167bc9eb930e61b042f84c3c1eed1aac0cebac06f3687",
+  "request": "e816f226f0c81f5931616b1a6b10a89cf188098583a88dea58b6e087c913519e",
+  "report": "07d40cb8ac5b9b0626f42adcdef36bb867ae80b4c63667a0c11c87bbe01e58c3",
+  "refs": {
+    "drawing/17/volume/plate-b/underlay.png": "6f275b215856bfdb92e94af68bfd9c3abebfb502a0d2dc8381e19d13806f870e"
+  },
+  "accepted": false
+}

@@ -1,0 +1,209 @@
+{
+  "passed": false,
+  "route": "redraw",
+  "errors": [
+    "四格角色总高度不一致。"
+  ],
+  "version": "s17-print-turn/1",
+  "physical_verified": false,
+  "external_dispatch": false,
+  "intent": {
+    "sha256": "fe53664d9f22ee503c941f8090812acbb014978225d5a2bc11b74dea4610d832",
+    "size": 1254,
+    "policy": "s17-unified-window-1",
+    "reference_sha256": "68fbb661d8e41ff44a9bad537396355b5b6e0c46ddc46ce8fb31f3851527cc6f",
+    "swipe_samples": 48000,
+    "probes": [
+      {
+        "threshold": 56,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.817,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 0.607
+      },
+      {
+        "threshold": 68,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.817,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 0.651
+      },
+      {
+        "threshold": 80,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.817,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 0.676
+      }
+    ],
+    "joint": {
+      "strip": [
+        407,
+        624,
+        210,
+        15
+      ],
+      "thresholds": [
+        72,
+        96,
+        120
+      ],
+      "span_pct": [
+        97.7,
+        98.0,
+        98.4
+      ],
+      "review": false
+    },
+    "max_color_delta": 8,
+    "errors": [],
+    "passed": true,
+    "physical_verified": false,
+    "dispatch": false
+  },
+  "hero_sha256": "ba45198eb2eee6fbf2157fedef8d75763e540422f0fabd53eca2d5ce47cd40d0",
+  "turn": {
+    "version": "s17-print-turn/1",
+    "sha256": "22e9e854b8aae9d2a5932185e2f0a840b6ddaa50c372f04eaa2392db1b812f99",
+    "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+    "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+    "passed": false,
+    "dispatch": false,
+    "physical_verified": false,
+    "views": {
+      "front": {
+        "gap": [
+          405,
+          408
+        ],
+        "axis": 311.75,
+        "top": 90,
+        "floor": 575,
+        "width_mm": [
+          42.1818,
+          41.9394
+        ],
+        "axis_delta_mm": -0.3636,
+        "seam_y_mm": 98.5455,
+        "gap_mm": 0.7273,
+        "body_height_mm": 40.8485,
+        "height_mm": 117.5758,
+        "profile": null
+      },
+      "left": {
+        "gap": [
+          405,
+          407
+        ],
+        "axis": 311.75,
+        "top": 94,
+        "floor": 574,
+        "width_mm": [
+          42.1818,
+          39.2727
+        ],
+        "axis_delta_mm": -0.3636,
+        "seam_y_mm": 98.4242,
+        "gap_mm": 0.4848,
+        "body_height_mm": 40.7273,
+        "height_mm": 116.3636,
+        "profile": {
+          "tilt": 20.2163,
+          "p90_mm": 0.1223,
+          "front_allowance_mm": 4.2177
+        }
+      },
+      "back": {
+        "gap": [
+          406,
+          408
+        ],
+        "axis": 313.0,
+        "top": 56,
+        "floor": 574,
+        "width_mm": [
+          42.6667,
+          41.697
+        ],
+        "axis_delta_mm": 0.0,
+        "seam_y_mm": 98.6667,
+        "gap_mm": 0.4848,
+        "body_height_mm": 40.4848,
+        "height_mm": 125.5758,
+        "profile": null
+      },
+      "right": {
+        "gap": [
+          406,
+          408
+        ],
+        "axis": 314.0,
+        "top": 60,
+        "floor": 575,
+        "width_mm": [
+          40.7273,
+          39.5152
+        ],
+        "axis_delta_mm": 0.2424,
+        "seam_y_mm": 98.6667,
+        "gap_mm": 0.4848,
+        "body_height_mm": 40.7273,
+        "height_mm": 124.8485,
+        "profile": {
+          "tilt": 19.7641,
+          "p90_mm": 0.1112,
+          "front_allowance_mm": 4.4581
+        }
+      }
+    },
+    "errors": [
+      "四格角色总高度不一致。"
+    ],
+    "route": "redraw",
+    "output": null,
+    "window": {
+      "center_px": [
+        312.0,
+        275.2624
+      ],
+      "size_mm": [
+        58.1818,
+        53.8182
+      ],
+      "offset_to_neck_mm": 31.8152
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "stage": "reference_only",
+  "dispatch": false,
+  "source": "22e9e854b8aae9d2a5932185e2f0a840b6ddaa50c372f04eaa2392db1b812f99",
+  "core": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+  "cells": {
+    "front": {
+      "sx": 1.4530004540626418,
+      "sy": 1.4766729151764793,
+      "sb": 1.4391891891891893,
+      "scaleLower": 1.437125748502994,
+      "sourceGap": [
+        405,
+        408
+      ],
+      "bodySpan": 71.75757575757575,
+      "previousProfile": null
+    },
+    "left": {
+      "sx": 1.4662157208730675,
+      "sy": 1.4956654928636364,
+      "sb": 1.4496644295302012,
+      "scaleLower": 1.437125748502994,
+      "sourceGap": [
+        405,
+        407
+      ],
+      "bodySpan": 72.24242424242425,
+      "previousProfile": {
+        "tilt": 20.2163,
+        "p90_mm": 0.1223,
+        "front_allowance_mm": 4.2177
+      }
+    },
+    "back": {
+      "sx": 1.4530004540626418,
+      "sy": 1.3290056236588315,
+      "sb": 1.4440677966101696,
+      "scaleLower": 1.4457831325301205,
+      "sourceGap": [
+        406,
+        408
+      ],
+      "bodySpan": 71.51515151515152,
+      "previousProfile": null
+    },
+    "right": {
+      "sx": 1.4662157208730675,
+      "sy": 1.3443698505219395,
+      "sb": 1.44,
+      "scaleLower": 1.437125748502994,
+      "sourceGap": [
+        406,
+        408
+      ],
+      "bodySpan": 72.72727272727273,
+      "previousProfile": {
+        "tilt": 19.7641,
+        "p90_mm": 0.1112,
+        "front_allowance_mm": 4.4581
+      }
+    }
+  },
+  "use": "提供给重绘模型。不可交付混元。",
+  "sha256": "6232f4b1bb835aa225681b7fc0dd7aa9a5cab6221af79c31de85b170902736c5"
+}

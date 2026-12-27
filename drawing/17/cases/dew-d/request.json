@@ -1,0 +1,12 @@
+{
+  "id": "dew-d",
+  "role": "dew",
+  "stage": "redraw",
+  "prompt": "Please make a very small precise adjustment to the first image. Keep its four views of the graceful green moon moth character in EXACTLY the same positions and scale, white background, white slits, no text. Preserve both FRONT and REAR views exactly, including the size of the dark solid black face blank, shape, color and the single snail's position. No rings, face details or hardware. You need only edit the two PROFILES, the two pictures in the right-hand column. In both profiles ONLY set the slant of the forehead and chin a little bit FURTHER BACK over the body so that it is the same as the second image. The leading edge is a clean straight 20 degree slope. Keep the same crown, height, full hair, cheek curl, creamy material, crescent reliefs, leaf veins on a chunky cocoon, green wing shape and all other details. Extend the front hand and chest a tiny bit forward relative to chin and keep the neck width even under the chin like the second image. In the upper right profile, the hand should project about 8% of its overall head width further to the RIGHT than the tip of the chin; in bottom right profile, the hand should project about the same amount towards the LEFT. Keep the chin and top of the body about the same width and exactly stacked on one another. Keep the lower edge of every head exactly horizontal with the crisp uninterrupted thin white slit underneath, exactly in place at 64.86% down each cell. Keep the same perfect size pure dark area in top left, uninterrupted. One golden snail on its right temple visible in the front at viewer's left, a hint of it on the back view at viewer's right and a single one in the TOP RIGHT view, absolutely none in the bottom right view. Ivory raised crescent only on the two side profile wings. Soft matte cream sculptural toy on an absolutely pure white background without cast shadows. All four same exact orthographic camera and rotation, one image.",
+  "refs": [
+    "drawing/17/cases/dew-c/sheet.png",
+    "drawing/17/guide/S17-four.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

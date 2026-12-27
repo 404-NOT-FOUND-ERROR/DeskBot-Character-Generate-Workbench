@@ -1,0 +1,11 @@
+{
+  "id": "dew-m",
+  "role": "dew",
+  "stage": "feedback",
+  "prompt": "This precise square technical character turnaround needs a subtle redraw with cleaner sculpted surface details. Recreate the same four orthographic views at EXACTLY these same sizes and positions. Do not resize or zoom. Keep the seam gaps, margins, eye-level perspective, all four profiles and same oval. A little matte misty mint, sage green and ivory moth with two feather sprouts, one apricot sleeping snail on its own right, two thick raised ivory crescent carvings on the two side wings, and small paws gripping a cocoon of sculpted leaf folds. Concentrate on the clarity of the raised blanket folds and the volume of the front paws. Carve deeply separated curves like a moonlit sleeping bag. The hand should stand proud of the blanket and be distinct from it, with round fingertips folding over the rim. Keep the thin horizontal white strips directly under the chin in all four views at exactly this position and a thin 5 px tall white gap at 1254px resolution. Same single sleeping snail on the right temple only, beautiful clean apricot coil, rounded head. The unbroken opaque dark charcoal oval is completely flat and featureless and frameless with absolutely no details. Everything is a beautifully finished collectible clay miniature, pastel, soft shadows within the rounded relief details. Pure white background, no ground shadows, no letters, no lines or extra objects.",
+  "refs": [
+    "drawing/17/cases/dew-l/audit/underlay.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

@@ -1,0 +1,290 @@
+{
+  "version": "s17-print-turn/1",
+  "sha256": "6877e85c00d31cc097f2d78b2fe7d348b30fedd6cd31a6487149a06390ee46d7",
+  "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+  "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+  "passed": false,
+  "dispatch": false,
+  "physical_verified": false,
+  "views": {
+    "front": {
+      "gap": [
+        409,
+        411
+      ],
+      "axis": 305.25,
+      "top": 77,
+      "floor": 576,
+      "width_mm": [
+        40.4848,
+        42.6667
+      ],
+      "axis_delta_mm": 0.1212,
+      "seam_y_mm": 99.3939,
+      "gap_mm": 0.4848,
+      "body_height_mm": 40.2424,
+      "height_mm": 120.9697,
+      "profile": null
+    },
+    "left": {
+      "gap": [
+        408,
+        411
+      ],
+      "axis": 287.75,
+      "top": 78,
+      "floor": 576,
+      "width_mm": [
+        41.4545,
+        39.2727
+      ],
+      "axis_delta_mm": -1.5758,
+      "seam_y_mm": 99.2727,
+      "gap_mm": 0.7273,
+      "body_height_mm": 40.3636,
+      "height_mm": 120.7273,
+      "profile": {
+        "tilt": 17.7683,
+        "p90_mm": 0.1137,
+        "front_allowance_mm": 4.8448
+      }
+    },
+    "back": {
+      "gap": [
+        405,
+        407
+      ],
+      "axis": 310.5,
+      "top": 73,
+      "floor": 574,
+      "width_mm": [
+        40.0,
+        42.9091
+      ],
+      "axis_delta_mm": 0.4848,
+      "seam_y_mm": 98.4242,
+      "gap_mm": 0.4848,
+      "body_height_mm": 40.7273,
+      "height_mm": 121.4545,
+      "profile": null
+    },
+    "right": {
+      "gap": [
+        405,
+        408
+      ],
+      "axis": 274.5,
+      "top": 61,
+      "floor": 574,
+      "width_mm": [
+        40.4848,
+        41.4545
+      ],
+      "axis_delta_mm": 1.4545,
+      "seam_y_mm": 98.5455,
+      "gap_mm": 0.7273,
+      "body_height_mm": 40.6061,
+      "height_mm": 124.3636,
+      "profile": {
+        "tilt": 17.5104,
+        "p90_mm": 0.1506,
+        "front_allowance_mm": 4.5898
+      }
+    }
+  },
+  "errors": [
+    "至少一个实体麦孔的正投影受阻。"
+  ],
+  "route": "redraw",
+  "output": null,
+  "window": {
+    "center_px": [
+      309.0,
+      278.9107
+    ],
+    "size_mm": [
+      58.1818,
+      53.8182
+    ],
+    "offset_to_neck_mm": 31.7792
+  },
+  "registration": {
+    "source_cell": 627,
+    "cell": 912,
+    "head_scale": 1.003,
+    "body_scale": 0.9955,
+    "layout": {
+      "front": {
+        "head": {
+          "scale": 1.4589090909090912,
+          "dx": 3.769154409090845,
+          "dy": -9.693818181818301,
+          "start": 0,
+          "end": 409
+        },
+        "body": {
+          "scale": 1.4479638009049773,
+          "dx": 7.151249020362002,
+          "dy": -1.1131221719456335,
+          "start": 411,
+          "end": 627
+        }
+      },
+      "left": {
+        "head": {
+          "scale": 1.4589090909090912,
+          "dx": 36.19890909090901,
+          "dy": -8.234909090909241,
+          "start": 0,
+          "end": 408
+        },
+        "body": {
+          "scale": 1.4479638009049773,
+          "dx": 39.34841628959276,
+          "dy": -1.1131221719456335,
+          "start": 411,
+          "end": 627
+        }
+      },
+      "back": {
+        "head": {
+          "scale": 1.4589090909090912,
+          "dx": 3.008727272727185,
+          "dy": -3.858181818181947,
+          "start": 0,
+          "end": 405
+        },
+        "body": {
+          "scale": 1.4479638009049773,
+          "dx": 6.4072398190045305,
+          "dy": 4.6787330316742555,
+          "start": 407,
+          "end": 627
+        }
+      },
+      "right": {
+        "head": {
+          "scale": 1.4589090909090912,
+          "dx": 55.529454545454485,
+          "dy": -3.858181818181947,
+          "start": 0,
+          "end": 405
+        },
+        "body": {
+          "scale": 1.4479638009049773,
+          "dx": 58.5339366515837,
+          "dy": 3.2307692307692832,
+          "start": 408,
+          "end": 627
+        }
+      }
+    },
+    "gap": [
+      587,
+      594
+    ],
+    "raw_mic_probe_pct": 100.0
+  },
+  "render": {
+    "transform_hash": "bd5eda5d8d50b14f766adad5569621f6b3143c375b40028e05c0d9d6b4dc299e",
+    "sha256": "46b04428bbf460c954ce081c516db37cc6df01d13bf2dcfe482f5fc3d798a235"
+  },
+  "post": {
+    "views": {
+      "front": {
+        "core_pct": 99.4839,
+        "envelope_at_1p67mm_pct": 99.9235,
+        "floor_mm": 138.8333,
+        "components": 2
+      },
+      "left": {
+        "core_pct": 99.2005,
+        "envelope_at_1p67mm_pct": 99.7584,
+        "floor_mm": 138.8333,
+        "components": 2
+      },
+      "back": {
+        "core_pct": 99.6288,
+        "envelope_at_1p67mm_pct": 99.9867,
+        "floor_mm": 139.5,
+        "components": 2
+      },
+      "right": {
+        "core_pct": 99.6459,
+        "envelope_at_1p67mm_pct": 99.9608,
+        "floor_mm": 139.3333,
+        "components": 2
+      }
+    },
+    "opposed": {
+      "front_back": {
+        "whole": 0.9374,
+        "head": 0.9476,
+        "body": 0.9127
+      },
+      "left_right": {
+        "whole": 0.9271,
+        "head": 0.9253,
+        "body": 0.9305
+      }
+    },
+    "window": {
+      "center_px": [
+        454.5,
+        397.5253
+      ],
+      "size_mm": [
+        58.5,
+        53.8333
+      ],
+      "offset_to_neck_mm": 32.3291
+    },
+    "center_mm": 0.0213,
+    "delta_rgb": 13.0,
+    "probes": [
+      {
+        "threshold": 56,
+        "iou": 0.9826,
+        "bore_pct": [
+          100.0,
+          99.6528
+        ],
+        "swipe_lost_px": 0,
+        "swipe_total_px": 16080,
+        "outside_brow_px": 0,
+        "brow_pct": 0.0507,
+        "errors": [
+          "至少一个实体麦孔的正投影受阻。"
+        ]
+      },
+      {
+        "threshold": 68,
+        "iou": 0.9825,
+        "bore_pct": [
+          100.0,
+          99.6528
+        ],
+        "swipe_lost_px": 0,
+        "swipe_total_px": 16080,
+        "outside_brow_px": 0,
+        "brow_pct": 0.0384,
+        "errors": [
+          "至少一个实体麦孔的正投影受阻。"
+        ]
+      },
+      {
+        "threshold": 80,
+        "iou": 0.982,
+        "bore_pct": [
+          100.0,
+          100.0
+        ],
+        "swipe_lost_px": 0,
+        "swipe_total_px": 16080,
+        "outside_brow_px": 0,
+        "brow_pct": 0.0359,
+        "errors": []
+      }
+    ]
+  }
+}

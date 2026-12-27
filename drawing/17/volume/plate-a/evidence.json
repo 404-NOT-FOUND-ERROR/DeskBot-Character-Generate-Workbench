@@ -1,0 +1,12 @@
+{
+  "id": "plate-a",
+  "job": "ember-halo",
+  "raw": "58e841cb0e6a959619834b5238fc8e080533be01b145cbf95af44d407ce265d5",
+  "request": "55e10a046c90c64bf9f1a0f509f6b31238547d53b353598df90436e76e57fb4e",
+  "report": "27f1512e2f7e90369983425158ec208cbf03f65002c28fd4df25ca11a3ccfb21",
+  "refs": {
+    "drawing/17/guide/S17-four.png": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+    "drawing/17/volume/calf-b/intent.png": "cde2324091a2cde3716b3e537129707832c3c37d7532ea1cb3c18df2026bb20a"
+  },
+  "accepted": false
+}

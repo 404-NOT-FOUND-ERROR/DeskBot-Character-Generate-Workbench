@@ -1,0 +1,64 @@
+{
+  "available": true,
+  "method": "round-span-1",
+  "profile": "rounded",
+  "band_mm": [
+    8,
+    29
+  ],
+  "source": "a7418ce18ea0a807ceca259d27789b0abae6540ad700fc8a8874b2a7424abea1",
+  "intent": "cde2324091a2cde3716b3e537129707832c3c37d7532ea1cb3c18df2026bb20a",
+  "camera": "e4c6a0ff801a43bcec1d496d64a01f2484aa887a5dc94fb5f5cd8dab7a6074c7",
+  "samples": 22,
+  "tolerance_pct": 12.0,
+  "checks": [
+    {
+      "power": 2.0,
+      "width_pct": -11.1,
+      "three_thresholds": [
+        -11.03,
+        -11.1,
+        -11.17
+      ],
+      "p75_abs_pct": 11.93
+    },
+    {
+      "power": 2.5,
+      "width_pct": -4.81,
+      "three_thresholds": [
+        -4.74,
+        -4.81,
+        -4.89
+      ],
+      "p75_abs_pct": 6.8
+    },
+    {
+      "power": 3.0,
+      "width_pct": -0.36,
+      "three_thresholds": [
+        -0.29,
+        -0.36,
+        -0.45
+      ],
+      "p75_abs_pct": 4.32
+    },
+    {
+      "power": 4.0,
+      "width_pct": 5.5,
+      "three_thresholds": [
+        5.57,
+        5.5,
+        5.41
+      ],
+      "p75_abs_pct": 10.05
+    }
+  ],
+  "range_pct": [
+    -11.17,
+    5.57
+  ],
+  "tip": "",
+  "warning_only": false,
+  "passed": true,
+  "suggested_guide_factor": 1.0505
+}

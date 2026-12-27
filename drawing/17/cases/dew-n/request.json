@@ -1,0 +1,12 @@
+{
+  "id": "dew-n",
+  "role": "dew",
+  "stage": "local-depth",
+  "prompt": "Very small local edit to IMAGE ONE. This is a printed registration drawing and its four silhouettes have nearly the right size. Keep exactly the head of each cell from image ONE as is. Preserve the four aligned positions and the SAME ample white space above, below, and to both sides. The upper head in each view, front screen, colors and the white separation line are already perfect. Don't move, mirror, scale, alter or change them. Return exactly the technical 2x2 layout of image ONE.\nOnly below the separation line, bring a little more of the carefully sculpted HANDS and rolled edge of the leaf folds of image TWO to the original mint blanket of image ONE. Add healthy volume and contrast to each hand and show it projecting clearly beyond the front surface in side views. Make the little cream hands grip the blanket halfway down like the first image. Add two round fingertip grooves each. Let the lower pale jade blanket folds roll over themselves with a deeper scoop and a simple leaf-vein detail. In the two SIDE views in the right column carefully ensure both bottom silhouettes reflect each other like exact mirrors. The width of the two side cocoons should be between image one and image two, wider than image one by 8 percent ONLY. Keep the narrow frontal body from image one. Keep the shadow-free fully white ground and 4 pixel white gaps beneath all four heads, studio-rendered toy sculpt, ivory and low-saturation gray mint. Black oval face is one flat solid blank charcoal fill. No lines, no layout changes or text.",
+  "refs": [
+    "drawing/17/cases/dew-i/sheet.png",
+    "drawing/17/cases/dew-m/sheet.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

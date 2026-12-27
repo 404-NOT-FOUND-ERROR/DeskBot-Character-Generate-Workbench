@@ -1,0 +1,13 @@
+{
+  "id": "ember-e",
+  "role": "ember",
+  "stage": "template",
+  "prompt": "Make a precise alternate skin ON THE FIRST TEMPLATE. Return a 1:1 square. Do not crop. Sheet ONE is the fixed canvas of four orthogonal toys. Change the character in place. Change the color scheme and character ONLY, leaving the scale and proportions and positions and blank face window in exactly the same place as the first image. REPLACE every leaf, moon, snail, curl, wing, clothes and all decorations with the complete fresh sculpt of the ORANGE COW from reference two. No mint green colors or snail details. Keep the exact 3D volumes and viewing directions of the real inner figure in IMAGE THREE under your sculpture. All four figures are the same orange pastry chef calf with swept up orange icing quiff, two stout butter horns, swinging short rounded ears, two short vanilla curls under ears, butter cream apron. Two orange fists grasp large three segment golden brown curved croissant in front of belly, two substantial pale cream toes at bottom edge, little pale tail bump. Don't draw any belt ornaments. Use strong sculpted depth and rounded pillowy surfaces. Bottom portion of each orange figure must be a bit shorter than second reference, matching exact height and center of all green bodies in first image. From the side, the full round back of the head projects behind the body. The slanted front edge sits a tiny bit further back than the nubs of the feet. Clear white line across each toy just below chin at exact height of FIRST sheet. Deep black flat near-circle ONLY on front, unchanged from FIRST sheet. No rim, port, microphones, face marks or lines, other views don't show the black face. Four centered and aligned views of the same quality 3D vinyl toy. Pure white floorless background, no text, no shadows on the ground. No cast shadows across white gap.",
+  "refs": [
+    "drawing/17/cases/dew-i/sheet.png",
+    "drawing/17/cases/ember-c/sheet.png",
+    "drawing/17/guide/S17-four.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ember-d",
+  "role": "ember",
+  "stage": "redraw",
+  "prompt": "Precise inpainting task: Edit image ONE exactly in place. The four pale-gray shapes in the structural underdrawing are an underpainting to be completely colored in, preserving the pure black blank region in upper left exactly as it is. Make those four toys into the SAME small orange calf pastry chef from the second image (a twist of orange hair like piping, two short cream pastry horns, orange teardrop ears and two little cream feathers each side, cream apron, seated, gripping one large deeply sculpted golden brown croissant, toes at bottom). All the gray must disappear under the curved orange sculpture in the finished image. Image two is a reference for details ONLY, do not copy its margins. Keep the proportions of the underpainting. In particular, bottom pieces need to be SHORTER and wider than in the second image. In each cell the horizontal white cut between head and waist must be in the exact same place as in the first image, at 65 percent down, and toes at 91.5 percent. Nothing bridges that line. Preserve the exact scale, physical proportions and angle of the sloped front edges on image ONE. Don't paint any holes or outlines. Flat clean pure white background and unlabelled, NO ground shadow. No framing. Straight-on orthographic, upper-left faces camera with black blank region, upper-right faces world right, bottom left full BACK view with tiny tail at the SIDE of the bottom and still a gap below head, bottom right side faces world left. No perspective. Beautifully sculpted satin matte collectible vinyl with rounded edges in a square canvas.",
+  "refs": [
+    "drawing/17/guide/S17-four.png",
+    "drawing/17/cases/ember-c/sheet.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

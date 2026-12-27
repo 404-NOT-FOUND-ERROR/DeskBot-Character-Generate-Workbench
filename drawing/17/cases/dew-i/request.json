@@ -1,0 +1,12 @@
+{
+  "id": "dew-i",
+  "role": "dew",
+  "stage": "redraw",
+  "prompt": "This is a precise COLOR edit only on image ONE, a four-view technical sheet. Please restore the color palette of the original toy in image TWO onto the four copies of the exact same toy IN image ONE. All the green surfaces need to be a softer, paler more neutral gray-mint colour, with much less yellow. Pale eucalyptus sage and seafoam, forest sage accents. Match the subdued pastel low saturation of image two, with ivory cream, desaturated cloudy cool sage, deeper green under-leaf and a sleeping honey-yellow snail. The cocoon should be a beautiful pale soft gray sage on the upper folds, shaded a bit darker mint on the underfolds. Keep the light mint double curl and clean ivory puffy curls of the cheeks. Soft, beautiful relief detail on the blanket leaf veins. \nOutput the 2 by 2 exact layout of image ONE. Lock everything else including the geometry, number of views, the existing size and angle of the blank charcoal screen, two sprouts, single sleeping snail on the creature's right, individual hands and clean continuous white slits separating the two solids in every panel. Keep perfect featureless dark face with no border, no holes or dots and no expression. Keep the plain green thick edges of the wings at each side in the front and rear views. The same exact adorable toy in each view. No mixed poses, no missing pieces. Pure white background with no shadows under the figures, no markings or letters. No perspective: four views as seen in image ONE, accurate. Do not move any outlines.",
+  "refs": [
+    "drawing/17/cases/dew-h/sheet.png",
+    "drawing/16/art/dew.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

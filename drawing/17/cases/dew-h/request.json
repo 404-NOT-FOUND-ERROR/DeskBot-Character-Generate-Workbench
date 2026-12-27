@@ -1,0 +1,12 @@
+{
+  "id": "dew-h",
+  "role": "dew",
+  "stage": "redraw",
+  "prompt": "Precisely correct ONLY the BACK view in the BOTTOM LEFT panel of image one to make all four silhouettes match. Other three panels of image 1 are already perfect. Preserve them exactly, do not zoom or rearrange. Look at the bottom left head, the rear view of this gentle ivory moon moth with a golden snail sleeping just around the corner on its own right temple. In this back view, make the upper feather sprouts SHORTER and LOWER so height matches the front (top left). The green wings should be a little broader and rounder and stick further OUT to the right and left. Keep the rounded green oval wing edges with NO crescent in this back view. The silhouette of the bottom left head should be a near-perfect horizontal reflection of the upper left head, relative to each respective cell. Rear width 57% of its cell, topmost green feathers at 12 percent distance down that cell. Make the back of the head about 6 percent wider, only a slight difference. Maintain the back locks, one little glimpse of snail at viewer right ONLY and soft organic hair. No extra elements. Retain the existing curved mint leaf body and a single leaf vein, no hands seen from back.\nUse image TWO only for the axis and parting line. Keep the existing hands and cream raised sculpted moons in the SIDE views only. The same beautiful four-view sheet, orthographic, two by two, pure white background, pure white uninterrupted thin slits at chin at 65% down each cell, same black face shape with no rim or cutouts; white ground no shadow, no text or other changes.",
+  "refs": [
+    "drawing/17/cases/dew-g/sheet.png",
+    "drawing/17/guide/S17-four.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

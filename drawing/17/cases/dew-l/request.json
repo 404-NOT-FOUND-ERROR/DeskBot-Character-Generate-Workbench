@@ -1,0 +1,12 @@
+{
+  "id": "dew-l",
+  "role": "dew",
+  "stage": "local-depth",
+  "prompt": "IMAGE ONE is the base for this small local edit. Return an identical 2 x 2 orthographic character rotation sheet as in image 1. The ONLY editing zone is the tiny mint cocoon sleeping bag BELOW the very thin white gaps in every cell. Lock absolutely all the heads and their positions in image 1, the sleeping snail, crescent, screen, hair, directions and spacing. Image TWO is only a detail reference for the soft grip of the two tiny paws on the blanket. Keep the small body size of IMAGE ONE. Do NOT copy the wide body of image 2. \nAcross all angles give both little cream hands round, sculpted volume with two finger marks, gripping two thick, dimensional raised rolling edges of the blanket as seen in image TWO. The folded leading edge of the pale sage leaf-shaped blanket rolls up gently like a scroll under each hand and curls outward. The raised edge creates a distinct soft shadow. \nKeep EXACTLY the width of the bodies in the two left cells (front & back) of image 1. In the two profile views (right column), give only the hands and front fold a tiny bit more volume so that they project about one hand width farther forwards compared with image ONE. The two lower bodies in profile should be slightly narrower than their own heads. Left and right side poses are mirror opposites below the neck. Feet remain hidden. No changes to color, height or spacing of anything. Exactly four white narrow continuous horizontal gaps at 65 percent down each cell, blank flat charcoal oval, flat white background, no shadows on ground, no letters or lines. No extra objects.",
+  "refs": [
+    "drawing/17/cases/dew-i/sheet.png",
+    "drawing/17/cases/dew-k/sheet.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

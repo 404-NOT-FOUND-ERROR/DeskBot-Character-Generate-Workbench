@@ -1,0 +1,12 @@
+{
+  "id": "dew-b",
+  "role": "dew",
+  "stage": "redraw",
+  "prompt": "Refine the FIRST turnaround using the layout of image TWO, preserving this exact snail and moth character design. Precise registration correction. Return ONE square four-view illustration of this same ivory and mint moth with matching sizes, like a toy scanned in four poses. Same pure white backdrop, edge shading, distinct crescent reliefs, no text or divider or floor shadow. Four small specific corrections:\n1. In top left, move dark face DOWN slightly to perfectly match image TWO. Extend flat charcoal oval sideways a hair. The dark blank area from the second image must be the same size and shape, its center 43.6% down one cell and width 37.6%. Just one small lock on top. No border around face, no holes, eyes, reflections or inner lines.\n2. Make all four rounded leaf blanket bodies about 12% WIDER and about 4% SHORTER. Keep the hands low near belly button. Make the upper neck wider all the way across up to the parting. Flat contact surface with rounded edges. Under every chin a straight continuous WHITE air gap, extremely thin like image TWO, a little bit LOWER than the original image 1. Only at 64.86% down EACH square cell. Bottom edge same as image TWO. \n3. In both side views move the entire cocoon forward slightly under chin so the chin ends slightly BEHIND the point of the blanket. Align the two side view cocoons vertically EXACTLY in one column like the second image. Move bottom right profile RIGHT to exactly center it above the bottom-right quadrant center line. Screen is edge-on, a perfectly straight angled front edge leaning backwards 20 degrees. Keep back of head round and deep. Front and back of body all aligned.\n4. Keep single tiny snail on the character's right temple, as in image ONE, only visible on the LEFT in front, at the RIGHT in back and fully on the TOP RIGHT right-facing side. No snail on bottom right. Keep her paired crescent wings and thick flowing cheek curls, one sprouting pale mint double quiff and two leafy antennae, no cap or hardware. Round the ends for 3D print. Both wings stop a little higher than her chin. Soft elegant molded finish, crisp detail.",
+  "refs": [
+    "drawing/17/cases/dew-a/sheet.png",
+    "drawing/17/guide/S17-four.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

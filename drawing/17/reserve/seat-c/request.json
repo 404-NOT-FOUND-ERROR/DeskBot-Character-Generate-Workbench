@@ -1,0 +1,11 @@
+{
+  "id": "seat-c",
+  "role": "ember-fold",
+  "stage": "four",
+  "prompt": "Do an extremely precise registered inpaint of THIS square orthographic four-view sheet of a little butter calf figurine. All four are photos from 90-degree angles of the same one original physical vinyl toy on pure white. Retain every silhouette, size, the solid charcoal oval, the 20 degree sloping side profiles, the framing and all four horizontal white head-to-body gaps, down to the pixel. Preserve the same shape of the two butter horns, single orange curling forelock, large chunky drop ears with cream tufts underneath, and three-dimensional soft cheek folds. Keep a visible sculpted crease below the ears.\nOne important correction in all visible angles: give the caramel brown croissant that it holds a very definite THREE-lobed silhouette, like three raised rounded pillows of bread in an arc with TWO wide deep U-shaped valleys dividing the pillows. The center lobe is considerably plumper and taller and protrudes markedly above and in front of the two end lobes. Both pinches cast obvious deep contact shadows. Make this a thick curved 3D croissant, distinct from the little arms. Three pillows of baked rich golden brown with DIFFERENT contours from the orange arms. Avoid geometric stripes or painted lines on bread. Keep it centered exactly where the previous bread is, just above the two cream hooves. The object is consistent from the front and from both sides. Tiny cream bib. Do not add any objects, words, holes, dots, shine, outlines or expression inside the solid dark oval. Absolutely no ground shadow, no lines between images, no new objects on the back. Keep all four views aligned to the reference in every respect. Bright high quality crisp studio render of a real matte printed figurine.",
+  "refs": [
+    "drawing/17/reserve/basis/underlay.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

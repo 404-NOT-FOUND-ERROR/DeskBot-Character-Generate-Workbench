@@ -1,0 +1,11 @@
+{
+  "id": "seat-b",
+  "role": "ember-roll",
+  "stage": "four",
+  "prompt": "Polish this square sheet, extremely tightly following this reference. It is a calibrated blueprint of the tiny orange baking calf holding a golden brown croissant, with buttercream horns, thick dropped orange ears with golden cream cheek tufts tucked under them, & a swept up swirl of hair. Make a new render in exactly these same four orthographic views at exactly same size, same shapes, same positions. Do not reframe or zoom. Keep the generous empty white margins, dark charcoal oval and all four thin horizontal white gaps EXACTLY where they are. Preserve the sloped flat edges in profile, and the short wide lower half. Leave the charcoal oval solid with no marks, no framing. Only improve the sculptural quality. Refine the edges and curved surfaces, enhance crisp rounded sculpted raised details, especially thick cheeks and drooping ears with a very clear sculpted groove separating each ear from its resting place on the side of the head, and real soft contact shading on this premium matte vinyl designer figurine. Make the toy look coherent in depth like a real sculpture photographed from 4 exact 90-degree angles. Keep a flat clean pure white background (#ffffff) with ZERO shadows on the ground or in the white gap. No lines. No type.",
+  "refs": [
+    "drawing/17/reserve/basis/underlay.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

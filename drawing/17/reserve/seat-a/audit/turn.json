@@ -1,0 +1,111 @@
+{
+  "version": "s17-print-turn/1",
+  "sha256": "04c021377736672717ee0702bee0987ce65d894a723053113f80c0d69e8e38a6",
+  "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+  "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+  "passed": false,
+  "dispatch": false,
+  "physical_verified": false,
+  "views": {
+    "front": {
+      "gap": [
+        404,
+        408
+      ],
+      "axis": 311.75,
+      "top": 89,
+      "floor": 574,
+      "width_mm": [
+        41.9394,
+        47.7576
+      ],
+      "axis_delta_mm": -0.3636,
+      "seam_y_mm": 98.4242,
+      "gap_mm": 0.9697,
+      "body_height_mm": 40.7273,
+      "height_mm": 117.5758,
+      "profile": null
+    },
+    "left": {
+      "gap": [
+        404,
+        408
+      ],
+      "axis": 312.75,
+      "top": 90,
+      "floor": 574,
+      "width_mm": [
+        40.7273,
+        45.8182
+      ],
+      "axis_delta_mm": -0.3636,
+      "seam_y_mm": 98.4242,
+      "gap_mm": 0.9697,
+      "body_height_mm": 40.7273,
+      "height_mm": 117.3333,
+      "profile": {
+        "tilt": 20.7144,
+        "p90_mm": 0.1119,
+        "front_allowance_mm": 4.5168
+      }
+    },
+    "back": {
+      "gap": [
+        404,
+        408
+      ],
+      "axis": 312.5,
+      "top": 88,
+      "floor": 573,
+      "width_mm": [
+        47.0303,
+        48.7273
+      ],
+      "axis_delta_mm": 0.0,
+      "seam_y_mm": 98.4242,
+      "gap_mm": 0.9697,
+      "body_height_mm": 40.4848,
+      "height_mm": 117.5758,
+      "profile": null
+    },
+    "right": {
+      "gap": [
+        404,
+        408
+      ],
+      "axis": 312.75,
+      "top": 90,
+      "floor": 573,
+      "width_mm": [
+        40.2424,
+        45.5758
+      ],
+      "axis_delta_mm": 0.1212,
+      "seam_y_mm": 98.4242,
+      "gap_mm": 0.9697,
+      "body_height_mm": 40.4848,
+      "height_mm": 117.0909,
+      "profile": {
+        "tilt": 19.8357,
+        "p90_mm": 0.1162,
+        "front_allowance_mm": 4.4692
+      }
+    }
+  },
+  "errors": [
+    "空窗宽 59.88 mm，需靠近 57.18 mm。"
+  ],
+  "route": "redraw",
+  "output": null,
+  "window": {
+    "center_px": [
+      311.5,
+      273.2064
+    ],
+    "size_mm": [
+      59.8788,
+      54.7879
+    ],
+    "offset_to_neck_mm": 32.1924
+  }
+}

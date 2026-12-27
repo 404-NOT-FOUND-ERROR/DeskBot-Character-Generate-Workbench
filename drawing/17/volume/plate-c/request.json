@@ -1,0 +1,11 @@
+{
+  "id": "plate-c",
+  "job": "ember-halo",
+  "stage": "four",
+  "prompt": "Polish this square sheet, using the input as a rigid spatial guide. It is a calibrated layout of four orthographic views of the same tiny seated apricot calf holding a single plump caramel brown croissant with two shallow curved folds, one small apron pocket on its right, cream butter horns & one upturned forelock. Keep the EXACT four poses, absolute silhouettes, sizes, distances, generous white margins and very short plump wide bodies. Keep the charcoal oval blank, unframed and perfectly flat, at exactly its current location, same width and height. Preserve the 4 horizontal white air gaps EXACTLY in place. Keep the straight sloped face edges in both profiles and the precise aligned bottom baseline. Just refine sculpture quality and crisply model the round thick ears, layered ear and cheek tufts, concentric horn grooves, thick light-tipped tail on the calf’s own right side wrapping from back, small cream hooves, and two round paws hugging the bun. All decoration is sculpted rounded relief, smooth matte vinyl with light ambient occlusion on the figurine only. The two profile views are exactly parallel and opposite orientations as shown with the same face slope. Pure white background (#ffffff), absolutely ZERO floor shadows, NO text or grid lines, no frame.",
+  "refs": [
+    "drawing/17/volume/plate-b/underlay.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

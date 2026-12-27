@@ -1,0 +1,12 @@
+{
+  "id": "ember-b",
+  "role": "ember",
+  "stage": "redraw",
+  "prompt": "Edit this 2x2 technical turn-around of the single tangerine-orange calf with the upturned quiff proudly holding a croissant. Rebuild the proportions of image ONE directly over the four real templates in image TWO. The front view of this toy will be die-cut. Shape and size of the single flat dark blank area in reference TWO must be reproduced exactly with its sides bowed out slightly at upper left and upper right. No lettering, no border inside the black area, no face, no other dark elements. Make the dark area slightly WIDER and slightly LOWER than image ONE, matching image TWO. Keep the cowlick, horn growth lines, flying soft ears and creamy cheek locks of image ONE.\nCORRECTION: the head and body profiles are shown SLIGHTLY TOO HIGH in image one. Use the exact framing, level and margins of image TWO. Fit the slits directly over the slits in TWO. Preserve absolutely WHITE HAIRLINE SLOTS across the whole toy where chin meets body in all four views as if the toy is sliced straight across at 65% down EACH square. Put the feet at 91.5%. Make the body 12 percent shorter and WIDER while keeping the same plump round seated pose, chubby feet, cream apron with pocket, small tail and delicious pastry, arm and ear count. Body under the head is squat and broad including near the top where it nearly meets the head. The side profiles face exact opposite directions with an inclined straight edge as in image two, forehead leaning 20 degrees back over an entirely grey-free orange cheek; elbows hug the pastry and feet project further forward than chin. Rear and sides retain upright plump posture and real deeply modeled folds, identical scale. More white space directly above her horns in the rear. Front upper left, right facing strict side profile at upper right, back lower left, left facing profile at lower right. An orthographic industrial design reference for a real collectible with soft sculpted shadows in the forms, clean white negative space surrounding it, NO TEXT, no edge lines, pure solid white background especially underneath each toy, NO SHADOW on ground.",
+  "refs": [
+    "drawing/17/cases/ember-a/sheet.png",
+    "drawing/17/guide/S17-four.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

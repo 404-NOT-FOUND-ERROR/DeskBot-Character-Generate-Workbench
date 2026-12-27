@@ -1,0 +1,258 @@
+{
+  "views": {
+    "front": {
+      "paper_rgb": [
+        254.0,
+        254.0,
+        254.0
+      ],
+      "components": 2,
+      "discarded_px": 0,
+      "bbox": [
+        152,
+        135,
+        751,
+        835
+      ],
+      "height_px": 700,
+      "width_px": 599,
+      "neck": {
+        "row": 591,
+        "contrast": 1.2959,
+        "fraction": 0.3486,
+        "gap_fraction": 1.0
+      },
+      "axis_px": 458.5,
+      "screen": {
+        "x": 454.0934143066406,
+        "y": 393.49951171875,
+        "width": 347.28302574731765,
+        "height": 325.24572595952156,
+        "aspect": 0.9365436887093054,
+        "residual": 0.009131274914417698,
+        "score": 0.0192578765520061,
+        "threshold": 49
+      },
+      "sha256": "7e1f7676e7c7b25b9900404a6a1346793677d5b22bbab61b513e2ced41520c22",
+      "px_to_camera": [
+        [
+          0.6592277913933273,
+          0.0,
+          3.6970414003781684
+        ],
+        [
+          0.0,
+          0.6592277913933273,
+          1.5447941865717212
+        ]
+      ],
+      "coverage": 0.9711047466808757,
+      "coverage_at_1p6mm": 0.9955374983348875,
+      "neck_z_est_mm": 40.21289527499297,
+      "side": null
+    },
+    "left": {
+      "paper_rgb": [
+        254.0,
+        254.0,
+        254.0
+      ],
+      "components": 2,
+      "discarded_px": 0,
+      "bbox": [
+        262,
+        134,
+        681,
+        834
+      ],
+      "height_px": 700,
+      "width_px": 419,
+      "neck": {
+        "row": 591,
+        "contrast": 1.2901,
+        "fraction": 0.3471,
+        "gap_fraction": 1.0
+      },
+      "axis_px": 462.0,
+      "screen": null,
+      "sha256": "ce8694678d41647d36732fa02ecbd5ccc314fc0a2ac4d6a00ff54bb15b09f4ce",
+      "px_to_camera": [
+        [
+          0.6592277913933273,
+          0.0,
+          -0.5632396237172088
+        ],
+        [
+          0.0,
+          0.6592277913933273,
+          2.2040219779649988
+        ]
+      ],
+      "coverage": 0.9615589215219643,
+      "coverage_at_1p6mm": 0.9946104096088697,
+      "neck_z_est_mm": 40.04808832714463,
+      "side": {
+        "outer_tangent_deg": 20.26,
+        "residual_mm": 0.088,
+        "screen_tilt_measured": false,
+        "reason": "取的是侧边外轮廓。圆屏被边框遮住时，真倾角以硬件三维坐标为准。"
+      }
+    },
+    "back": {
+      "paper_rgb": [
+        254.0,
+        254.0,
+        254.0
+      ],
+      "components": 2,
+      "discarded_px": 0,
+      "bbox": [
+        159,
+        131,
+        752,
+        835
+      ],
+      "height_px": 704,
+      "width_px": 593,
+      "neck": {
+        "row": 591,
+        "contrast": 1.3449,
+        "fraction": 0.3466,
+        "gap_fraction": 1.0
+      },
+      "axis_px": 458.5,
+      "screen": null,
+      "sha256": "5105301592fcaf096d6fae664dbe6845d696b7a6296b42632729ae3c38646eff",
+      "px_to_camera": [
+        [
+          0.6554821789422289,
+          0.0,
+          3.461420954988057
+        ],
+        [
+          0.0,
+          0.6554821789422289,
+          4.672380583238805
+        ]
+      ],
+      "coverage": 0.9734472997724372,
+      "coverage_at_1p6mm": 0.9956818560248654,
+      "neck_z_est_mm": 39.984412915475964,
+      "side": null
+    },
+    "right": {
+      "paper_rgb": [
+        254.0,
+        254.0,
+        254.0
+      ],
+      "components": 2,
+      "discarded_px": 0,
+      "bbox": [
+        227,
+        131,
+        650,
+        835
+      ],
+      "height_px": 704,
+      "width_px": 423,
+      "neck": {
+        "row": 591,
+        "contrast": 1.3082,
+        "fraction": 0.3466,
+        "gap_fraction": 1.0
+      },
+      "axis_px": 450.0,
+      "screen": null,
+      "sha256": "4369f3fb5cdd700ff6efe8794a8b968b4aaa51d6577e4d6cdbc0bb564253d891",
+      "px_to_camera": [
+        [
+          0.6554821789422289,
+          0.0,
+          9.03301947599698
+        ],
+        [
+          0.0,
+          0.6554821789422289,
+          4.672380583238805
+        ]
+      ],
+      "coverage": 0.9597956183943445,
+      "coverage_at_1p6mm": 0.9943165115139637,
+      "neck_z_est_mm": 39.984412915475964,
+      "side": {
+        "outer_tangent_deg": 20.03,
+        "residual_mm": 0.078,
+        "screen_tilt_measured": false,
+        "reason": "取的是侧边外轮廓。圆屏被边框遮住时，真倾角以硬件三维坐标为准。"
+      }
+    }
+  },
+  "opposed_iou": {
+    "front_back": 0.947795976488743,
+    "left_right": 0.9716073769129945
+  },
+  "rear_clue": null,
+  "errors": [],
+  "warnings": [
+    "背面图案仅作造型参考。按内核布尔开孔后复核声道、接口与按键。",
+    "右上格、右下格的侧向证据不足，请在叠图中确认玻璃朝向。"
+  ],
+  "policy": "白底原图按网格无损拆开。用屏幕、桌面和颈线估算三维参考尺寸。轮廓重叠不能证明装配。",
+  "height_mm": 115.36486349383229,
+  "pixels_per_mm": 6.067705354996791,
+  "diameter_scale_error": 0.0363880151681506,
+  "projected_diameter_mm": 57.23465551294906,
+  "model_key_to_camera": {
+    "front": "front",
+    "left": "right",
+    "back": "back",
+    "right": "left"
+  },
+  "passed": true,
+  "rear_processing": {
+    "policy": "rear_ports_after_boolean",
+    "stage": "sight_and_clearance",
+    "detected_pattern": null
+  },
+  "side_order": {
+    "profiles": {
+      "left": {
+        "expected": {
+          "edge": false,
+          "tilt_deg": 20.1,
+          "straightness_p90_mm": 0.113,
+          "rim_fraction": 0.0
+        },
+        "opposite": {
+          "edge": false,
+          "tilt_deg": 1.3,
+          "straightness_p90_mm": 1.401,
+          "rim_fraction": 0.014
+        },
+        "decision": "unknown"
+      },
+      "right": {
+        "expected": {
+          "edge": false,
+          "tilt_deg": 20.04,
+          "straightness_p90_mm": 0.094,
+          "rim_fraction": 0.0
+        },
+        "opposite": {
+          "edge": false,
+          "tilt_deg": 1.25,
+          "straightness_p90_mm": 1.5,
+          "rim_fraction": 0.033
+        },
+        "decision": "unknown"
+      }
+    },
+    "errors": [],
+    "unclear": [
+      "右上格",
+      "右下格"
+    ],
+    "method": "在 S17 约 53–88 mm 的高度比较左右外沿的斜率、直线残差和窄边颜色。只有一侧存在可信的屏幕边缘、另一侧明显有弧度时才作判断。遮挡或证据不足保留为未知。"
+  }
+}

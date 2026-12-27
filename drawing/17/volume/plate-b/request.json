@@ -1,0 +1,12 @@
+{
+  "id": "plate-b",
+  "job": "ember-halo",
+  "stage": "four",
+  "prompt": "Retexture image ONE in place. Follow its layout geometrically with extreme accuracy. It is already the final four orthographic views of a character, just missing color and costume. Transfer the sculpture and colors of image TWO to the grey shapes in image ONE. Output a SQUARE white 2 by 2 sheet. Keep the black oval in image ONE top left at exactly the same size and coordinates: HUGE, wider than the neck or body, pure charcoal nearly circular blank. In the right column make two exact 90° orthographic side views: absolutely straight flat tilted facial slope, the entire black oval is invisible from the side, NO dark patch on either side, only the crisp 20° straight edge from image ONE. Top right facing RIGHT, bottom right facing LEFT. Rear bottom left. Keep ALL four white horizontal air gaps separating heads from bodies and ALL foot heights absolutely EXACT as in image ONE. No floor shadow anywhere. Lots of white space. No lines or labels.\nDesign: the same apricot calf. Be generous: a thick soft gold forelock sweeping upwards between cream butter horns, two folded side ears and ivory tufts, an orange rounded brain case. Very short seated body with ivory bib, two tiny rounded hooves side by side, two paws hugging the same plump brown rolled croissant centered on the belly above the feet. A chunky orange tail curling from the rear to the calf’s own right with a cream-tipped end on that side ONLY. The bib pocket is on that same side. Keep the tail and pocket visible together on the top right facing-right side view. Rear view shows the tail emerging from lower center and curving towards image right. Preserve a precise matching silhouette from opposite sides. Studio quality matte vinyl art toy with a few crisp sculpted relief grooves and soft ambient lighting. Each body only 26% of its own cell height. Nothing else.",
+  "refs": [
+    "drawing/17/guide/S17-four.png",
+    "drawing/17/volume/calf-b/intent.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

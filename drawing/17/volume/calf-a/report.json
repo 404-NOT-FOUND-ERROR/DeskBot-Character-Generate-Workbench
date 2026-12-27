@@ -1,0 +1,90 @@
+{
+  "sha256": "39c997614ea3a7e4203766b858695c7810b8b116a95d96d96d72d48e26fb94ac",
+  "size": 1254,
+  "policy": "s17-unified-window-1",
+  "reference_sha256": "68fbb661d8e41ff44a9bad537396355b5b6e0c46ddc46ce8fb31f3851527cc6f",
+  "swipe_samples": 48000,
+  "probes": [
+    {
+      "threshold": 56,
+      "ports": [
+        {
+          "visible": true,
+          "dark_pct": 100.0,
+          "ok": true
+        },
+        {
+          "visible": false,
+          "boundary_px": 0.0,
+          "ok": true
+        }
+      ],
+      "swipe_lost": 0,
+      "uncovered_fixed_px": 0,
+      "outside_pct": 0.317
+    },
+    {
+      "threshold": 68,
+      "ports": [
+        {
+          "visible": true,
+          "dark_pct": 100.0,
+          "ok": true
+        },
+        {
+          "visible": false,
+          "boundary_px": 0.0,
+          "ok": true
+        }
+      ],
+      "swipe_lost": 0,
+      "uncovered_fixed_px": 0,
+      "outside_pct": 0.343
+    },
+    {
+      "threshold": 80,
+      "ports": [
+        {
+          "visible": true,
+          "dark_pct": 100.0,
+          "ok": true
+        },
+        {
+          "visible": false,
+          "boundary_px": 0.0,
+          "ok": true
+        }
+      ],
+      "swipe_lost": 0,
+      "uncovered_fixed_px": 0,
+      "outside_pct": 0.359
+    }
+  ],
+  "joint": {
+    "strip": [
+      407,
+      624,
+      210,
+      15
+    ],
+    "thresholds": [
+      72,
+      96,
+      120
+    ],
+    "span_pct": [
+      98.8,
+      99.6,
+      100.0
+    ],
+    "review": false
+  },
+  "max_color_delta": 24,
+  "errors": [
+    "空窗内部颜色不连续，请去掉点、纹理或高光。"
+  ],
+  "passed": false,
+  "physical_verified": false,
+  "dispatch": false,
+  "output": null
+}

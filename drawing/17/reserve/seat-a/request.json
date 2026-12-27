@@ -1,0 +1,11 @@
+{
+  "id": "seat-a",
+  "role": "ember-roll",
+  "stage": "four",
+  "prompt": "Please redraw and polish THIS SAME SQUARE FOUR-VIEW SHEET. Each cell remains a precise orthographic photo of the SAME original designer vinyl toy, a warm apricot baker calf hugging a caramel croissant, a pair of plump droopy ears, cream cheek locks, soft-serve cream horns and one exuberant upswept orange cowlick. Track the reference EXTREMELY tightly. Keep the wide rounded cheek volume of this drawing, especially the wide head in both front and rear views. Preserve the exact size, framing, pose and placement of EVERY model on the white square. Keep the existing unmarked solid dark charcoal oval completely solid right to its boundary with no extra details. Keep the 20 degree tilted straight leading edges of the profiles. Preserve the narrow but uninterrupted HORIZONTAL WHITE CUT between head and torso in all 4 views at exactly the same height. Keep the feet on the same line. Do not crop, rescale or zoom. Smooth the stretched transitions on the cheeks into broad rounded domes. Give the thick ears a clearly defined outer lip that curves out of the head in strong relief, and carve a generously rounded groove under each ear. Keep the cream side locks distinctly layered. The golden baked croissant is hugged in the paws with wide raised folds; keep the little pocket on the cream bib over it. Retain the small tail turned to the animal's own right on the back, visible in the upper right profile only. Softer satin matte product with crisp sculpted edges, shaded grooves, clean studio light. Bright uniform white background without any ground shadows, any grid, labels, text, or lines. No dots, no holes, no bezel and no face in the charcoal area.",
+  "refs": [
+    "drawing/17/reserve/first/underlay.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

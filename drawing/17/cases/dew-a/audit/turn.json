@@ -1,0 +1,112 @@
+{
+  "version": "s17-print-turn/1",
+  "sha256": "507b8d56ebbec3cb7ebca6b6364f28f5372fc5474ce0791cbd5929902d7c05f2",
+  "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+  "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+  "passed": false,
+  "dispatch": false,
+  "physical_verified": false,
+  "views": {
+    "front": {
+      "gap": [
+        400,
+        405
+      ],
+      "axis": 310.0,
+      "top": 46,
+      "floor": 576,
+      "width_mm": [
+        35.8788,
+        34.6667
+      ],
+      "axis_delta_mm": -0.2424,
+      "seam_y_mm": 97.5758,
+      "gap_mm": 1.2121,
+      "body_height_mm": 42.0606,
+      "height_mm": 128.4848,
+      "profile": null
+    },
+    "left": {
+      "gap": [
+        400,
+        404
+      ],
+      "axis": 306.0,
+      "top": 45,
+      "floor": 576,
+      "width_mm": [
+        38.7879,
+        33.4545
+      ],
+      "axis_delta_mm": -1.4545,
+      "seam_y_mm": 97.4545,
+      "gap_mm": 0.9697,
+      "body_height_mm": 42.1818,
+      "height_mm": 128.7273,
+      "profile": {
+        "tilt": 18.7553,
+        "p90_mm": 0.2094,
+        "front_allowance_mm": 5.6571
+      }
+    },
+    "back": {
+      "gap": [
+        399,
+        403
+      ],
+      "axis": 310.0,
+      "top": 39,
+      "floor": 577,
+      "width_mm": [
+        35.6364,
+        35.6364
+      ],
+      "axis_delta_mm": -0.7273,
+      "seam_y_mm": 97.2121,
+      "gap_mm": 0.9697,
+      "body_height_mm": 42.6667,
+      "height_mm": 130.4242,
+      "profile": null
+    },
+    "right": {
+      "gap": [
+        399,
+        403
+      ],
+      "axis": 278.25,
+      "top": 38,
+      "floor": 577,
+      "width_mm": [
+        40.2424,
+        33.9394
+      ],
+      "axis_delta_mm": 1.8182,
+      "seam_y_mm": 97.2121,
+      "gap_mm": 0.9697,
+      "body_height_mm": 42.6667,
+      "height_mm": 130.6667,
+      "profile": {
+        "tilt": 19.7361,
+        "p90_mm": 0.1638,
+        "front_allowance_mm": 6.1366
+      }
+    }
+  },
+  "errors": [
+    "背面衣身高 42.7 mm，目标 40.4 mm。",
+    "朝左侧面衣身高 42.7 mm，目标 40.4 mm。"
+  ],
+  "route": "redraw",
+  "output": null,
+  "window": {
+    "center_px": [
+      311.5,
+      266.3947
+    ],
+    "size_mm": [
+      55.0303,
+      53.5758
+    ],
+    "offset_to_neck_mm": 32.9952
+  }
+}

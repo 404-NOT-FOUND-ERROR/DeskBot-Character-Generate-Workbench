@@ -1,0 +1,11 @@
+{
+  "id": "dew-k",
+  "role": "dew",
+  "stage": "feedback",
+  "prompt": "Refine the sculptural detail in this one illustrated technical turnaround of a winged mint moon moth carrying its only little sleeping snail. Maintain exactly these four orthographic views. Preserve the positions, sizes and narrow white horizontal gaps in all four cells. The silhouette and proportions of this precise reference, especially the slanted plane on each profile and the pure oval dark charcoal front without any details, must stay exactly the same. Keep generous white margins. Do not resize or reframe. \nMake the raised sculpted details more deliberate and crisp. Use very clear and deeper separation of the large rolled edges of the mint blanket gathered by the two round closed cream paws, little rounded finger grooves on the two hands, pressed inward into the blanket. The one character is gripping the leaf and drawing it up around them. Give volume to the layered wings and thick rounded distinct curl segments. Sculpt one well-defined large spiral groove into the raised apricot shell of the sleepy snail visible in the two top views. This one snail is only on the character's own right, once in the upper left of front, once clearly on the right profile, partial glimpse at upper right of the rear, no snail in the lower right cell. Same pale misty gray-green mint underfolds and ivory clay, warm light yellow snail with apricot spiral shell, matte designer collectible. Keep the background and all four thin gaps pure white with zero shadow falling into the gaps or on the ground. No text, no lines, no other content.",
+  "refs": [
+    "drawing/17/cases/dew-j/audit/underlay.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

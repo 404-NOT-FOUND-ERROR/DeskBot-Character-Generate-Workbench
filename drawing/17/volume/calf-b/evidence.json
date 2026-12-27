@@ -1,0 +1,11 @@
+{
+  "id": "calf-b",
+  "job": "ember-halo",
+  "raw": "462ee0f0198e2a5c4bd696cd48d873d55e77efd0bfdcd3f072ba46dc46cc0d52",
+  "request": "f70df30d22a076e2f56e8e634230ea994eb9289c82b0b79652976527856136ac",
+  "report": "f70aa9312fbdd8e1b722c44d083f11eaa61847ca6c02ba29465185a99434fdc3",
+  "refs": {
+    "drawing/15/S17-window-45.png": "68fbb661d8e41ff44a9bad537396355b5b6e0c46ddc46ce8fb31f3851527cc6f"
+  },
+  "accepted": true
+}

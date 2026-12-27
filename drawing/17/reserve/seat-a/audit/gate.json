@@ -1,0 +1,209 @@
+{
+  "passed": false,
+  "route": "redraw",
+  "errors": [
+    "空窗宽 59.88 mm，需靠近 57.18 mm。"
+  ],
+  "version": "s17-print-turn/1",
+  "physical_verified": false,
+  "external_dispatch": false,
+  "intent": {
+    "sha256": "462ee0f0198e2a5c4bd696cd48d873d55e77efd0bfdcd3f072ba46dc46cc0d52",
+    "size": 1254,
+    "policy": "s17-unified-window-1",
+    "reference_sha256": "68fbb661d8e41ff44a9bad537396355b5b6e0c46ddc46ce8fb31f3851527cc6f",
+    "swipe_samples": 48000,
+    "probes": [
+      {
+        "threshold": 56,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.0,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 1.116
+      },
+      {
+        "threshold": 68,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.0,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 1.203
+      },
+      {
+        "threshold": 80,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.0,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 1.266
+      }
+    ],
+    "joint": {
+      "strip": [
+        407,
+        624,
+        210,
+        15
+      ],
+      "thresholds": [
+        72,
+        96,
+        120
+      ],
+      "span_pct": [
+        99.6,
+        100.0,
+        100.0
+      ],
+      "review": false
+    },
+    "max_color_delta": 4,
+    "errors": [],
+    "passed": true,
+    "physical_verified": false,
+    "dispatch": false
+  },
+  "hero_sha256": "cde2324091a2cde3716b3e537129707832c3c37d7532ea1cb3c18df2026bb20a",
+  "turn": {
+    "version": "s17-print-turn/1",
+    "sha256": "04c021377736672717ee0702bee0987ce65d894a723053113f80c0d69e8e38a6",
+    "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+    "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+    "passed": false,
+    "dispatch": false,
+    "physical_verified": false,
+    "views": {
+      "front": {
+        "gap": [
+          404,
+          408
+        ],
+        "axis": 311.75,
+        "top": 89,
+        "floor": 574,
+        "width_mm": [
+          41.9394,
+          47.7576
+        ],
+        "axis_delta_mm": -0.3636,
+        "seam_y_mm": 98.4242,
+        "gap_mm": 0.9697,
+        "body_height_mm": 40.7273,
+        "height_mm": 117.5758,
+        "profile": null
+      },
+      "left": {
+        "gap": [
+          404,
+          408
+        ],
+        "axis": 312.75,
+        "top": 90,
+        "floor": 574,
+        "width_mm": [
+          40.7273,
+          45.8182
+        ],
+        "axis_delta_mm": -0.3636,
+        "seam_y_mm": 98.4242,
+        "gap_mm": 0.9697,
+        "body_height_mm": 40.7273,
+        "height_mm": 117.3333,
+        "profile": {
+          "tilt": 20.7144,
+          "p90_mm": 0.1119,
+          "front_allowance_mm": 4.5168
+        }
+      },
+      "back": {
+        "gap": [
+          404,
+          408
+        ],
+        "axis": 312.5,
+        "top": 88,
+        "floor": 573,
+        "width_mm": [
+          47.0303,
+          48.7273
+        ],
+        "axis_delta_mm": 0.0,
+        "seam_y_mm": 98.4242,
+        "gap_mm": 0.9697,
+        "body_height_mm": 40.4848,
+        "height_mm": 117.5758,
+        "profile": null
+      },
+      "right": {
+        "gap": [
+          404,
+          408
+        ],
+        "axis": 312.75,
+        "top": 90,
+        "floor": 573,
+        "width_mm": [
+          40.2424,
+          45.5758
+        ],
+        "axis_delta_mm": 0.1212,
+        "seam_y_mm": 98.4242,
+        "gap_mm": 0.9697,
+        "body_height_mm": 40.4848,
+        "height_mm": 117.0909,
+        "profile": {
+          "tilt": 19.8357,
+          "p90_mm": 0.1162,
+          "front_allowance_mm": 4.4692
+        }
+      }
+    },
+    "errors": [
+      "空窗宽 59.88 mm，需靠近 57.18 mm。"
+    ],
+    "route": "redraw",
+    "output": null,
+    "window": {
+      "center_px": [
+        311.5,
+        273.2064
+      ],
+      "size_mm": [
+        59.8788,
+        54.7879
+      ],
+      "offset_to_neck_mm": 32.1924
+    }
+  }
+}

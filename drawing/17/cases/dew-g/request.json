@@ -1,0 +1,12 @@
+{
+  "id": "dew-g",
+  "role": "dew",
+  "stage": "redraw",
+  "prompt": "Render this exact turnaround in image ONE with only a single small modification, a precision adjustment to the shape of the narrow joint on the body. The TOPS of the four little mint-green bodies just below the white gap need to be slightly WIDER; extend them until they match the full width of the flat bottom of each head with which they are paired, as in second image. They are on exactly the same axis, with the two edges at the seam level like parallel equal length horizontal lines directly above and below each other. Make the shoulders rounder for each one especially in the SIDE VIEWS. Keep each bottom part as a cute tapered round cocoon, do NOT spread out its base. Do NOT change head design, angle, size, colors or position. The straight sloped front of the heads in profile should lean back 20 degrees. Keep the unbroken white horizontal hairline gap cutting across between head and body in every view exactly in place. The white line must run all the way across. Keep the dark blank area exactly as is, clean and near black throughout, no holes or highlights. Keep the motif of ONE sleeping snail with a deep spiral, and the organic layered asymmetrical two mint curls. Same side ivory crescent reliefs and little raised vein around the leaf blanket, back free of extra elements. Identical arrangement, orthographic, same scale, square with no lines, lettering, hardware or cast shadow, pure white background. The four angles must be exactly the same delightful little sculpt. Don't mirror. Keep the bottom right profile snail-free.",
+  "refs": [
+    "drawing/17/cases/dew-f/sheet.png",
+    "drawing/17/guide/S17-four.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

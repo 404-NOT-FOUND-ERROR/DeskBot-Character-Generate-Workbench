@@ -1,0 +1,12 @@
+{
+  "id": "dew-j",
+  "role": "dew",
+  "stage": "depth",
+  "prompt": "Use image ONE as the basis and edit the lower cocoons in this precise 2x2 turnaround. Keep this exact square turnaround with the four heads frozen, same scale and same generous margins. Keep all heads including screens and snails EXACTLY as in image 1. The single character is a collectible mint lunar moth carrying its one tiny sleeping snail on its own RIGHT, curled up sleepily in a blanket. The second image is only reference for the form of the cocoon and hands, NEVER use the angle of that photo.\n\nThe lower body in BOTH right-hand cells (top right and bottom right) needs to be WIDER from front to back. Give it a CHUBBY shape like a candy mochi, not taller. Expand the two side-view cocoons horizontally in those two cells by 30 percent about their own center, smoothed belly round and bulging, blanket draped very thick with a DEEPly carved large sweeping rolled edge, and a confidently sculpted hand like a rounded white paw grasping the fold, sticking out forward. The width of each cocoon FROM THE SIDE is now the SAME as the width of the head above it. Floor flat at the same level, top of the cocoon at the same level. Mirror those two silhouettes exactly. Keep the two heads and their sizes unchanged.\nIn the two left cells widen the bodies by just 10%. Make the frontal hands noticeably round, plump, slightly separated and tucked into two thick offset folds of a sage green sleeping bag slightly raised around them, tiny soft rounded finger lines, weighted deep sculptural relief and plump rolling leaf edges. Keep the small muted sage green colour palette, beautiful matte designer figurine with real soft ambient occlusion in the relief, subtle contrasts between the leaf layers. No new objects, no extra details or feet. The white gap in ALL 4 views is a very thin white uninterrupted line aligned exactly at 65% down the cell. No change to the blank solid charcoal screen or the sloped profile. Same pure white background. No cast shadow, no outlines, no text, no grid lines. Four complete characters only, straight-on orthographic angles as in the original sheet.",
+  "refs": [
+    "drawing/17/cases/dew-i/sheet.png",
+    "drawing/16/art/dew.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

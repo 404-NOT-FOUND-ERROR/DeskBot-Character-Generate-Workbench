@@ -1,0 +1,13 @@
+{
+  "id": "ember-c",
+  "role": "ember",
+  "stage": "redraw",
+  "prompt": "Precision artwork revision. Return ONLY one square 2 by 2 clean orthographic turn-around of this exact orange cinnamon quiff calf baker. White background, unlabelled. In FIRST sheet the upper pair is too low and its heads are way too small. Fix the scale and position by directly tracing the four shapes in image TWO. Image THREE is only a style source, don't draw perspective. Keep the calf's little twist quiff, tapered pastry horns, two overlapping golden cream side feathers and droopy orange ears; keep the beautiful sculpted three lobed big croissant with a dark baked exterior (most visible thing on the lower body) held in its hands, large rounded paws attached at the belly and two cream feet. Make sure each feature has very legible depth. Petite cream waist apron. The orange body should have the same short height and width as the calf's seated body in the FIRST sheet but move the ENTIRE top pair of toys UP by 6 percent of the square CELL height. All 4 body pieces end at exactly the same height within their own cell. Leave an empty white horizontal cutline as in image TWO at precisely 65% down each cell. Feet at 91.5%. No environment or ground shadows. The heads are a little larger than before. You must make the blank dark face of upper left a perfect near CIRCLE like image 2, NOT a rounded square, exactly 38% cell width × 36% high, centered at (50%,43.6%) of the top left cell, flat black, unbroken; no holes, edge lines or enclosing device parts. All heads tilted back identically in physical space. TRUE orthographic side profiles must precisely trace the sloping edge in image TWO, 20 degrees from vertical; upper-right calf faces directly RIGHT; lower right faces LEFT. Keep a generous full rounded side profile with the back of each head extending back 6 percent of the cell width farther than the bottom toy, e.g. upper right has plump back of head further left than back of body. Keep the torso axis in line with the head-neck area in both profiles. Bottom left the identical back view in matching orientation & proportions. Same position for quiff, pair of little horns, ears, two cream feather buds on each side; same silhouette from all sides with the correct foreshortening. Avoid stray details. No letters, UI or lines. Bright seamless flat #FFFFFF paper.",
+  "refs": [
+    "drawing/17/cases/ember-b/sheet.png",
+    "drawing/17/guide/S17-four.png",
+    "drawing/16/art/ember.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

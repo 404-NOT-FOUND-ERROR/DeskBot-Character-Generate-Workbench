@@ -1,0 +1,470 @@
+{
+  "passed": true,
+  "route": "model",
+  "errors": [],
+  "version": "s17-print-turn/1",
+  "physical_verified": false,
+  "external_dispatch": false,
+  "intent": {
+    "sha256": "fe53664d9f22ee503c941f8090812acbb014978225d5a2bc11b74dea4610d832",
+    "size": 1254,
+    "policy": "s17-unified-window-1",
+    "reference_sha256": "68fbb661d8e41ff44a9bad537396355b5b6e0c46ddc46ce8fb31f3851527cc6f",
+    "swipe_samples": 48000,
+    "probes": [
+      {
+        "threshold": 56,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.817,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 0.607
+      },
+      {
+        "threshold": 68,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.817,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 0.651
+      },
+      {
+        "threshold": 80,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.817,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 0.676
+      }
+    ],
+    "joint": {
+      "strip": [
+        407,
+        624,
+        210,
+        15
+      ],
+      "thresholds": [
+        72,
+        96,
+        120
+      ],
+      "span_pct": [
+        97.7,
+        98.0,
+        98.4
+      ],
+      "review": false
+    },
+    "max_color_delta": 8,
+    "errors": [],
+    "passed": true,
+    "physical_verified": false,
+    "dispatch": false
+  },
+  "hero_sha256": "ba45198eb2eee6fbf2157fedef8d75763e540422f0fabd53eca2d5ce47cd40d0",
+  "turn": {
+    "version": "s17-print-turn/1",
+    "sha256": "c0c2f583b64f6c2e3e6ea624248f987904b808507513990f7c5c4f0d08f230b6",
+    "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+    "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+    "passed": true,
+    "dispatch": false,
+    "physical_verified": false,
+    "views": {
+      "front": {
+        "gap": [
+          406,
+          408
+        ],
+        "axis": 312.0,
+        "top": 84,
+        "floor": 575,
+        "width_mm": [
+          42.6667,
+          41.4545
+        ],
+        "axis_delta_mm": -0.2424,
+        "seam_y_mm": 98.6667,
+        "gap_mm": 0.4848,
+        "body_height_mm": 40.7273,
+        "height_mm": 119.0303,
+        "profile": null
+      },
+      "left": {
+        "gap": [
+          406,
+          408
+        ],
+        "axis": 313.5,
+        "top": 84,
+        "floor": 574,
+        "width_mm": [
+          43.1515,
+          39.5152
+        ],
+        "axis_delta_mm": 0.2424,
+        "seam_y_mm": 98.6667,
+        "gap_mm": 0.4848,
+        "body_height_mm": 40.4848,
+        "height_mm": 118.7879,
+        "profile": {
+          "tilt": 20.392,
+          "p90_mm": 0.1223,
+          "front_allowance_mm": 4.0269
+        }
+      },
+      "back": {
+        "gap": [
+          406,
+          408
+        ],
+        "axis": 312.75,
+        "top": 84,
+        "floor": 575,
+        "width_mm": [
+          42.6667,
+          41.2121
+        ],
+        "axis_delta_mm": 0.1212,
+        "seam_y_mm": 98.6667,
+        "gap_mm": 0.4848,
+        "body_height_mm": 40.7273,
+        "height_mm": 119.0303,
+        "profile": null
+      },
+      "right": {
+        "gap": [
+          406,
+          408
+        ],
+        "axis": 312.5,
+        "top": 85,
+        "floor": 575,
+        "width_mm": [
+          42.6667,
+          39.2727
+        ],
+        "axis_delta_mm": -0.2424,
+        "seam_y_mm": 98.6667,
+        "gap_mm": 0.4848,
+        "body_height_mm": 40.7273,
+        "height_mm": 118.7879,
+        "profile": {
+          "tilt": 19.9951,
+          "p90_mm": 0.1133,
+          "front_allowance_mm": 3.8347
+        }
+      }
+    },
+    "errors": [],
+    "route": "identity",
+    "output": "check-c0c2f583b64f6c2e.png",
+    "window": {
+      "center_px": [
+        312.5,
+        274.0835
+      ],
+      "size_mm": [
+        58.4242,
+        54.0606
+      ],
+      "offset_to_neck_mm": 32.2222
+    },
+    "registration": {
+      "source_cell": 627,
+      "cell": 912,
+      "head_scale": 0.983,
+      "body_scale": 0.9895,
+      "layout": {
+        "front": {
+          "head": {
+            "scale": 1.4298181818181817,
+            "dx": 7.753881681818257,
+            "dy": 5.493818181818256,
+            "start": 0,
+            "end": 406
+          },
+          "body": {
+            "scale": 1.43928035982009,
+            "dx": 4.796951056221872,
+            "dy": 6.773613193403207,
+            "start": 408,
+            "end": 627
+          }
+        },
+        "left": {
+          "head": {
+            "scale": 1.4298181818181817,
+            "dx": 7.752000000000066,
+            "dy": 5.493818181818256,
+            "start": 0,
+            "end": 406
+          },
+          "body": {
+            "scale": 1.43928035982009,
+            "dx": 4.78560719640177,
+            "dy": 6.773613193403207,
+            "start": 408,
+            "end": 627
+          }
+        },
+        "back": {
+          "head": {
+            "scale": 1.4298181818181817,
+            "dx": 8.824363636363671,
+            "dy": 5.493818181818256,
+            "start": 0,
+            "end": 406
+          },
+          "body": {
+            "scale": 1.43928035982009,
+            "dx": 5.865067466266851,
+            "dy": 6.773613193403207,
+            "start": 408,
+            "end": 627
+          }
+        },
+        "right": {
+          "head": {
+            "scale": 1.4298181818181817,
+            "dx": 9.181818181818244,
+            "dy": 5.493818181818256,
+            "start": 0,
+            "end": 406
+          },
+          "body": {
+            "scale": 1.43928035982009,
+            "dx": 6.224887556221859,
+            "dy": 6.773613193403207,
+            "start": 408,
+            "end": 627
+          }
+        }
+      },
+      "gap": [
+        586,
+        594
+      ],
+      "raw_mic_probe_pct": 100.0
+    },
+    "render": {
+      "transform_hash": "32d65e7ce700d84b868a56e543cfe92088273e2443f41ad979b1732a51beb4c4",
+      "sha256": "a65e69dddf901dd0ee2ac931c3ccdedff8e7718d4c8aa503d226162d583758f8"
+    },
+    "post": {
+      "views": {
+        "front": {
+          "core_pct": 99.4839,
+          "envelope_at_1p67mm_pct": 100.0,
+          "floor_mm": 139.1667,
+          "components": 2
+        },
+        "left": {
+          "core_pct": 99.261,
+          "envelope_at_1p67mm_pct": 100.0,
+          "floor_mm": 139.0,
+          "components": 2
+        },
+        "back": {
+          "core_pct": 99.495,
+          "envelope_at_1p67mm_pct": 100.0,
+          "floor_mm": 139.1667,
+          "components": 2
+        },
+        "right": {
+          "core_pct": 99.325,
+          "envelope_at_1p67mm_pct": 100.0,
+          "floor_mm": 139.1667,
+          "components": 2
+        }
+      },
+      "opposed": {
+        "front_back": {
+          "whole": 0.9784,
+          "head": 0.9741,
+          "body": 0.9865
+        },
+        "left_right": {
+          "whole": 0.982,
+          "head": 0.9813,
+          "body": 0.9829
+        }
+      },
+      "window": {
+        "center_px": [
+          454.0,
+          395.7243
+        ],
+        "size_mm": [
+          57.3333,
+          53.0
+        ],
+        "offset_to_neck_mm": 32.6293
+      },
+      "center_mm": 0.2982,
+      "delta_rgb": 8.0,
+      "probes": [
+        {
+          "threshold": 56,
+          "iou": 0.9731,
+          "bore_pct": [
+            100.0,
+            100.0
+          ],
+          "swipe_lost_px": 0,
+          "swipe_total_px": 16080,
+          "outside_brow_px": 0,
+          "brow_pct": 0.0,
+          "errors": []
+        },
+        {
+          "threshold": 68,
+          "iou": 0.9738,
+          "bore_pct": [
+            100.0,
+            100.0
+          ],
+          "swipe_lost_px": 0,
+          "swipe_total_px": 16080,
+          "outside_brow_px": 0,
+          "brow_pct": 0.0,
+          "errors": []
+        },
+        {
+          "threshold": 80,
+          "iou": 0.9744,
+          "bore_pct": [
+            100.0,
+            100.0
+          ],
+          "swipe_lost_px": 0,
+          "swipe_total_px": 16080,
+          "outside_brow_px": 0,
+          "brow_pct": 0.0,
+          "errors": []
+        }
+      ]
+    }
+  },
+  "identity": {
+    "passed": true,
+    "errors": [],
+    "coverage_pct": {
+      "head": [
+        99.9646,
+        99.9825
+      ],
+      "body": [
+        100.0,
+        99.9825
+      ]
+    },
+    "points": [
+      {
+        "name": "烤色牛角包",
+        "hits": {
+          "intent": [
+            {
+              "x": 0.4943,
+              "y": 0.7894,
+              "pct": 2.6952,
+              "box": [
+                0.31978,
+                0.70734,
+                0.33812,
+                0.19298
+              ]
+            }
+          ],
+          "front": [
+            {
+              "x": 0.4994,
+              "y": 0.803,
+              "pct": 3.4941,
+              "box": [
+                0.26864,
+                0.70724,
+                0.46053,
+                0.19298
+              ]
+            }
+          ],
+          "left": [
+            {
+              "x": 0.5526,
+              "y": 0.8156,
+              "pct": 2.9822,
+              "box": [
+                0.31031,
+                0.70724,
+                0.43969,
+                0.19298
+              ]
+            }
+          ],
+          "right": [
+            {
+              "x": 0.462,
+              "y": 0.8172,
+              "pct": 3.4226,
+              "box": [
+                0.25,
+                0.70724,
+                0.46711,
+                0.19298
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "references": [
+      "ba45198eb2eee6fbf2157fedef8d75763e540422f0fabd53eca2d5ce47cd40d0",
+      "a65e69dddf901dd0ee2ac931c3ccdedff8e7718d4c8aa503d226162d583758f8"
+    ],
+    "contract_sha256": "d53ca9bff2c55d87cebda3a5e84264d9ad406847834f96c90e844ac99e35dcee",
+    "type": "color_region_not_semantic"
+  },
+  "secondary": {
+    "passed": true,
+    "issues": [],
+    "match": {
+      "front_back": 0.9729888053799786,
+      "left_right": 0.976550228385528
+    }
+  },
+  "source": "c0c2f583b64f6c2e3e6ea624248f987904b808507513990f7c5c4f0d08f230b6",
+  "ready": "a65e69dddf901dd0ee2ac931c3ccdedff8e7718d4c8aa503d226162d583758f8",
+  "output": "check-c0c2f583b64f6c2e.png"
+}

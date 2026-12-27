@@ -1,0 +1,471 @@
+{
+  "passed": true,
+  "route": "model",
+  "errors": [],
+  "version": "s17-print-turn/1",
+  "physical_verified": false,
+  "external_dispatch": false,
+  "intent": {
+    "sha256": "3084217cd3b3ed63becc4c33e71a27a76010b22d0f59fa8dd28cf0d82a4c5992",
+    "size": 1254,
+    "policy": "s17-unified-window-1",
+    "reference_sha256": "68fbb661d8e41ff44a9bad537396355b5b6e0c46ddc46ce8fb31f3851527cc6f",
+    "swipe_samples": 48000,
+    "probes": [
+      {
+        "threshold": 56,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 1.633,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 0.84
+      },
+      {
+        "threshold": 68,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 1.633,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 0.886
+      },
+      {
+        "threshold": 80,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 1.143,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 0.923
+      }
+    ],
+    "joint": {
+      "strip": [
+        407,
+        624,
+        210,
+        15
+      ],
+      "thresholds": [
+        72,
+        96,
+        120
+      ],
+      "span_pct": [
+        99.6,
+        100.0,
+        100.0
+      ],
+      "review": false
+    },
+    "max_color_delta": 9,
+    "errors": [],
+    "passed": true,
+    "physical_verified": false,
+    "dispatch": false
+  },
+  "hero_sha256": "838a6c0381f2b7074bc8e23e58cd8bfd2617862b3a4d72dfa22f7c44e90f4e44",
+  "turn": {
+    "version": "s17-print-turn/1",
+    "sha256": "ec8f8f4c203289870c54a2664567d5141d578fd6dbd43041cebf7cb5ea1736bf",
+    "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+    "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+    "passed": true,
+    "dispatch": false,
+    "physical_verified": false,
+    "views": {
+      "front": {
+        "gap": [
+          409,
+          411
+        ],
+        "axis": 305.75,
+        "top": 76,
+        "floor": 576,
+        "width_mm": [
+          41.697,
+          42.6667
+        ],
+        "axis_delta_mm": 0.3636,
+        "seam_y_mm": 99.3939,
+        "gap_mm": 0.4848,
+        "body_height_mm": 40.2424,
+        "height_mm": 121.2121,
+        "profile": null
+      },
+      "left": {
+        "gap": [
+          409,
+          411
+        ],
+        "axis": 288.0,
+        "top": 78,
+        "floor": 576,
+        "width_mm": [
+          40.7273,
+          39.2727
+        ],
+        "axis_delta_mm": -0.9697,
+        "seam_y_mm": 99.3939,
+        "gap_mm": 0.4848,
+        "body_height_mm": 40.2424,
+        "height_mm": 120.7273,
+        "profile": {
+          "tilt": 18.5278,
+          "p90_mm": 0.1277,
+          "front_allowance_mm": 4.6342
+        }
+      },
+      "back": {
+        "gap": [
+          405,
+          408
+        ],
+        "axis": 310.75,
+        "top": 74,
+        "floor": 575,
+        "width_mm": [
+          40.4848,
+          43.1515
+        ],
+        "axis_delta_mm": 0.8485,
+        "seam_y_mm": 98.5455,
+        "gap_mm": 0.7273,
+        "body_height_mm": 40.8485,
+        "height_mm": 121.4545,
+        "profile": null
+      },
+      "right": {
+        "gap": [
+          405,
+          408
+        ],
+        "axis": 274.5,
+        "top": 61,
+        "floor": 575,
+        "width_mm": [
+          40.2424,
+          40.7273
+        ],
+        "axis_delta_mm": 1.2121,
+        "seam_y_mm": 98.5455,
+        "gap_mm": 0.7273,
+        "body_height_mm": 40.8485,
+        "height_mm": 124.6061,
+        "profile": {
+          "tilt": 18.0254,
+          "p90_mm": 0.1737,
+          "front_allowance_mm": 4.74
+        }
+      }
+    },
+    "errors": [],
+    "route": "identity",
+    "output": "check-ec8f8f4c20328987.png",
+    "window": {
+      "center_px": [
+        309.0,
+        279.2693
+      ],
+      "size_mm": [
+        58.6667,
+        53.8182
+      ],
+      "offset_to_neck_mm": 31.6923
+    },
+    "registration": {
+      "source_cell": 627,
+      "cell": 912,
+      "head_scale": 0.996,
+      "body_scale": 0.994,
+      "layout": {
+        "front": {
+          "head": {
+            "scale": 1.4487272727272726,
+            "dx": 5.915336227272746,
+            "dy": -7.529454545454541,
+            "start": 0,
+            "end": 409
+          },
+          "body": {
+            "scale": 1.4457831325301207,
+            "dx": 6.8250755481927285,
+            "dy": -0.2168674698796167,
+            "start": 411,
+            "end": 627
+          }
+        },
+        "left": {
+          "head": {
+            "scale": 1.4487272727272726,
+            "dx": 38.76654545454551,
+            "dy": -7.529454545454541,
+            "start": 0,
+            "end": 409
+          },
+          "body": {
+            "scale": 1.4457831325301207,
+            "dx": 39.61445783132524,
+            "dy": -0.2168674698796167,
+            "start": 411,
+            "end": 627
+          }
+        },
+        "back": {
+          "head": {
+            "scale": 1.4487272727272726,
+            "dx": 5.80800000000005,
+            "dy": -1.7345454545454686,
+            "start": 0,
+            "end": 405
+          },
+          "body": {
+            "scale": 1.4457831325301207,
+            "dx": 6.722891566264991,
+            "dy": 4.1204819277107845,
+            "start": 408,
+            "end": 627
+          }
+        },
+        "right": {
+          "head": {
+            "scale": 1.4487272727272726,
+            "dx": 58.32436363636367,
+            "dy": -1.7345454545454686,
+            "start": 0,
+            "end": 405
+          },
+          "body": {
+            "scale": 1.4457831325301207,
+            "dx": 59.132530120481874,
+            "dy": 4.1204819277107845,
+            "start": 408,
+            "end": 627
+          }
+        }
+      },
+      "gap": [
+        585,
+        594
+      ],
+      "raw_mic_probe_pct": 100.0
+    },
+    "render": {
+      "transform_hash": "ce87d38b0fc7b6dfb4d8b0528dc9954ee19a3d96a6c2a8e74998b0b10fa26146",
+      "sha256": "040d2e6a76f0878b0c9102366e10e82f8f0f38d07c4b0c97f9942407cbd02b1b"
+    },
+    "post": {
+      "views": {
+        "front": {
+          "core_pct": 99.2748,
+          "envelope_at_1p67mm_pct": 99.9334,
+          "floor_mm": 138.8333,
+          "components": 2
+        },
+        "left": {
+          "core_pct": 98.9055,
+          "envelope_at_1p67mm_pct": 99.7516,
+          "floor_mm": 138.8333,
+          "components": 2
+        },
+        "back": {
+          "core_pct": 99.4679,
+          "envelope_at_1p67mm_pct": 99.9763,
+          "floor_mm": 139.3333,
+          "components": 2
+        },
+        "right": {
+          "core_pct": 99.3236,
+          "envelope_at_1p67mm_pct": 99.9726,
+          "floor_mm": 139.3333,
+          "components": 2
+        }
+      },
+      "opposed": {
+        "front_back": {
+          "whole": 0.9346,
+          "head": 0.9417,
+          "body": 0.9174
+        },
+        "left_right": {
+          "whole": 0.9304,
+          "head": 0.9324,
+          "body": 0.9264
+        }
+      },
+      "window": {
+        "center_px": [
+          453.5,
+          396.6272
+        ],
+        "size_mm": [
+          58.1667,
+          53.6667
+        ],
+        "offset_to_neck_mm": 32.4788
+      },
+      "center_mm": 0.2222,
+      "delta_rgb": 12.0,
+      "probes": [
+        {
+          "threshold": 56,
+          "iou": 0.9781,
+          "bore_pct": [
+            100.0,
+            100.0
+          ],
+          "swipe_lost_px": 0,
+          "swipe_total_px": 16080,
+          "outside_brow_px": 0,
+          "brow_pct": 0.0594,
+          "errors": []
+        },
+        {
+          "threshold": 68,
+          "iou": 0.9786,
+          "bore_pct": [
+            100.0,
+            100.0
+          ],
+          "swipe_lost_px": 0,
+          "swipe_total_px": 16080,
+          "outside_brow_px": 0,
+          "brow_pct": 0.0532,
+          "errors": []
+        },
+        {
+          "threshold": 80,
+          "iou": 0.9789,
+          "bore_pct": [
+            100.0,
+            100.0
+          ],
+          "swipe_lost_px": 0,
+          "swipe_total_px": 16080,
+          "outside_brow_px": 0,
+          "brow_pct": 0.0458,
+          "errors": []
+        }
+      ]
+    }
+  },
+  "identity": {
+    "passed": true,
+    "errors": [],
+    "coverage_pct": {
+      "head": [
+        100.0,
+        100.0
+      ],
+      "body": [
+        100.0,
+        100.0
+      ]
+    },
+    "points": [
+      {
+        "name": "搭便车的蜗牛",
+        "hits": {
+          "intent": [
+            {
+              "x": 0.2899,
+              "y": 0.2898,
+              "pct": 0.6966,
+              "box": [
+                0.23365,
+                0.2512,
+                0.11722,
+                0.08293
+              ]
+            }
+          ],
+          "front": [
+            {
+              "x": 0.311,
+              "y": 0.2586,
+              "pct": 0.9803,
+              "box": [
+                0.24342,
+                0.20833,
+                0.14474,
+                0.10526
+              ]
+            }
+          ],
+          "left": [
+            {
+              "x": 0.4311,
+              "y": 0.283,
+              "pct": 1.1974,
+              "box": [
+                0.35526,
+                0.23575,
+                0.16447,
+                0.09978
+              ]
+            }
+          ],
+          "back": [
+            {
+              "x": 0.707,
+              "y": 0.2497,
+              "pct": 0.2721,
+              "box": [
+                0.65461,
+                0.20943,
+                0.08333,
+                0.10088
+              ]
+            }
+          ],
+          "right": []
+        }
+      }
+    ],
+    "references": [
+      "838a6c0381f2b7074bc8e23e58cd8bfd2617862b3a4d72dfa22f7c44e90f4e44",
+      "040d2e6a76f0878b0c9102366e10e82f8f0f38d07c4b0c97f9942407cbd02b1b"
+    ],
+    "contract_sha256": "7f9efa1c289f0002f39c94d5a78c56afb93ce2ef9c2e8b02d2f73d9c2dccbc49",
+    "type": "color_region_not_semantic"
+  },
+  "secondary": {
+    "passed": true,
+    "issues": [],
+    "match": {
+      "front_back": 0.9518845798488546,
+      "left_right": 0.9054144891025913
+    }
+  },
+  "source": "ec8f8f4c203289870c54a2664567d5141d578fd6dbd43041cebf7cb5ea1736bf",
+  "ready": "040d2e6a76f0878b0c9102366e10e82f8f0f38d07c4b0c97f9942407cbd02b1b",
+  "output": "check-ec8f8f4c20328987.png"
+}

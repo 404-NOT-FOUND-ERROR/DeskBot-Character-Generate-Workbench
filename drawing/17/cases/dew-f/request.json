@@ -1,0 +1,12 @@
+{
+  "id": "dew-f",
+  "role": "dew",
+  "stage": "redraw",
+  "prompt": "Image 1 is almost done. Preserve all important design features and the framing. Keep the front and back exactly the same. In the two profiles make a very deliberate single edit. Along the sloping flat front edge of the cream head, SHAVE OFF a thin slice, moving that straight line BACKWARDS, parallel to itself. Trim about one tenth of the head's depth off the front. Tuck the chin back. The two side view heads should be slightly shallower in their front, see second reference as a template of the essential profile. Move the edges toward the vertical symmetry axis near the middle of each bottom part. In the upper right view this means the sloping front is moved LEFT, in the bottom right view it is moved RIGHT. Keep the forehead and top mint hair full. Most important is that the little creamy hands in both side views now extend very clearly AHEAD OF the angled black face plane. Keep 20 degree tilt back of both straight profiles. Do not extend the head onto the lower body. Preserve the horizontal WHITE slits in all four views, always a thin white line separating head from body at exactly the same height as reference 1. \nEverything else, every detail and aspect of the same adorable cream & sage moth figurine in reference 1, stays in place. Preserve the precise screen shape and size seen in front view, uninterrupted solid charcoal all the way to its edge with NO highlights, no rings or holes. Retain the single side-facing moon relief on each wing visible only in side views. Sleeping sunny snail on the right temple seen above the wing in the right-facing profile, not on the opposite profile. Keep the deep relief spiral, no new details. Strict 2x2 orthographic turnaround, same size, same height, pure white background, NO drop shadows, no writing or lines of any sort. Beautiful smooth physical sculpt on white.",
+  "refs": [
+    "drawing/17/cases/dew-e/sheet.png",
+    "drawing/17/guide/S17-four.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

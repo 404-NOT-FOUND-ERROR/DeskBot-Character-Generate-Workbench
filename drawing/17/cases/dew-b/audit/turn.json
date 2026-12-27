@@ -1,0 +1,284 @@
+{
+  "version": "s17-print-turn/1",
+  "sha256": "96fbdc60ec84234ad6e7981c4d2219bf784aea923122fff8d5e3a019df0d05b4",
+  "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+  "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+  "passed": true,
+  "dispatch": false,
+  "physical_verified": false,
+  "views": {
+    "front": {
+      "gap": [
+        406,
+        410
+      ],
+      "axis": 307.25,
+      "top": 48,
+      "floor": 571,
+      "width_mm": [
+        41.2121,
+        43.1515
+      ],
+      "axis_delta_mm": -0.1212,
+      "seam_y_mm": 98.9091,
+      "gap_mm": 0.9697,
+      "body_height_mm": 39.5152,
+      "height_mm": 126.7879,
+      "profile": null
+    },
+    "left": {
+      "gap": [
+        406,
+        409
+      ],
+      "axis": 301.5,
+      "top": 46,
+      "floor": 571,
+      "width_mm": [
+        44.6061,
+        42.6667
+      ],
+      "axis_delta_mm": -0.7273,
+      "seam_y_mm": 98.7879,
+      "gap_mm": 0.7273,
+      "body_height_mm": 39.6364,
+      "height_mm": 127.2727,
+      "profile": {
+        "tilt": 19.8516,
+        "p90_mm": 0.1289,
+        "front_allowance_mm": 6.481
+      }
+    },
+    "back": {
+      "gap": [
+        406,
+        410
+      ],
+      "axis": 311.25,
+      "top": 39,
+      "floor": 574,
+      "width_mm": [
+        43.8788,
+        44.1212
+      ],
+      "axis_delta_mm": 0.1212,
+      "seam_y_mm": 98.9091,
+      "gap_mm": 0.9697,
+      "body_height_mm": 40.2424,
+      "height_mm": 129.697,
+      "profile": null
+    },
+    "right": {
+      "gap": [
+        406,
+        408
+      ],
+      "axis": 275.0,
+      "top": 38,
+      "floor": 574,
+      "width_mm": [
+        43.8788,
+        43.6364
+      ],
+      "axis_delta_mm": -0.7273,
+      "seam_y_mm": 98.6667,
+      "gap_mm": 0.4848,
+      "body_height_mm": 40.4848,
+      "height_mm": 129.9394,
+      "profile": {
+        "tilt": 20.526,
+        "p90_mm": 0.1232,
+        "front_allowance_mm": 6.5668
+      }
+    }
+  },
+  "errors": [],
+  "route": "identity",
+  "output": "check-96fbdc60ec84234a.png",
+  "window": {
+    "center_px": [
+      309.5,
+      278.5668
+    ],
+    "size_mm": [
+      57.4545,
+      53.3333
+    ],
+    "offset_to_neck_mm": 31.3777
+  },
+  "registration": {
+    "source_cell": 627,
+    "cell": 912,
+    "head_scale": 1.02,
+    "body_scale": 1.0107,
+    "layout": {
+      "front": {
+        "head": {
+          "scale": 1.4836363636363636,
+          "dx": -4.613391045454534,
+          "dy": -16.356363636363653,
+          "start": 0,
+          "end": 406
+        },
+        "body": {
+          "scale": 1.470137825421133,
+          "dx": -0.435593467840647,
+          "dy": -8.756508422664524,
+          "start": 410,
+          "end": 627
+        }
+      },
+      "left": {
+        "head": {
+          "scale": 1.4836363636363636,
+          "dx": 8.683636363636367,
+          "dy": -16.356363636363653,
+          "start": 0,
+          "end": 406
+        },
+        "body": {
+          "scale": 1.470137825421133,
+          "dx": 12.753445635528408,
+          "dy": -7.286370597243376,
+          "start": 409,
+          "end": 627
+        }
+      },
+      "back": {
+        "head": {
+          "scale": 1.4836363636363636,
+          "dx": -5.78181818181821,
+          "dy": -16.356363636363653,
+          "start": 0,
+          "end": 406
+        },
+        "body": {
+          "scale": 1.470137825421133,
+          "dx": -1.58039816232764,
+          "dy": -8.756508422664524,
+          "start": 410,
+          "end": 627
+        }
+      },
+      "right": {
+        "head": {
+          "scale": 1.4836363636363636,
+          "dx": 48.0,
+          "dy": -16.356363636363653,
+          "start": 0,
+          "end": 406
+        },
+        "body": {
+          "scale": 1.470137825421133,
+          "dx": 51.71209800918842,
+          "dy": -5.816232771822229,
+          "start": 408,
+          "end": 627
+        }
+      }
+    },
+    "gap": [
+      586,
+      594
+    ],
+    "raw_mic_probe_pct": 100.0
+  },
+  "render": {
+    "transform_hash": "ab34c3a3cd1772ef6a5453128dd890ea85f73758deb3ac058c97a7c003074ac1",
+    "sha256": "96d443646f5882bb03a75d244f896fc7669d80e9330a0e86dc5cee6b21b4cc51"
+  },
+  "post": {
+    "views": {
+      "front": {
+        "core_pct": 99.256,
+        "envelope_at_1p67mm_pct": 100.0,
+        "floor_mm": 138.6667,
+        "components": 2
+      },
+      "left": {
+        "core_pct": 99.2171,
+        "envelope_at_1p67mm_pct": 100.0,
+        "floor_mm": 139.0,
+        "components": 2
+      },
+      "back": {
+        "core_pct": 99.6543,
+        "envelope_at_1p67mm_pct": 100.0,
+        "floor_mm": 139.3333,
+        "components": 2
+      },
+      "right": {
+        "core_pct": 99.1307,
+        "envelope_at_1p67mm_pct": 100.0,
+        "floor_mm": 139.8333,
+        "components": 2
+      }
+    },
+    "opposed": {
+      "front_back": {
+        "whole": 0.9211,
+        "head": 0.9183,
+        "body": 0.9277
+      },
+      "left_right": {
+        "whole": 0.9266,
+        "head": 0.9311,
+        "body": 0.9185
+      }
+    },
+    "window": {
+      "center_px": [
+        454.5,
+        398.7558
+      ],
+      "size_mm": [
+        58.5,
+        54.1667
+      ],
+      "offset_to_neck_mm": 32.124
+    },
+    "center_mm": 0.223,
+    "delta_rgb": 4.0,
+    "probes": [
+      {
+        "threshold": 56,
+        "iou": 0.9743,
+        "bore_pct": [
+          100.0,
+          100.0
+        ],
+        "swipe_lost_px": 0,
+        "swipe_total_px": 16080,
+        "outside_brow_px": 0,
+        "brow_pct": 0.0,
+        "errors": []
+      },
+      {
+        "threshold": 68,
+        "iou": 0.972,
+        "bore_pct": [
+          100.0,
+          100.0
+        ],
+        "swipe_lost_px": 0,
+        "swipe_total_px": 16080,
+        "outside_brow_px": 0,
+        "brow_pct": 0.0,
+        "errors": []
+      },
+      {
+        "threshold": 80,
+        "iou": 0.97,
+        "bore_pct": [
+          100.0,
+          100.0
+        ],
+        "swipe_lost_px": 0,
+        "swipe_total_px": 16080,
+        "outside_brow_px": 0,
+        "brow_pct": 0.0,
+        "errors": []
+      }
+    ]
+  }
+}

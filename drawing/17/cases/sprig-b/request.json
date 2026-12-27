@@ -1,0 +1,11 @@
+{
+  "id": "sprig-b",
+  "role": "sprig",
+  "stage": "feedback",
+  "prompt": "Make a beautiful new render ON TOP of this technical design underlay: square 2 by 2 orthographic views of the SAME tiny ivory moth holding a sleeping golden star. The size of all four toys, the white gaps at the neck, the short wide wrapped bodies and the empty white margins are locked. Keep exact scale and centers, do not zoom in. Keep the exact unbroken flat dark charcoal face in upper left. No holes, screen markings, rings, headgear, ports. Keep her pair of little sage green feather antennae, ivory swept curl, chubby hands and softly billowing green blanket and golden star. Make its relief very legible. Important single design correction for 3D coherence: the two green wings have ONE golden crescent each, ONLY on their outward faces on the sides. Therefore the whole golden crescent appears ONLY on the two side profiles on the right side of the sheet. In the two left cells (front and back) show the scalloped triple layered green wing edges with no gold, NO yellow crescent in those two views. Do not alter the outline of the wings. Mirror the direction of the two side views exactly. Smooth matte collectible with physical shadows on the sculpture only. Pure #FFFFFF background everywhere else, no contact shadows, no text, no borders.",
+  "refs": [
+    "drawing/17/cases/sprig-a/audit/underlay.png"
+  ],
+  "tool": "ImageGen",
+  "native_mask": false
+}

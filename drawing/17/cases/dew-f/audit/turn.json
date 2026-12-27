@@ -1,0 +1,111 @@
+{
+  "version": "s17-print-turn/1",
+  "sha256": "030a5bacb15dcf086b97fc005924b7cf044c34cf791cff70dc3e853030ff338d",
+  "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+  "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+  "passed": false,
+  "dispatch": false,
+  "physical_verified": false,
+  "views": {
+    "front": {
+      "gap": [
+        408,
+        411
+      ],
+      "axis": 305.75,
+      "top": 75,
+      "floor": 576,
+      "width_mm": [
+        41.2121,
+        38.5455
+      ],
+      "axis_delta_mm": -0.1212,
+      "seam_y_mm": 99.2727,
+      "gap_mm": 0.7273,
+      "body_height_mm": 40.3636,
+      "height_mm": 121.4545,
+      "profile": null
+    },
+    "left": {
+      "gap": [
+        408,
+        411
+      ],
+      "axis": 287.5,
+      "top": 77,
+      "floor": 576,
+      "width_mm": [
+        40.7273,
+        34.6667
+      ],
+      "axis_delta_mm": -2.4242,
+      "seam_y_mm": 99.2727,
+      "gap_mm": 0.7273,
+      "body_height_mm": 40.3636,
+      "height_mm": 120.9697,
+      "profile": {
+        "tilt": 17.1936,
+        "p90_mm": 0.119,
+        "front_allowance_mm": 5.0424
+      }
+    },
+    "back": {
+      "gap": [
+        405,
+        409
+      ],
+      "axis": 309.25,
+      "top": 57,
+      "floor": 575,
+      "width_mm": [
+        38.7879,
+        36.1212
+      ],
+      "axis_delta_mm": 0.8485,
+      "seam_y_mm": 98.6667,
+      "gap_mm": 0.9697,
+      "body_height_mm": 40.7273,
+      "height_mm": 125.5758,
+      "profile": null
+    },
+    "right": {
+      "gap": [
+        405,
+        409
+      ],
+      "axis": 274.25,
+      "top": 60,
+      "floor": 575,
+      "width_mm": [
+        38.7879,
+        35.6364
+      ],
+      "axis_delta_mm": 1.8182,
+      "seam_y_mm": 98.6667,
+      "gap_mm": 0.9697,
+      "body_height_mm": 40.7273,
+      "height_mm": 124.8485,
+      "profile": {
+        "tilt": 17.2488,
+        "p90_mm": 0.1533,
+        "front_allowance_mm": 4.6114
+      }
+    }
+  },
+  "errors": [
+    "朝右侧面转缝上、下部件的轴心不一致。"
+  ],
+  "route": "redraw",
+  "output": null,
+  "window": {
+    "center_px": [
+      309.0,
+      278.5676
+    ],
+    "size_mm": [
+      58.1818,
+      53.3333
+    ],
+    "offset_to_neck_mm": 31.7412
+  }
+}

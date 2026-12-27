@@ -1,0 +1,112 @@
+{
+  "version": "s17-print-turn/1",
+  "sha256": "9fb248b84ca403a905b78021b33bafb7e9ce730d3415260e19eae6c74f3dac2d",
+  "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+  "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+  "passed": false,
+  "dispatch": false,
+  "physical_verified": false,
+  "views": {
+    "front": {
+      "gap": [
+        407,
+        409
+      ],
+      "axis": 305.75,
+      "top": 74,
+      "floor": 576,
+      "width_mm": [
+        41.4545,
+        37.8182
+      ],
+      "axis_delta_mm": -0.1212,
+      "seam_y_mm": 98.9091,
+      "gap_mm": 0.4848,
+      "body_height_mm": 40.7273,
+      "height_mm": 121.697,
+      "profile": null
+    },
+    "left": {
+      "gap": [
+        407,
+        409
+      ],
+      "axis": 290.25,
+      "top": 77,
+      "floor": 576,
+      "width_mm": [
+        44.8485,
+        33.4545
+      ],
+      "axis_delta_mm": -1.3333,
+      "seam_y_mm": 98.9091,
+      "gap_mm": 0.4848,
+      "body_height_mm": 40.7273,
+      "height_mm": 120.9697,
+      "profile": {
+        "tilt": 19.1397,
+        "p90_mm": 0.127,
+        "front_allowance_mm": 7.8167
+      }
+    },
+    "back": {
+      "gap": [
+        405,
+        407
+      ],
+      "axis": 309.0,
+      "top": 58,
+      "floor": 575,
+      "width_mm": [
+        39.5152,
+        35.6364
+      ],
+      "axis_delta_mm": 0.7273,
+      "seam_y_mm": 98.4242,
+      "gap_mm": 0.4848,
+      "body_height_mm": 40.9697,
+      "height_mm": 125.3333,
+      "profile": null
+    },
+    "right": {
+      "gap": [
+        405,
+        407
+      ],
+      "axis": 274.25,
+      "top": 59,
+      "floor": 575,
+      "width_mm": [
+        45.0909,
+        35.6364
+      ],
+      "axis_delta_mm": 1.8182,
+      "seam_y_mm": 98.4242,
+      "gap_mm": 0.4848,
+      "body_height_mm": 40.9697,
+      "height_mm": 125.0909,
+      "profile": {
+        "tilt": 21.4196,
+        "p90_mm": 0.1431,
+        "front_allowance_mm": 7.4571
+      }
+    }
+  },
+  "errors": [
+    "朝右侧面前沿与原机相差 +7.8 mm，调整头身相对位置。",
+    "朝左侧面前沿与原机相差 +7.5 mm，调整头身相对位置。"
+  ],
+  "route": "redraw",
+  "output": null,
+  "window": {
+    "center_px": [
+      309.5,
+      278.4064
+    ],
+    "size_mm": [
+      57.9394,
+      53.0909
+    ],
+    "offset_to_neck_mm": 31.4166
+  }
+}
