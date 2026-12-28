@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "job": "web18-dew-wide",
+  "baseline": "dew-n",
+  "identical_to_baseline": false,
+  "title": "眠梭 · 搭便车",
+  "source_digest": "042e618a7f779a9eed51cc2aad96733ac935152fa6954431c950621bf7fa8f28",
+  "orthos": [
+    {
+      "file": "01-front.png",
+      "slot": "正面",
+      "sha256": "369ad40ae54fd257b22c3af8205b3d5749e19182c60d67a0bcb0eabd2665fb21",
+      "size": [
+        912,
+        912
+      ]
+    },
+    {
+      "file": "02-right.png",
+      "slot": "角色右侧 · 脸朝右",
+      "sha256": "966e09824be7d808240819e1d3673fb7a5f3800015588ca62fb3506275b57aa2",
+      "size": [
+        912,
+        912
+      ]
+    },
+    {
+      "file": "03-back.png",
+      "slot": "背面",
+      "sha256": "bad59ad1a88a5262bfa905f7c325298aa14eca5a74d1549ef4d888915c3343bb",
+      "size": [
+        912,
+        912
+      ]
+    },
+    {
+      "file": "04-left.png",
+      "slot": "角色左侧 · 脸朝左",
+      "sha256": "2e35ea186f6799adcd3bb381ceeae9ede44ac6a3cabd87129b4b869075758b99",
+      "size": [
+        912,
+        912
+      ]
+    }
+  ],
+  "excluded_45": "838a6c0381f2b7074bc8e23e58cd8bfd2617862b3a4d72dfa22f7c44e90f4e44",
+  "directory": ".",
+  "four_npz": "62a5ac15753c3b4c0c7c0fd82596bf2cbf21e7ed83cc99aa3c92b3c29a193d11",
+  "zip_sha256": "e6116b58acb35df347ed19b66260cef3afd23a97cd1108c246022e5c51ea58be",
+  "purpose": "web_input_only",
+  "automatic_upload": false,
+  "service": "https://3d.hunyuan.tencent.com/studio/creation/model/high"
+}

@@ -1,0 +1,177 @@
+{
+  "project": "Ember-S17-4color.3mf",
+  "panels": 310854,
+  "spools": "407c000c57f745a267a6bb5f599d0454f7cf919211aeb9304f64071d5b59fc52",
+  "top": "49d3b9a8905621c3809ce1f6637c2bf3101b97899761993a04ca28a4dbfa5d10",
+  "translation_mm": {
+    "head_front": [
+      52.8,
+      135.5
+    ],
+    "head_back": [
+      54.59881,
+      46.28831
+    ],
+    "body_front": [
+      137.9,
+      28.0
+    ],
+    "body_back": [
+      137.9,
+      75.0
+    ],
+    "pin_26_a": [
+      109,
+      102
+    ],
+    "pin_26_b": [
+      124,
+      102
+    ],
+    "pin_30_a": [
+      139,
+      102
+    ],
+    "pin_30_b": [
+      154,
+      102
+    ]
+  },
+  "three_plate_control": [
+    {
+      "plate": "01-head-front",
+      "grams": 61.95,
+      "seconds": 24886,
+      "swaps": 189
+    },
+    {
+      "plate": "01-head-back",
+      "grams": 122.08,
+      "seconds": 45022,
+      "swaps": 310
+    },
+    {
+      "plate": "02-body",
+      "grams": 170.87,
+      "seconds": 63557,
+      "swaps": 466
+    }
+  ],
+  "seconds": 93242,
+  "grams": 251.98,
+  "swatches": [
+    "#F7A55D",
+    "#FFE2AE",
+    "#E9712C",
+    "#C46B32"
+  ],
+  "layers": 322,
+  "selections": 606,
+  "switches": 605,
+  "margin_mm": 4.378,
+  "filaments": [
+    {
+      "filament_id": "GFA01",
+      "id": 1,
+      "main_used_g": 71.02306365966797,
+      "total_used_g": 141.24130249023438
+    },
+    {
+      "filament_id": "GFA01",
+      "id": 2,
+      "main_used_g": 16.081073760986328,
+      "total_used_g": 63.87309646606445
+    },
+    {
+      "filament_id": "GFA01",
+      "id": 3,
+      "main_used_g": 4.376475811004639,
+      "total_used_g": 23.47620391845703
+    },
+    {
+      "filament_id": "GFA01",
+      "id": 4,
+      "main_used_g": 3.5871388912200928,
+      "total_used_g": 23.385887145996094
+    }
+  ],
+  "warnings": [],
+  "sha256": "630afbdcf04465a4130529ee9609e1d78b7a23dcc4bec6fe4a4e587f2a0f2138",
+  "tower_mm": [
+    "122",
+    "119"
+  ],
+  "facets": {
+    "head_back": [
+      71402,
+      37819,
+      6683,
+      0
+    ],
+    "body_front": [
+      35527,
+      32523,
+      0,
+      15090
+    ],
+    "body_back": [
+      35798,
+      14140,
+      0,
+      0
+    ],
+    "head_front": [
+      41404,
+      10701,
+      9767,
+      0
+    ]
+  },
+  "comparison": {
+    "head_back": {
+      "triangles": 115904,
+      "max_vertex_delta_mm": 5.296397956455138e-07
+    },
+    "body_front": {
+      "triangles": 83140,
+      "max_vertex_delta_mm": 1.0040576650135795e-06
+    },
+    "body_back": {
+      "triangles": 49938,
+      "max_vertex_delta_mm": 1.004111012583308e-06
+    },
+    "head_front": {
+      "triangles": 61872,
+      "max_vertex_delta_mm": 5.288107252803432e-07
+    },
+    "pin_30_a": {
+      "triangles": 860,
+      "max_vertex_delta_mm": 1.2126852063983157e-07
+    },
+    "pin_30_b": {
+      "triangles": 860,
+      "max_vertex_delta_mm": 1.2126852063983157e-07
+    },
+    "pin_26_a": {
+      "triangles": 860,
+      "max_vertex_delta_mm": 1.211465983263265e-07
+    },
+    "pin_26_b": {
+      "triangles": 860,
+      "max_vertex_delta_mm": 1.211465983263265e-07
+    }
+  },
+  "geometry": {
+    "head_front": "e3a53939396b10a8bf3b362ac5e7d22cffd046ccf3ba240d5f29f6e0361743b8",
+    "head_back": "bfed05887ba87ebbb238c117520675f4f57c220ad2006214d8b27a66d04b5a3a",
+    "body_front": "950c891973ac88d315c8cca1b598067dc80099498cc8dce67e97c58eaff85510",
+    "body_back": "e2fc8ef318db8dd1e00b16fec139401afeb25eb03fe08bf1723a7cf09391b7ae",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "paint": "8a687611ffce0a148f695d4dcaed2c5bb7460b4ced183fce2bd88eb53d3c01a3",
+  "program": "0caddc5f964af69bc6f2b155acc710d34e4d3ae2c8290cc19d217d8e8cd920b1",
+  "hardware_tested": false
+}

@@ -1,0 +1,440 @@
+{
+  "geometry": "8dd512ddc3dd95a03fd63e9b1e919b0ea963d4490da3bed2d6c8fc75213fe391",
+  "sample_count": 8,
+  "orientations": {
+    "head": "bores down",
+    "body": "bores horizontal"
+  },
+  "checks": {
+    "coupon_head_a": [
+      {
+        "feature": "closure",
+        "x_mm": -8.0,
+        "diameter_mm": 4.25,
+        "measured_depth_mm": 2.16,
+        "mouth_step_mm": 0.129
+      },
+      {
+        "feature": "thin",
+        "x_mm": 0.0,
+        "diameter_mm": 2.96,
+        "measured_depth_mm": 2.52,
+        "mouth_step_mm": 0.186
+      },
+      {
+        "feature": "thick",
+        "x_mm": 8.0,
+        "diameter_mm": 3.36,
+        "measured_depth_mm": 2.52,
+        "mouth_step_mm": 0.186
+      }
+    ],
+    "coupon_head_b": [
+      {
+        "feature": "closure",
+        "x_mm": -8.0,
+        "diameter_mm": 4.25,
+        "measured_depth_mm": 2.16,
+        "mouth_step_mm": 0.129
+      },
+      {
+        "feature": "thin",
+        "x_mm": 0.0,
+        "diameter_mm": 2.96,
+        "measured_depth_mm": 2.52,
+        "mouth_step_mm": 0.186
+      },
+      {
+        "feature": "thick",
+        "x_mm": 8.0,
+        "diameter_mm": 3.36,
+        "measured_depth_mm": 2.52,
+        "mouth_step_mm": 0.186
+      }
+    ],
+    "coupon_body_a": [
+      {
+        "feature": "closure",
+        "x_mm": -12.0,
+        "diameter_mm": 4.25,
+        "measured_depth_mm": 2.16,
+        "mouth_step_mm": 0.129
+      },
+      {
+        "feature": "thin",
+        "x_mm": -4.0,
+        "diameter_mm": 2.96,
+        "measured_depth_mm": 2.52,
+        "mouth_step_mm": 0.186
+      },
+      {
+        "feature": "thick",
+        "x_mm": 4.0,
+        "diameter_mm": 3.36,
+        "measured_depth_mm": 2.52,
+        "mouth_step_mm": 0.186
+      },
+      {
+        "feature": "id",
+        "x_mm": 12.0,
+        "diameter_mm": 3.25,
+        "measured_depth_mm": 1.16,
+        "mouth_step_mm": -0.0
+      }
+    ],
+    "coupon_body_b": [
+      {
+        "feature": "closure",
+        "x_mm": -12.0,
+        "diameter_mm": 4.25,
+        "measured_depth_mm": 2.16,
+        "mouth_step_mm": 0.129
+      },
+      {
+        "feature": "thin",
+        "x_mm": -4.0,
+        "diameter_mm": 2.96,
+        "measured_depth_mm": 2.52,
+        "mouth_step_mm": 0.186
+      },
+      {
+        "feature": "thick",
+        "x_mm": 4.0,
+        "diameter_mm": 3.36,
+        "measured_depth_mm": 2.52,
+        "mouth_step_mm": 0.186
+      },
+      {
+        "feature": "id",
+        "x_mm": 12.0,
+        "diameter_mm": 3.25,
+        "measured_depth_mm": 1.16,
+        "mouth_step_mm": -0.0
+      }
+    ]
+  },
+  "turn_one_strip_over": "around the long axis",
+  "slice": {
+    "printer": {
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "process": "0.12mm High Quality @BBL A1M",
+      "filament": "Bambu PLA Matte @BBL A1M",
+      "bed_mm": [
+        180,
+        180,
+        180
+      ],
+      "bed_type": "Textured PEI Plate",
+      "bed_margin_mm": 3,
+      "nozzle_mm": 0.4,
+      "layer_mm": 0.12,
+      "perimeters": 3,
+      "infill_pct": 12,
+      "density_g_cm3": 1.32,
+      "supports": true,
+      "fit_mm": 0.38,
+      "joint_gap_mm": 0.24,
+      "minimum_skin_mm": 1.2,
+      "rotation_min_mm": 1.0,
+      "bottom_lift_mm": 0.52,
+      "core_pads_nominal_mm": 0.4,
+      "latch": {
+        "diameter": 4.0,
+        "thickness": 2.0,
+        "bore": 4.25,
+        "depth": 2.16,
+        "lead": 0.15
+      },
+      "identity": {
+        "diameter": 3.0,
+        "thickness": 1.0,
+        "bore": 3.25,
+        "depth": 1.16
+      },
+      "source": {
+        "machine": "用户指定 A1 mini",
+        "bed": "本机 BBL 机型配置",
+        "other": "试制假设，待配合片和实机标定",
+        "material": "0.4 mm 喷嘴及哑光 PLA 为打样假设。以本机 BBL 预设试切，3 圈墙和 12% 填充。"
+      },
+      "calibrated": false
+    },
+    "preset_sha256": "28a0ea3cd873079d5cb7134f18e76f4358fed138705d43fcce5707c0657640a2",
+    "projects": [
+      {
+        "project": "00-calibration.3mf",
+        "sha256": "e533fddae8758c85eb5d6d403c7bd1d6e98a0e505da16be4ebcf22d75d405594",
+        "sliced_sha256": "5620718c6f3806c58333068bd74e36ab6017052ca773ecea575383e152f0efad",
+        "exit_recovered": false,
+        "plates": [
+          {
+            "id": 1,
+            "objects": [
+              {
+                "bbox": {
+                  "depth": 10.00000286102295,
+                  "height": 4.400000095367432,
+                  "width": 24.0,
+                  "x": 94.40000915527344,
+                  "y": 106.1668472290039,
+                  "z": 2.3162840534496354e-09
+                },
+                "id": 5,
+                "name": "coupon_head_a.stl",
+                "triangle_count": 2400
+              },
+              {
+                "bbox": {
+                  "depth": 10.0,
+                  "height": 4.400000095367432,
+                  "width": 24.0,
+                  "x": 94.40000915527344,
+                  "y": 84.1668701171875,
+                  "z": 2.3162840534496354e-09
+                },
+                "id": 9,
+                "name": "coupon_head_b.stl",
+                "triangle_count": 2400
+              },
+              {
+                "bbox": {
+                  "depth": 32.000003814697266,
+                  "height": 10.0,
+                  "width": 4.400000095367432,
+                  "x": 78.0,
+                  "y": 84.1668472290039,
+                  "z": 0.0
+                },
+                "id": 13,
+                "name": "coupon_body_a.stl",
+                "triangle_count": 2656
+              },
+              {
+                "bbox": {
+                  "depth": 32.000003814697266,
+                  "height": 10.0,
+                  "width": 4.400001525878906,
+                  "x": 61.599998474121094,
+                  "y": 84.1668472290039,
+                  "z": 0.0
+                },
+                "id": 17,
+                "name": "coupon_body_b.stl",
+                "triangle_count": 2656
+              },
+              {
+                "bbox": {
+                  "depth": 3.000001907348633,
+                  "height": 4.800000190734863,
+                  "width": 2.999997854232788,
+                  "x": 86.90003204345703,
+                  "y": 70.04277801513672,
+                  "z": 4.632568550988481e-09
+                },
+                "id": 21,
+                "name": "pin_30_a.stl",
+                "triangle_count": 860
+              },
+              {
+                "bbox": {
+                  "depth": 3.763227939605713,
+                  "height": 4.800000190734863,
+                  "width": 3.763227701187134,
+                  "x": 101.49308776855469,
+                  "y": 68.78669738769531,
+                  "z": 4.632568550988481e-09
+                },
+                "id": 25,
+                "name": "pin_30_b.stl",
+                "triangle_count": 860
+              },
+              {
+                "bbox": {
+                  "depth": 3.1010804176330566,
+                  "height": 4.800000190734863,
+                  "width": 3.101076602935791,
+                  "x": 72.05518341064453,
+                  "y": 69.57160949707031,
+                  "z": 4.632568550988481e-09
+                },
+                "id": 29,
+                "name": "pin_26_a.stl",
+                "triangle_count": 860
+              },
+              {
+                "bbox": {
+                  "depth": 2.600001096725464,
+                  "height": 4.800000190734863,
+                  "width": 2.599999189376831,
+                  "x": 115.80001068115234,
+                  "y": 63.83314895629883,
+                  "z": 4.632568550988481e-09
+                },
+                "id": 33,
+                "name": "pin_26_b.stl",
+                "triangle_count": 860
+              }
+            ],
+            "seconds": 2277,
+            "support_seconds": 102,
+            "grams": 5.62,
+            "layers": 106,
+            "min_bed_edge_mm": 58.436,
+            "warnings": [
+              {
+                "msg": "not_support_traditional_timelapse",
+                "level": "2",
+                "error_code": "10018003"
+              },
+              {
+                "msg": "not_support_traditional_timelapse",
+                "level": "3",
+                "error_code": "1000C003"
+              }
+            ],
+            "message": "",
+            "printer": "Bambu Lab A1 mini 0.4 nozzle",
+            "bed": "Textured PEI Plate",
+            "version": "BambuStudio 02.08.02.61",
+            "filament": "Bambu PLA Matte @BBL A1M",
+            "layer_mm": 0.12,
+            "orientation_verified": true,
+            "first_layer": [
+              58.75757000000001,
+              61.18444,
+              121.24242000000001,
+              119.00926000000001
+            ],
+            "rigid_xyz": {
+              "obj_count": 8,
+              "extents_xyz_mm": [
+                [
+                  [
+                    94.40001,
+                    106.16685,
+                    0.0
+                  ],
+                  [
+                    118.40001,
+                    116.16685,
+                    4.4
+                  ]
+                ],
+                [
+                  [
+                    94.40001,
+                    84.16687,
+                    0.0
+                  ],
+                  [
+                    118.40001,
+                    94.16687,
+                    4.4
+                  ]
+                ],
+                [
+                  [
+                    78.0,
+                    84.16685,
+                    0.0
+                  ],
+                  [
+                    82.4,
+                    116.16685,
+                    10.0
+                  ]
+                ],
+                [
+                  [
+                    61.6,
+                    84.16685,
+                    0.0
+                  ],
+                  [
+                    66.0,
+                    116.16685,
+                    10.0
+                  ]
+                ],
+                [
+                  [
+                    86.90003,
+                    70.04278,
+                    0.0
+                  ],
+                  [
+                    89.90003,
+                    73.04278,
+                    4.8
+                  ]
+                ],
+                [
+                  [
+                    101.87613,
+                    69.16974,
+                    0.0
+                  ],
+                  [
+                    104.87327,
+                    72.16688,
+                    4.8
+                  ]
+                ],
+                [
+                  [
+                    72.30696,
+                    69.82339,
+                    0.0
+                  ],
+                  [
+                    74.90448,
+                    72.42091,
+                    4.8
+                  ]
+                ],
+                [
+                  [
+                    115.80001,
+                    63.83315,
+                    0.0
+                  ],
+                  [
+                    118.40001,
+                    66.43315,
+                    4.8
+                  ]
+                ]
+              ],
+              "margin_mm": 61.59999
+            },
+            "extrusion_bounds": {
+              "segments": 28100,
+              "arcs": 4674,
+              "extents_xy_mm": [
+                [
+                  58.986,
+                  61.416
+                ],
+                [
+                  121.014,
+                  118.781
+                ]
+              ],
+              "centreline_margin_mm": 58.986
+            }
+          }
+        ],
+        "grams": 5.62,
+        "seconds": 2277
+      }
+    ],
+    "plates": 1,
+    "slice_ok": true,
+    "total_grams": 5.62,
+    "total_seconds": 2277,
+    "note": "拓竹切片器估算，含支撑和起始流程。打印件需拆除支撑再称量。3MF 可编辑，未发送到打印机。"
+  },
+  "retries": [],
+  "calibrated": false,
+  "physical_test": false
+}

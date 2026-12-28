@@ -1,0 +1,83 @@
+{
+  "tests": [
+    {
+      "case": "bare_core",
+      "observed": "empty"
+    },
+    {
+      "case": "moving",
+      "observed": "moving"
+    },
+    {
+      "case": "unknown",
+      "observed": "new"
+    },
+    {
+      "case": "await_confirmation",
+      "observed": true
+    },
+    {
+      "case": "independent_samples",
+      "observed": true
+    },
+    {
+      "case": "repeatability_required",
+      "observed": true
+    },
+    {
+      "case": "paired_check",
+      "observed": false
+    },
+    {
+      "case": "ember_seen",
+      "observed": "s17-9ead409fa043f27b"
+    },
+    {
+      "case": "unconfirmed_note",
+      "observed": true
+    },
+    {
+      "case": "unclear_note",
+      "observed": true
+    },
+    {
+      "case": "ember_note",
+      "observed": "我们给最后一瓣可颂留了座位。"
+    },
+    {
+      "case": "collision_guard",
+      "observed": "ambiguous"
+    },
+    {
+      "case": "duplicate_refused",
+      "observed": true
+    },
+    {
+      "case": "second_outfit",
+      "observed": "s17-171fedb634afda97"
+    },
+    {
+      "case": "sprig_can_read",
+      "observed": "我们给最后一瓣可颂留了座位。"
+    },
+    {
+      "case": "return_after_restart",
+      "observed": true
+    },
+    {
+      "case": "same_companion",
+      "observed": true
+    },
+    {
+      "case": "same_message_after_restart",
+      "observed": "我们给最后一瓣可颂留了座位。"
+    },
+    {
+      "case": "cleared",
+      "observed": ""
+    }
+  ],
+  "synthetic_only": true,
+  "hardware_tested": false,
+  "writes_to_real_collection": false
+}

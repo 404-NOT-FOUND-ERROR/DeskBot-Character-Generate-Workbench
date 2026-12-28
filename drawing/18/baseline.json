@@ -1,0 +1,116 @@
+{
+  "role": {
+    "title": "烤霞 · 三瓣酥 · 角纹版",
+    "wish": "今晚我想把第一只可颂抱成一只暖手炉。",
+    "story": "一只杏橙色的烘焙小牛，性格有点护食。头就是圆滚滚的小牛脑袋，顶上一对短短的奶油色弯角，每只角有两道微浅的生长纹，近侧一只圆钝的小扇耳顺着脑后贴下去，一片粗圆的橙色偏分火焰发卷往正中微微上翘，只有这一撮毛，像翘起来的一绺头发，自然搭进深色留白上缘的中央一小块。小牛蜷坐，胖乎乎的两只小爪把一只圆润的焦糖可颂抱到肚子中间偏下，生怕被抢走。可颂只有三段宽圆面，沿弧线压出两三道分层酥皮，胸前一件奶油色小围兜，有圆角压边和小小口袋。近侧小耳下两绺奶油色贴腮毛。两只小牛蹄有一道浅凹弧，厚实地并拢，粗尾巴从背后绕到近侧脚边贴住。只用杏橙、暖奶油、烤面包色。\n体量要求很重要。裙身坐得矮矮胖胖，像摊开的软面团。头的大小与黑色区严格锁定，整个人物脚底和头身转缝高度严格锁定。把下半身撑得比原灰色部分宽约四分之一，仍然左右对中。大致在图像横坐标 29% 至 71% 范围，肩头小，右前有凸起的面包和抱着它的圆手，左后有弧形厚尾巴贴住身体。衣身中下段要大幅横向超出原灰色区域，嘴和表情一律不画，保持上下两个大块轮廓干净。",
+    "voice": "热乎乎的，稍微有点急。",
+    "phrase": "快，趁热抱一下。",
+    "expression": "圆眼睛慢慢眯起来。",
+    "life": "沿用同一个伙伴的经历和记忆",
+    "intent_style": "sculpt",
+    "support_profile": "seats",
+    "upper_check": "paired-v1",
+    "center_folds": true,
+    "body_profile": "rounded"
+  },
+  "persona": {
+    "story": "今天的面团悄悄长出了三片花瓣。烤霞把左边一瓣分给早起的邮差，右边一瓣留给你，抱着最胖的那一瓣，等你收工后一起吃。",
+    "personality": "闻到新鲜面包时会高兴得晃晃耳朵。你忙的时候，它会把好消息也攒成一小篮。"
+  },
+  "controls": {
+    "ember-crest": {
+      "inputs": {
+        "one": "9ba3cce348829602cad7ffd3471ed53f7f5d3383cf75919e54405555512a3a9d",
+        "four": "d6d5c8ee80d0364b9b02dc8782b1924c884b4de6f124123db67715ff4a77312b"
+      },
+      "sha256": "8b377048dfcd04a706f9a789124dbd29904814c42b53fac6eefff3caf6c4e03c",
+      "stats": {
+        "mean": 0.9393,
+        "worst": 0.9334,
+        "max_p95_mm": 3.3634,
+        "passed": true,
+        "errors": [],
+        "oblique": 0.8382,
+        "relative": 18.649,
+        "folds": [
+          0.52,
+          1.412
+        ],
+        "scores": {
+          "front": 0.9457,
+          "left": 0.9334,
+          "back": 0.9409,
+          "right": 0.9374
+        }
+      }
+    },
+    "sprig-b": {
+      "inputs": {
+        "one": "d4a785fa5af50e6f3f23ddfe6ad5f3e2ecc67063157fb30d14c3763d9b874f4d",
+        "four": "d632aeeb7e91c49dc9f94f2b34a213587fbe3645464f9f4eeac98b13f2931f9b"
+      },
+      "sha256": "4080eb37faddc7030930c6fe3d48afb5fde534a9d7979fc7e2a87a4bead5c8cb",
+      "stats": {
+        "mean": 0.9249,
+        "worst": 0.9125,
+        "max_p95_mm": 4.0311,
+        "passed": true,
+        "errors": [],
+        "oblique": 0.8457,
+        "relative": 16.242,
+        "folds": null,
+        "scores": {
+          "front": 0.9427,
+          "left": 0.9125,
+          "back": 0.9298,
+          "right": 0.9144
+        }
+      }
+    },
+    "dew-n": {
+      "inputs": {
+        "one": "efd91f116d303cd52917e7330a3feae2aea0e6a89e24aee61b01cd36519d8de5",
+        "four": "7e33c54085197b2a6490e2dcb068e8440e0473205684d08f8e8db29a23a78d76"
+      },
+      "sha256": "8b285648b6182efcc866113067d6e69310b0a801383ab066b6eca42ea0e1e0c5",
+      "stats": {
+        "mean": 0.9168,
+        "worst": 0.8863,
+        "max_p95_mm": 4.3157,
+        "passed": true,
+        "errors": [],
+        "oblique": 0.7971,
+        "relative": 17.625,
+        "folds": null,
+        "scores": {
+          "front": 0.9418,
+          "left": 0.9206,
+          "back": 0.9185,
+          "right": 0.8863
+        }
+      }
+    }
+  },
+  "views": {
+    "front": {
+      "name": "01-front.png",
+      "sha256": "7e1f7676e7c7b25b9900404a6a1346793677d5b22bbab61b513e2ced41520c22",
+      "label": "正面"
+    },
+    "left": {
+      "name": "02-right.png",
+      "sha256": "ce8694678d41647d36732fa02ecbd5ccc314fc0a2ac4d6a00ff54bb15b09f4ce",
+      "label": "朝右侧面"
+    },
+    "back": {
+      "name": "03-back.png",
+      "sha256": "5105301592fcaf096d6fae664dbe6845d696b7a6296b42632729ae3c38646eff",
+      "label": "背面"
+    },
+    "right": {
+      "name": "04-left.png",
+      "sha256": "4369f3fb5cdd700ff6efe8794a8b968b4aaa51d6577e4d6cdbc0bb564253d891",
+      "label": "朝左侧面"
+    }
+  }
+}

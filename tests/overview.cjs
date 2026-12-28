@@ -19,11 +19,17 @@ const current = new Set(read('docs/S17-WishLab-SHA256SUMS.txt').trim().split(/\r
   return name;
 }));
 assert.equal(current.size, 20);
+const ember = new Set(read('docs/S17-Ember-SHA256SUMS.txt').trim().split(/\r?\n/).map(line => {
+  const [hash, name] = line.split('  ');
+  assert.match(hash, /^[a-f0-9]{64}$/);
+  return name;
+}));
+assert.equal(ember.size, 6);
 function check(link, dir = root) {
   if (link.startsWith('https://')) {
     if (link.includes('/releases/download/')) {
       const [tag, name] = link.split('/').slice(-2);
-      const release = tag === 's17-wishlab-1' ? current : tag === 's17-rain-17' ? assets : null;
+      const release = tag === 's17-ember-18' ? ember : tag === 's17-wishlab-1' ? current : tag === 's17-rain-17' ? assets : null;
       assert(release && release.has(name), link);
     }
     return;
@@ -38,7 +44,7 @@ function check(link, dir = root) {
 }
 for (const el of document.querySelectorAll('a[href],img[src]')) check(el.getAttribute('href') || el.getAttribute('src'));
 const buttons = Array.from(document.querySelectorAll('[data-view]'));
-assert.equal(buttons.length, 4);
+assert.equal(buttons.length, 5);
 new Function('document', document.querySelector('script').textContent)(document);
 const states = new Set();
 for (const b of buttons) {
@@ -48,24 +54,28 @@ for (const b of buttons) {
   states.add(document.getElementById('hint').textContent);
   const figures = document.querySelectorAll('figure');
   assert.equal(figures.length, 4);
-  const camera = {front:'front', left:'side', back:'back', holdout:'intent45'}[b.dataset.view];
-  const expected = b.dataset.view === 'holdout' ? ['intent','four-45'] : ['input-' + b.dataset.view, 'raw-' + b.dataset.view];
-  expected.push('clay-' + camera, camera);
+  const side=b.dataset.view;
+  const view=side==='holdout'?'intent45':side;
+  const input={front:'01-front',left:'02-right',back:'03-back',right:'04-left',holdout:'intent'}[side];
+  const old=side==='holdout'?'four-45':'raw-'+view;
+  const expected=['drawing/18/inputs/web18-ember/'+input,
+    side==='right'?'drawing/18/media/old-raw-right':'drawing/17/media/ember-crest/'+old,
+    'drawing/18/media/raw-'+view,'drawing/18/media/clay-'+view];
   for (const [i, figure] of figures.entries()) {
     const src = figure.querySelector('img').getAttribute('src');
-    assert.equal(path.basename(src), expected[i] + '.png');
+    assert.equal(src, expected[i] + '.png');
     assert.equal(src, figure.querySelector('a').getAttribute('href'));
     check(src);
   }
 }
-assert.equal(states.size, 4);
+assert.equal(states.size, 5);
 for (const stem of ['README','docs/QUICKSTART']) {
   const file=path.basename(stem);
   assert(read(stem+'.md').includes('[简体中文]('+file+'.zh-CN.md)'));
   assert(read(stem+'.zh-CN.md').includes('[English]('+file+'.md)'));
 }
-for (const p of ['README.md','README.zh-CN.md','docs/QUICKSTART.md','docs/QUICKSTART.zh-CN.md','docs/本机引擎.md','docs/PROGRESS.md','drawing/07/README.md','drawing/17/README.md','jobs/rain-09/READ-ME.md']) {
+for (const p of ['README.md','README.zh-CN.md','docs/QUICKSTART.md','docs/QUICKSTART.zh-CN.md','docs/本机引擎.md','docs/PROGRESS.md','drawing/07/README.md','drawing/17/README.md','drawing/18/README.md','jobs/rain-09/READ-ME.md']) {
   for (const m of read(p).matchAll(/<img src="([^"]+)"/g)) check(m[1], path.dirname(path.join(root,p)));
   for (const m of read(p).matchAll(/\]\(([^)]+)\)/g)) check(m[1], path.dirname(path.join(root,p)));
 }
-console.log('PASS overview, 16 image states, documentation links and release filenames');
+console.log('PASS overview, 20 image states, documentation links and release filenames');

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "job": "web18-ember",
+  "baseline": "ember-crest",
+  "identical_to_baseline": true,
+  "title": "烤霞 · 三瓣酥 · 角纹版",
+  "source_digest": "5f78c01910cdf114e8e52f420aa5701dc5e8da3ab0739e78675b63b0c9ccdac1",
+  "orthos": [
+    {
+      "file": "01-front.png",
+      "slot": "正面",
+      "sha256": "7e1f7676e7c7b25b9900404a6a1346793677d5b22bbab61b513e2ced41520c22",
+      "size": [
+        912,
+        912
+      ]
+    },
+    {
+      "file": "02-right.png",
+      "slot": "角色右侧 · 脸朝右",
+      "sha256": "ce8694678d41647d36732fa02ecbd5ccc314fc0a2ac4d6a00ff54bb15b09f4ce",
+      "size": [
+        912,
+        912
+      ]
+    },
+    {
+      "file": "03-back.png",
+      "slot": "背面",
+      "sha256": "5105301592fcaf096d6fae664dbe6845d696b7a6296b42632729ae3c38646eff",
+      "size": [
+        912,
+        912
+      ]
+    },
+    {
+      "file": "04-left.png",
+      "slot": "角色左侧 · 脸朝左",
+      "sha256": "4369f3fb5cdd700ff6efe8794a8b968b4aaa51d6577e4d6cdbc0bb564253d891",
+      "size": [
+        912,
+        912
+      ]
+    }
+  ],
+  "excluded_45": "cde2324091a2cde3716b3e537129707832c3c37d7532ea1cb3c18df2026bb20a",
+  "directory": ".",
+  "four_npz": "d6d5c8ee80d0364b9b02dc8782b1924c884b4de6f124123db67715ff4a77312b",
+  "zip_sha256": "8d60ee37b6d3a14462cff7ff129ad9dc953a0d909e6f458d8c002ee9744d7860",
+  "purpose": "web_input_only",
+  "automatic_upload": false,
+  "service": "https://3d.hunyuan.tencent.com/studio/creation/model/high"
+}

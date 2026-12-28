@@ -160,22 +160,35 @@ def started(name,job,external=None):
     immutable(prev,dict(code=name,artwork=status['sha256'],oblique=status['oblique'],proof=digest(job/'input-proof.json'),
         role=digest(d/'role.json'),external_sha256=sh,workflow=policy))
     if sh and not external and not (job/'four/import.json').exists():raise ValueError('请继续导入原先选定的 GLB。')
-    if not external and sh and (not (job/'four/raw.glb').exists() or digest(job/'four/raw.glb')!=sh):
-        raise ValueError('请提供同一份外部模型。')
+    if not external and sh:
+        from studio.web_geometry import validate
+        validate(job/'four',sh)
     if not sh and (job/'four/import.json').exists():raise ValueError('原模来源与本次任务不符。')
 
-def execute(name,study=False,action='all',external=None,compare=False,render=True,mode='auto'):
+def execute(name,study=False,action='all',external=None,compare=False,render=True,mode='auto',local=False):
     if action=='check':return check(name,study)
     if action not in ('model','pair','review','build','bundle','all'):raise ValueError('无此步骤。')
     if (study or action in ('pair','review','bundle')) and external:raise ValueError('请新开任务后导入模型。')
-    if mode not in ('auto','plain','contour'):raise ValueError('请选择 auto、plain 或 contour。')
+    if mode not in ('auto','plain','contour','archive17'):raise ValueError('请选择 auto、plain、contour 或 archive17。')
     d,base,dst,*_=paths(name,study)
     if not study and (d/'result.json').exists():raise ValueError('该版本已归档，请复制愿望另开编号。')
     job=prepare(name,study)
     from studio.reprojection import review_model
+    if external and (local or compare):
+        raise ValueError('导入文件和本地对照应分别建档。')
+    if action in ('model','all') and not (study or external or local or (job/'four/raw.glb').is_file()):
+        raise ValueError('请导入与本轮通过的四张图对应的 GLB。上传图在 precheck/ready 下。')
+    if external:
+        from studio.web_geometry import receive,validate
+        from web_model import check_file
+        if (d/'started.json').exists() and read(d/'started.json').get('external_sha256')!=check_file(external)['sha256']:
+            raise ValueError('已有其他模型，请保留原任务，另开编号。')
+        source=receive(job/'four',external)
     if not study and (action in ('model','all','pair') or external or (job/'four/raw.glb').exists()):
         started(name,job,external)
-    if external:attach_glb(job,external)
+    if external:
+        attach_glb(job,source)
+        validate(job/'four',read(d/'started.json')['external_sha256'])
     if action=='pair':
         from studio.turn_split import build as segmented
         pair=segmented(job)
@@ -183,7 +196,7 @@ def execute(name,study=False,action='all',external=None,compare=False,render=Tru
         from studio.turn_evidence import trace_page
         trace_page(pair/'four',val,'头身分开生成的对照试验。')
         return val
-    allow=action in ('model','all') and not external
+    allow=action in ('model','all') and not external and (study or local)
     rec=model_review(job,'four',generate=allow)
     if compare:model_review(job,'one',generate=allow)
     if not study:
@@ -210,9 +223,10 @@ def main(argv=None):
     cli.add_argument('--compare',action='store_true')
     cli.add_argument('--no-render',action='store_true')
     cli.add_argument('--import-glb',type=Path)
-    cli.add_argument('--mode',default='auto',choices=['plain','contour','auto'])
+    cli.add_argument('--local',action='store_true',help='明确选择本机 2mv 对照试验')
+    cli.add_argument('--mode',default='auto',choices=['plain','contour','auto','archive17'],help='archive17 仅用于复现上一轮的工艺对照')
     opt=cli.parse_args(argv)
-    r=execute(opt.code,opt.study,opt.action,opt.import_glb,opt.compare,not opt.no_render,opt.mode)
+    r=execute(opt.code,opt.study,opt.action,opt.import_glb,opt.compare,not opt.no_render,opt.mode,local=opt.local)
     return 0 if r['passed'] else 2
 
 if __name__=='__main__':

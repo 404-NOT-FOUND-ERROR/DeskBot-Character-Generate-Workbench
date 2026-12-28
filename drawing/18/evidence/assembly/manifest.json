@@ -1,0 +1,177 @@
+{
+  "title": "烤霞 · 三瓣酥 · 角纹版",
+  "design_id": "7e1f7676e7c7b25b",
+  "interface": "S17",
+  "inputs": {
+    "fit": "c38bd05c319b239d1ef096bdebc1bc3927595e3449b7033cfa0c6918263a5749",
+    "source": "ed0eeda60b9f604ac4c2f5440b0d2378f612ea060d00df2508b89aed131f4359",
+    "rules": "3b03a061341fe6e814217308c12813456ee57c100418497376da66a063786eb8"
+  },
+  "identity": {
+    "layout": {
+      "algorithm": "inner-xz-v2",
+      "points": [
+        [
+          8.68,
+          26.58
+        ],
+        [
+          -14.67,
+          28.71
+        ]
+      ],
+      "count": 2,
+      "variant": 62,
+      "side": "body_front",
+      "mount": "沿 +Y 从衣身内侧压入盲孔并固持，外观面连续",
+      "meaning": "坐标只用于制造。安装后在各自设备上测量三轴磁场，确认后登记。",
+      "separation_prior_pairs_xz_mm": 8.995,
+      "compared_sets": 25
+    },
+    "registered": false,
+    "measured": false
+  },
+  "printer": {
+    "machine": "Bambu Lab A1 mini 0.4 nozzle",
+    "process": "0.12mm High Quality @BBL A1M",
+    "filament": "Bambu PLA Matte @BBL A1M",
+    "bed_mm": [
+      180,
+      180,
+      180
+    ],
+    "bed_type": "Textured PEI Plate",
+    "bed_margin_mm": 3,
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.12,
+    "perimeters": 3,
+    "infill_pct": 12,
+    "density_g_cm3": 1.32,
+    "supports": true,
+    "fit_mm": 0.38,
+    "joint_gap_mm": 0.24,
+    "minimum_skin_mm": 1.2,
+    "rotation_min_mm": 1.0,
+    "bottom_lift_mm": 0.52,
+    "core_pads_nominal_mm": 0.4,
+    "latch": {
+      "diameter": 4.0,
+      "thickness": 2.0,
+      "bore": 4.25,
+      "depth": 2.16,
+      "lead": 0.15
+    },
+    "identity": {
+      "diameter": 3.0,
+      "thickness": 1.0,
+      "bore": 3.25,
+      "depth": 1.16
+    },
+    "source": {
+      "machine": "用户指定 A1 mini",
+      "bed": "本机 BBL 机型配置",
+      "other": "试制假设，待配合片和实机标定",
+      "material": "0.4 mm 喷嘴及哑光 PLA 为打样假设。以本机 BBL 预设试切，3 圈墙和 12% 填充。"
+    },
+    "calibrated": false
+  },
+  "complete_set_only": true,
+  "automatic_printing": false,
+  "geometry_validated": true,
+  "physical_verified": false,
+  "mechanics": {
+    "head": {
+      "before_mm3": 132396.04521095665,
+      "retained_mm3": 132396.04521095665,
+      "discarded_mm3": 0,
+      "disconnected": [],
+      "shape": {
+        "faces": 174198,
+        "bounds": [
+          [
+            -49.6092,
+            -31.6474,
+            41.6952
+          ],
+          [
+            49.7438,
+            25.0143,
+            116.2975
+          ]
+        ],
+        "size_mm": [
+          99.353,
+          56.662,
+          74.602
+        ],
+        "volume_mm3": 132396.045,
+        "watertight": true
+      }
+    },
+    "body": {
+      "before_mm3": 115543.39345416227,
+      "retained_mm3": 115543.39345416227,
+      "discarded_mm3": 0,
+      "disconnected": [],
+      "shape": {
+        "faces": 118564,
+        "bounds": [
+          [
+            -33.6312,
+            -34.1859,
+            0.5192
+          ],
+          [
+            33.1324,
+            37.4559,
+            39.2171
+          ]
+        ],
+        "size_mm": [
+          66.764,
+          71.642,
+          38.698
+        ],
+        "volume_mm3": 115543.393,
+        "watertight": true
+      }
+    }
+  },
+  "test_control": false,
+  "sha256": {
+    "head_front": "e3a53939396b10a8bf3b362ac5e7d22cffd046ccf3ba240d5f29f6e0361743b8",
+    "head_back": "bfed05887ba87ebbb238c117520675f4f57c220ad2006214d8b27a66d04b5a3a",
+    "body_front": "950c891973ac88d315c8cca1b598067dc80099498cc8dce67e97c58eaff85510",
+    "body_back": "e2fc8ef318db8dd1e00b16fec139401afeb25eb03fe08bf1723a7cf09391b7ae",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "bounds": [
+    [
+      -49.6092,
+      -34.1859,
+      0.5193
+    ],
+    [
+      49.7438,
+      37.4559,
+      116.2975
+    ]
+  ],
+  "dimensions_mm": [
+    99.353,
+    71.642,
+    115.778
+  ],
+  "min_wall_sample_mm": 1.47848,
+  "base_io_extended": {
+    "collision_mm3": 0.0,
+    "gap_mm": 1.42436,
+    "limit_mm": 6
+  },
+  "mesh_audit": true,
+  "projection_validated": true,
+  "source_manifest": "5c208e9485bf18f5d1902006dcd27401b766bb60970a26d4431e9683287accbc"
+}

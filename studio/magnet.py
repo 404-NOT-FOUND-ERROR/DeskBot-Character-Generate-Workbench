@@ -31,7 +31,7 @@ def frame(device,sensor,ms,xyz,idle=None):
     if (a<=-RAW_LIMIT).any() or (a>=RAW_LIMIT).any():raise ValueError('原始读数可能饱和')
     dt=np.diff(t.astype(np.int64))
     if dt.min()<MIN_DT or dt.max()>MAX_DT or t[-1]-t[-SIZE]<MIN_SPAN:
-        raise ValueError('需要连续约 20 Hz 的采样。时间不能倒退、重复或跳跃')
+        raise ValueError('需要连续采样，建议 10 至 20 Hz。请检查时间戳和采样间隔。')
     return dict(device=safe_id(device),sensor=safe_id(sensor),ms=t.tolist(),xyz=a.astype(int).tolist(),idle=still.astype(int).tolist())
 
 def stream_csv(text):

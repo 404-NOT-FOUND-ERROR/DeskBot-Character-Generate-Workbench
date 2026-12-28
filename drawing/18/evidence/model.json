@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "source": "c60e716600992ea6cf4d5681e41101466ed9d7b1ecd9b8dbb536e33e4e3e4a11",
+  "result": "ed0eeda60b9f604ac4c2f5440b0d2378f612ea060d00df2508b89aed131f4359",
+  "before": {
+    "faces": 1996744,
+    "vertices": 1024157,
+    "open_edges": 51410,
+    "nonmanifold_edge_count": 0,
+    "finite": true,
+    "raw_direct_print": false
+  },
+  "after": {
+    "faces": 1996738,
+    "vertices": 998315,
+    "open_edges": 0,
+    "nonmanifold_edge_count": 0,
+    "finite": true,
+    "raw_direct_print": false
+  },
+  "merge_count": 25842,
+  "deleted_zero_area": 6,
+  "zero_area_faces": [
+    903147,
+    903355,
+    906198,
+    906208,
+    1161965,
+    1162093
+  ],
+  "identical_retained_ordered_triangles": true,
+  "coordinate_tolerance": 0.0,
+  "watertight": true,
+  "winding_consistent": true,
+  "geometry_only": true,
+  "unmodified_textured_original": true
+}

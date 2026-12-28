@@ -18,13 +18,20 @@ def record_geometry(d,job,model):
     if model['submitted']!=raw or not tj.current(d,True):raise ValueError('请重新核对本轮原模。')
     errors=[];evidence={}
     for k,res in sel['variants'].items():
-        folder={'plain':job,'contour':job/'contour'}[k]/'four/shell'
+        folder={'plain':job,'contour':job/'contour','surface':job/'surface'}[k]/'four/shell'
         m=read(folder/'manifest.json')
         if m['inputs']['source']!=raw or m['inputs']['fit']!=digest(job/'four/fit.json'):
             raise ValueError('制壳证据与原模不匹配。')
         q=read(folder/'report.json')
         changes=list(q['errors'])
-        if m['geometry_validated']:
+        if res.get('seating'):
+            from studio import turn_seating
+            test=turn_seating.check(folder.parents[1])
+            if (not m['geometry_validated'] or test['passed'] or res['seating']!=digest(folder/'seating.json') or
+                    not read(folder/'projection-audit.json')['passed']):
+                raise ValueError('缺少合拢检查退回证据。')
+            changes+=['合拢、偏移或下沉后余量不足。']
+        elif m['geometry_validated']:
             v=read(folder/'projection-audit.json')
             if v.get('passed') or v['route']!='engineering_review' or v.get('submitted')!=raw:
                 raise ValueError('缺少装配回投证据。')
@@ -32,7 +39,7 @@ def record_geometry(d,job,model):
         if not changes:raise ValueError('缺少退回原因。')
         evidence[k]=dict(reasons=changes,wall_mm=m.get('min_wall_sample_mm'),
                     report=digest(folder/'report.json'),manifest=digest(folder/'manifest.json'))
-        tag={'plain':'标准内腔','contour':'贴合内腔'}[k]
+        tag={'plain':'标准内腔','contour':'贴合内腔','surface':'沿原模贴合'}[k]
         errors.extend(tag+' · '+str(issue) for issue in changes)
     note='原模轮廓已通过，装配阶段未通过。暂停出盘。\n'+'\n'.join(errors)
     if any('壁' in e for e in errors):

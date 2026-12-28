@@ -22,3 +22,13 @@ drawing/17/cases/**/audit/** linguist-generated=true
 drawing/17/media/** linguist-generated=true
 drawing/17/reserve/**/audit/** linguist-generated=true
 drawing/17/volume/**/audit/** linguist-generated=true
+drawing/18/inputs/** linguist-generated=true
+drawing/18/evidence/** linguist-generated=true
+drawing/18/media/** -diff linguist-generated=true
+drawing/18/cases.js linguist-generated=true
+drawing/18/data.js linguist-generated=true
+# The recorded JSON files and JS data keep their original platform line endings.
+drawing/18/**.json whitespace=cr-at-eol
+drawing/18/**/*.json whitespace=cr-at-eol
+drawing/18/*.js whitespace=cr-at-eol
+drawing/18/evidence/**/*.html whitespace=cr-at-eol

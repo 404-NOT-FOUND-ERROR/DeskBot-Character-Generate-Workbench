@@ -2,45 +2,66 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-Design swappable magnetic shells for the **DeskBot S17** desktop companion. Each set pairs four 3D-printable pieces with a story, a voice brief and expression cues. The idea is to give the same companion a new role each time it changes clothes.
+While you work, your DeskBot lives a little life of its own. One morning it comes home from the bakery with a wish. Could you print it a pair of horns, a warm apron and two paws to hold its first croissant?
+
+[**Try the offline fitting room**](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-ember-18/Ember-S17.html) · [**A1 mini trial kit**](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-ember-18/Ember-S17-A1-mini.zip) · [Make a new character](docs/QUICKSTART.md)
 
 <p align="center">
-  <img src="drawing/16/art/sprig.png" width="32%" alt="A moth cradles a sleeping star">
-  <img src="drawing/17/volume/calf-b/intent.png" width="32%" alt="Ember holds a warm croissant">
-  <img src="drawing/16/art/dew.png" width="32%" alt="A tiny snail rides in the moth’s hair">
+  <img src="drawing/18/media/portrait.png" width="48%" alt="Ember holds the croissant with a smile on the display">
+  <img src="drawing/18/media/matte.png" width="48%" alt="The same fitted print meshes with one color and the screen off">
 </p>
 
-<p align="center"><em>Three concepts for the same core · First Light / Threefold Croissant / Hitchhiker</em></p>
+*Ember · The First Croissant*　/　Two renders of the same fitted shell. The left adds paint and a screen expression. The right shows the print geometry in one color.
 
-> On opening day at the bakery, Ember baked a croissant with three folds. One for the postman, one for you. She’s still holding the biggest one, waiting for you to finish work.
+> “I gave the postman one end and saved you the other. Can we split the middle when you finish?”
 
-[**Explore eight designs** · 1.09 GB](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-wishlab-1/DeskBot-S17-Workbench.zip)　·　[Ember’s A1 mini kit · 53 MB](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-wishlab-1/ember-crest-A1mini.zip)　·　[Blender assembly](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-wishlab-1/ember-crest-assembly.blend)　·　[All files](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/tag/s17-wishlab-1)
+Open **Ember-S17.html** in a desktop browser and choose **English**. Turn the head, separate the magnetic panels and try the four spool colors. Write Ember a note, try another outfit, then bring her back. The same companion keeps the note.
 
-Extract the full archive and open `index.html` in a browser. The offline gallery is in Chinese. Drag the slider to compare the drawing, generated mesh and assembled parts.
+Ready to make it? Extract the ZIP and open **index.html**. It includes the fitting room, the editable Bambu Studio projects, eight STLs, a Blender assembly and a character profile.
 
-## Can you recognize the croissant in one color?
+## Look under the ear
 
-| Drawing | Hunyuan3D | Assembled STL | Color preview |
+| Original drawing | Local model · earlier trial | Hunyuan web export | Four fitted panels |
 | :---: | :---: | :---: | :---: |
-| ![Drawing](drawing/17/media/ember-crest/input-front.png) | ![Hunyuan mesh](drawing/17/media/ember-crest/raw-front.png) | ![STL assembly](drawing/17/media/ember-crest/clay-front.png) | ![Color study](drawing/17/media/ember-crest/front.png) |
+| ![Profile drawing](drawing/18/inputs/web18-ember/02-right.png) | ![Earlier local mesh](drawing/17/media/ember-crest/raw-left.png) | ![Imported web mesh](drawing/18/media/raw-left.png) | ![Fitted STL profile](drawing/18/media/clay-left.png) |
 
-In an early version, color alone defined one of the grooves. Raising the middle fold in the drawing gave the mesh two distinct grooves. The horns needed a different fix. Shortening the seam transition at their roots reduced the median local depth error from **1.61 to 0.13 mm** relative to the original mesh.
+The second curl is easy to lose. Compare the profiles with the textures off. The web mesh preserves both tips and the shallow bands on the horns. Fitting the shell softens the curls and the collar. The four-view silhouette overlap rose from **93.93%** for the local mesh to **95.42%** for the web mesh. The assembled shell scores **94.32%**. The separate 45° check stayed close to 84% throughout. That view still shows a difference in depth. [See all five checks](drawing/18/README.md).
 
-[Exploded view](drawing/17/media/ember-crest/explode.png) · [Original mesh](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-wishlab-1/ember-crest.glb) · [Seam measurements](drawing/17/media/ember-crest/selection.json)
+## From the wish to the desk
 
-## From a wish to four pieces
+1. **Sketch over the core.** The [45° guide](drawing/15/S17-window-45.png) combines screen, rim and microphones in one dark window. The head and body need room to move independently.
+2. **Check the four views.** Compare both sides against the approved concept. Check the screen angle and room for the fasteners. Hand the [four individual images](drawing/18/inputs/web18-ember) to [Hunyuan 3D](https://3d.hunyuan.tencent.com/). Keep the original 45° image for comparison.
+3. **Inspect the GLB.** Import the web export, join coincident texture seams and project the surface back onto the drawings. If a curl disappeared here, revisit the views before cutting plastic.
+4. **Fit the shell.** Scripts carve the cavity, preserve the ports, cut four panels and locate the magnets and pins. Inspect the assembled print geometry in one color.
 
-1. **Start with the core.** Draw over a [45° projection](drawing/15/S17-window-45.png). The display, rim and microphones share one dark window. Leave the head free to turn.
-2. **Check the drawing.** Use the [four-view template](drawing/17/guide/S17-four.png). The workbench checks scale, screen tilt, clearance and fastener space before 3D generation.
-3. **Check the mesh.** Generate with Hunyuan3D-2mv or import a GLB. Compare its silhouette with all four views and the original 45° drawing. Large differences go back to the drawing with a marked reference.
-4. **Build the shell.** Scripts cut the cavity and ports, split the head and body, place magnets and pins, then check motion, wall thickness and fit before slicing.
+<p align="center"><img src="drawing/18/media/split.png" width="90%" alt="The head and body shells separated along their mounting directions around the S17"></p>
 
 ## First print
 
-Start with the [fit coupon](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-wishlab-1/00-calibration.3mf). For Ember’s three single-color plates, Bambu Studio estimates **85.29 g** and **6 h 5 min** on an A1 mini with a 0.4 mm nozzle, 0.12 mm layers and PLA Matte.
+Start with the [Fit coupon](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-ember-18/00-calibration.3mf). Test the short pair for the head and the long pair for the body. Keep the supplied orientations. The notch marks the end with the closure magnet. Check pin fit before printing the outfit at 100% scale.
 
-**Digital prototype.** The next bench tests cover physical fit, head load, touch, audio and recognition using the two hidden ID magnets. Recognition tests so far use simulated readings.
+| A1 mini · 0.4 mm nozzle · PLA Matte · 0.12 mm layers | Material | Slicer estimate |
+| --- | ---: | ---: |
+| Fit coupon, separate | 5.62 g | 38 min |
+| Plain · three plates | 84.48 g | 6 h 13 min |
+| [Four-color plate](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-ember-18/Ember-S17-4color.3mf) · one plate with automatic filament switching | 251.98 g | 25 h 54 min |
 
-[Build a character](docs/QUICKSTART.md) · [Experiment log](drawing/17/README.md) · [Checksums](docs/S17-WishLab-SHA256SUMS.txt) · [Earlier work](docs/PROGRESS.md)
+Both choices make the same four panels and four pins. Pick one. The four-color estimate includes supports, purging and the prime tower. The interactive view reads the color of each of the 310,854 panel triangles from the editable 3MF. [See the plate check](drawing/18/evidence/inks.json).
 
-[MIT](LICENSE) · [Three.js](web/vendor/THREE-LICENSE.txt) · [Hunyuan3D license](models/Hunyuan3D-2mv/LICENSE) and [notice](models/Hunyuan3D-2mv/NOTICE)
+| Rear opening aligned | Turned 180° |
+| :---: | :---: |
+| ![Straight plug with room through the rear cutout](drawing/18/media/port.png) | ![The reversed front panel covers the plug path](drawing/18/media/reverse.png) |
+
+**The body can close backwards.** Power off. Keep the core magnets in place and remove the original outer slider if fitted. Align the U-shaped opening with the base USB port and switch. Close the croissant panel, then fit the head. [Magnet and pin map](drawing/18/media/map-en.svg)
+
+The [18 original components](drawing/18/source-check.json) keep their positions. The digital trial found a [1.48 mm minimum wall sample](drawing/18/evidence/assembly/manifest.json) and a [1.25 mm lower bound](drawing/18/evidence/seating.json) on vertical clearance with 0.38 mm of body lift. A separate 1 mm lift leaves just 0.63 mm below the head. Support the core when moving it. The head gains an estimated 39.51 g. Physical fit, motor load, sound, touch, cables and repeatable recognition still need a device trial.
+
+## She remembers the bakery
+
+Two small magnets hide inside the front body panel. A device can learn a new set from three independent fittings. Confirm its matching head to recall the [role, voice and expression notes](drawing/18/evidence/set.json). The browser rehearsal keeps one shared note for the session and uses [simulated signals](drawing/18/evidence/recognition-simulation.json).
+
+[Blender assembly](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-ember-18/Ember-S17.blend) · [Geometry GLB](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/download/s17-ember-18/Ember-S17-geometry.glb) · [Release notes](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/tag/s17-ember-18) · [Checksums](docs/S17-Ember-SHA256SUMS.txt)
+
+[Build another character](docs/QUICKSTART.md) · [Trial log](drawing/18/README.md) · [Earlier collection](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/tag/s17-wishlab-1) · [Project history](docs/PROGRESS.md)
+
+[MIT](LICENSE) · [Three.js](web/vendor/THREE-LICENSE.txt) · [Local Hunyuan3D model license](models/Hunyuan3D-2mv/LICENSE) and [notice](models/Hunyuan3D-2mv/NOTICE)

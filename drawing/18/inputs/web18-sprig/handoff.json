@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "job": "web18-sprig",
+  "baseline": "sprig-b",
+  "identical_to_baseline": true,
+  "title": "眠梭 · 初醒",
+  "source_digest": "a36ebd90e89488246dffbd33b5dd079a6807cf1322133cc513e93464d1376181",
+  "orthos": [
+    {
+      "file": "01-front.png",
+      "slot": "正面",
+      "sha256": "fdc65568f200abaf7691644e699f0185f029fc8f8fed30fab9beef4a5af9e9ea",
+      "size": [
+        912,
+        912
+      ]
+    },
+    {
+      "file": "02-right.png",
+      "slot": "角色右侧 · 脸朝右",
+      "sha256": "efcdfd62e67e0efa5a18fb64446435ddd727b0d2b9cf064e088d20a62a562c49",
+      "size": [
+        912,
+        912
+      ]
+    },
+    {
+      "file": "03-back.png",
+      "slot": "背面",
+      "sha256": "c5231742bd6a31607c887eb37093bc6a8484b63ecf4864f49e73a422e1519fbb",
+      "size": [
+        912,
+        912
+      ]
+    },
+    {
+      "file": "04-left.png",
+      "slot": "角色左侧 · 脸朝左",
+      "sha256": "66acd24bca526583a9a2ae8392d90a83fc5db067aba088f68dc72a5045dcaf68",
+      "size": [
+        912,
+        912
+      ]
+    }
+  ],
+  "excluded_45": "0628785ed6011585ba3aceef2da06365dba397ce1af413f86d1e33e07a99f42e",
+  "directory": ".",
+  "four_npz": "d632aeeb7e91c49dc9f94f2b34a213587fbe3645464f9f4eeac98b13f2931f9b",
+  "zip_sha256": "342c2f226a5a8847b659a7a19e84ac7c4eacbae69f125d35d065d20d3972d5ff",
+  "purpose": "web_input_only",
+  "automatic_upload": false,
+  "service": "https://3d.hunyuan.tencent.com/studio/creation/model/high"
+}

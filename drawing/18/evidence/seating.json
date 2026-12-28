@@ -1,0 +1,466 @@
+{
+  "script": "61ba42c867b89ab5069642ef78366b87a45c936ecf91a0f3253b5f5ad415b447",
+  "inputs": "9b02a2dcae15d2f738ebcfacc735b9b06382df1453998bb9514d7ffc9327700c",
+  "stl": "9ead409fa043f27bd861fa7e1021b9767c15929f9a5696f150ef4360d8be78bf",
+  "nominal_geometry": true,
+  "passed": true,
+  "orientation": {
+    "regular": {
+      "body_gap_mm": 0.379923,
+      "base_and_lid_gap_mm": 0.379999,
+      "usb_keepout_mm3": 0.0,
+      "straight_plug_mm3": 0.0,
+      "straight_plug_gap_mm": 3.6974
+    },
+    "reversed": {
+      "body_gap_mm": 0.292626,
+      "base_and_lid_gap_mm": 0.294375,
+      "usb_keepout_mm3": 1508.7601,
+      "straight_plug_mm3": 482.9074,
+      "straight_plug_gap_mm": 0.0
+    },
+    "reverse_core_outside_cavity_mm3": 0,
+    "self_keying": false,
+    "reverse_support_excess_mm": 0.090081,
+    "fit_allowance_mm": 0.38,
+    "port_check_mm": {
+      "width": 19.5,
+      "height": 8.8,
+      "z": 5.9,
+      "lo_y": -56.0,
+      "hi_y": -16.0
+    },
+    "plug_example_mm": {
+      "width": 11.0,
+      "height": 5.4,
+      "z": 5.6,
+      "lo_y": -63.5,
+      "hi_y": -22.5
+    },
+    "instruction": "Align the rear U-shaped opening with the base USB before bringing the halves together. Check the actual plug after assembly."
+  },
+  "poses": [
+    {
+      "inward_per_half_mm": 0.0,
+      "groups": {
+        "body": {
+          "rear_pin_depth_mm": 2.48,
+          "exposed_pin_mm": 2.32,
+          "front_end_clearance_mm": 0.44,
+          "single_axis_motion_sample_mm": {
+            "left": 0.379,
+            "right": 0.379,
+            "forward": 0.379,
+            "back": 0.379,
+            "up": 1.0,
+            "down": 0.5193
+          },
+          "neutral_gap_mm": 0.37992,
+          "hardware_intersection_mm3": 0.0,
+          "hardware_core_gap_mm": 0.59724,
+          "fixed": [
+            {
+              "offset_mm": [
+                0,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.37992,
+              "port_mm": 1.42436
+            },
+            {
+              "offset_mm": [
+                0.2,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.18,
+              "port_mm": 1.31848
+            },
+            {
+              "offset_mm": [
+                -0.2,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.18,
+              "port_mm": 1.32181
+            },
+            {
+              "offset_mm": [
+                0,
+                0.2,
+                0
+              ],
+              "core_gap_mm": 0.18,
+              "port_mm": 1.42436
+            },
+            {
+              "offset_mm": [
+                0,
+                -0.2,
+                0
+              ],
+              "core_gap_mm": 0.18,
+              "port_mm": 1.42436
+            },
+            {
+              "offset_mm": [
+                0,
+                0,
+                0.2
+              ],
+              "core_gap_mm": 0.32672,
+              "port_mm": 1.59852
+            },
+            {
+              "offset_mm": [
+                0,
+                0,
+                -0.2
+              ],
+              "core_gap_mm": 0.2493,
+              "port_mm": 1.2447
+            }
+          ],
+          "at_rest_perturbation": {
+            "pivot_mm": [
+              0.0,
+              0.0,
+              20.0
+            ],
+            "radius_upper_mm": 39.8594,
+            "max_translation_mm": 0.12,
+            "max_tilt_deg": 0.1,
+            "displacement_upper_mm": 0.18957,
+            "core_clearance_lower_mm": 0.19035,
+            "positive_bound": true
+          },
+          "remaining_table_gap_mm": 1e-05,
+          "settled_port_gap_mm": 0.95787
+        },
+        "head": {
+          "rear_pin_depth_mm": 2.48,
+          "exposed_pin_mm": 2.32,
+          "front_end_clearance_mm": 0.44,
+          "single_axis_motion_sample_mm": {
+            "left": 0.379,
+            "right": 0.379,
+            "forward": 0.38,
+            "back": 0.48,
+            "up": 0.479,
+            "down": 0.379
+          },
+          "neutral_gap_mm": 0.37992,
+          "hardware_intersection_mm3": 0.0,
+          "hardware_core_gap_mm": 1.98335,
+          "fixed": [
+            {
+              "offset_mm": [
+                0,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.37992
+            },
+            {
+              "offset_mm": [
+                0.2,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.18
+            },
+            {
+              "offset_mm": [
+                -0.2,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.18
+            },
+            {
+              "offset_mm": [
+                0,
+                0.2,
+                0
+              ],
+              "core_gap_mm": 0.18048
+            },
+            {
+              "offset_mm": [
+                0,
+                -0.2,
+                0
+              ],
+              "core_gap_mm": 0.22147
+            },
+            {
+              "offset_mm": [
+                0,
+                0,
+                0.2
+              ],
+              "core_gap_mm": 0.2197
+            },
+            {
+              "offset_mm": [
+                0,
+                0,
+                -0.2
+              ],
+              "core_gap_mm": 0.18
+            }
+          ],
+          "at_rest_perturbation": {
+            "pivot_mm": [
+              0.0,
+              0.0,
+              70.0
+            ],
+            "radius_upper_mm": 51.7098,
+            "max_translation_mm": 0.12,
+            "max_tilt_deg": 0.1,
+            "displacement_upper_mm": 0.21026,
+            "core_clearance_lower_mm": 0.16966,
+            "positive_bound": true
+          },
+          "settled_passage_lower_bounds_mm": {
+            "speaker_full": 0.24361,
+            "USB_SD_extended": 0.75745,
+            "mic_0": 0.53657,
+            "mic_1": 0.54078
+          },
+          "settled_screen_lower_bound_mm": 1.7654
+        }
+      },
+      "body_lift_test_mm": 0.38,
+      "extended_lift_probe": {
+        "limit_mm": 1.0,
+        "translation_mm": 1.0,
+        "probe_limit_reached": true,
+        "body_vs_head_vertical_mm": 0.6292,
+        "shell_vs_shell_vertical_mm": 1.0997
+      },
+      "head_drop_test_mm": 0.379,
+      "vertical_bounds_mm": {
+        "head_vs_base": 1.2939,
+        "body_vs_head": 1.2492,
+        "shell_vs_shell": 1.7197
+      },
+      "passes_one_mm": true
+    },
+    {
+      "inward_per_half_mm": 0.12,
+      "groups": {
+        "body": {
+          "rear_pin_depth_mm": 2.48,
+          "exposed_pin_mm": 2.32,
+          "front_end_clearance_mm": 0.2,
+          "single_axis_motion_sample_mm": {
+            "left": 0.36,
+            "right": 0.36,
+            "forward": 0.259,
+            "back": 0.259,
+            "up": 1.0,
+            "down": 0.462
+          },
+          "neutral_gap_mm": 0.26,
+          "hardware_intersection_mm3": 0.0,
+          "hardware_core_gap_mm": 0.47872,
+          "fixed": [
+            {
+              "offset_mm": [
+                0,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.26,
+              "port_mm": 1.42436
+            },
+            {
+              "offset_mm": [
+                0.2,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.14678,
+              "port_mm": 1.31848
+            },
+            {
+              "offset_mm": [
+                -0.2,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.14678,
+              "port_mm": 1.32181
+            },
+            {
+              "offset_mm": [
+                0,
+                0.2,
+                0
+              ],
+              "core_gap_mm": 0.06,
+              "port_mm": 1.42436
+            },
+            {
+              "offset_mm": [
+                0,
+                -0.2,
+                0
+              ],
+              "core_gap_mm": 0.06,
+              "port_mm": 1.42436
+            },
+            {
+              "offset_mm": [
+                0,
+                0,
+                0.2
+              ],
+              "core_gap_mm": 0.21106,
+              "port_mm": 1.59852
+            },
+            {
+              "offset_mm": [
+                0,
+                0,
+                -0.2
+              ],
+              "core_gap_mm": 0.16161,
+              "port_mm": 1.2447
+            }
+          ],
+          "at_rest_perturbation": {
+            "pivot_mm": [
+              0.0,
+              0.0,
+              20.0
+            ],
+            "radius_upper_mm": 39.764,
+            "max_translation_mm": 0.12,
+            "max_tilt_deg": 0.1,
+            "displacement_upper_mm": 0.18941,
+            "core_clearance_lower_mm": 0.07059,
+            "positive_bound": true
+          },
+          "remaining_table_gap_mm": 0.05731,
+          "settled_port_gap_mm": 1.00934
+        },
+        "head": {
+          "rear_pin_depth_mm": 2.48,
+          "exposed_pin_mm": 2.32,
+          "front_end_clearance_mm": 0.2,
+          "single_axis_motion_sample_mm": {
+            "left": 0.36,
+            "right": 0.36,
+            "forward": 0.26,
+            "back": 0.36,
+            "up": 0.388,
+            "down": 0.36
+          },
+          "neutral_gap_mm": 0.26029,
+          "hardware_intersection_mm3": 0.0,
+          "hardware_core_gap_mm": 1.98335,
+          "fixed": [
+            {
+              "offset_mm": [
+                0,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.26029
+            },
+            {
+              "offset_mm": [
+                0.2,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.14678
+            },
+            {
+              "offset_mm": [
+                -0.2,
+                0,
+                0
+              ],
+              "core_gap_mm": 0.14678
+            },
+            {
+              "offset_mm": [
+                0,
+                0.2,
+                0
+              ],
+              "core_gap_mm": 0.06076
+            },
+            {
+              "offset_mm": [
+                0,
+                -0.2,
+                0
+              ],
+              "core_gap_mm": 0.12663
+            },
+            {
+              "offset_mm": [
+                0,
+                0,
+                0.2
+              ],
+              "core_gap_mm": 0.14859
+            },
+            {
+              "offset_mm": [
+                0,
+                0,
+                -0.2
+              ],
+              "core_gap_mm": 0.14678
+            }
+          ],
+          "at_rest_perturbation": {
+            "pivot_mm": [
+              0.0,
+              0.0,
+              70.0
+            ],
+            "radius_upper_mm": 51.669,
+            "max_translation_mm": 0.12,
+            "max_tilt_deg": 0.1,
+            "displacement_upper_mm": 0.21018,
+            "core_clearance_lower_mm": 0.0501,
+            "positive_bound": true
+          },
+          "settled_passage_lower_bounds_mm": {
+            "speaker_full": 0.24314,
+            "USB_SD_extended": 0.75698,
+            "mic_0": 0.5361,
+            "mic_1": 0.54031
+          },
+          "settled_screen_lower_bound_mm": 1.76493
+        }
+      },
+      "body_lift_test_mm": 0.38,
+      "extended_lift_probe": {
+        "limit_mm": 1.0,
+        "translation_mm": 1.0,
+        "probe_limit_reached": true,
+        "body_vs_head_vertical_mm": 0.6292,
+        "shell_vs_shell_vertical_mm": 1.1187
+      },
+      "head_drop_test_mm": 0.36,
+      "vertical_bounds_mm": {
+        "head_vs_base": 1.3129,
+        "body_vs_head": 1.2492,
+        "shell_vs_shell": 1.7387
+      },
+      "passes_one_mm": true
+    }
+  ],
+  "method": "Single-axis translation of rigid panels to within 0.001 mm of the S17 convex keep-out, table, or 1 mm. Constant head-axis yaw preserves vertical separation. Closure translates each panel with its hardware.",
+  "limits": "At-rest rigid motion bound and independent single-axis probes. The 0.38 mm lift case is not a mechanical stop. Support the core when lifting. Check combined settling, cable bend, retention, torque and magnetic readings on hardware."
+}

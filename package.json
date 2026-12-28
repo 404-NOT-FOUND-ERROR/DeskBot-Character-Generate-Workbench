@@ -1,12 +1,13 @@
 {
   "name": "deskbot-character-generate-workbench",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "description": "Design and test magnetic character shells for the DeskBot S17 desktop companion.",
   "scripts": {
     "build": "node drawing/build.cjs rain-09",
-    "test": "node tests/overview.cjs && node drawing/17/test.cjs && node drawing/test.cjs rain-09 && node drawing/07/test_review.cjs rain-09",
-    "test:turn": "node drawing/17/test.cjs",
+    "test": "node tests/overview.cjs && node drawing/18/test.cjs && node drawing/17/test.cjs && node drawing/test.cjs rain-09 && node drawing/07/test_review.cjs rain-09",
+    "test:turn": "node drawing/18/test.cjs && node drawing/17/test.cjs",
+    "test:reader": "node drawing/18/test_user.cjs && node drawing/18/test_view.cjs",
     "test:archive": "node drawing/archive04/test.cjs && node drawing/test05.cjs && node drawing/test06.cjs"
   },
   "engines": {"node": ">=20"},

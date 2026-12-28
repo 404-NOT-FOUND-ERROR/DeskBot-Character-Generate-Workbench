@@ -105,7 +105,7 @@ def preflight(d):
     print('画稿预检',review(out,read(d/'role.json'),record,side))
     print(advice)
     return digest(d/'sheet.png')
-def build(code,mode,source=None,no_render=False,external=None):
+def build(code,mode,source=None,no_render=False,external=None,local=False):
     d,base,final=address(code)
     if not __debug__:raise RuntimeError('请启用 Python 断言')
     if not d.is_dir():raise FileNotFoundError(str(d))
@@ -115,7 +115,7 @@ def build(code,mode,source=None,no_render=False,external=None):
     if turn_jobs.enabled(d):
         if source:raise ValueError('新流程需重新验证本套四面与原模，不跨项目复用。')
         from flow17 import execute
-        result=execute(code,external=external,render=not no_render,mode=mode)
+        result=execute(code,external=external,render=not no_render,mode=mode,local=local)
         if not result['passed']:
             reason='工程验证未通过，请先核对失败部位。' if result['route']=='engineering_review' else '原模回投未通过，先修改画稿。'
             raise ValueError(reason+' '.join(result['errors']))
@@ -203,6 +203,7 @@ if __name__=='__main__':
     p.add_argument('--reuse-raw',help='Optional previous run with exactly the same artwork')
     p.add_argument('--no-render',action='store_true')
     p.add_argument('--import-glb',type=Path,help='匹配本任务四视图的外部原模，不调用本地生成器')
+    p.add_argument('--local',action='store_true',help='仅用于有意运行本机 2mv 对照')
     arg=p.parse_args()
     if arg.step=='new':
         if not arg.title or not arg.wish:p.error('new 需要 --title 和 --wish')
@@ -226,4 +227,4 @@ if __name__=='__main__':
         d=address(arg.code)[0]
         rec=calibrate_intent(d)
         print(rec['route'],rec['errors'],d/'intent/concept/index.html')
-    elif arg.step=='build':build(arg.code,arg.mode,arg.reuse_raw,arg.no_render,arg.import_glb)
+    elif arg.step=='build':build(arg.code,arg.mode,arg.reuse_raw,arg.no_render,arg.import_glb,arg.local)

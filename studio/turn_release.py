@@ -46,6 +46,40 @@ def stats(job):
         projection=digest(s/'projection-audit.json'),raw=digest(job/'four/raw.glb'))
 
 def compare(job,mode,existing_only=False):
+    # New web handoffs use one physical recipe with an explicit settling
+    # test. Archived comparisons retain their recorded baselines.
+    if mode=='auto' and (job/'four/download.json').exists():
+        from studio import turn_profile,turn_seating
+        selected=job/'surface'
+        folder=selected/'four/shell'
+        if existing_only and not (folder/'manifest.json').exists():
+            raise ValueError('请先完成外壳检查。')
+        try:
+            turn_profile.adapt(job)
+            trial=stats(selected)
+        except ValueError as exc:
+            # Require an actual geometry or reprojection rejection before
+            # inviting a redraw. A software interruption must remain retryable.
+            if not (folder/'report.json').exists():raise
+            m=read(folder/'manifest.json')
+            if (m['inputs']['source']!=digest(job/'four/raw.glb') or
+                    m['inputs']['fit']!=digest(job/'four/fit.json')):raise
+            errors=read(folder/'report.json')['errors']
+            if m['geometry_validated']:
+                v=read(folder/'projection-audit.json')
+                if v['route']!='engineering_review' or v['passed']:raise
+                errors+=v['errors']
+            if not errors:raise
+            trial=dict(passed=False,errors=errors,reason=str(exc))
+        if trial['passed']:
+            seating=turn_seating.check(selected)
+            if not seating['passed']:
+                trial=dict(passed=False,errors=['合拢、偏移或下沉后余量不足。'],seating=digest(folder/'seating.json'))
+        report=dict(variants={'surface':trial},mode=mode,selected='surface' if trial['passed'] else None,
+                    passed=trial['passed'],policy='保留导入表面的起伏，复核装入、磁铁合拢、下沉、接口方向和转动。')
+        dump(job/'selection.json',report)
+        if not trial['passed']:raise NoPassingGeometry('请检查试装和回投记录。')
+        return selected,report
     plans={'plain':job,'contour':job/'contour'}
     trials={}
     def evaluate(key,p,make):
@@ -66,11 +100,11 @@ def compare(job,mode,existing_only=False):
                 raise
             trials[key]=dict(passed=False,errors=read(path/'report.json')['errors']+v.get('errors',[]),reason=str(exc))
     for key,p in plans.items():
-        if mode in ('auto',key):evaluate(key,p,engineering if key=='plain' else adapt)
+        if mode in ('auto','archive17',key):evaluate(key,p,engineering if key=='plain' else adapt)
     choices=[k for k in trials if trials[k]['passed']]
     winner=max(choices,key=lambda k:trials[k]['score']) if choices else None
     extra=None
-    if mode=='auto' and winner=='contour' and read(job/'role.json').get('upper_check')=='paired-v1':
+    if mode in ('auto','archive17') and winner=='contour' and read(job/'role.json').get('upper_check')=='paired-v1':
         from studio import turn_crown as crown
         base=crown.inspect(plans['contour'])
         extra=dict(accepted=False,before=base,limits=crown.LIMIT,reason='两侧上方都要有足够的面积和可改善的损失。')
@@ -134,9 +168,9 @@ def inspect_scene(s,create,*,td=None,views=VIEWS):
     dump(td/'release-seal.json',proof)
     return proof
 
-def instructions(role,m,sl,load,decision,gsl,render,replay=False):
+def instructions(role,m,sl,load,decision,gsl,render,replay=False,paired=False):
     n=decision['selected']; st=decision['variants'][n]
-    txt={'plain':'标准包络','contour':'贴合内腔','crown':'贴合内腔 · 保留头顶两侧层次'}[n]
+    txt={'plain':'标准包络','contour':'贴合内腔','crown':'贴合内腔 · 保留头顶两侧层次','surface':'沿原模曲面贴合内腔'}[n]
     variant=''
     if n=='crown':
         w=decision['upper_check']
@@ -148,6 +182,7 @@ def instructions(role,m,sl,load,decision,gsl,render,replay=False):
     pockets='、'.join(f'({x:+.2f}, {z:.2f})' for x,z in m['identity']['layout']['points'])
     art=('''<section><figure><img src="images/clay-intent45.png"><figcaption>整套几何 · 单色试制</figcaption></figure><figure><img src="images/intent45.png"><figcaption>涂装预演 · 仅作上色参考</figcaption></figure></section>
 <p><a href="assembly.blend">Blender 装配工程</a>　<a href="images/explode.png">拆装顺序</a>　<a href="images/interior.png">内侧</a>　<a href="images/rear.png">接口</a></p>''' if render else '')
+    coupon=('<p>短试条模拟头套，长试条模拟衣身。保留原排盘。从缺口起，依次试 Ø4 × 2 闭合磁铁、Ø2.6 细销和 Ø3.0 粗销。长条末端另试 Ø3 × 1 识别磁铁，先取出识别磁铁，再把同长两条沿长边翻合，缺口对齐。</p>' if paired else '')
     return f'''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(role['title'])} · 数字试制</title><style>body{{max-width:990px;margin:auto;padding:4vw;font:16px/1.8 system-ui;color:#153d3a;background:#f8f6ef}}
 figure{{margin:0;background:white;border-radius:20px;padding:14px}}img{{width:100%}}a{{color:#166858}}
@@ -156,15 +191,15 @@ small{{letter-spacing:2px}}h1{{line-height:1.25;font-size:clamp(30px,5vw,54px)}}
 table{{width:100%}}</style><small>DESKBOT　 /　 S17　 /　{txt}</small><h1>{escape(role['title'])}</h1>
 <p>{escape(role['wish'])}</p>{art}{variant}
 <aside>数字检查已完成。尚未用实机验证装配、音量、触控、磁场区分度和电机余量。试制前检查本机喷嘴、实际耗材与支撑。请保持出盘比例。</aside>
-<h2>01　先试配</h2>
+<h2>01　先试配</h2>{coupon}
 <p><a href="trial/00-calibration.3mf">打印材料试片</a>　约 {gsl['total_grams']:.2f} g，{gsl['total_seconds']/60:.0f} 分钟，单独计算。先用相同耗材检查定位销和磁铁的配合。过紧、松脱或开裂时先处理尺寸偏差。</p>
 <p>主件按 A1 mini、0.4 mm 喷嘴、Bambu PLA Matte、0.12 mm 层高、3 圈墙、12% 填充试切。共 {sl['total_grams']:.2f} g，约 {round(sl['total_seconds']/60)} 分钟。使用 Bambu Studio 逐盘核对与重新切片。</p>
 <table>{parts}</table><p>三份是单色可编辑工程。STL 是同一套替代输入，含四片外壳与四枚销，不要重复打印。</p>
 <h2>02　分清闭合和识别磁铁</h2>
 <a href="images/map.svg"><img src="images/map.svg" alt="从内侧查看前后片、闭合磁铁与定位销"></a>
-<p>先在远离内核处试合。头套与衣身各用四对 Ø4 × 2 mm 闭合磁铁，共 16 枚，同号两面相吸。两处接缝分别用 Ø2.6、Ø3.0 mm 定位销各一枚，销长 4.8 mm。清除支撑后先干配，核对方向再固持。</p>
+<p>先在远离内核处试合。头套与衣身各用四对 Ø4 × 2 mm 闭合磁铁，共 16 枚，同编号成对，异极相向。两处接缝分别用 Ø2.6、Ø3.0 mm 定位销各一枚，销长 4.8 mm。干配后只在后片固定定位销，露出约 2.3 mm。前片销孔保持干净，前后片分开等胶固化。</p>
 <p>衣身前片内侧另有两枚 Ø3 × 1 mm 识别磁铁，沿 +Y 装入盲孔。按图记录极性与顺序。以转轴和桌面交点为原点，+Y 朝屏幕，+Z 向上。两孔 X、Z 坐标为 {pockets} mm。安装前清点并可靠固定所有小件，避免松脱。</p>
-<h2>03　套装与复装</h2><p>保留内核原有磁铁，取下外置滑块。分别合拢衣身前后片、头套前后片，检查水平转缝、双麦、屏幕左右滑动、扬声器、卡槽与两处 USB 接口。检查端子和线缆空间后再做低速转动实测。有刮擦、卡滞或异常发热请停用。</p>
+<h2>03　套装与复装</h2><p>断电后取下原外置滑块（如有），保留内核原有磁铁。搬动时托住内核。衣身反过来也可能吸合，先将后片 U 形缺口对准底座 USB 和开关，再合上前片。最后装头套。确认转缝和线缆空间后再通电检查双麦、左右滑动、扬声器、卡槽、两处 USB 和低速转动。</p>
 <p>壳体最薄对壁采样 {m['min_wall_sample_mm']:.2f} mm，头部附加载荷估算 {load['head']['g']:.1f} g。先在同一台设备相同姿态上采集裸机基线，整套至少三次独立复装并确认读数稳定后，再在收藏页使用 <a href="set.json">set.json</a> 登记。两孔坐标仅供制造。磁场相近时不得自动切换。确认头套成对后恢复角色和共同经历。</p>
 <h2>04　对照依据</h2><p>装配与意向的 45° 外轮廓重合 {st['metrics']['oblique']:.1%}，胸前与原模深度差在 1 mm 内的区域占 {st['metrics']['body']:.1%}。局部雕纹请另看单色件。</p>
 <a href="review/raw/projection-review.html">原模回投</a>　<a href="review/assembly/projection-review.html">装配回投</a>　<a href="review/selection.json">工艺比较</a>　<a href="SHA256SUMS.txt">文件校验</a></html>'''.encode('utf8')
@@ -179,7 +214,13 @@ def pack(job,selected,report,d,code,study,out,render,existing_only):
     sl,checks=plate_check(sh,printer)
     if len(checks)!=3:raise ValueError('需要整套三盘。')
     if abs(sum(j['grams'] for j in sl['projects'])-sl['total_grams'])>.05:raise ValueError('核对耗材总量。')
-    gauge_dir,gsl=gauge(printer)
+    paired=(job/'four/import.json').is_file() and not study
+    if paired:
+        from studio.fit_coupon import gauge as fit_pairs
+        gauge_dir,gsl=fit_pairs(printer)
+        for k,o in read(gauge_dir/'parts.json').items():
+            if k.startswith('pin_') and o['sha256']!=m['sha256'][k]:raise ValueError('试片与成品销不一致。')
+    else:gauge_dir,gsl=gauge(printer)
     load=summary(sh)
     if not load['estimated_only'] or load['hardware_tested']:raise ValueError('负载报告状态错误。')
     role=read(job/'role.json')
@@ -232,7 +273,7 @@ def pack(job,selected,report,d,code,study,out,render,existing_only):
                 and all(h==m['sha256'][k] for k,h in source['parts'].items() if not k.startswith('head_'))):
             raise ValueError('同稿试验记录与当前任务不一致。')
     atlas={
-        'index.html':instructions(role,m,sl,load,report,gsl,render,replay.is_file()),
+        'index.html':instructions(role,m,sl,load,report,gsl,render,replay.is_file(),paired),
         'trial/00-calibration.3mf':gauge_dir/'plates'/gsl['projects'][0]['project'],
         'trial/calibration.json':gauge_dir/'calibration.json',
         'set.json':out/'set.json','images/map.svg':out/'map.svg',
@@ -254,7 +295,7 @@ def pack(job,selected,report,d,code,study,out,render,existing_only):
     for k in ('projection-review.html','projection-audit.json'):
         atlas['review/raw/'+k]=job/'four'/k
         atlas['review/assembly/'+k]=sh/k
-    for f in ('raw.inference.json','import.json'):
+    for f in ('raw.inference.json','import.json','download.json'):
         if (job/'four'/f).is_file():atlas['review/raw/'+f]=job/'four'/f
     for f in ('recipe.json','placement.json'):
         if (selected/f).exists():atlas['review/'+f]=selected/f
@@ -264,7 +305,7 @@ def pack(job,selected,report,d,code,study,out,render,existing_only):
         source_of_process='slice.json 与三份 3MF 中的实际预设',source_of_geometry='geometry-input.json')
     atlas['review/assembly/geometry-input.json']=sh/'manifest.json'
     atlas['review/assembly/manifest.json']=json.dumps(archive_meta,ensure_ascii=False,indent=2).encode()
-    for f in ('audit','sight','load','slice','report','parts','stress','fidelity','repair','delta','native-retry'):
+    for f in ('audit','sight','load','slice','report','parts','stress','fidelity','repair','delta','native-retry','seating'):
         if (sh/(f+'.json')).exists():atlas['review/assembly/'+f+'.json']=sh/(f+'.json')
     for k,h in m['sha256'].items():
         a='stl/'+k+'.stl'

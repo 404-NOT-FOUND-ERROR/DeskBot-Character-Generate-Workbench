@@ -1,0 +1,45 @@
+{
+  "01-head-front.3mf": {
+    "archive_sha256": "2dc4229029b4d97bdc67b4511e99901468c6ecfd573b7e0beabfad025717d339",
+    "xml": {
+      "3D/3dmodel.model": "d6ab021e2b691d42fe39a03e3179f17fc96d1c316d2d74ffb7ff5f72722b30f4",
+      "3D/Objects/object_1.model": "303d1e24b1d45078bd1ed78107709ec52c5c818a3aa5995c3610b31dc3a568b8"
+    },
+    "layers": 245,
+    "objects": [
+      "head_front.stl"
+    ]
+  },
+  "01-head-back.3mf": {
+    "archive_sha256": "ac6eba548b2cc3d887fc1b6ecf45edee57bdfc41a8788129be087236f0d11a13",
+    "xml": {
+      "3D/3dmodel.model": "34623f98202f083467f70fd1fee7162bbbcb9defb0abef142b000eae6fc2092a",
+      "3D/Objects/object_1.model": "a56892d9f740ff1a5a1b13aa22cf8e0335d3343065eaa6cc6deef0341b21846e"
+    },
+    "layers": 311,
+    "objects": [
+      "head_back.stl"
+    ]
+  },
+  "02-body.3mf": {
+    "archive_sha256": "677f55fead662d45148569375dd4bd3c60d0588eb99dbc11a059b9915d10ec9f",
+    "xml": {
+      "3D/3dmodel.model": "2cd2fca35b8fd5081c0ad8cbce044e9acee8f77ef1b3cd12cdfd23e0e9698ad3",
+      "3D/Objects/object_5.model": "af1ad4c307f59b6bad7b5ca328a825f0947b9d31030614f55d739eca123e2254",
+      "3D/Objects/object_6.model": "bb356e248f7d212f8867533d51751f0757e9efff1bc313fc61c9aaa9b5ac54f9",
+      "3D/Objects/object_3.model": "c1fe13ad71318f5143458fd3745fdf4ba7fe0dd6709898c4492984e1827609f0",
+      "3D/Objects/object_4.model": "c7c8ccb01cb5bc0d4a6025101eac317d8ffe45c5a36aa48ddceff7341449e4f0",
+      "3D/Objects/object_2.model": "a233eff53a9f91d4b0e4dc711ca5e0c462aceffd6fa076e7f61ad9b0b0814bd4",
+      "3D/Objects/object_1.model": "de39f57cfe02b31bc7d200c999edc8f41298a00248f22c04cfed791d6e839b6b"
+    },
+    "layers": 407,
+    "objects": [
+      "body_front.stl",
+      "body_back.stl",
+      "pin_30_a.stl",
+      "pin_30_b.stl",
+      "pin_26_a.stl",
+      "pin_26_b.stl"
+    ]
+  }
+}

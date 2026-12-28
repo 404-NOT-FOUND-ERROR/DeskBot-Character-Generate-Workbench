@@ -1,0 +1,1582 @@
+{
+  "selected": "biscuit",
+  "screen_tilt_deg": 20.0,
+  "variants": {
+    "standard": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9353,
+        "intent": 0.8277,
+        "worst": 0.9253,
+        "tilt": null,
+        "views": {
+          "front": 0.95,
+          "left": 0.9256,
+          "back": 0.9403,
+          "right": 0.9253
+        }
+      },
+      "min_sampled_wall": 1.34058,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "7bba1dc3f6e267c8c56b2c5c1cac85ed039961624a2ca26eece5155515334a0f",
+        "pitch": 0.25,
+        "side": {
+          "count": 39926,
+          "coverage": 0.86645,
+          "median_mm": 4.467,
+          "p90_mm": 13.63,
+          "within_one": 0.366328
+        },
+        "cheek": {
+          "count": 7138,
+          "coverage": 0.96984,
+          "median_mm": 12.92,
+          "p90_mm": 17.993,
+          "within_one": 0.023956
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.543,
+        1.058
+      ],
+      "surface": "4fb3be3f37bb2dc08ecb0ec0c89e9970b2e005dab0e38e9cc852ec9857e17297"
+    },
+    "contour": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9372,
+        "intent": 0.8347,
+        "worst": 0.9294,
+        "tilt": null,
+        "views": {
+          "front": 0.9503,
+          "left": 0.9294,
+          "back": 0.9396,
+          "right": 0.9294
+        }
+      },
+      "min_sampled_wall": 1.31307,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "91142cb1a2eebf86f19ab780d088df7de11a866cc91dff7e8ca15aa0f2e5f265",
+        "pitch": 0.25,
+        "side": {
+          "count": 38608,
+          "coverage": 0.83785,
+          "median_mm": 2.707,
+          "p90_mm": 9.47,
+          "within_one": 0.432967
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 10.882,
+          "p90_mm": 13.44,
+          "within_one": 0.024356
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.813,
+        1.046
+      ],
+      "surface": "528c8c1ea8ff111d7dd6c6cd2f98adde96b7fdcb95e5af8fa4175529f731df5f"
+    },
+    "crown": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.94,
+        "intent": 0.8346,
+        "worst": 0.9268,
+        "tilt": null,
+        "views": {
+          "front": 0.9586,
+          "left": 0.9268,
+          "back": 0.9477,
+          "right": 0.9268
+        }
+      },
+      "min_sampled_wall": 1.3162,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "5f839616ced10fbe6c9d75a3a64e0f329a42a12d9a0edd6150bee199f2b0dd96",
+        "pitch": 0.25,
+        "side": {
+          "count": 38492,
+          "coverage": 0.83533,
+          "median_mm": 1.922,
+          "p90_mm": 9.22,
+          "within_one": 0.447366
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 10.872,
+          "p90_mm": 13.4,
+          "within_one": 0.025196
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.813,
+        1.046
+      ],
+      "surface": "0bca98997a964ed18f99b7b0b8bb72bbd5596b5b7815ba328c5733176a3969b4"
+    },
+    "lift": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9418,
+        "intent": 0.8253,
+        "worst": 0.9298,
+        "tilt": null,
+        "views": {
+          "front": 0.9577,
+          "left": 0.9331,
+          "back": 0.9465,
+          "right": 0.9298
+        }
+      },
+      "min_sampled_wall": 1.34318,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "7380c246458e496bbf6db11ff654d251ada092ea48bc7f6fc4175ea68fa1c84b",
+        "pitch": 0.25,
+        "side": {
+          "count": 40694,
+          "coverage": 0.88312,
+          "median_mm": 4.89,
+          "p90_mm": 13.744,
+          "within_one": 0.24323
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 11.995,
+          "p90_mm": 17.363,
+          "within_one": 0.0
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.83,
+        1.016
+      ],
+      "surface": "9ee6e7de45398271328d159c027b69889536c8e3f5ac4f67b45d2cdc21f90b38"
+    },
+    "wrap": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9349,
+        "intent": 0.8211,
+        "worst": 0.9208,
+        "tilt": null,
+        "views": {
+          "front": 0.9553,
+          "left": 0.9245,
+          "back": 0.9392,
+          "right": 0.9208
+        }
+      },
+      "min_sampled_wall": 1.30533,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "de5e87c1ea947370a6caa761dfed9d758a2bb4d53f50210a9c406dfa8b5406c1",
+        "pitch": 0.25,
+        "side": {
+          "count": 40828,
+          "coverage": 0.88602,
+          "median_mm": 5.44,
+          "p90_mm": 15.671,
+          "within_one": 0.221662
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 13.18,
+          "p90_mm": 22.47,
+          "within_one": 0.0
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.824,
+        0.753
+      ],
+      "surface": "12e88ca238347aa6a8003a117b52f9df670e93bf8d5b47196f1177e2c587ef10"
+    },
+    "drape": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9364,
+        "intent": 0.8345,
+        "worst": 0.9269,
+        "tilt": null,
+        "views": {
+          "front": 0.9535,
+          "left": 0.9269,
+          "back": 0.9384,
+          "right": 0.9269
+        }
+      },
+      "min_sampled_wall": 1.34344,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "9b076772ccdcf2d9cab13a369a45ae42b0c03ac4bf84623fa14165514ffd9e4e",
+        "pitch": 0.25,
+        "side": {
+          "count": 38492,
+          "coverage": 0.83533,
+          "median_mm": 4.856,
+          "p90_mm": 12.745,
+          "within_one": 0.268186
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 10.201,
+          "p90_mm": 12.734,
+          "within_one": 0.00224
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.82,
+        0.714
+      ],
+      "surface": "9f0a1b136334e3b7d32bffa5811d3487cdfa35a980b5ed4a6298e3dacb2c2a8a"
+    },
+    "fold": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9313,
+        "intent": 0.8326,
+        "worst": 0.9241,
+        "tilt": null,
+        "views": {
+          "front": 0.9454,
+          "left": 0.9241,
+          "back": 0.9312,
+          "right": 0.9244
+        }
+      },
+      "min_sampled_wall": 1.21741,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "25a3a2d43345f2c7b9aa4e4a5cca61a8b1c9774cd264ffc4a2c363235581ec58",
+        "pitch": 0.25,
+        "side": {
+          "count": 38492,
+          "coverage": 0.83533,
+          "median_mm": 4.847,
+          "p90_mm": 11.438,
+          "within_one": 0.267146
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 10.075,
+          "p90_mm": 12.781,
+          "within_one": 0.0021
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.825,
+        0.684
+      ],
+      "surface": "c0c22df98ddb6f425fc1eaafeb208cf9fc8849e4e460fa1d2203aa24b1e63005"
+    },
+    "relief": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9371,
+        "intent": 0.8463,
+        "worst": 0.9258,
+        "tilt": null,
+        "views": {
+          "front": 0.955,
+          "left": 0.9258,
+          "back": 0.9416,
+          "right": 0.926
+        }
+      },
+      "min_sampled_wall": 1.34247,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "47bb7de269869db8ef73e4fdf7895012ea15766f6b3f9a3c325e06823b7bc8a6",
+        "pitch": 0.25,
+        "side": {
+          "count": 38492,
+          "coverage": 0.83533,
+          "median_mm": 4.108,
+          "p90_mm": 9.699,
+          "within_one": 0.244752
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 8.266,
+          "p90_mm": 11.153,
+          "within_one": 0.018897
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.896,
+        0.552
+      ],
+      "surface": "62db1f0a8ba8d6d5cb5556bbb43fc48afee017a28954430e75394ffbac93bc3e"
+    },
+    "curls": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9387,
+        "intent": 0.8461,
+        "worst": 0.9256,
+        "tilt": null,
+        "views": {
+          "front": 0.9587,
+          "left": 0.9256,
+          "back": 0.9446,
+          "right": 0.9258
+        }
+      },
+      "min_sampled_wall": 1.34319,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "f5b5f8bf13a1c906f67562da8c561874fd063c68a762f4ebe88815814f51fbdd",
+        "pitch": 0.25,
+        "side": {
+          "count": 38492,
+          "coverage": 0.83533,
+          "median_mm": 4.376,
+          "p90_mm": 12.479,
+          "within_one": 0.218695
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.965,
+          "p90_mm": 12.08,
+          "within_one": 0.020017
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.848,
+        0.686
+      ],
+      "surface": "f58d4d3032703fa5d27812bac9f6ef67622eea6d4932f3cc0ad1836228c2f94b"
+    },
+    "satin": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9376,
+        "intent": 0.8383,
+        "worst": 0.9271,
+        "tilt": null,
+        "views": {
+          "front": 0.9549,
+          "left": 0.9271,
+          "back": 0.9412,
+          "right": 0.9271
+        }
+      },
+      "min_sampled_wall": 1.47814,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "46540cf9ab4ec7f8093f5cce282549b76199a4daaceaeda0a80fe2fbad262d63",
+        "pitch": 0.25,
+        "side": {
+          "count": 38572,
+          "coverage": 0.83707,
+          "median_mm": 4.375,
+          "p90_mm": 10.602,
+          "within_one": 0.24217
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 8.317,
+          "p90_mm": 13.776,
+          "within_one": 0.007139
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.883,
+        1.183
+      ],
+      "surface": "52f76f5fb6195c76786b661f6df1b178e4d2e790cb22e3731f06762e4c4556e3"
+    },
+    "amber": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9341,
+        "intent": 0.8343,
+        "worst": 0.9288,
+        "tilt": null,
+        "views": {
+          "front": 0.9442,
+          "left": 0.9318,
+          "back": 0.9288,
+          "right": 0.9317
+        }
+      },
+      "min_sampled_wall": 1.47849,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "336a7adfffd4fade6382b06b96c586c28d3e8235fda70ff30d641894f06c4df9",
+        "pitch": 0.25,
+        "side": {
+          "count": 39176,
+          "coverage": 0.85017,
+          "median_mm": 5.077,
+          "p90_mm": 13.33,
+          "within_one": 0.188534
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 10.334,
+          "p90_mm": 16.799,
+          "within_one": 0.00112
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.908,
+        1.155
+      ],
+      "surface": "ccca5f2269ceafbf7f20f6128f9d97b4f8f1f05fdeec50fd9ce65addfd9dbceb"
+    },
+    "petal": {
+      "passed": false,
+      "errors": [
+        "body_back 对壁采样 1.0795 mm，低于最小壁厚",
+        "head_front 对壁采样 1.0872 mm，低于最小壁厚",
+        "head_back 对壁采样 1.0603 mm，低于最小壁厚"
+      ]
+    },
+    "toffee": {
+      "passed": false,
+      "errors": [
+        "head_front 对壁采样 1.1674 mm，低于最小壁厚",
+        "head_back 对壁采样 1.141 mm，低于最小壁厚"
+      ]
+    },
+    "brioche": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9481,
+        "intent": 0.8462,
+        "worst": 0.9319,
+        "tilt": null,
+        "views": {
+          "front": 0.9712,
+          "left": 0.932,
+          "back": 0.9572,
+          "right": 0.9319
+        }
+      },
+      "min_sampled_wall": 1.47848,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "8e747024a6f720e15946bf276ba9eb662feb6f046494d2132c47979c4a1fcebd",
+        "pitch": 0.25,
+        "side": {
+          "count": 38634,
+          "coverage": 0.83841,
+          "median_mm": 3.983,
+          "p90_mm": 11.229,
+          "within_one": 0.223741
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.819,
+          "p90_mm": 13.801,
+          "within_one": 0.054171
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.89,
+        1.182
+      ],
+      "surface": "1923b8da6c7107fd1e04a8df46f8a35589fb1443798fc8e30be01317677851ed"
+    },
+    "toast": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.946,
+        "intent": 0.8459,
+        "worst": 0.9314,
+        "tilt": null,
+        "views": {
+          "front": 0.9673,
+          "left": 0.9315,
+          "back": 0.9539,
+          "right": 0.9314
+        }
+      },
+      "min_sampled_wall": 1.47846,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "d85a5d7529310e0b8fc90847a6e41a5e7eb531089559bf2e6c70f40a131667e7",
+        "pitch": 0.25,
+        "side": {
+          "count": 38708,
+          "coverage": 0.84002,
+          "median_mm": 4.292,
+          "p90_mm": 11.889,
+          "within_one": 0.203446
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 8.317,
+          "p90_mm": 14.437,
+          "within_one": 0.018337
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.886,
+        1.176
+      ],
+      "surface": "bba3b2110f4a65d38a083db98e1c30fbd045a091710d6641cc0f4e3682dc0724"
+    },
+    "oat": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9487,
+        "intent": 0.8421,
+        "worst": 0.9305,
+        "tilt": null,
+        "views": {
+          "front": 0.9739,
+          "left": 0.9306,
+          "back": 0.9598,
+          "right": 0.9305
+        }
+      },
+      "min_sampled_wall": 1.42735,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "859db47cc3a6d73a507a6f28054e2894b9e97b45397cd91af6af8b15fac6f8de",
+        "pitch": 0.25,
+        "side": {
+          "count": 38494,
+          "coverage": 0.83537,
+          "median_mm": 2.247,
+          "p90_mm": 7.154,
+          "within_one": 0.319712
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.081,
+          "p90_mm": 10.148,
+          "within_one": 0.107923
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.874,
+        1.174
+      ],
+      "surface": "b67059ca3aef47fa08acc499c3c09cd5be68e4a6e6eff207b38b8b37e313e4b0"
+    },
+    "crumb": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9462,
+        "intent": 0.8421,
+        "worst": 0.9314,
+        "tilt": null,
+        "views": {
+          "front": 0.9688,
+          "left": 0.9315,
+          "back": 0.9529,
+          "right": 0.9314
+        }
+      },
+      "min_sampled_wall": 1.47846,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "ba88d7c263d4a17fcddce75f7c121ef0dee7034d3820a3cf673e26e929bfe1ec",
+        "pitch": 0.25,
+        "side": {
+          "count": 38554,
+          "coverage": 0.83668,
+          "median_mm": 3.615,
+          "p90_mm": 8.397,
+          "within_one": 0.236448
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.66,
+          "p90_mm": 12.382,
+          "within_one": 0.06397
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.893,
+        1.177
+      ],
+      "surface": "fbb9d5d2fd6626bdbf44aabd7c543b29c03571b12f4e8cf9ef1aea9be4006bf1"
+    },
+    "butter": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9482,
+        "intent": 0.8455,
+        "worst": 0.9308,
+        "tilt": null,
+        "views": {
+          "front": 0.9725,
+          "left": 0.9309,
+          "back": 0.9585,
+          "right": 0.9308
+        }
+      },
+      "min_sampled_wall": 1.47847,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "762243320ac020d87ae15f6d38fc8b8838c4585c79f7259057afca651bdcc936",
+        "pitch": 0.25,
+        "side": {
+          "count": 38520,
+          "coverage": 0.83594,
+          "median_mm": 3.648,
+          "p90_mm": 9.667,
+          "within_one": 0.274455
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.474,
+          "p90_mm": 12.471,
+          "within_one": 0.079227
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.882,
+        1.177
+      ],
+      "surface": "9ac8441f6351046ce145ac560d8ca0563d4269cbbea369a69f21754eef8b0fb7",
+      "seat_passed": false,
+      "minimum_vertical_bound_mm": 0.8281
+    },
+    "glaze": {
+      "passed": false,
+      "visual": {
+        "orthos": 0.9467,
+        "intent": 0.8406,
+        "worst": 0.9278,
+        "tilt": null,
+        "views": {
+          "front": 0.9713,
+          "left": 0.9278,
+          "back": 0.9575,
+          "right": 0.9303
+        }
+      },
+      "min_sampled_wall": 1.47847,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "cc501acfef4b33f40651a08404d738ede37eb9da5e7454b1478fd08f32464295",
+        "pitch": 0.25,
+        "side": {
+          "count": 38520,
+          "coverage": 0.83594,
+          "median_mm": 3.648,
+          "p90_mm": 9.667,
+          "within_one": 0.274455
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.474,
+          "p90_mm": 12.471,
+          "within_one": 0.079227
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.363,
+        0.101
+      ],
+      "surface": "72603a71617d91cb35f6ff224cbacdf3469ed83ec1cee6231430f2b51abacd70"
+    },
+    "milk": {
+      "passed": false,
+      "errors": [
+        "head_front 对壁采样 0.9806 mm，低于最小壁厚"
+      ]
+    },
+    "cream": {
+      "passed": false,
+      "errors": [
+        "head_front 对壁采样 0.8618 mm，低于最小壁厚",
+        "head_back 对壁采样 0.1344 mm，低于最小壁厚"
+      ]
+    },
+    "malt": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.947,
+        "intent": 0.8409,
+        "worst": 0.9284,
+        "tilt": null,
+        "views": {
+          "front": 0.9713,
+          "left": 0.9284,
+          "back": 0.9575,
+          "right": 0.9309
+        }
+      },
+      "min_sampled_wall": 1.47847,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "cadf96c7991e74ed5e37b2bfc92a313b42a033e986f323a4d5e946912180967e",
+        "pitch": 0.25,
+        "side": {
+          "count": 38520,
+          "coverage": 0.83594,
+          "median_mm": 3.648,
+          "p90_mm": 9.667,
+          "within_one": 0.274455
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.474,
+          "p90_mm": 12.471,
+          "within_one": 0.079227
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.859,
+        1.317
+      ],
+      "surface": "d708e5852f0816dcf78ffbbd8d5cd030ff0b876a9f3d6f39fa5c1bea81f11753"
+    },
+    "salt": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.946,
+        "intent": 0.8396,
+        "worst": 0.9278,
+        "tilt": null,
+        "views": {
+          "front": 0.9698,
+          "left": 0.9278,
+          "back": 0.9552,
+          "right": 0.9312
+        }
+      },
+      "min_sampled_wall": 1.2782,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "a6fdace653706443b764dc2e47288ff3600b0fe31ec3dbba823e8acff059c827",
+        "pitch": 0.25,
+        "side": {
+          "count": 38522,
+          "coverage": 0.83598,
+          "median_mm": 3.799,
+          "p90_mm": 11.159,
+          "within_one": 0.250766
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.573,
+          "p90_mm": 12.899,
+          "within_one": 0.076708
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.859,
+        1.336
+      ],
+      "surface": "c8f3f2167864c0cd765b962219e98f3d1dc30d3db5553be39cc07e88b4931d1d"
+    },
+    "loaf": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9473,
+        "intent": 0.8418,
+        "worst": 0.9285,
+        "tilt": null,
+        "views": {
+          "front": 0.9721,
+          "left": 0.9285,
+          "back": 0.9574,
+          "right": 0.9313
+        }
+      },
+      "min_sampled_wall": 1.47847,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "a4e829201de29177b0d36e14e8268825f1685ec6fff7fad09ff2dc24c5510cc5",
+        "pitch": 0.25,
+        "side": {
+          "count": 38540,
+          "coverage": 0.83637,
+          "median_mm": 3.911,
+          "p90_mm": 12.077,
+          "within_one": 0.23041
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.687,
+          "p90_mm": 13.246,
+          "within_one": 0.074328
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.856,
+        1.342
+      ],
+      "surface": "8c524d79a549b86634db47b9e14d1cb251bc1cee61861c8bdfbf7f53821f045c"
+    },
+    "roux": {
+      "passed": false,
+      "errors": [
+        "head_front 对壁采样 0.6942 mm，低于最小壁厚"
+      ]
+    },
+    "velvet": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9463,
+        "intent": 0.8406,
+        "worst": 0.9283,
+        "tilt": null,
+        "views": {
+          "front": 0.9704,
+          "left": 0.9283,
+          "back": 0.9557,
+          "right": 0.9309
+        }
+      },
+      "min_sampled_wall": 1.47847,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "2e6f3eb559fd61440247e09392b3bcd5d5e609d28a863401431477776f85c26c",
+        "pitch": 0.25,
+        "side": {
+          "count": 38516,
+          "coverage": 0.83585,
+          "median_mm": 3.976,
+          "p90_mm": 11.276,
+          "within_one": 0.25431
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 8.069,
+          "p90_mm": 13.097,
+          "within_one": 0.06481
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.853,
+        1.005
+      ],
+      "surface": "a286afe6fa3c93a64552d3011886798bad34833540ea3c4f704acbfaaa3de50f"
+    },
+    "sugar": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9468,
+        "intent": 0.84,
+        "worst": 0.9286,
+        "tilt": null,
+        "views": {
+          "front": 0.9713,
+          "left": 0.9286,
+          "back": 0.9564,
+          "right": 0.9309
+        }
+      },
+      "min_sampled_wall": 1.4785,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "8e74f7ba44997f04aae5e728e4b4100aa2b8144c574e2b4ac3336a728bc8197e",
+        "pitch": 0.25,
+        "side": {
+          "count": 38504,
+          "coverage": 0.83559,
+          "median_mm": 3.729,
+          "p90_mm": 8.666,
+          "within_one": 0.279893
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.699,
+          "p90_mm": 12.21,
+          "within_one": 0.06089
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.861,
+        1.048
+      ],
+      "surface": "748225d485fdeb7e654fc8670d077702b97693a54e2a2f8e515260706a6a5364"
+    },
+    "sunrise": {
+      "passed": false,
+      "errors": [
+        "head_front 有断开的连通体 [9323.612, 95.358, 72.689]"
+      ]
+    },
+    "cacao": {
+      "passed": false,
+      "errors": [
+        "head_front 有断开的连通体 [9583.245, 18.846, 8.83, 7.853]"
+      ]
+    },
+    "dawn": {
+      "passed": false,
+      "errors": [
+        "head_front 有断开的连通体 [9559.765, 121.515, 95.997]"
+      ]
+    },
+    "feather": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.947,
+        "intent": 0.8403,
+        "worst": 0.9289,
+        "tilt": null,
+        "views": {
+          "front": 0.9713,
+          "left": 0.9289,
+          "back": 0.9564,
+          "right": 0.9313
+        }
+      },
+      "min_sampled_wall": 1.47846,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "00b5274406e7cf56becad4c2f8917aff0049c86660dfc9b0c53011fae9945fbd",
+        "pitch": 0.25,
+        "side": {
+          "count": 38506,
+          "coverage": 0.83563,
+          "median_mm": 3.755,
+          "p90_mm": 9.083,
+          "within_one": 0.279697
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.648,
+          "p90_mm": 12.307,
+          "within_one": 0.06131
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.859,
+        1.091
+      ],
+      "surface": "d58d3ca1dc561788e1eeec53a7c5744abc59e0768b8682bf5b75d930f29d33df"
+    },
+    "foam": {
+      "passed": false,
+      "errors": [
+        "head_front 对壁采样 0.0047 mm，低于最小壁厚"
+      ]
+    },
+    "bun": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9426,
+        "intent": 0.8389,
+        "worst": 0.9211,
+        "tilt": null,
+        "views": {
+          "front": 0.97,
+          "left": 0.9211,
+          "back": 0.9553,
+          "right": 0.9241
+        }
+      },
+      "min_sampled_wall": 1.47848,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "f55a790926efdd911a40f0bb64f9e804c8abbc16610ec3dfada650527ea954b1",
+        "pitch": 0.25,
+        "side": {
+          "count": 38506,
+          "coverage": 0.83563,
+          "median_mm": 3.764,
+          "p90_mm": 9.106,
+          "within_one": 0.279723
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.667,
+          "p90_mm": 12.336,
+          "within_one": 0.06103
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.859,
+        1.091
+      ],
+      "surface": "cb3108a6ae70b1905ae41d7824bf8c1d6340597cbd4953d84d2981969fe60c14"
+    },
+    "cake": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9438,
+        "intent": 0.8385,
+        "worst": 0.9229,
+        "tilt": null,
+        "views": {
+          "front": 0.9707,
+          "left": 0.9229,
+          "back": 0.9558,
+          "right": 0.9259
+        }
+      },
+      "min_sampled_wall": 1.4785,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "27c09ab16ac36384efa4d2357b2f97d13be6616181aed56fc29d4a638e05a288",
+        "pitch": 0.25,
+        "side": {
+          "count": 38504,
+          "coverage": 0.83559,
+          "median_mm": 3.693,
+          "p90_mm": 8.542,
+          "within_one": 0.280464
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.601,
+          "p90_mm": 12.097,
+          "within_one": 0.06383
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.859,
+        1.109
+      ],
+      "surface": "85b917383446f681ecfbde6ec0c4fe6b1bd147a9e0bdf91cd2c47244724718a8"
+    },
+    "nut": {
+      "passed": false,
+      "errors": [
+        "head_front 对壁采样 0.0093 mm，低于最小壁厚"
+      ]
+    },
+    "honey": {
+      "passed": false,
+      "errors": [
+        "head_front 对壁采样 0.1997 mm，低于最小壁厚"
+      ]
+    },
+    "choux": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9359,
+        "intent": 0.8368,
+        "worst": 0.9187,
+        "tilt": null,
+        "views": {
+          "front": 0.9616,
+          "left": 0.9187,
+          "back": 0.9413,
+          "right": 0.9219
+        }
+      },
+      "min_sampled_wall": 1.2509,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "8aba848f9d74cc4488b5a3ef0f52ed2e09b4656c85c9dc6c7a73def6a5e0f076",
+        "pitch": 0.25,
+        "side": {
+          "count": 38514,
+          "coverage": 0.83581,
+          "median_mm": 5.1,
+          "p90_mm": 12.447,
+          "within_one": 0.196863
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 9.694,
+          "p90_mm": 15.686,
+          "within_one": 0.0014
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.718,
+        0.591
+      ],
+      "surface": "5cacaa23f369927e74ab8dd829c33e8db82d603568b20e00f7951ea556275d7c"
+    },
+    "puff": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9355,
+        "intent": 0.8376,
+        "worst": 0.9181,
+        "tilt": null,
+        "views": {
+          "front": 0.9612,
+          "left": 0.9181,
+          "back": 0.9414,
+          "right": 0.9213
+        }
+      },
+      "min_sampled_wall": 1.47846,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "d8fdf19511615744fc7c53c920d4ea347b694efe701df41cc4d14d5337f62d86",
+        "pitch": 0.25,
+        "side": {
+          "count": 38500,
+          "coverage": 0.8355,
+          "median_mm": 4.805,
+          "p90_mm": 11.746,
+          "within_one": 0.205506
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 9.093,
+          "p90_mm": 14.712,
+          "within_one": 0.0028
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.732,
+        0.523
+      ],
+      "surface": "3b557493392f6d0429603fa6728f65807a87e810c7e53b8af9347781b5357085"
+    },
+    "crisp": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9322,
+        "intent": 0.8336,
+        "worst": 0.9161,
+        "tilt": null,
+        "views": {
+          "front": 0.9567,
+          "left": 0.9161,
+          "back": 0.9364,
+          "right": 0.9197
+        }
+      },
+      "min_sampled_wall": 1.47848,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "22d8579c0f21800fa65d223bf6e0d179e40af0da02dfe9baff90ceded36da5fb",
+        "pitch": 0.25,
+        "side": {
+          "count": 38610,
+          "coverage": 0.83789,
+          "median_mm": 5.142,
+          "p90_mm": 12.874,
+          "within_one": 0.188112
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 10.021,
+          "p90_mm": 16.231,
+          "within_one": 0.0
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.73,
+        0.455
+      ],
+      "surface": "d12fd548b9f5a2c835fae1f74b5f3ec959ec2ba5647d2ec16722607f635dee2e"
+    },
+    "flan": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9356,
+        "intent": 0.8354,
+        "worst": 0.9192,
+        "tilt": null,
+        "views": {
+          "front": 0.9604,
+          "left": 0.9192,
+          "back": 0.9402,
+          "right": 0.9225
+        }
+      },
+      "min_sampled_wall": 1.47849,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "b6b8b17d423c5a317c29e7a6317dd2fb258a3d0b0ace192392688f07fb400059",
+        "pitch": 0.25,
+        "side": {
+          "count": 38732,
+          "coverage": 0.84054,
+          "median_mm": 5.274,
+          "p90_mm": 13.336,
+          "within_one": 0.195007
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 10.203,
+          "p90_mm": 16.54,
+          "within_one": 0.0007
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.718,
+        0.591
+      ],
+      "surface": "e044dc23bbdb464ef4858239d7a0d12d9e173c3ea558fb30d68daa725d1e7610"
+    },
+    "hearth": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.937,
+        "intent": 0.8333,
+        "worst": 0.9214,
+        "tilt": null,
+        "views": {
+          "front": 0.9602,
+          "left": 0.9214,
+          "back": 0.9413,
+          "right": 0.925
+        }
+      },
+      "min_sampled_wall": 1.4785,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "39d54fdd0050ea501adf76588060b419c545909cbf118c888c5f69e3b3bb13e9",
+        "pitch": 0.25,
+        "side": {
+          "count": 38498,
+          "coverage": 0.83546,
+          "median_mm": 3.554,
+          "p90_mm": 8.322,
+          "within_one": 0.139825
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.712,
+          "p90_mm": 11.999,
+          "within_one": 0.010078
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.862,
+        0.63
+      ],
+      "surface": "799816cad5771fb7367da5480f3dad3d5c23775bf9787c6d4a64bfac5a4d20af"
+    },
+    "pearl": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9387,
+        "intent": 0.8337,
+        "worst": 0.9222,
+        "tilt": null,
+        "views": {
+          "front": 0.9625,
+          "left": 0.9222,
+          "back": 0.9439,
+          "right": 0.9261
+        }
+      },
+      "min_sampled_wall": 1.47849,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "369a39402155ca4eecee1c669e9ed2a8348212fa0d48a28417364dfe73588de4",
+        "pitch": 0.25,
+        "side": {
+          "count": 38496,
+          "coverage": 0.83542,
+          "median_mm": 3.399,
+          "p90_mm": 7.976,
+          "within_one": 0.156094
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.459,
+          "p90_mm": 11.046,
+          "within_one": 0.078247
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.85,
+        0.533
+      ],
+      "surface": "f1d256e5de3eea9a4ebf1ad43e4dfa76296bc4dfe9f4b5d2208c196be91a6f1a"
+    },
+    "cloud": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9367,
+        "intent": 0.8325,
+        "worst": 0.9218,
+        "tilt": null,
+        "views": {
+          "front": 0.9594,
+          "left": 0.9218,
+          "back": 0.9404,
+          "right": 0.9252
+        }
+      },
+      "min_sampled_wall": 1.47848,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "09422b683e5c2e952fd284f57a53c6d1589a3f9887a852e8365466b8b009a0b3",
+        "pitch": 0.25,
+        "side": {
+          "count": 38498,
+          "coverage": 0.83546,
+          "median_mm": 4.216,
+          "p90_mm": 8.456,
+          "within_one": 0.124812
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 8.082,
+          "p90_mm": 12.741,
+          "within_one": 0.00266
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.865,
+        0.667
+      ],
+      "surface": "a914bd2585c1234d35d950fe1fa23e09f226387d704616b1b8bcd104b7ae38b2"
+    },
+    "glint": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9396,
+        "intent": 0.8356,
+        "worst": 0.9215,
+        "tilt": null,
+        "views": {
+          "front": 0.9649,
+          "left": 0.9215,
+          "back": 0.9471,
+          "right": 0.9251
+        }
+      },
+      "min_sampled_wall": 1.4785,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "e516d00a2086d98823f606d1c43e5857edf4e3bfe7c1d193ca883aa264789d76",
+        "pitch": 0.25,
+        "side": {
+          "count": 38500,
+          "coverage": 0.8355,
+          "median_mm": 3.637,
+          "p90_mm": 8.119,
+          "within_one": 0.193195
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.753,
+          "p90_mm": 11.865,
+          "within_one": 0.048992
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        1.862,
+        0.723
+      ],
+      "surface": "0ed3a04028e51ff55159fc7caba88cd54e66f9382ecf48504cdfcb41e6755cf2"
+    },
+    "bloom": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9403,
+        "intent": 0.8363,
+        "worst": 0.9222,
+        "tilt": null,
+        "views": {
+          "front": 0.9656,
+          "left": 0.9222,
+          "back": 0.9478,
+          "right": 0.9254
+        }
+      },
+      "min_sampled_wall": 1.4785,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "37f7d688787ff035875e8d5a82b2da9513dae0cc8d0ee0b4928a9747fd9b7006",
+        "pitch": 0.25,
+        "side": {
+          "count": 38500,
+          "coverage": 0.8355,
+          "median_mm": 3.853,
+          "p90_mm": 8.147,
+          "within_one": 0.204961
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.809,
+          "p90_mm": 11.924,
+          "within_one": 0.041013
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        2.228,
+        1.439
+      ],
+      "surface": "8f33bf66164cdd7d542e733202d759cc0394812bbafd8c683d8f4716dcdc9129"
+    },
+    "saffron": {
+      "passed": false,
+      "errors": [
+        "head_back 对壁采样 0.117 mm，低于最小壁厚"
+      ]
+    },
+    "biscuit": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9432,
+        "intent": 0.8394,
+        "worst": 0.9228,
+        "tilt": null,
+        "views": {
+          "front": 0.9695,
+          "left": 0.9228,
+          "back": 0.9546,
+          "right": 0.9259
+        }
+      },
+      "min_sampled_wall": 1.47848,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "87c7db8c7b52ff1a758b14c2069422e52c3ddbfc62f4c958797227a0cdca9f7f",
+        "pitch": 0.25,
+        "side": {
+          "count": 38506,
+          "coverage": 0.83563,
+          "median_mm": 3.692,
+          "p90_mm": 8.918,
+          "within_one": 0.282969
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.772,
+          "p90_mm": 12.162,
+          "within_one": 0.068169
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        2.242,
+        1.459
+      ],
+      "surface": "9ead409fa043f27bd861fa7e1021b9767c15929f9a5696f150ef4360d8be78bf",
+      "seat_passed": true,
+      "minimum_vertical_bound_mm": 1.2492
+    },
+    "haze": {
+      "passed": true,
+      "visual": {
+        "orthos": 0.9417,
+        "intent": 0.8369,
+        "worst": 0.9227,
+        "tilt": null,
+        "views": {
+          "front": 0.9674,
+          "left": 0.9227,
+          "back": 0.9506,
+          "right": 0.9263
+        }
+      },
+      "min_sampled_wall": 1.4785,
+      "detail": {
+        "before": "3e8e18c933fcb2080a8cd32649c484c6b8554620946cdac4a7b579be162c9336",
+        "after": "156e4fbb1706be38e838622406fa80cf7ee7e3c6ad6f3716bf577245bb68c06a",
+        "pitch": 0.25,
+        "side": {
+          "count": 38504,
+          "coverage": 0.83559,
+          "median_mm": 3.644,
+          "p90_mm": 8.28,
+          "within_one": 0.238001
+        },
+        "cheek": {
+          "count": 7144,
+          "coverage": 0.97065,
+          "median_mm": 7.701,
+          "p90_mm": 11.825,
+          "within_one": 0.06117
+        },
+        "note": "只统计原模和装配后同时命中的投影射线。侧面取高度 55 至 95 mm、前后各 18 mm。正面取高度 65 至 88 mm、距中心 29 至 39 mm。"
+      },
+      "grooves": [
+        2.226,
+        1.295
+      ],
+      "surface": "bc65652624cdd7f937ed420a4beefa3c6374b02a191afe130f506b5b1c74f379"
+    }
+  },
+  "approach": "The selected form passed the fixed gates. Selection considered the two curls, the horn rings, the collar and the ear root in clay views.",
+  "shape_score": "Silhouette overlap is not an estimate of assembly probability.",
+  "actual": {
+    "passed": true,
+    "metrics": {
+      "oblique": 0.8394,
+      "ortho": 0.9432,
+      "raw": 0.9439599999999999,
+      "body": 0.540247
+    },
+    "score": 0.806284,
+    "center_median_mm": 0.7087,
+    "center_p90_mm": 7.4023,
+    "sample_count": 26064,
+    "min_wall_mm": 1.47848,
+    "parts": "9ead409fa043f27bd861fa7e1021b9767c15929f9a5696f150ef4360d8be78bf",
+    "projection": "298afeb746022e73b2d828cae1fc9dcaab201b3c1ea27b38b8cd65d2dfb8aace",
+    "raw": "ed0eeda60b9f604ac4c2f5440b0d2378f612ea060d00df2508b89aed131f4359"
+  },
+  "groove_method": "Maximum deviation from a 5 mm chord over heights 18 to 26 mm, not a recess depth specification."
+}

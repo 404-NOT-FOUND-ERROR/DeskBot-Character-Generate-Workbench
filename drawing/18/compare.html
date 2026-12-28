@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title data-en="Character studies · drawings and clay">角色打样室 · 四面与白模</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="cases.js"></script><script defer src="lab.js"></script>
+</head>
+<body>
+<header><div class="bar wrap">
+<div class="mark"><svg width="33" height="33" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#204a3f"/><path d="M7 20C7 12 11 9 20 9S33 12 33 20C33 25 31 26 20 26S7 25 7 20Z" stroke="white" stroke-width="2.4"/><path d="M13 31H27" stroke="#ffc88c" stroke-width="3" stroke-linecap="round"/><circle cx="15.5" cy="18" r="1.7" fill="white"/><circle cx="24.5" cy="18" r="1.7" fill="white"/></svg>DeskBot <span data-en="Design studies">角色打样室</span></div>
+<nav><a id="back" href="index.html" data-en="Ember’s outfit">烤霞的外壳</a><a href="#kit" data-en="Four views">四面单图</a><a href="../17/index.html" data-en="Archive ↗">上轮档案 ↗</a><button id="language" type="button" lang="en">English</button></nav>
+</div></header>
+<main class="wrap">
+<section id="intro">
+<div class="intro-text">
+<div class="edition"><span>18</span> <strong data-en="Form study　/　Hunyuan 3D">形体复核　/　混元网页版</strong></div>
+<h1 id="name"></h1>
+<p id="description"></p>
+<div id="state" role="status"></div>
+</div>
+<div id="selector" class="choice" role="group" aria-label="切换角色"></div>
+</section>
+<section id="compare">
+ <div id="mode" role="group" aria-label="对照环节"></div>
+ <div class="tools">
+   <div id="angles" class="tabs" role="group" aria-label="视角"></div>
+   <div id="focus" role="group" class="spots" aria-label="局部对照"></div>
+ </div>
+ <div id="stages"></div>
+ <div class="caption"><span id="caption"></span><span id="mirror"></span></div>
+ <div class="resultbar" id="metrics"></div>
+ <div id="model"></div>
+</section>
+<section id="kit">
+<div class="section-top"><div><div class="kicker" data-en="Inputs　 /　 04 PNG">输入　 /　 04 PNG</div><h2 data-en="Four views for Hunyuan">交给混元的四张图</h2></div>
+<div class="links"><a id="dir" href="#" class="light" data-en="View files ↗">打开单图目录 ↗</a><a id="download" class="primary" download data-en="Download 4 images ↓">下载四张单图 ↓</a></div></div>
+<div id="cards"></div>
+<div id="assist">
+  <p><b data-en="Choose the four drawings">在内置浏览器里选图</b>　<span data-en="In a local copy, select Copy path and paste it into the file picker. Repeat for each view. On the web, download each image first.">点「复制路径」，粘贴到混元选图窗口的「文件名」栏，按回车。四个视角各选一次。</span></p>
+  <p id="notice" role="status" aria-live="polite"></p>
+  <input id="manual" type="text" aria-label="本机单图路径" readonly hidden>
+  <p><a id="studio" target="_blank" rel="noopener noreferrer" class="primary" data-en="Open Hunyuan ↗">打开混元创作页 ↗</a>　<span data-en="Check for a free run before submitting. Save the original GLB.">仅在页面明确显示本次使用免费额度时生成。下载时优先选 GLB 原模。</span></p>
+</div>
+<div class="tail">
+ <section><h3 data-en="Which side goes where">视角怎么放</h3>
+ <p data-en="Start with the front. Sides are named from the character’s perspective. Match the facing direction to each slot. The 45° reference stays here for a separate check.">正面作主图。左右以角色自己为准。先看脸朝向哪边，再核对上传槽的示例。45° 意向保留在这里，压缩包只含四张正交视图。</p>
+ <div class="refs"><a id="service" target="_blank" rel="noopener noreferrer" data-en="Hunyuan 3D ↗">腾讯混元 3D 创作页 ↗</a><a href="https://www-sg.tencentcloud.com/zh/document/product/1300/86390" target="_blank" rel="noopener noreferrer" data-en="Tencent view guide ↗">腾讯视角说明 ↗</a></div>
+ </section>
+ <section><h3 data-en="What to inspect">上机前的判断</h3><p id="observations"></p>
+ <div class="refs"><a id="inspection" target="_blank" rel="noopener" data-en="2D measurements ↗">查看二维测量 ↗</a><a id="manifest" target="_blank" rel="noopener" data-en="File list ↗">核对文件清单 ↗</a></div>
+ </section>
+</div>
+</section>
+<footer><span data-en="DeskBot　 /　 S17 core">DeskBot　 /　 S17 内核</span><span data-en="Drawing margins are 2D estimates. Check wall thickness and fit on the actual 3D parts.">投影余量以画稿为准，实际壁厚和装配需用三维文件复核。</span></footer>
+</main>
+<dialog id="magnify"><div><b id="detail-title"></b><button id="dismiss" aria-label="关闭" data-en="Close　×">关闭　×</button></div><img id="detail-img" alt=""></dialog>
+<noscript>请在浏览器中打开本地页面并启用 JavaScript 查看对照。</noscript>
+</body></html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf7f0">
+<title>烤霞的第一只可颂 · DeskBot S17</title>
+<link rel="stylesheet" href="work.css">
+<script defer src="data.js"></script>
+<script defer src="turntable.js"></script>
+<script defer src="work.js"></script>
+</head>
+<body>
+<a class="skip" href="#wish" data-en="Skip to Ember">跳到主内容</a>
+<header><div class="wrap mast">
+  <a class="wordmark" href="#wish"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none"><rect x="1" y="1" width="46" height="46" rx="16" fill="#352926"/><path d="M13 15Q12 12 16 9Q18 12 21 13M27 13Q31 11 33 9Q36 12 35 15" fill="#FBC981"/><rect x="8" y="13" width="32" height="23" rx="11" fill="#FFAD60"/><rect x="13" y="17" width="22" height="16" rx="8" fill="#352926"/><path d="M20 24V25M28 24V25" stroke="white" stroke-width="2.6" stroke-linecap="round"/><path d="M22 27Q24 29 26 27" stroke="white" stroke-width="1.3" stroke-linecap="round"/></svg>DeskBot</a>
+  <nav><a href="#proof" data-en="From sketch">原稿对照</a><a href="#fit" data-en="Assembly">拆装预演</a><a href="#make" data-en="Trial kit">试制套装</a><a href="#life" data-en="Collection">再次相遇</a></nav>
+  <button id="lang" class="ghost lang" lang="en">English</button>
+</div></header>
+<main class="wrap">
+<section id="wish" class="hero">
+  <div class="portrait">
+    <button class="openphoto" id="zoom" aria-label="查看渲染图"><img id="photo" src="media/portrait.png" alt="烤霞抱住三瓣可颂" width="1240" height="1240" fetchpriority="high"></button>
+    <span class="folio" aria-hidden="true">S17 <i></i> 018</span>
+    <div id="finishes" class="row" role="group" aria-label="预览状态"></div>
+  </div>
+  <div class="intro">
+    <div class="tag"><i></i><span data-en="The wish journal　/　No. 18">平行生活手记　/　第 18 篇</span></div>
+    <h1 data-en="Ember">烤霞</h1>
+    <h2 data-en="The very first croissant">第一只可颂</h2>
+    <p class="lead" data-en="While you worked, Ember took the early shift at the bakery. The first croissant came out in three plump folds. One for the postman, one for you. She’s saving the warm middle to share when you’re done.">你在赶工的时候，烤霞去面包店值了个早班。第一只可颂烤出了三瓣。左边的分给邮差，右边的留给你。她抱着最厚的那一瓣，等你收工一起吃。</p>
+    <div class="quote"><b aria-hidden="true">“</b><span data-en="Quick, give it a hug while it’s warm.">快，趁热抱一下。</span></div>
+    <div class="buttons"><a class="primary" href="#fit"><span data-en="Try the shell">试穿这套外壳</span> <b>↘</b></a><a href="#make" class="ghost" data-en="Print guide">查看试制包</a></div>
+    <p class="muted" id="treatment" aria-live="polite"></p>
+  </div>
+</section>
+<div class="numbers" id="numbers"></div>
+<section id="proof" class="chapter">
+  <div class="heading"><div><div class="tag">01　/　STUDY</div><h2 data-en="What survives the print?">去掉颜色，还像她吗？</h2></div>
+    <p data-en="Look under the floppy ear, around the horns and between the three folds. Compare the four-view artwork, the web export and the shell around the actual S17 core.">看耳朵下面的两绺卷毛、牛角上的浅纹和可颂的两道分瓣。从原稿看到网页原模，再看套上 S17 内核后的单色打印面。</p>
+  </div>
+  <div class="toolrow"><div class="row" id="angles"></div><button class="ghost" id="old" aria-pressed="false" data-en="Compare the local model">对比上轮本地模型</button></div>
+  <div class="cards" id="shots"></div>
+  <p class="measure" id="assessment"></p>
+  <div class="details" id="closeups">
+   <button data-picture="detail"><img loading="lazy" src="media/detail.png" alt=""><span data-en="A curl under the ear">耳下的第二绺毛</span></button>
+   <button data-picture="grain"><img loading="lazy" src="media/grain.png" alt=""><span data-en="The same seam in one color">单色看合缝</span></button>
+   <button data-picture="bake"><img loading="lazy" src="media/bake.png" alt=""><span data-en="Three folds of pastry">怀里的三瓣酥</span></button>
+  </div>
+  <div class="links"><a href="media/albedo-intent45.png" data-en="Original color study ↗">看网页原模配色 ↗</a><a id="lab" href="compare.html" data-en="Inspect all three drawings ↗">放大检查三套画稿 ↗</a><a href="inputs/web18-ember/four.zip" download="Ember-four-views.zip" data-en="Four input PNGs ↓">下载四张输入图 ↓</a></div>
+</section>
+<section id="fit" class="chapter">
+  <div class="heading"><div><div class="tag">02　/　FIT</div><h2 data-en="Four pieces, one companion">拆开，看看它怎么穿</h2></div>
+    <p data-en="The head and body each open into a front and a back half. Slide them apart, turn the head or look inside the front panel for the two hidden ID magnets.">头套和衣身各有前后两片。把它们拉开，转动头部，或从衣身前片的内侧找一找两枚识别磁铁。</p>
+  </div>
+  <div class="assembly">
+    <div id="stage">
+      <img id="fallback" src="media/split.png" alt="外壳沿装配方向拉开，S17 内核位于中间" loading="lazy">
+      <canvas id="model" tabindex="0" hidden aria-label="3D viewer"></canvas>
+      <span id="badge" class="badge"></span>
+      <div id="lens" hidden><button id="closer" aria-label="放大">＋</button><button id="farther" aria-label="缩小">−</button></div>
+      <button id="launch" class="primary" data-en="Load 3D model">打开三维模型</button>
+    </div>
+    <div class="settings">
+      <div id="poses" role="group"></div>
+      <label for="separate"><span data-en="Separate the panels">拆开外壳</span><output for="separate" id="spreadOut">100%</output></label>
+      <input type="range" min="0" max="100" value="100" id="separate">
+      <label for="yaw"><span data-en="Turn the head">头部转动</span><output for="yaw" id="yawOut">0°</output></label>
+      <input type="range" min="-50" max="50" value="0" id="yaw">
+      <div class="modes" role="group" id="surfaces">
+       <button id="guidepaint" aria-pressed="true" data-en="Paint guide">手涂参考</button>
+       <button id="clay" aria-pressed="false" data-en="Plain">单色</button>
+       <button id="inks" aria-pressed="false" data-en="4 colors">四色工程</button>
+      </div>
+      <button class="bare" id="reset" data-en="Reset view">重置视角</button>
+      <p class="muted" id="viewerhelp" aria-live="polite"></p>
+      <div class="key"><i></i><span data-en="Closure">闭合磁铁</span><i></i><span data-en="ID">识别磁铁</span><i></i><span data-en="Pin">定位销</span></div>
+    </div>
+  </div>
+  <div class="direction">
+   <div><h3 data-en="Find the U-shaped opening first">先找衣身后片的 U 形缺口</h3>
+    <p data-en="Line it up with the USB port and switch. The pastry faces the screen. The magnets can still close with the body backwards. Compare both orientations with the same plug gauge.">对准底座 USB 和开关，抱着可颂的前片朝向屏幕。衣身装反也能吸合，试着切换方向，看看同一个插头能否通过。</p>
+    <div class="row" id="direction"></div>
+   </div>
+   <div class="compareport" aria-live="polite"><img id="portview" alt="" src="media/port.png" loading="lazy"><p id="portresult"></p></div>
+  </div>
+  <div class="detailbar" id="fitNotes"></div>
+  <p class="measure" id="fitinfo"></p>
+  <div class="links"><a href="media/map.svg" data-en="Magnet map ↗">磁铁与定位销图 ↗</a><a href="media/back.png" data-en="Rear access ↗">后部接口 ↗</a><a href="evidence/seating.json" data-en="Settling and orientation ↗">下沉与装反测试 ↗</a><a href="media/inside.png" data-en="Panel interiors ↗">内侧结构 ↗</a><a data-kit="assembly.blend" data-en="Blender assembly ↓" download>Blender 装配工程 ↓</a></div>
+</section>
+<section class="chapter" id="make">
+  <div class="heading"><div><div class="tag">03　/　A1 MINI</div><h2 data-en="Print the fit check first">先打一小块试试</h2></div>
+   <p data-en="Bambu Lab A1 mini. Trial settings use a 0.4 mm nozzle, Bambu PLA Matte, 0.12 mm layers, three walls and 12% infill. Choose one format, keep it at 100% scale and slice again for your own setup.">按拓竹 A1 mini 试切，暂用 0.4 mm 喷嘴、Bambu PLA Matte、0.12 mm 层高、3 圈墙和 12% 填充。两种方案选其一，在 Bambu Studio 里保持 100% 比例，按实际材料重新切片。</p>
+  </div>
+  <div class="formatline">
+    <div class="row" id="formats" role="group"></div>
+    <small data-en="Same eight parts. Pick one way to print them.">两种工程共用八个零件，选一种打印即可。</small>
+  </div>
+  <div class="makegrid">
+    <div class="box prep">
+      <span class="chip" data-en="Digital prototype">数字试制</span>
+      <h3 data-en="Ember · Complete set">烤霞 · 整套外壳</h3>
+      <p id="cost"></p>
+      <p class="muted" id="guide"></p>
+      <a class="primary" id="kitlink" download></a>
+      <a id="trystrip" class="bare" download="00-calibration.3mf" data-en="Get fit coupon ↓">取用试片 3MF ↓</a>
+      <a id="getcolor" class="bare" download hidden data-en="Get the 4-color 3MF ↓">下载四色合盘工程 ↓</a>
+      <small id="kitnote"></small>
+    </div>
+    <div id="plates"></div>
+    <div id="tray" hidden>
+      <button data-picture="plate"><img alt="" loading="lazy" src="media/plate.png"><span data-en="Bambu Studio · object layout">Bambu Studio 零件排布</span></button>
+      <div>
+       <h3 data-en="Four spools, one plate">四卷料，一张板</h3>
+       <div class="chips" id="swatches"></div>
+       <p id="explain"></p>
+       <div class="links"><a href="#fit" id="inspect" data-en="Inspect the color boundaries ↑">转动看分色 ↑</a><a href="evidence/inks.json" data-en="Plate report ↗">试切记录 ↗</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="coupon">
+   <svg viewBox="0 0 402 198" aria-hidden="true">
+    <g stroke="#b39b80" fill="#fffcf4" stroke-width="1.6">
+     <path d="M30 18H246V88H30V60a7 7 0 0 0 0-14Z"/>
+     <path d="M30 110H318V180H30V152a7 7 0 0 0 0-14Z"/>
+    </g>
+    <g fill="#61788b"><circle cx="66" cy="53" r="19"/><circle cx="66" cy="145" r="19"/></g>
+    <g fill="#dc9b31"><circle cx="138" cy="53" r="14"/><circle cx="210" cy="53" r="15.8"/><circle cx="138" cy="145" r="14"/><circle cx="210" cy="145" r="15.8"/></g>
+    <circle cx="282" cy="145" r="15.3" fill="#cf4828"/>
+    <g font-size="13" font-weight="700" text-anchor="middle">
+     <g fill="white"><text x="66" y="58">4</text><text x="66" y="150">4</text><text x="282" y="150">ID</text></g>
+     <g fill="#392110"><text x="138" y="58">2.6</text><text x="138" y="150">2.6</text><text x="210" y="58">3</text><text x="210" y="150">3</text></g>
+     <g font-size="17" fill="#57493f"><text x="357" y="59">× 2</text><text x="357" y="151">× 2</text></g>
+    </g>
+   </svg>
+   <div><h3 data-en="Start at the notch">从缺口那端开始</h3>
+    <p data-en="The two short strips print with the openings down like the head. The long ones stand on edge like the body. Keep their orientation. Remove supports before checking each hole.">短试片两条，孔朝下模拟头套。长试片两条，立放模拟衣身。保留原排盘方向，清理支撑后试装。</p>
+    <p data-en="From the notch, try a Ø4 × 2 mm magnet, the Ø2.6 pin and the Ø3.0 pin. The last shallow pocket on each long strip takes a Ø3 × 1 mm ID magnet. Test each ID pocket separately, then remove the ID magnet. Flip one strip along its long edge. Pair strips of equal length with notches aligned.">从缺口起，依次试 Ø4 × 2 mm 闭合磁铁、Ø2.6 细销和 Ø3.0 粗销。长条末端的浅孔试 Ø3 × 1 mm 识别磁铁。浅孔分别试好，先取出识别磁铁。把同长的两条沿长边翻合，缺口对齐。</p>
+   </div>
+  </div>
+  <div class="steps">
+    <div><div class="marker">A</div><h3 data-en="Dry fit">先干配</h3><p data-en="Try the coupons before printing the full set. Stop for cracks, loose fits or tight holes. Correct the process on the coupons and keep the shell scale at 100%.">试片若开裂、松脱或插不进，先在试片上校正工艺，整套保持原比例。试片配合合适后，再印整套主件。</p></div>
+    <div><div class="marker">B</div><h3 data-en="Match every pair">配对再固定</h3><p data-en="Match 16 closure magnets in 8 numbered pairs with opposite poles facing. Seat two ID magnets inside the front body and record their polarity. Bond the four 4.8 mm pins to the rear halves only. Leave about 2.3 mm exposed. Keep the front sockets clear. Let the halves cure separately, off the core.">16 枚闭合磁铁按图配成 8 对，异极相向。两枚识别磁铁装入衣身前片内侧，记下极性。头、身各用一粗一细两枚 4.8 mm 销，只在后片固定，露出约 2.3 mm。前片销孔保持干净，所有壳片离开内核分开放置，待胶固化。</p></div>
+    <div><div class="marker">C</div><h3 data-en="Body, then head">先衣身，后头套</h3><p data-en="With power off, remove the external slider if fitted. Leave the core magnets in place. Align the rear U-cut with the base USB and switch, then close the pastry side. Fit the head last. Check clearance and cables before powering on. Test both mics, speaker, swipe, USB, card and motor load.">断电后取下原外置滑块（如有），保留内核磁铁。让后片 U 形缺口对准底座 USB 和开关，再合上抱可颂的前片。最后装头套。核对转缝和线缆后再通电，实测双麦、扬声器、滑动、USB、卡槽和电机负载。</p></div>
+  </div>
+  <details><summary data-en="Trial checklist and evidence">试装清单与检查记录</summary>
+    <div id="checklist"></div><p class="muted" data-en="Check off only what you have tested. These personal notes stay in this browser.">按实际试装结果逐项勾选。勾选只在当前浏览器里保存。</p>
+    <div class="links"><a href="evidence/assembly/projection-review.html" data-en="Silhouette check ↗">装配投影 ↗</a><a href="evidence/assembly/report.json" data-en="Fit and motion ↗">装配与转动 ↗</a><a href="evidence/assembly/sight.json" data-en="Access tests ↗">开口检查 ↗</a><a href="evidence/seating.json" data-en="Closure and orientation ↗">吸合与方向 ↗</a><a href="evidence/assembly/slice.json" data-en="Slicer report ↗">试切报告 ↗</a><a href="evidence/alignment.json" data-en="Core comparison ↗">内核比对 ↗</a><a href="evidence/selection.json" data-en="Trials ↗">各版对照 ↗</a></div>
+  </details>
+</section>
+<section class="chapter" id="life">
+  <div class="life">
+    <img src="media/rest.png" loading="lazy" alt="烤霞眯起眼睛笑">
+    <div>
+      <div class="tag" data-en="04　/　Collection rehearsal">04　/　收藏演练</div>
+      <h2 data-en="When Ember comes back">下次再穿上</h2>
+      <p data-en="On a real device, first measure the bare core. Fit the full outfit three separate times, collect a stable recording each time, then confirm the match. When the body is recognized, confirm the matching head to recall Ember’s voice and expression brief.">实机先记录裸机基线。整套独立装拆三次，每次稳定后采样，确认后登记。再穿上时，磁场帮助认出衣身，你确认配套的头套，就能找回她的口头禅、音色和表情设定。</p>
+      <div class="story" aria-live="polite"><b id="moment"></b><p id="what"></p></div>
+      <div id="diary" hidden>
+       <form id="notebook"><label for="line" data-en="Leave a line for the next shift">给下一班的她留句话</label>
+         <div><input id="line" autocomplete="off" maxlength="100" required><button class="ghost" data-en="Save">记下</button></div>
+       </form>
+       <div id="entry" hidden><small data-en="Your shared note">你们的共同留言</small><p id="letter" aria-live="polite"></p><button id="erase" class="bare" data-en="Clear note">清除留言</button></div>
+       <p class="muted" data-en="The rehearsal note stays in this tab. It clears when you close the tab.">演练留言仅保留在本标签页，关闭即清除。</p>
+      </div>
+      <div class="buttons"><button id="next" class="primary"></button><button id="exception" class="ghost" hidden></button><button id="again" class="bare" data-en="Start over">重来</button></div>
+      <p class="muted" data-en="A replay with simulated readings. Your device and collection stay unchanged.">这里回放的是模拟读数，演练不会修改实机或收藏。</p>
+      <div class="links"><a href="evidence/set.json" download="set.json" data-en="Role file ↓">角色档案 ↓</a><a href="evidence/recognition-simulation.json" data-en="Simulation log ↗">模拟记录 ↗</a><a href="https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/blob/main/docs/QUICKSTART.zh-CN.md" id="real" data-en="Connect a recording ↗">用实测数据登记 ↗</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="wrap"><a class="wordmark" href="#wish">DeskBot ↑</a><span id="set"></span><a href="https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench">GitHub ↗</a></footer>
+<dialog id="enlarge"><button id="close" aria-label="Close">×</button><img id="large" alt=""><p></p></dialog>
+<noscript>启用 JavaScript 试穿外壳。 / Enable JavaScript to try the shell.</noscript></body></html>

@@ -1,6 +1,7 @@
 """Local, device-bound collection. New readings are observations until the user confirms.
 The serial transport, hardware calibration and voice/expression runtime belong to the device."""
 from studio import magnet as sense
+from studio import s17_capture
 from studio.common import *
 import argparse,copy,tempfile
 def passport(kit,role):
@@ -33,6 +34,7 @@ def confirm(state,kit,measurements,confirmed):
     role=kit['role']
     if not isinstance(role,dict) or not role.get('title'):raise ValueError('缺少角色名')
     if len(measurements)<3:raise ValueError('需三次或以上独立复装采样')
+    s17_capture.independent_windows(measurements)
     d=copy.deepcopy(state['sensor'])
     obs=[sense.observe(d,c) for c in measurements]
     if any(o['status']!='new' for o in obs):raise ValueError('检测到空机、已有记录、噪声或过近读数，保持原档案')
@@ -52,7 +54,21 @@ def signal(state,capture,paired=False):
     if p['status']=='known' and paired:
         p['switch']=True;p['pair_confirmation_required']=False
         p['hint']='可恢复整套角色档案。保留共同经历。'
+        p['note']=state.get('companion_note','')
     return p
+
+def write_note(state,capture,paired,note):
+    """A single, replaceable line that belongs to the device, never the outfit."""
+    decision=signal(state,capture,paired)
+    if paired is not True or not decision['switch']:
+        raise ValueError('请先读取已登记的衣身，并确认头套与之配对。')
+    if not isinstance(note,str) or len(note)>100 or any(not c.isprintable() and c!='　' for c in note):
+        raise ValueError('请写一行不超过 100 字的留言。')
+    text=note.strip()
+    if text:state['companion_note']=text
+    else:state.pop('companion_note',None)
+    return text
+
 def demo():
     # Synthetic unit cases only. Do not create a user database or provide these readings to the device.
     rng=np.random.default_rng(917)
@@ -96,19 +112,31 @@ def demo():
     return dict(synthetic_only=True,hardware_tested=False,wrote_to_user_registry=False,tests=r)
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('action',choices=['zero','read','register','demo'])
+    p.add_argument('action',choices=['zero','read','register','demo','note'])
+    p.add_argument('--text',help='One shared line. Pass the empty string to clear it.')
     p.add_argument('csv',nargs='*')
     p.add_argument('--store',type=Path,default=STATE/'collection.json')
     p.add_argument('--profile',type=Path,default=ROOT/'release/dawn.json')
     p.add_argument('--confirm-pair',action='store_true')
+    p.add_argument('--device',help='Local device alias for time-stamped .log files')
+    p.add_argument('--confirm-still',action='store_true',help='Confirm all selected .log segments are stationary')
     a=p.parse_args()
     if a.action=='demo':
         report=demo();dump(ROOT/'audit/identity-test.json',report);print(json.dumps(report,ensure_ascii=False));return
-    frames=[sense.stream_csv(Path(p).read_text(encoding='utf-8-sig')) for p in a.csv]
+    frames=[s17_capture.load(s17_capture.StationaryLog(Path(p),a.device,a.confirm_still)
+            if Path(p).suffix.lower()=='.log' else p) for p in a.csv]
     if a.action=='zero':
         if a.store.exists():raise FileExistsError('已有档案，请另选新标定目录，保留之前的记录')
         if len(frames)!=1:raise ValueError('请提供一份裸机样本')
         d=begin(frames[0]);dump(a.store,d);print('建立空机基准，未登记外壳')
+    elif a.action=='note':
+        if len(frames)!=1 or a.text is None:raise ValueError('请用 --text 填写一行留言，并提供一份稳定读数。')
+        current=read(a.store)
+        d=copy.deepcopy(current)
+        note=write_note(d,frames[0],a.confirm_pair,a.text)
+        if read(a.store)!=current:raise ValueError('收藏刚刚已更新，请重新读取。')
+        dump(a.store,d)
+        print('这句话已保存在本机。' if note else '这句话已清除。')
     elif a.action=='read':
         if len(frames)!=1:raise ValueError('请提供一份稳定读数')
         print(json.dumps(signal(read(a.store),frames[0],a.confirm_pair),ensure_ascii=False,indent=2))

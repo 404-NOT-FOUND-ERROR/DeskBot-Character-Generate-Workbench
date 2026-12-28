@@ -1,0 +1,21 @@
+{
+  "photos": {
+    "portrait": "dc83f1aa8b6d4a878474031633897e8ea3c4662dd496ffaeabb0a807ae8059dd",
+    "rest": "8516596da4d9d39f13f156d5726f08030039aa542446d1f15f51c950ec096830",
+    "matte": "4ad2c04195db9b2714f92e5337874a19df3e793b51fff782e73171227e02299c",
+    "angle": "87fa06d577374341bec2d7bdc5d806a7273383112344aaf51aab027a88353a99",
+    "goodnight": "a7a9978ec170dcc877011695607fced67100c3534edeac36895c1b6777c84a1b",
+    "back": "213bbedc9e37a55a3b33cd1b358503f045097278482622b78514e855a9e1ce0d",
+    "split": "061643973f3cefe1620da7fd8a9c58b2dcb53ce36afd15a33be05ec9392f019d",
+    "detail": "28d2fb1b2d30c0b7e94b44655c0e143be661875a30817ed52336dc41749ec254",
+    "bake": "004342cedd7e235db36caea484432c90d2e9e2bd48d17b883a5c9160fe53cc21",
+    "front": "b6fd5426d62692d7bcb8354e096dcbe41e8f694f316df5127f1a63975ca646b6",
+    "tilt": "393c28f7e1fe2d703b915a46db4e3afa6d565a305765b83b20b8a8ddee16a8cf",
+    "grain": "d1f97221d75466c07fd05a27ef587cc30c1f5a8ee6e8c75e8aea57e756b644ee",
+    "port": "ec4b8bce70776b64fcac2ce0bd736f923b367ecd99aca229a634602bba3d9dc9",
+    "reverse": "f69b27ddce85beda53b9ad609ee43769c87cf50c0599d6857ca4c3c9c757fe37"
+  },
+  "assembly": "3e6b81045c6b3505bb74bc70baf5f99c7699d835c5511cd3d0191757f45d8409",
+  "light": "da0d4a9b0fe25e7199ee09dd50f9e57cdb1c4c5066becf9f3a0990b286fac020",
+  "method": "Delivered Blender assembly with temporary lighting, screen shaders and paint. Port illustrations hide the head and add an example plug. Reverse turns the body outfit 180 degrees. Panel geometry is unchanged."
+}

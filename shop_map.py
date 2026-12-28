@@ -48,7 +48,7 @@ def diagram(F=None,target=None):
                     X=ox+scale*x;Y=oz-scale*z
                     dot(X,Y,8,'#dc6838');txt(X+18,Y+5,'I'+str(marker['index']),15,'#a7451c',700,'start')
             txt(ox-257,102 if g=='head' else 635,t+' · '+('前' if s==1 else '后')+'片',16,'#446763',650,'start')
-    for x,col,label in [(85,'#1a615f','1–8  闭合磁铁，同号相吸'),(478,'#e99f36','定位销，粗细各一'),(792,'#dc6838','I1 / I2  内嵌识别磁铁')]:
+    for x,col,label in [(85,'#1a615f','1–8  同编号成对，异极相向'),(478,'#e99f36','销仅固定在后片，前片可拔开'),(792,'#dc6838','I1 / I2  内嵌识别磁铁')]:
         dot(x,899,9,col);txt(x+17,905,label,17,'#20423f',600,'start')
     r.append('</svg>')
     return atomic(target or ROOT/'release/images/map.svg',''.join(r))

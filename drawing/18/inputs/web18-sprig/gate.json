@@ -1,0 +1,1010 @@
+{
+  "passed": true,
+  "route": "model",
+  "errors": [],
+  "version": "s17-print-turn/1",
+  "physical_verified": false,
+  "external_dispatch": false,
+  "intent": {
+    "sha256": "850223e2077ea74b0d4f2d578e5ea33760434e78007c509f6dd705e8f7e3fe77",
+    "size": 1254,
+    "policy": "s17-unified-window-1",
+    "reference_sha256": "68fbb661d8e41ff44a9bad537396355b5b6e0c46ddc46ce8fb31f3851527cc6f",
+    "swipe_samples": 48000,
+    "probes": [
+      {
+        "threshold": 56,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.0,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 2.139
+      },
+      {
+        "threshold": 68,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.0,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 2.228
+      },
+      {
+        "threshold": 80,
+        "ports": [
+          {
+            "visible": true,
+            "dark_pct": 100.0,
+            "ok": true
+          },
+          {
+            "visible": false,
+            "boundary_px": 0.0,
+            "ok": true
+          }
+        ],
+        "swipe_lost": 0,
+        "uncovered_fixed_px": 0,
+        "outside_pct": 2.298
+      }
+    ],
+    "joint": {
+      "strip": [
+        407,
+        624,
+        210,
+        15
+      ],
+      "thresholds": [
+        72,
+        96,
+        120
+      ],
+      "span_pct": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "review": false
+    },
+    "max_color_delta": 18,
+    "errors": [],
+    "passed": true,
+    "physical_verified": false,
+    "dispatch": false
+  },
+  "hero_sha256": "0628785ed6011585ba3aceef2da06365dba397ce1af413f86d1e33e07a99f42e",
+  "turn": {
+    "version": "s17-print-turn/1",
+    "sha256": "a36ebd90e89488246dffbd33b5dd079a6807cf1322133cc513e93464d1376181",
+    "plate": "4a417b37485fc2e64b1b734de0a0d184834ff2c4a1c2b7f67d76c74fc03a2a5f",
+    "limits": "11027818af6ab392082c9a3804bb86bf925d92dc3d451efafcae82db8fbbcfa0",
+    "passed": true,
+    "dispatch": false,
+    "physical_verified": false,
+    "views": {
+      "front": {
+        "gap": [
+          405,
+          408
+        ],
+        "axis": 312.25,
+        "top": 59,
+        "floor": 575,
+        "width_mm": [
+          45.8182,
+          47.0303
+        ],
+        "axis_delta_mm": -0.3636,
+        "seam_y_mm": 98.5455,
+        "gap_mm": 0.7273,
+        "body_height_mm": 40.8485,
+        "height_mm": 125.0909,
+        "profile": null
+      },
+      "left": {
+        "gap": [
+          405,
+          408
+        ],
+        "axis": 312.0,
+        "top": 59,
+        "floor": 575,
+        "width_mm": [
+          48.0,
+          47.0303
+        ],
+        "axis_delta_mm": 0.0,
+        "seam_y_mm": 98.5455,
+        "gap_mm": 0.7273,
+        "body_height_mm": 40.8485,
+        "height_mm": 125.0909,
+        "profile": {
+          "tilt": 19.4595,
+          "p90_mm": 0.1169,
+          "front_allowance_mm": 5.6187
+        }
+      },
+      "back": {
+        "gap": [
+          405,
+          409
+        ],
+        "axis": 313.75,
+        "top": 59,
+        "floor": 575,
+        "width_mm": [
+          47.0303,
+          47.0303
+        ],
+        "axis_delta_mm": 0.1212,
+        "seam_y_mm": 98.6667,
+        "gap_mm": 0.9697,
+        "body_height_mm": 40.7273,
+        "height_mm": 125.0909,
+        "profile": null
+      },
+      "right": {
+        "gap": [
+          405,
+          409
+        ],
+        "axis": 313.5,
+        "top": 59,
+        "floor": 575,
+        "width_mm": [
+          48.0,
+          46.5455
+        ],
+        "axis_delta_mm": -0.2424,
+        "seam_y_mm": 98.6667,
+        "gap_mm": 0.9697,
+        "body_height_mm": 40.7273,
+        "height_mm": 125.0909,
+        "profile": {
+          "tilt": 20.5963,
+          "p90_mm": 0.1128,
+          "front_allowance_mm": 5.6764
+        }
+      }
+    },
+    "errors": [],
+    "route": "identity",
+    "output": "check-a36ebd90e8948824.png",
+    "window": {
+      "center_px": [
+        312.5,
+        276.3698
+      ],
+      "size_mm": [
+        58.4242,
+        54.7879
+      ],
+      "offset_to_neck_mm": 31.5467
+    },
+    "registration": {
+      "source_cell": 627,
+      "cell": 912,
+      "head_scale": 0.992,
+      "body_scale": 0.991,
+      "layout": {
+        "front": {
+          "head": {
+            "scale": 1.442909090909091,
+            "dx": 3.662972590909078,
+            "dy": -1.3781818181818153,
+            "start": 0,
+            "end": 405
+          },
+          "body": {
+            "scale": 1.4414414414414414,
+            "dx": 4.12161304954958,
+            "dy": 5.8918918918918735,
+            "start": 408,
+            "end": 627
+          }
+        },
+        "left": {
+          "head": {
+            "scale": 1.442909090909091,
+            "dx": 5.812363636363614,
+            "dy": -1.3781818181818153,
+            "start": 0,
+            "end": 405
+          },
+          "body": {
+            "scale": 1.4414414414414414,
+            "dx": 6.270270270270316,
+            "dy": 5.8918918918918735,
+            "start": 408,
+            "end": 627
+          }
+        },
+        "back": {
+          "head": {
+            "scale": 1.442909090909091,
+            "dx": 3.28727272727275,
+            "dy": -1.3781818181818153,
+            "start": 0,
+            "end": 405
+          },
+          "body": {
+            "scale": 1.4414414414414414,
+            "dx": 3.7477477477477805,
+            "dy": 4.450450450450489,
+            "start": 409,
+            "end": 627
+          }
+        },
+        "right": {
+          "head": {
+            "scale": 1.442909090909091,
+            "dx": 3.6480000000000246,
+            "dy": -1.3781818181818153,
+            "start": 0,
+            "end": 405
+          },
+          "body": {
+            "scale": 1.4414414414414414,
+            "dx": 4.1081081081081265,
+            "dy": 4.450450450450489,
+            "start": 409,
+            "end": 627
+          }
+        }
+      },
+      "gap": [
+        583,
+        594
+      ],
+      "raw_mic_probe_pct": 100.0
+    },
+    "render": {
+      "transform_hash": "2ee857b06c18ce612c591742cf486a7e45b8d5085277f835e05913de87af6d3a",
+      "sha256": "aada0336324d5b5bdfdf44a286d359cb042fe8f094e168b06e7562d459111121"
+    },
+    "post": {
+      "views": {
+        "front": {
+          "core_pct": 99.1398,
+          "envelope_at_1p67mm_pct": 100.0,
+          "floor_mm": 139.1667,
+          "components": 2
+        },
+        "left": {
+          "core_pct": 99.0638,
+          "envelope_at_1p67mm_pct": 100.0,
+          "floor_mm": 139.1667,
+          "components": 2
+        },
+        "back": {
+          "core_pct": 99.1299,
+          "envelope_at_1p67mm_pct": 100.0,
+          "floor_mm": 139.0,
+          "components": 2
+        },
+        "right": {
+          "core_pct": 98.9486,
+          "envelope_at_1p67mm_pct": 100.0,
+          "floor_mm": 139.0,
+          "components": 2
+        }
+      },
+      "opposed": {
+        "front_back": {
+          "whole": 0.962,
+          "head": 0.9538,
+          "body": 0.9808
+        },
+        "left_right": {
+          "whole": 0.9778,
+          "head": 0.9681,
+          "body": 0.9921
+        }
+      },
+      "window": {
+        "center_px": [
+          454.5,
+          396.3272
+        ],
+        "size_mm": [
+          57.8333,
+          54.3333
+        ],
+        "offset_to_neck_mm": 32.5288
+      },
+      "center_mm": 0.1824,
+      "delta_rgb": 6.0,
+      "probes": [
+        {
+          "threshold": 56,
+          "iou": 0.975,
+          "bore_pct": [
+            100.0,
+            100.0
+          ],
+          "swipe_lost_px": 0,
+          "swipe_total_px": 16080,
+          "outside_brow_px": 0,
+          "brow_pct": 0.0,
+          "errors": []
+        },
+        {
+          "threshold": 68,
+          "iou": 0.9741,
+          "bore_pct": [
+            100.0,
+            100.0
+          ],
+          "swipe_lost_px": 0,
+          "swipe_total_px": 16080,
+          "outside_brow_px": 0,
+          "brow_pct": 0.0,
+          "errors": []
+        },
+        {
+          "threshold": 80,
+          "iou": 0.9731,
+          "bore_pct": [
+            100.0,
+            100.0
+          ],
+          "swipe_lost_px": 0,
+          "swipe_total_px": 16080,
+          "outside_brow_px": 0,
+          "brow_pct": 0.0,
+          "errors": []
+        }
+      ]
+    }
+  },
+  "identity": {
+    "passed": true,
+    "errors": [],
+    "coverage_pct": {
+      "head": [
+        98.6175,
+        98.9919
+      ],
+      "body": [
+        100.0,
+        96.3376
+      ]
+    },
+    "points": [
+      {
+        "name": "抱在身前的星星",
+        "hits": {
+          "intent": [
+            {
+              "x": 0.5241,
+              "y": 0.7623,
+              "pct": 1.2087,
+              "box": [
+                0.45295,
+                0.68979,
+                0.13876,
+                0.13796
+              ]
+            }
+          ],
+          "front": [
+            {
+              "x": 0.5028,
+              "y": 0.7715,
+              "pct": 1.594,
+              "box": [
+                0.39474,
+                0.69846,
+                0.21162,
+                0.13268
+              ]
+            }
+          ],
+          "left": [
+            {
+              "x": 0.7066,
+              "y": 0.7569,
+              "pct": 0.4548,
+              "box": [
+                0.66667,
+                0.69627,
+                0.07127,
+                0.12829
+              ]
+            }
+          ],
+          "right": [
+            {
+              "x": 0.2928,
+              "y": 0.7556,
+              "pct": 0.4396,
+              "box": [
+                0.26316,
+                0.69408,
+                0.06798,
+                0.12939
+              ]
+            }
+          ],
+          "back": []
+        }
+      }
+    ],
+    "automatic": null,
+    "references": [
+      "0628785ed6011585ba3aceef2da06365dba397ce1af413f86d1e33e07a99f42e",
+      "aada0336324d5b5bdfdf44a286d359cb042fe8f094e168b06e7562d459111121"
+    ],
+    "contract_sha256": "1b6d2e507259bb4e80da095beb60defb1fb333cc721457f6de1a02dd9c633f26",
+    "type": "color_region_not_semantic"
+  },
+  "secondary": {
+    "passed": true,
+    "issues": [],
+    "match": {
+      "front_back": 0.9566364101331657,
+      "left_right": 0.9746982548996078
+    }
+  },
+  "source": "a36ebd90e89488246dffbd33b5dd079a6807cf1322133cc513e93464d1376181",
+  "ready": "aada0336324d5b5bdfdf44a286d359cb042fe8f094e168b06e7562d459111121",
+  "output": "check-a36ebd90e8948824.png",
+  "depth_observation": {
+    "profiles": {
+      "left": {
+        "depth": 70.17,
+        "front": 12.0,
+        "lower": 11.17
+      },
+      "right": {
+        "depth": 70.17,
+        "front": 12.33,
+        "lower": 11.5
+      }
+    },
+    "tip": "",
+    "band_mm": [
+      9,
+      30
+    ],
+    "warning_only": true
+  },
+  "perspective_warning": {
+    "available": true,
+    "method": "elliptical_span",
+    "band_mm": [
+      8,
+      29
+    ],
+    "width_pct": 21.86,
+    "dark_thresholds_pct": [
+      21.86,
+      21.86,
+      21.67
+    ],
+    "width_px": 443.7,
+    "size": 1024,
+    "calibration": "e4c6a0ff801a43bcec1d496d64a01f2484aa887a5dc94fb5f5cd8dab7a6074c7",
+    "tip": "按两对正交轮廓估算，衣身右前宽度和原意向差异较大。请核对两侧体积与正面宽度。",
+    "warning_only": true
+  },
+  "volume": {
+    "available": true,
+    "method": "round-span-1",
+    "profile": "observe",
+    "band_mm": [
+      8,
+      29
+    ],
+    "source": "aada0336324d5b5bdfdf44a286d359cb042fe8f094e168b06e7562d459111121",
+    "intent": "0628785ed6011585ba3aceef2da06365dba397ce1af413f86d1e33e07a99f42e",
+    "camera": "e4c6a0ff801a43bcec1d496d64a01f2484aa887a5dc94fb5f5cd8dab7a6074c7",
+    "samples": 22,
+    "tolerance_pct": 12.0,
+    "checks": [
+      {
+        "power": 2.0,
+        "width_pct": 21.86,
+        "three_thresholds": [
+          21.86,
+          21.86,
+          21.67
+        ],
+        "p75_abs_pct": 22.74
+      },
+      {
+        "power": 2.5,
+        "width_pct": 30.47,
+        "three_thresholds": [
+          30.47,
+          30.47,
+          30.27
+        ],
+        "p75_abs_pct": 31.41
+      },
+      {
+        "power": 3.0,
+        "width_pct": 36.57,
+        "three_thresholds": [
+          36.57,
+          36.57,
+          36.35
+        ],
+        "p75_abs_pct": 37.55
+      },
+      {
+        "power": 4.0,
+        "width_pct": 44.59,
+        "three_thresholds": [
+          44.59,
+          44.59,
+          44.35
+        ],
+        "p75_abs_pct": 45.63
+      }
+    ],
+    "range_pct": [
+      21.67,
+      44.59
+    ],
+    "tip": "按圆润坐姿核对，衣身比 45° 意向偏宽，宽度估计偏差 +21.7% 至 +44.6%。请同时调整正背宽度和两侧纵深，保留头身分界和接地高度。",
+    "warning_only": true,
+    "passed": true,
+    "suggested_guide_factor": 0.8
+  },
+  "reserve": {
+    "method": "seat-projection/1",
+    "source": "aada0336324d5b5bdfdf44a286d359cb042fe8f094e168b06e7562d459111121",
+    "settings": "c119583724812960c3173e913c76b4d09336fa500a96d4744d5265db50c72664",
+    "thresholds": [
+      205,
+      220,
+      235
+    ],
+    "ring_samples": 180,
+    "tolerance_mm": 0.5,
+    "rings": [
+      {
+        "view": "front",
+        "group": "head",
+        "label": "正面右头侧",
+        "kind": "latch",
+        "index": 1,
+        "x_mm": -34.86201,
+        "z_mm": 59.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 9.954,
+        "checks_mm": [
+          9.923,
+          9.954,
+          10.006
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "head",
+        "label": "正面右头侧",
+        "kind": "latch",
+        "index": 2,
+        "x_mm": -34.86201,
+        "z_mm": 79.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 1.844,
+        "checks_mm": [
+          -3.323,
+          1.844,
+          2.344
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "head",
+        "label": "正面左头侧",
+        "kind": "latch",
+        "index": 3,
+        "x_mm": 35.337990000000005,
+        "z_mm": 59.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 10.114,
+        "checks_mm": [
+          10.054,
+          10.114,
+          10.196
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "head",
+        "label": "正面左头侧",
+        "kind": "latch",
+        "index": 4,
+        "x_mm": 35.337990000000005,
+        "z_mm": 79.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": -2.799,
+        "checks_mm": [
+          -2.799,
+          -2.799,
+          1.868
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "head",
+        "label": "正面右头侧",
+        "kind": "pin",
+        "index": 1,
+        "x_mm": -35.122009999999996,
+        "z_mm": 68.3,
+        "required_radius_mm": 2.88,
+        "margin_mm": 9.747,
+        "checks_mm": [
+          9.747,
+          9.747,
+          9.835
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "head",
+        "label": "正面左头侧",
+        "kind": "pin",
+        "index": 2,
+        "x_mm": 35.59799,
+        "z_mm": 70.6,
+        "required_radius_mm": 3.08,
+        "margin_mm": 10.155,
+        "checks_mm": [
+          10.155,
+          10.155,
+          10.275
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "body",
+        "label": "正面右衣身",
+        "kind": "latch",
+        "index": 1,
+        "x_mm": -27.884400000000003,
+        "z_mm": 7.8,
+        "required_radius_mm": 3.485,
+        "margin_mm": 1.317,
+        "checks_mm": [
+          1.203,
+          1.317,
+          1.317
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "body",
+        "label": "正面右衣身",
+        "kind": "latch",
+        "index": 2,
+        "x_mm": -26.9344,
+        "z_mm": 24.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 2.749,
+        "checks_mm": [
+          2.589,
+          2.749,
+          2.756
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "body",
+        "label": "正面左衣身",
+        "kind": "latch",
+        "index": 3,
+        "x_mm": 27.8156,
+        "z_mm": 7.8,
+        "required_radius_mm": 3.485,
+        "margin_mm": 1.203,
+        "checks_mm": [
+          1.203,
+          1.203,
+          1.243
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "body",
+        "label": "正面左衣身",
+        "kind": "latch",
+        "index": 4,
+        "x_mm": 26.865599999999997,
+        "z_mm": 24.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 3.226,
+        "checks_mm": [
+          3.086,
+          3.226,
+          3.226
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "body",
+        "label": "正面右衣身",
+        "kind": "pin",
+        "index": 1,
+        "x_mm": -27.36,
+        "z_mm": 15.35,
+        "required_radius_mm": 2.88,
+        "margin_mm": 3.734,
+        "checks_mm": [
+          3.718,
+          3.734,
+          3.803
+        ],
+        "passed": true
+      },
+      {
+        "view": "front",
+        "group": "body",
+        "label": "正面左衣身",
+        "kind": "pin",
+        "index": 2,
+        "x_mm": 27.36,
+        "z_mm": 16.15,
+        "required_radius_mm": 3.08,
+        "margin_mm": 5.151,
+        "checks_mm": [
+          5.107,
+          5.151,
+          5.244
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "head",
+        "label": "背面左头侧",
+        "kind": "latch",
+        "index": 1,
+        "x_mm": -34.86201,
+        "z_mm": 59.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 8.485,
+        "checks_mm": [
+          8.453,
+          8.485,
+          8.62
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "head",
+        "label": "背面左头侧",
+        "kind": "latch",
+        "index": 2,
+        "x_mm": -34.86201,
+        "z_mm": 79.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 6.189,
+        "checks_mm": [
+          6.05,
+          6.189,
+          6.217
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "head",
+        "label": "背面右头侧",
+        "kind": "latch",
+        "index": 3,
+        "x_mm": 35.337990000000005,
+        "z_mm": 59.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 8.478,
+        "checks_mm": [
+          8.477,
+          8.478,
+          8.53
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "head",
+        "label": "背面右头侧",
+        "kind": "latch",
+        "index": 4,
+        "x_mm": 35.337990000000005,
+        "z_mm": 79.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 6.074,
+        "checks_mm": [
+          6.074,
+          6.074,
+          6.241
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "head",
+        "label": "背面左头侧",
+        "kind": "pin",
+        "index": 1,
+        "x_mm": -35.122009999999996,
+        "z_mm": 68.3,
+        "required_radius_mm": 2.88,
+        "margin_mm": 8.215,
+        "checks_mm": [
+          8.215,
+          8.215,
+          8.269
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "head",
+        "label": "背面右头侧",
+        "kind": "pin",
+        "index": 2,
+        "x_mm": 35.59799,
+        "z_mm": 70.6,
+        "required_radius_mm": 3.08,
+        "margin_mm": 9.139,
+        "checks_mm": [
+          9.056,
+          9.139,
+          9.213
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "body",
+        "label": "背面左衣身",
+        "kind": "latch",
+        "index": 1,
+        "x_mm": -27.884400000000003,
+        "z_mm": 7.8,
+        "required_radius_mm": 3.485,
+        "margin_mm": 1.463,
+        "checks_mm": [
+          1.372,
+          1.463,
+          1.468
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "body",
+        "label": "背面左衣身",
+        "kind": "latch",
+        "index": 2,
+        "x_mm": -26.9344,
+        "z_mm": 24.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 3.433,
+        "checks_mm": [
+          3.351,
+          3.433,
+          3.467
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "body",
+        "label": "背面右衣身",
+        "kind": "latch",
+        "index": 3,
+        "x_mm": 27.8156,
+        "z_mm": 7.8,
+        "required_radius_mm": 3.485,
+        "margin_mm": 1.41,
+        "checks_mm": [
+          1.37,
+          1.41,
+          1.441
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "body",
+        "label": "背面右衣身",
+        "kind": "latch",
+        "index": 4,
+        "x_mm": 26.865599999999997,
+        "z_mm": 24.0,
+        "required_radius_mm": 3.485,
+        "margin_mm": 3.45,
+        "checks_mm": [
+          3.346,
+          3.45,
+          3.502
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "body",
+        "label": "背面左衣身",
+        "kind": "pin",
+        "index": 1,
+        "x_mm": -27.36,
+        "z_mm": 15.35,
+        "required_radius_mm": 2.88,
+        "margin_mm": 4.531,
+        "checks_mm": [
+          4.43,
+          4.531,
+          4.531
+        ],
+        "passed": true
+      },
+      {
+        "view": "back",
+        "group": "body",
+        "label": "背面右衣身",
+        "kind": "pin",
+        "index": 2,
+        "x_mm": 27.36,
+        "z_mm": 16.15,
+        "required_radius_mm": 3.08,
+        "margin_mm": 4.651,
+        "checks_mm": [
+          4.607,
+          4.651,
+          4.679
+        ],
+        "passed": true
+      }
+    ],
+    "deficits_mm": {
+      "head": 0.0,
+      "body": 0.0
+    },
+    "minimum_mm": -2.799,
+    "failed": 0,
+    "passed": true,
+    "errors": [],
+    "guide": {
+      "head_mm": 0.0,
+      "body_mm": 0.0
+    },
+    "interpretation": "正背投影共检查 24 处外缘。负值表示可能需要在制壳时填入材料，正值不代表深度或强度已通过。"
+  }
+}

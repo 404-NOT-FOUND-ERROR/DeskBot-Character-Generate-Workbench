@@ -1,0 +1,17 @@
+{
+  "source": "3e6b81045c6b3505bb74bc70baf5f99c7699d835c5511cd3d0191757f45d8409",
+  "public": "345661a5397d97c00415312e464e27c7379637e0a5cdeb29d7c5fd5d88b0ebbe",
+  "normalized_sha256": "ff90be27c5216a6a240aa7301049c5f81a09154b1ecc03dd5cbb46825083e54d",
+  "reset_directories": 1,
+  "change": "File browser directory only",
+  "reopened": true,
+  "animation_frames": [
+    "1",
+    "30",
+    "60",
+    "90",
+    "118",
+    "191",
+    "230"
+  ]
+}

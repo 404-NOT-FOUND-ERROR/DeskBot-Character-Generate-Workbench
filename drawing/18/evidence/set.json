@@ -1,0 +1,30 @@
+{
+  "schema": "whole-set-1",
+  "id": "s17-9ead409fa043f27b",
+  "role": {
+    "title": "烤霞 · 三瓣酥 · 角纹版",
+    "wish": "今晚我想把第一只可颂抱成一只暖手炉。",
+    "voice": "热乎乎的，稍微有点急。",
+    "expression": "圆眼睛慢慢眯起来。",
+    "phrase": "快，趁热抱一下。",
+    "life": "沿用同一个伙伴的经历和记忆",
+    "story": "今天的面团悄悄长出了三片花瓣。烤霞把左边一瓣分给早起的邮差，右边一瓣留给你，抱着最胖的那一瓣，等你收工后一起吃。",
+    "center_folds": true,
+    "upper_check": "paired-v1",
+    "personality": "闻到新鲜面包时会高兴得晃晃耳朵。你忙的时候，它会把好消息也攒成一小篮。",
+    "profile_status": "音色和表情为角色设计稿，安装后登记。"
+  },
+  "parts": {
+    "head_front": "e3a53939396b10a8bf3b362ac5e7d22cffd046ccf3ba240d5f29f6e0361743b8",
+    "head_back": "bfed05887ba87ebbb238c117520675f4f57c220ad2006214d8b27a66d04b5a3a",
+    "body_front": "950c891973ac88d315c8cca1b598067dc80099498cc8dce67e97c58eaff85510",
+    "body_back": "e2fc8ef318db8dd1e00b16fec139401afeb25eb03fe08bf1723a7cf09391b7ae",
+    "pin_26_a": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_26_b": "3b0e1bc5e9fe22b2d54d8992f1b99b602cf24dfecaf829c597799cf83c88df60",
+    "pin_30_a": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2",
+    "pin_30_b": "2d51fe32fb3fe4ac82de749614c66c477e78635b3169ee9d9fe74ebffc4384d2"
+  },
+  "core": "S17",
+  "pair": "whole",
+  "note": "这是整套制造身份。现场读数独立登记，不能用几何坐标猜测传感器结果。"
+}

@@ -1,0 +1,136 @@
+{
+  "original": "545f09fe77a3ca80e8949204de749a42b903e28f7f20e6abfd47ad49fd1def66",
+  "assembly": "345661a5397d97c00415312e464e27c7379637e0a5cdeb29d7c5fd5d88b0ebbe",
+  "frame": 1,
+  "components": {
+    "front": {
+      "vertices": 92051,
+      "triangles": 184122,
+      "max_error_mm": 3.968e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "glass": {
+      "vertices": 1053,
+      "triangles": 2102,
+      "max_error_mm": 3.968e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": true
+    },
+    "internal_02": {
+      "vertices": 6193,
+      "triangles": 12306,
+      "max_error_mm": 3.956e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "internal_03": {
+      "vertices": 3710,
+      "triangles": 7432,
+      "max_error_mm": 3.93e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "rear": {
+      "vertices": 41008,
+      "triangles": 82296,
+      "max_error_mm": 3.968e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "internal_05": {
+      "vertices": 344,
+      "triangles": 684,
+      "max_error_mm": 3.855e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "internal_06": {
+      "vertices": 8,
+      "triangles": 12,
+      "max_error_mm": 3.949e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "internal_07": {
+      "vertices": 36342,
+      "triangles": 72709,
+      "max_error_mm": 3.431e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "internal_08": {
+      "vertices": 31787,
+      "triangles": 64068,
+      "max_error_mm": 2.175e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "base": {
+      "vertices": 191706,
+      "triangles": 383436,
+      "max_error_mm": 3.472e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "lid": {
+      "vertices": 13185,
+      "triangles": 26382,
+      "max_error_mm": 2.163e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "internal_11": {
+      "vertices": 2234,
+      "triangles": 4468,
+      "max_error_mm": 2.21e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "internal_12": {
+      "vertices": 3474,
+      "triangles": 6964,
+      "max_error_mm": 2.198e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "internal_13": {
+      "vertices": 1360,
+      "triangles": 2716,
+      "max_error_mm": 1.132e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "internal_14": {
+      "vertices": 33774,
+      "triangles": 66112,
+      "max_error_mm": 3.115e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "internal_15": {
+      "vertices": 3776,
+      "triangles": 7500,
+      "max_error_mm": 2.04e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "mag_hi": {
+      "vertices": 1728,
+      "triangles": 3452,
+      "max_error_mm": 2.752e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    },
+    "mag_lo": {
+      "vertices": 1728,
+      "triangles": 3452,
+      "max_error_mm": 2.389e-06,
+      "same_triangle_vertices": true,
+      "display_winding_reversed": false
+    }
+  },
+  "vertices": 465461,
+  "triangles": 930213,
+  "maximum_world_error_mm": 3.968e-06
+}

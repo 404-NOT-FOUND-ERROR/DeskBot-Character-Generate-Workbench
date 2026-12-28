@@ -1,6 +1,12 @@
 # S17 · 设计与试制记录
 
-[项目首页](../README.zh-CN.md) · [制作新角色](QUICKSTART.zh-CN.md) · [八款评审](../drawing/17/README.md) · [新版发布](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/tag/s17-wishlab-1)
+[项目首页](../README.zh-CN.md) · [制作新角色](QUICKSTART.zh-CN.md) · [八款评审](../drawing/17/README.md) · [新版发布](https://github.com/404-NOT-FOUND-ERROR/DeskBot-Character-Generate-Workbench/releases/tag/s17-ember-18)
+
+## 18 · 耳下的第二绺毛
+
+从同一套四图追踪两次生成。混元网页模型的四面平均轮廓重合度为 95.42%，装到 S17 后为 94.32%。额发和两绺卷毛依然能分辨，45° 纵深和围领起伏还留有差距。[五个角度与原始记录](../drawing/18/README.md)
+
+独立复核发现两件事。衣身反过来也可能吸合，后片缺口必须朝向底座 USB。外壳落座后的第一组垂直净距下界为 0.8281 mm。重新调整肩颈和衣身下缘，第二组在相同 0.38 mm 上抬测试中达到 1.2492 mm。新版保留正反插头对照、四片拆装和四色逐面预览。[试装](../drawing/18/evidence/seating.json) · [复跑](../drawing/18/evidence/replay.json) · [下载校验](S17-Ember-SHA256SUMS.txt)
 
 ## 从听雨到烤霞
 

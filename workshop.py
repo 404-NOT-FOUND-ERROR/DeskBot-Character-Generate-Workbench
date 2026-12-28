@@ -250,7 +250,7 @@ class Workshop:
         self.action(row,'intent_advice','复制重绘建议',lambda:self.copy('intent/concept/advice.txt'))
         row=self.row(right)
         if has_paper:self.action(row,'paper','S17 四面起稿',lambda:self.launch(paper_page(self.data())),'left','dark')
-        self.action(row,'case','整套样件对照',lambda:self.launch(ROOT/'drawing/17/index.html'))
+        self.action(row,'case','试穿烤霞',lambda:self.launch(ROOT/'drawing/18/index.html'))
         self.action(row,'feedback','重绘底图',self.feedback)
         self.action(row,'revision','带反馈重画',self.revise)
         row=self.row(right)
@@ -262,18 +262,19 @@ class Workshop:
         self.action(row,'review','画稿复核',lambda:self.launch(self.job/'precheck/index.html'))
         self.action(row,'advice','复制修图建议',lambda:self.copy('precheck/revision-brief.txt'))
         tk.Frame(right,height=1,bg='#dde3db').pack(fill='x',pady=12)
-        self.label(right,'03     生成整套试制件',14,DARK,True).pack(anchor='w')
-        self.note(right,'可选本机生成，或用四张图在网页混元生成后导入对应 GLB。两路共用装配和试切检查。不会自动上传文件或消耗次数。')
+        self.label(right,'03     从混元网页到试制包',14,DARK,True).pack(anchor='w')
+        self.note(right,'打开四张单图，按文件名放入混元。正面为主图，左右以角色自身为准。导出 GLB 后在这里导入，自动核对接缝、造型与装配。')
         row=self.row(right)
-        self.action(row,'send_views','四张上传图',self.handoff)
+        self.action(row,'send_views','四张单图',self.handoff)
+        self.action(row,'website','混元网页 ↗',self.open_web)
         self.action(row,'external','导入 GLB 制壳',self.import_model,'left','dark')
-        self.action(row,'trace','原模回投',lambda:self.launch(self.job/'precheck/projection-review.html'))
         self.render=tk.BooleanVar(value=True)
         self.want_render=tk.Checkbutton(right,text='包含 Blender 工程和涂装预览，耗时较长',variable=self.render,bg=CREAM,
                    fg=MUTE,activebackground=CREAM,activeforeground=DARK,selectcolor=CREAM,anchor='w')
         self.want_render.pack(fill='x',pady=3)
         row=self.row(right)
-        self.action(row,'build','开始整套制壳',lambda:self.start('build'),'left','orange')
+        self.action(row,'build','继续制壳',self.resume_build)
+        self.action(row,'trace','原模回投',lambda:self.launch(self.job/'precheck/projection-review.html'))
         self.action(row,'pack','试制包',self.package)
         self.action(row,'log','运行记录',self.log)
         status=tk.Frame(m,bg='#e2ece5',padx=15,pady=10);status.pack(fill='x',pady=(13,0))
@@ -380,9 +381,24 @@ class Workshop:
             return
         first='校准图' if rec and rec.get('calibrated') else '意向图'
         self.status('已复制',{'concept-brief.txt':'只附一张 S17-front-profile.png，点击「正侧底图」查看。','views-brief.txt':f'按{first}、S17.png、S17-keep.png 的顺序附图。','intent/concept/advice.txt':'先附本次原稿，再附 S17-front-profile.png。保持角色不变，按建议出下一稿。'}.get(name,'附上当前四视图和 S17.png 重新生成，修订后再导入。'))
+    def open_web(self):
+        import webbrowser
+        if not turn_jobs.current(self.job,True) or phase(self.job)!='ready':
+            raise ValueError('请先完成本轮四张画稿的复核。')
+        webbrowser.open('https://3d.hunyuan.tencent.com/studio/creation/model/high')
+        self.status('已打开混元创作页','仅在确认提交后消耗额度。导入对应 GLB 后再继续。')
+    def resume_build(self):
+        if turn_jobs.enabled(self.job):
+            task=self.job/'started.json'
+            if not task.is_file() or not read(task).get('external_sha256'):
+                raise ValueError('请先导入网页 GLB。')
+        self.start('build')
     def import_model(self):
         path=filedialog.askopenfilename(title='选择用本套四视图生成的自包含 GLB',filetypes=[('glTF binary','*.glb')],parent=self.w)
-        if path:self.start('build',path)
+        if path:
+            from web_model import check_file
+            check_file(path)
+            self.start('build',path)
     def picture(self,k):
         path=filedialog.askopenfilename(title={'oblique':'导入 45° 单图','concept':'选择正侧概念图','sheet':'导入原始四视图'}[k],filetypes=[('PNG','*.png')],parent=self.w)
         if path:
@@ -408,7 +424,7 @@ class Workshop:
           'empty':('从一个愿望开始','填左侧角色卡。已做过的形象可以从上方列表重新打开。'),
           'draft':('准备斜侧意向','复制斜侧提示，附一张「45° 底图」。导入斜侧稿后自动检查空窗。'),
           'unchecked':('待预检','请重新检查四视图。'),
-          'ready':('画稿预检通过','建议先打开叠图核对屏幕和颈缝，再开始制壳。可以重复导入修订稿。'),
+          'ready':('画稿预检通过','用「四张单图」取得本次文件。若已经下载好模型，可直接导入。45° 意向用来比对，单独保留。'),
           'revise':('画稿需要修订','查看预检页与修图建议。未进入三维生成。'),
           'model_revise':('原模偏差过大','查看原模回投。点击「带反馈重画」可保留合格的意向，重新生成四视图。'),
           'engineering_revise':('制壳复核未通过','复制修图建议核对失败部位。如需改图可用「带反馈重画」。本次未出盘。'),
@@ -430,7 +446,7 @@ class Workshop:
         else:self.status(*messages[state])
         on={'example','closet','oblique_guide','oblique_demo'}
         if 'paper' in self.buttons:on.add('paper')
-        if (ROOT/'drawing/17/index.html').exists():on.add('case')
+        if (ROOT/'drawing/18/index.html').exists():on.add('case')
         if not busy:on.add('clear')
         if not d:on.add('create')
         else:
@@ -450,10 +466,17 @@ class Workshop:
                     if (d/'sheet.png').is_file():on.add('check')
                 if (d/'precheck/index.html').exists() and state!='unchecked':on.add('review')
                 if (d/'precheck/revision-brief.txt').exists() and state!='unchecked':on.add('advice')
-                if state=='ready':on.update(['build','external','send_views'])
+                if state=='ready':
+                    on.update(['external','send_views'])
+                    if turn_jobs.enabled(d):on.add('website')
+                    else:on.add('build')
                 if state=='started':
                     isexternal=(d/'started.json').exists() and read(d/'started.json').get('external_sha256')
-                    on.add('external' if isexternal else 'build')
+                    if isexternal:
+                        on.add('external')
+                        if turn_jobs.enabled(d) and (ROOT/'runs'/(d.name+'-turn')/'four/import.json').is_file():
+                            on.add('build')
+                    elif not turn_jobs.enabled(d):on.add('build')
                 if state=='complete':on.add('pack')
         current=not d or turn_jobs.enabled(d)
         self.instructions.configure(text='空窗和转缝通过后，依次附上四面投影与空窗稿。' if current else '旧任务沿用正侧校准。白底 2:1，左格正面，右格朝右。')
@@ -480,7 +503,7 @@ class Workshop:
         for key,b in self.buttons.items():
             valid=key in on
             b.configure(state='normal' if valid else 'disabled',bg=(DARK if key in ('sheet','paper','concept') else OCHRE if key in ('create','build') else DARK if key=='clear' else '#e5eeea') if valid else '#eef1ee')
-        self.buttons['build'].configure(text='原样重试' if state=='started' else '本机生成与制壳')
+        self.buttons['build'].configure(text='继续制壳' if current else '旧版制壳')
     def oblique_status(self,rec):
         if rec['passed'] and rec.get('joint',{}).get('review'):
             self.status('空窗通过，头身分界待看','请查看头身缝是否被手或道具挡住。深色衣领和浅色接缝会影响图像判断。')
@@ -498,7 +521,7 @@ class Workshop:
     def start(self,action,external=None):
         if self.proc:return
         if action=='build':
-            issues=engine_issues(bool(external))
+            issues=engine_issues(bool(external) or turn_jobs.enabled(self.job))
             if issues:raise RuntimeError('本机还缺少 '+'、'.join(issues)+'。请看 docs/本机引擎.md。')
         d=self.job
         self.sheet_sha=digest(d/{'intent':'concept.png','oblique':'oblique.png'}.get(action,'sheet.png'))

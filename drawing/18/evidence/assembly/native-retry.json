@@ -1,0 +1,34 @@
+[
+  {
+    "plate": "01-head-back.3mf",
+    "attempt": 1,
+    "ok": false,
+    "exit": "0xC0000005"
+  },
+  {
+    "plate": "01-head-back.3mf",
+    "attempt": 2,
+    "ok": false,
+    "exit": "0xC0000005"
+  },
+  {
+    "plate": "01-head-back.3mf",
+    "attempt": 3,
+    "ok": true,
+    "project": "ac6eba548b2cc3d887fc1b6ecf45edee57bdfc41a8788129be087236f0d11a13",
+    "sliced": "e2becbc81785e2a6433e35278d963f79ac3650cabb7fbdb3d6014f49166401c3"
+  },
+  {
+    "plate": "02-body.3mf",
+    "attempt": 1,
+    "ok": false,
+    "exit": "0xC0000005"
+  },
+  {
+    "plate": "02-body.3mf",
+    "attempt": 2,
+    "ok": true,
+    "project": "677f55fead662d45148569375dd4bd3c60d0588eb99dbc11a059b9915d10ec9f",
+    "sliced": "0753cd77d3cfb32d7b3a7c501f977a001a80340a25120df8641e17b3e94d8218"
+  }
+]

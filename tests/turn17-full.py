@@ -23,7 +23,9 @@ def smoke():
             assert desktop.phase(d)=='ready'
             src=review/'runs/ember-fold-turn/four/raw.glb'
             with patch.object(flow17.frozen,'infer',side_effect=AssertionError('Unexpected local inference')):
-                ans=produce.build(d.name,'auto',no_render=True,external=src)
+                # Replay the archived fitting comparison on its own historical mesh.
+                # The default external path is exercised by drawing/18/replay.py.
+                ans=produce.build(d.name,'archive17',no_render=True,external=src)
             assert ans['passed'] and ans['rendered'] is False
             assert desktop.phase(d)=='complete' and desktop.locked(d)
             m=read(ROOT/ans['folder']/'manifest.json')
